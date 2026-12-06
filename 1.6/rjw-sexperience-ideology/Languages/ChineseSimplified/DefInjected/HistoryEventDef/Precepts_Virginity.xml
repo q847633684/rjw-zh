@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: took virginity-->
-  <RSI_TookVirgin.label>took virginity</RSI_TookVirgin.label>
+  <RSI_TookVirgin.label>夺取初夜</RSI_TookVirgin.label>
   <!--EN: virginity stolen-->
-  <RSI_VirginStolen.label>virginity stolen</RSI_VirginStolen.label>
+  <RSI_VirginStolen.label>初夜被夺</RSI_VirginStolen.label>
   <!--EN: virginity taken-->
-  <RSI_VirginTaken.label>virginity taken</RSI_VirginTaken.label>
+  <RSI_VirginTaken.label>失去初夜</RSI_VirginTaken.label>
   <!--EN: virginity was taken by a stranger-->
-  <RSI_VirginTakenNotSpouse.label>virginity was taken by a stranger</RSI_VirginTakenNotSpouse.label>
+  <RSI_VirginTakenNotSpouse.label>初夜被陌生人夺走</RSI_VirginTakenNotSpouse.label>
 </LanguageData>

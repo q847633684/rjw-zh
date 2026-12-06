@@ -1,43 +1,43 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Bestiality is a deeply evil act and antithesis to humanity.-->
-  <Bestiality_Abhorrent.description>Bestiality is a deeply evil act and antithesis to humanity.</Bestiality_Abhorrent.description>
+  <Bestiality_Abhorrent.description>兽交是严重恶行。</Bestiality_Abhorrent.description>
   <!--EN: abhorrent-->
-  <Bestiality_Abhorrent.label>abhorrent</Bestiality_Abhorrent.label>
+  <Bestiality_Abhorrent.label>厌恶</Bestiality_Abhorrent.label>
   <!--EN: Bestiality is a normal, unremarkable part of life.-->
-  <Bestiality_Acceptable.description>Bestiality is a normal, unremarkable part of life.</Bestiality_Acceptable.description>
+  <Bestiality_Acceptable.description>兽交是日常生活中微不足道的一部分。</Bestiality_Acceptable.description>
   <!--EN: acceptable-->
-  <Bestiality_Acceptable.label>acceptable</Bestiality_Acceptable.label>
+  <Bestiality_Acceptable.label>认可</Bestiality_Acceptable.label>
   <!--EN: Someone had sex with any animal-->
-  <Bestiality_BondOnly.comps.1.description>Someone had sex with any animal</Bestiality_BondOnly.comps.1.description>
+  <Bestiality_BondOnly.comps.1.description>某人和动物做爱</Bestiality_BondOnly.comps.1.description>
   <!--EN: Someone had sex with a non bonded animal-->
-  <Bestiality_BondOnly.comps.3.description>Someone had sex with a non bonded animal</Bestiality_BondOnly.comps.3.description>
+  <Bestiality_BondOnly.comps.3.description>某人和非牵绊动物做爱</Bestiality_BondOnly.comps.3.description>
   <!--EN: Sex with Bonded animals is to be honored and respected. But having sex with other animals is an act worthy of derision.-->
-  <Bestiality_BondOnly.description>Sex with Bonded animals is to be honored and respected. But having sex with other animals is an act worthy of derision.</Bestiality_BondOnly.description>
+  <Bestiality_BondOnly.description>和牵绊动物做爱应该鼓励，但和其他动物做爱是罪行。</Bestiality_BondOnly.description>
   <!--EN: only bonded-->
-  <Bestiality_BondOnly.label>only bonded</Bestiality_BondOnly.label>
+  <Bestiality_BondOnly.label>仅牵绊</Bestiality_BondOnly.label>
   <!--EN: Bestiality is extremely distasteful, worthy of shame.-->
-  <Bestiality_Disapproved.description>Bestiality is extremely distasteful, worthy of shame.</Bestiality_Disapproved.description>
+  <Bestiality_Disapproved.description>兽交是非常令人反感的。</Bestiality_Disapproved.description>
   <!--EN: disapproved-->
-  <Bestiality_Disapproved.label>disapproved</Bestiality_Disapproved.label>
+  <Bestiality_Disapproved.label>反感</Bestiality_Disapproved.label>
   <!--EN: Someone had sex with an animal-->
-  <Bestiality_Honorable.comps.1.description>Someone had sex with an animal</Bestiality_Honorable.comps.1.description>
+  <Bestiality_Honorable.comps.1.description>某人和动物做爱</Bestiality_Honorable.comps.1.description>
   <!--EN: Someone had sex with an animal-->
-  <Bestiality_Honorable.comps.3.description>Someone had sex with an animal</Bestiality_Honorable.comps.3.description>
+  <Bestiality_Honorable.comps.3.description>某人和圣兽做爱</Bestiality_Honorable.comps.3.description>
   <!--EN: One who has sex with animals should be encouraged, its only natural.-->
-  <Bestiality_Honorable.description>One who has sex with animals should be encouraged, its only natural.</Bestiality_Honorable.description>
+  <Bestiality_Honorable.description>与动物做爱应该值得鼓励。</Bestiality_Honorable.description>
   <!--EN: encouraging-->
-  <Bestiality_Honorable.label>encouraging</Bestiality_Honorable.label>
+  <Bestiality_Honorable.label>推崇</Bestiality_Honorable.label>
   <!--EN: Bestiality is a terrible act, worthy of disgust.-->
-  <Bestiality_Horrible.description>Bestiality is a terrible act, worthy of disgust.</Bestiality_Horrible.description>
+  <Bestiality_Horrible.description>兽交是一种恐怖行为。</Bestiality_Horrible.description>
   <!--EN: horrible-->
-  <Bestiality_Horrible.label>horrible</Bestiality_Horrible.label>
+  <Bestiality_Horrible.label>畏惧</Bestiality_Horrible.label>
   <!--EN: Someone had sex with any animal-->
-  <Bestiality_OnlyVenerated.comps.1.description>Someone had sex with any animal</Bestiality_OnlyVenerated.comps.1.description>
+  <Bestiality_OnlyVenerated.comps.1.description>某人和动物做爱</Bestiality_OnlyVenerated.comps.1.description>
   <!--EN: Someone had sex with a venerated animal-->
-  <Bestiality_OnlyVenerated.comps.3.description>Someone had sex with a venerated animal</Bestiality_OnlyVenerated.comps.3.description>
+  <Bestiality_OnlyVenerated.comps.3.description>某人和圣兽做爱</Bestiality_OnlyVenerated.comps.3.description>
   <!--EN: One who has sex with venerated animals should be honored and respected. But having sex with other animals is an act worthy of derision.-->
-  <Bestiality_OnlyVenerated.description>One who has sex with venerated animals should be honored and respected. But having sex with other animals is an act worthy of derision.</Bestiality_OnlyVenerated.description>
+  <Bestiality_OnlyVenerated.description>和圣兽做爱应该鼓励，但和其他动物做爱是罪行。</Bestiality_OnlyVenerated.description>
   <!--EN: only venerated-->
-  <Bestiality_OnlyVenerated.label>only venerated</Bestiality_OnlyVenerated.label>
+  <Bestiality_OnlyVenerated.label>仅圣兽</Bestiality_OnlyVenerated.label>
 </LanguageData>

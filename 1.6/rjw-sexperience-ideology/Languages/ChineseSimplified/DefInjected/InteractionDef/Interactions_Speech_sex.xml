@@ -1,123 +1,123 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: gangbang speech-->
-  <Speech_Gangbang.label>gangbang speech</Speech_Gangbang.label>
+  <Speech_Gangbang.label>轮奸演说</Speech_Gangbang.label>
   <Speech_Gangbang.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].-->
+    <!--EN: r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].-->
     <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
-    <!--EN: r_logentry(p=0.2)->[INITIATOR_nameDef] [crazy].-->
+    <!--EN: r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].-->
     <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
-    <!--EN: speechtopic->the meaning and true value of rape-->
-    <li>speechtopic-&gt;the meaning and true value of rape</li>
-    <!--EN: speechtopic->expressions of rape-->
-    <li>speechtopic-&gt;expressions of rape</li>
-    <!--EN: speechtopic->controlled lustful-->
-    <li>speechtopic-&gt;controlled lustful</li>
-    <!--EN: speechtopic->the warmth of pussy-->
-    <li>speechtopic-&gt;the warmth of pussy</li>
-    <!--EN: speechtopic->the meaning of cum-->
-    <li>speechtopic-&gt;the meaning of cum</li>
-    <!--EN: speechtopic->love and rape-->
-    <li>speechtopic-&gt;love and rape</li>
-    <!--EN: speechtopic->symbolizing rape-->
-    <li>speechtopic-&gt;symbolizing rape</li>
-    <!--EN: speechtopic->dick and pussy-->
-    <li>speechtopic-&gt;dick and pussy</li>
-    <!--EN: speechtopic->the art of rape-->
-    <li>speechtopic-&gt;the art of rape</li>
-    <!--EN: speechtopic->the seduction of victim-->
-    <li>speechtopic-&gt;the seduction of victim</li>
-    <!--EN: speechtopic->the music of screams-->
-    <li>speechtopic-&gt;the music of screams</li>
-    <!--EN: speechtopic->cums on the floor-->
-    <li>speechtopic-&gt;cums on the floor</li>
-    <!--EN: crazy->screamed maniacally-->
-    <li>crazy-&gt;screamed maniacally</li>
-    <!--EN: crazy->broke into a chant-->
-    <li>crazy-&gt;broke into a chant</li>
-    <!--EN: crazy->chanted towards the heavens-->
-    <li>crazy-&gt;chanted towards the heavens</li>
-    <!--EN: crazy->spat in the sacrifice's genital-->
-    <li>crazy-&gt;spat in the sacrifice's genital</li>
-    <!--EN: crazy->cackled-->
-    <li>crazy-&gt;cackled</li>
-    <!--EN: crazy->brandished a condom-->
-    <li>crazy-&gt;brandished a condom</li>
-    <!--EN: crazy->muttered repetitively while masturbating-->
-    <li>crazy-&gt;muttered repetitively while masturbating</li>
+    <!--EN: speechtopic-&gt;the meaning and true value of rape-->
+    <li>speechtopic-&gt;强奸真正价值的意义</li>
+    <!--EN: speechtopic-&gt;expressions of rape-->
+    <li>speechtopic-&gt;强奸的表达方式</li>
+    <!--EN: speechtopic-&gt;controlled lustful-->
+    <li>speechtopic-&gt;受控的淫荡</li>
+    <!--EN: speechtopic-&gt;the warmth of pussy-->
+    <li>speechtopic-&gt;肉穴的温度</li>
+    <!--EN: speechtopic-&gt;the meaning of cum-->
+    <li>speechtopic-&gt;射精的意义</li>
+    <!--EN: speechtopic-&gt;love and rape-->
+    <li>speechtopic-&gt;爱与强奸</li>
+    <!--EN: speechtopic-&gt;symbolizing rape-->
+    <li>speechtopic-&gt;强奸的象征</li>
+    <!--EN: speechtopic-&gt;dick and pussy-->
+    <li>speechtopic-&gt;迪克与蒲西</li>
+    <!--EN: speechtopic-&gt;the art of rape-->
+    <li>speechtopic-&gt;强奸的艺术</li>
+    <!--EN: speechtopic-&gt;the seduction of victim-->
+    <li>speechtopic-&gt;受害者的诱惑</li>
+    <!--EN: speechtopic-&gt;the music of screams-->
+    <li>speechtopic-&gt;尖叫的音乐</li>
+    <!--EN: speechtopic-&gt;cums on the floor-->
+    <li>speechtopic-&gt;地板上的精液</li>
+    <!--EN: crazy-&gt;screamed maniacally-->
+    <li>crazy-&gt;尖叫痴狂</li>
+    <!--EN: crazy-&gt;broke into a chant-->
+    <li>crazy-&gt;突然唱起了圣歌</li>
+    <!--EN: crazy-&gt;chanted towards the heavens-->
+    <li>crazy-&gt;对着天堂吟唱</li>
+    <!--EN: crazy-&gt;spat in the sacrifice's genital-->
+    <li>crazy-&gt;对受害者的生殖器吐痰</li>
+    <!--EN: crazy-&gt;cackled-->
+    <li>crazy-&gt;高声谈笑</li>
+    <!--EN: crazy-&gt;brandished a condom-->
+    <li>crazy-&gt;挥舞着套套</li>
+    <!--EN: crazy-&gt;muttered repetitively while masturbating-->
+    <li>crazy-&gt;一边自慰一边喃喃自语</li>
   </Speech_Gangbang.logRulesInitiator.rulesStrings>
   <!--EN: lewd speech-->
-  <Speech_Lewd.label>lewd speech</Speech_Lewd.label>
+  <Speech_Lewd.label>乱交演讲</Speech_Lewd.label>
   <Speech_Lewd.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].-->
+    <!--EN: r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].-->
     <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
-    <!--EN: r_logentry(p=0.2)->[INITIATOR_nameDef] [crazy].-->
+    <!--EN: r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].-->
     <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
-    <!--EN: speechtopic->the meaning and true value of sex-->
-    <li>speechtopic-&gt;the meaning and true value of sex</li>
-    <!--EN: speechtopic->expressions of sex-->
-    <li>speechtopic-&gt;expressions of sex</li>
-    <!--EN: speechtopic->uncontrolled lustful-->
-    <li>speechtopic-&gt;uncontrolled lustful</li>
-    <!--EN: speechtopic->the warmth of pussy-->
-    <li>speechtopic-&gt;the warmth of pussy</li>
-    <!--EN: speechtopic->the meaning of cum-->
-    <li>speechtopic-&gt;the meaning of cum</li>
-    <!--EN: speechtopic->love and incest-->
-    <li>speechtopic-&gt;love and incest</li>
-    <!--EN: speechtopic->symbolizing rape-->
-    <li>speechtopic-&gt;symbolizing rape</li>
-    <!--EN: speechtopic->dick and pussy-->
-    <li>speechtopic-&gt;dick and pussy</li>
-    <!--EN: speechtopic->the art of sex-->
-    <li>speechtopic-&gt;the art of sex</li>
-    <!--EN: speechtopic->the seduction of [spokeof]-->
-    <li>speechtopic-&gt;the seduction of [spokeof]</li>
-    <!--EN: speechtopic->the music of moan-->
-    <li>speechtopic-&gt;the music of moan</li>
-    <!--EN: speechtopic->cums on the floor-->
-    <li>speechtopic-&gt;cums on the floor</li>
-    <!--EN: crazy->moaned maniacally-->
-    <li>crazy-&gt;moaned maniacally</li>
-    <!--EN: crazy->threw a dildo-->
-    <li>crazy-&gt;threw a dildo</li>
-    <!--EN: crazy->threw an onahole-->
-    <li>crazy-&gt;threw an onahole</li>
-    <!--EN: crazy->chanted towards the heavens-->
-    <li>crazy-&gt;chanted towards the heavens</li>
-    <!--EN: crazy->moaned-->
-    <li>crazy-&gt;moaned</li>
-    <!--EN: crazy->brandished a dildo-->
-    <li>crazy-&gt;brandished a dildo</li>
-    <!--EN: crazy->muttered repetitively while masturbating-->
-    <li>crazy-&gt;muttered repetitively while masturbating</li>
+    <!--EN: speechtopic-&gt;the meaning and true value of sex-->
+    <li>speechtopic-&gt;性爱真正价值的意义</li>
+    <!--EN: speechtopic-&gt;expressions of sex-->
+    <li>speechtopic-&gt;性爱的表达方式</li>
+    <!--EN: speechtopic-&gt;uncontrolled lustful-->
+    <li>speechtopic-&gt;受控的淫荡</li>
+    <!--EN: speechtopic-&gt;the warmth of pussy-->
+    <li>speechtopic-&gt;肉穴的温度</li>
+    <!--EN: speechtopic-&gt;the meaning of cum-->
+    <li>speechtopic-&gt;射精的意义</li>
+    <!--EN: speechtopic-&gt;love and incest-->
+    <li>speechtopic-&gt;爱与相奸</li>
+    <!--EN: speechtopic-&gt;symbolizing rape-->
+    <li>speechtopic-&gt;强奸的象征</li>
+    <!--EN: speechtopic-&gt;dick and pussy-->
+    <li>speechtopic-&gt;迪克与蒲西</li>
+    <!--EN: speechtopic-&gt;the art of sex-->
+    <li>speechtopic-&gt;性爱的艺术</li>
+    <!--EN: speechtopic-&gt;the seduction of [spokeof]-->
+    <li>speechtopic-&gt;[spokeof]的诱惑</li>
+    <!--EN: speechtopic-&gt;the music of moan-->
+    <li>speechtopic-&gt;呻吟的音乐</li>
+    <!--EN: speechtopic-&gt;cums on the floor-->
+    <li>speechtopic-&gt;地板上的精液</li>
+    <!--EN: crazy-&gt;moaned maniacally-->
+    <li>crazy-&gt;尖叫痴狂</li>
+    <!--EN: crazy-&gt;threw a dildo-->
+    <li>crazy-&gt;扔出一只假阳具</li>
+    <!--EN: crazy-&gt;threw an onahole-->
+    <li>crazy-&gt;扔出一只飞机杯</li>
+    <!--EN: crazy-&gt;chanted towards the heavens-->
+    <li>crazy-&gt;对着天堂吟唱</li>
+    <!--EN: crazy-&gt;moaned-->
+    <li>crazy-&gt;呻吟</li>
+    <!--EN: crazy-&gt;brandished a dildo-->
+    <li>crazy-&gt;挥舞着假阳具</li>
+    <!--EN: crazy-&gt;muttered repetitively while masturbating-->
+    <li>crazy-&gt;一边自慰一边喃喃自语</li>
   </Speech_Lewd.logRulesInitiator.rulesStrings>
   <!--EN: zoophile speech-->
-  <Speech_Zoophile.label>zoophile speech</Speech_Zoophile.label>
+  <Speech_Zoophile.label>兽交演讲</Speech_Zoophile.label>
   <Speech_Zoophile.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].-->
+    <!--EN: r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].-->
     <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
-    <!--EN: speechtopic->the meaning and true value of bestiality-->
-    <li>speechtopic-&gt;the meaning and true value of bestiality</li>
-    <!--EN: speechtopic->expressions of bestiality-->
-    <li>speechtopic-&gt;expressions of bestiality</li>
-    <!--EN: speechtopic->controlled lustful-->
-    <li>speechtopic-&gt;controlled lustful</li>
-    <!--EN: speechtopic->the warmth of cum-->
-    <li>speechtopic-&gt;the warmth of cum</li>
-    <!--EN: speechtopic->the meaning of interspecies breeding-->
-    <li>speechtopic-&gt;the meaning of interspecies breeding</li>
-    <!--EN: speechtopic->animal and love-->
-    <li>speechtopic-&gt;animal and love</li>
-    <!--EN: speechtopic->symbolizing bestiality-->
-    <li>speechtopic-&gt;symbolizing bestiality</li>
-    <!--EN: speechtopic->breed and birth-->
-    <li>speechtopic-&gt;breed and birth</li>
-    <!--EN: speechtopic->the art of breeding-->
-    <li>speechtopic-&gt;the art of breeding</li>
-    <!--EN: speechtopic->the seduction of animals-->
-    <li>speechtopic-&gt;the seduction of animals</li>
-    <!--EN: speechtopic->cums on the floor-->
-    <li>speechtopic-&gt;cums on the floor</li>
+    <!--EN: speechtopic-&gt;the meaning and true value of bestiality-->
+    <li>speechtopic-&gt;兽交真正价值的意义</li>
+    <!--EN: speechtopic-&gt;expressions of bestiality-->
+    <li>speechtopic-&gt;兽交的表达方式</li>
+    <!--EN: speechtopic-&gt;controlled lustful-->
+    <li>speechtopic-&gt;受控的淫荡</li>
+    <!--EN: speechtopic-&gt;the warmth of cum-->
+    <li>speechtopic-&gt;精液的滚烫</li>
+    <!--EN: speechtopic-&gt;the meaning of interspecies breeding-->
+    <li>speechtopic-&gt;跨种繁殖的意义</li>
+    <!--EN: speechtopic-&gt;animal and love-->
+    <li>speechtopic-&gt;动物与爱</li>
+    <!--EN: speechtopic-&gt;symbolizing bestiality-->
+    <li>speechtopic-&gt;兽交的象征</li>
+    <!--EN: speechtopic-&gt;breed and birth-->
+    <li>speechtopic-&gt;繁殖和生育</li>
+    <!--EN: speechtopic-&gt;the art of breeding-->
+    <li>speechtopic-&gt;繁殖的艺术</li>
+    <!--EN: speechtopic-&gt;the seduction of animals-->
+    <li>speechtopic-&gt;动物的诱惑</li>
+    <!--EN: speechtopic-&gt;cums on the floor-->
+    <li>speechtopic-&gt;地板上的精液</li>
   </Speech_Zoophile.logRulesInitiator.rulesStrings>
 </LanguageData>

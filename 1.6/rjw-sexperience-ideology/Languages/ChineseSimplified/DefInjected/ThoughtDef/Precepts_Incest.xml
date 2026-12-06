@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: They are speaking behind our backs.-->
-  <IncestuosMarriage_Disapproved.stages.0.description>They are speaking behind our backs.</IncestuosMarriage_Disapproved.stages.0.description>
+  <IncestuosMarriage_Disapproved.stages.0.description>他们在戳我们的脊梁骨。</IncestuosMarriage_Disapproved.stages.0.description>
   <!--EN: being gossip-->
-  <IncestuosMarriage_Disapproved.stages.0.label>being gossip</IncestuosMarriage_Disapproved.stages.0.label>
+  <IncestuosMarriage_Disapproved.stages.0.label>被人在背后指指点点</IncestuosMarriage_Disapproved.stages.0.label>
   <!--EN: No one blessed our marriage.-->
-  <IncestuosMarriage_Forbidden.stages.0.description>No one blessed our marriage.</IncestuosMarriage_Forbidden.stages.0.description>
+  <IncestuosMarriage_Forbidden.stages.0.description>没人会祝福我们的婚事……</IncestuosMarriage_Forbidden.stages.0.description>
   <!--EN: social condemnation-->
-  <IncestuosMarriage_Forbidden.stages.0.label>social condemnation</IncestuosMarriage_Forbidden.stages.0.label>
+  <IncestuosMarriage_Forbidden.stages.0.label>被社会排除在外</IncestuosMarriage_Forbidden.stages.0.label>
   <!--EN: incest-->
-  <Sex_Know_IncestMarriage_Disapproved.stages.0.label>incest</Sex_Know_IncestMarriage_Disapproved.stages.0.label>
+  <Sex_Know_IncestMarriage_Disapproved.stages.0.label>族内通婚</Sex_Know_IncestMarriage_Disapproved.stages.0.label>
   <!--EN: incest-->
-  <Sex_Know_IncestMarriage_Forbidden.stages.0.label>incest</Sex_Know_IncestMarriage_Forbidden.stages.0.label>
+  <Sex_Know_IncestMarriage_Forbidden.stages.0.label>族内通婚</Sex_Know_IncestMarriage_Forbidden.stages.0.label>
   <!--EN: corrupted the bloodline-->
-  <Sex_Know_IncestMarriage_Violated.stages.0.label>corrupted the bloodline</Sex_Know_IncestMarriage_Violated.stages.0.label>
+  <Sex_Know_IncestMarriage_Violated.stages.0.label>我脏了</Sex_Know_IncestMarriage_Violated.stages.0.label>
   <!--EN: incest-->
-  <Sex_Know_Incest_Disapproved.stages.0.label>incest</Sex_Know_Incest_Disapproved.stages.0.label>
+  <Sex_Know_Incest_Disapproved.stages.0.label>族内通婚</Sex_Know_Incest_Disapproved.stages.0.label>
   <!--EN: incest-->
-  <Sex_Know_Incest_Forbidden.stages.0.label>incest</Sex_Know_Incest_Forbidden.stages.0.label>
+  <Sex_Know_Incest_Forbidden.stages.0.label>族内通婚</Sex_Know_Incest_Forbidden.stages.0.label>
   <!--EN: sex with non-family-->
-  <Sex_Know_Incest_Violated.stages.0.label>sex with non-family</Sex_Know_Incest_Violated.stages.0.label>
+  <Sex_Know_Incest_Violated.stages.0.label>和非亲族做爱</Sex_Know_Incest_Violated.stages.0.label>
 </LanguageData>

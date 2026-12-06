@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Oh God... This can't really be happening...-->
-  <SawRape_Abhorrent.stages.0.description>Oh God... This can't really be happening...</SawRape_Abhorrent.stages.0.description>
+  <SawRape_Abhorrent.stages.0.description>天啊……这不可能真的发生……</SawRape_Abhorrent.stages.0.description>
   <!--EN: horrified by rape-->
-  <SawRape_Abhorrent.stages.0.label>horrified by rape</SawRape_Abhorrent.stages.0.label>
+  <SawRape_Abhorrent.stages.0.label>被强迫或非自愿性行为。吓坏了</SawRape_Abhorrent.stages.0.label>
   <!--EN: Oh. Um. Carry on...?-->
-  <SawRape_Acceptable.stages.0.description>Oh. Um. Carry on...?</SawRape_Acceptable.stages.0.description>
+  <SawRape_Acceptable.stages.0.description>哦。嗯。继续...？</SawRape_Acceptable.stages.0.description>
   <!--EN: witnessed rape-->
-  <SawRape_Acceptable.stages.0.label>witnessed rape</SawRape_Acceptable.stages.0.label>
+  <SawRape_Acceptable.stages.0.label>目击强迫或非自愿性行为。</SawRape_Acceptable.stages.0.label>
   <!--EN: Is this really what life is going to be like here?-->
-  <SawRape_Disapproved.stages.0.description>Is this really what life is going to be like here?</SawRape_Disapproved.stages.0.description>
+  <SawRape_Disapproved.stages.0.description>这里的生活真的就是这样吗？</SawRape_Disapproved.stages.0.description>
   <!--EN: upset by rape-->
-  <SawRape_Disapproved.stages.0.label>upset by rape</SawRape_Disapproved.stages.0.label>
+  <SawRape_Disapproved.stages.0.label>因强迫或非自愿性行为。而感到不安</SawRape_Disapproved.stages.0.label>
   <!--EN: The strong will claim the weak.-->
-  <SawRape_Honorable.stages.0.description>The strong will claim the weak.</SawRape_Honorable.stages.0.description>
+  <SawRape_Honorable.stages.0.description>强者必夺取弱者。</SawRape_Honorable.stages.0.description>
   <!--EN: approved of rape-->
-  <SawRape_Honorable.stages.0.label>approved of rape</SawRape_Honorable.stages.0.label>
+  <SawRape_Honorable.stages.0.label>批准强迫或非自愿性行为。</SawRape_Honorable.stages.0.label>
   <!--EN: How... how could they just violate someone like that?-->
-  <SawRape_Horrible.stages.0.description>How... how could they just violate someone like that?</SawRape_Horrible.stages.0.description>
+  <SawRape_Horrible.stages.0.description>怎么……他们怎么可以这样侵犯一个人？</SawRape_Horrible.stages.0.description>
   <!--EN: disturbed by rape-->
-  <SawRape_Horrible.stages.0.label>disturbed by rape</SawRape_Horrible.stages.0.label>
+  <SawRape_Horrible.stages.0.label>受到强迫或非自愿性行为。的困扰</SawRape_Horrible.stages.0.label>
 </LanguageData>

@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Being pregnant is considered noble.-->
-  <Pregnancy_Elevated.description>Being pregnant is considered noble.</Pregnancy_Elevated.description>
+  <Pregnancy_Elevated.description>怀孕是一种高尚的行为。</Pregnancy_Elevated.description>
   <!--EN: elevated-->
-  <Pregnancy_Elevated.label>elevated</Pregnancy_Elevated.label>
+  <Pregnancy_Elevated.label>高尚</Pregnancy_Elevated.label>
   <!--EN: To be pregnant is a duty worthy of respect. Women carry our society into the next generation.-->
-  <Pregnancy_Holy.description>To be pregnant is a duty worthy of respect. Women carry our society into the next generation.</Pregnancy_Holy.description>
+  <Pregnancy_Holy.description>怀孕是一项值得尊敬的责任。妇女承载着我们社会的下一代。</Pregnancy_Holy.description>
   <!--EN: holy-->
-  <Pregnancy_Holy.label>holy</Pregnancy_Holy.label>
+  <Pregnancy_Holy.label>神圣</Pregnancy_Holy.label>
   <!--EN: Being Pregnant is unclean. Take care and stay pure.-->
-  <Pregnancy_Horrible.description>Being Pregnant is unclean. Take care and stay pure.</Pregnancy_Horrible.description>
+  <Pregnancy_Horrible.description>怀了孕就不干净了。要小心保持你的纯洁。</Pregnancy_Horrible.description>
   <!--EN: horrible-->
-  <Pregnancy_Horrible.label>horrible</Pregnancy_Horrible.label>
+  <Pregnancy_Horrible.label>厌恶</Pregnancy_Horrible.label>
   <!--EN: Pregnancy is an unremarkable fact of life.-->
-  <Pregnancy_NoRules.description>Pregnancy is an unremarkable fact of life.</Pregnancy_NoRules.description>
+  <Pregnancy_NoRules.description>也就那样吧。</Pregnancy_NoRules.description>
   <!--EN: indifferent-->
-  <Pregnancy_NoRules.label>indifferent</Pregnancy_NoRules.label>
+  <Pregnancy_NoRules.label>冷漠</Pregnancy_NoRules.label>
   <!--EN: Women should be pregnant - those who are not, are seen unworthy.-->
-  <Pregnancy_Required.description>Women should be pregnant - those who are not, are seen unworthy.</Pregnancy_Required.description>
+  <Pregnancy_Required.description>女性应该怀孕——那些没有怀孕的人看起来格格不入。</Pregnancy_Required.description>
   <!--EN: breeding-->
-  <Pregnancy_Required.label>breeding</Pregnancy_Required.label>
+  <Pregnancy_Required.label>繁衍</Pregnancy_Required.label>
 </LanguageData>

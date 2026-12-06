@@ -1,10 +1,8 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Brain slug: {0}-->
   <BrainSlug.comps.0.discoverLetterLabel>Brain slug: {0}</BrainSlug.comps.0.discoverLetterLabel>
-  <!--EN: A brain slug has crawled into {0}'s ear and begun to integrate itself with the brain. As it settles in, {0}'s psychic sensitivity and consciousness will rise, but so will {0}'s need for sleep and food.
-
-It can still be removed by surgery on the brain, and the further the integration has gone the harder the operation becomes. Once the integration is complete it becomes a permanent part of {0} and can never be removed.-->
+  <!--EN: A brain slug has crawled into {0}'s ear and begun to integrate itself with the brain. As it settles in, {0}'s psychic sensitivity and consciousness will rise, but so will {0}'s need for sleep and food. It can still be removed by surgery on the brain, and the further the integration has gone the harder the operation becomes. Once the integration is complete it becomes a permanent part of {0} and can never be removed.-->
   <BrainSlug.comps.0.discoverLetterText>A brain slug has crawled into {0}'s ear and begun to integrate itself with the brain. As it settles in, {0}'s psychic sensitivity and consciousness will rise, but so will {0}'s need for sleep and food.
 
 It can still be removed by surgery on the brain, and the further the integration has gone the harder the operation becomes. Once the integration is complete it becomes a permanent part of {0} and can never be removed.</BrainSlug.comps.0.discoverLetterText>

@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: raped-->
-  <RSI_Raped.label>raped</RSI_Raped.label>
+  <RSI_Raped.label>被强奸</RSI_Raped.label>
   <!--EN: raped prisoner-->
-  <RSI_RapedPrisoner.label>raped prisoner</RSI_RapedPrisoner.label>
+  <RSI_RapedPrisoner.label>被强奸的囚犯</RSI_RapedPrisoner.label>
   <!--EN: raped slave-->
-  <RSI_RapedSlave.label>raped slave</RSI_RapedSlave.label>
+  <RSI_RapedSlave.label>被强奸的奴隶</RSI_RapedSlave.label>
   <!--EN: was raped-->
-  <RSI_WasRaped.label>was raped</RSI_WasRaped.label>
+  <RSI_WasRaped.label>遭到强奸</RSI_WasRaped.label>
   <!--EN: was raped-->
-  <RSI_WasRapedPrisoner.label>was raped</RSI_WasRapedPrisoner.label>
+  <RSI_WasRapedPrisoner.label>遭到强奸的囚犯</RSI_WasRapedPrisoner.label>
   <!--EN: was raped-->
-  <RSI_WasRapedSlave.label>was raped</RSI_WasRapedSlave.label>
+  <RSI_WasRapedSlave.label>遭到强奸的奴隶</RSI_WasRapedSlave.label>
 </LanguageData>

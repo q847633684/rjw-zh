@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Multiplier for the amount by which a pawn (biologically) ages per tick.-->
   <ageless_age_tick_factor_desc>Multiplier for the amount by which a pawn (biologically) ages per tick.</ageless_age_tick_factor_desc>
@@ -8,7 +8,7 @@
   <ageless_age_tick_factor_editor_axis_x>Age</ageless_age_tick_factor_editor_axis_x>
   <!--EN: Multiplier-->
   <ageless_age_tick_factor_editor_axis_y>Multiplier</ageless_age_tick_factor_editor_axis_y>
-  <!--EN: -> As this is for becoming ageless, you cannot go above a multipler of 1.-->
+  <!--EN: -&gt; As this is for becoming ageless, you cannot go above a multipler of 1.-->
   <ageless_age_tick_factor_editor_info>-&gt; As this is for becoming ageless, you cannot go above a multipler of 1.</ageless_age_tick_factor_editor_info>
   <!--EN: Ageless gene age tick factor-->
   <ageless_age_tick_factor_editor_title>Ageless gene age tick factor</ageless_age_tick_factor_editor_title>

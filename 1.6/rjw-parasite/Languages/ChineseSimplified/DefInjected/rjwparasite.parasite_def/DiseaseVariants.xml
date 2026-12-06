@@ -1,15 +1,15 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Mechanites that enhance strength but cause intense pain, spread by close contact.-->
   <FibrousMechaniteStrain.description>Mechanites that enhance strength but cause intense pain, spread by close contact.</FibrousMechaniteStrain.description>
-  <!--EN: sinew-weave mechanites-->
-  <FibrousMechaniteStrain.label>sinew-weave mechanites</FibrousMechaniteStrain.label>
+  <!--EN: fibrous mechanite strain-->
+  <FibrousMechaniteStrain.label>fibrous mechanite strain</FibrousMechaniteStrain.label>
   <!--EN: Parasitic creatures in the muscles, caught from close contact and filth. They cause weakness and clumsiness until treated.-->
   <MuscleParasiteInfestation.description>Parasitic creatures in the muscles, caught from close contact and filth. They cause weakness and clumsiness until treated.</MuscleParasiteInfestation.description>
   <!--EN: muscle parasite infestation-->
   <MuscleParasiteInfestation.label>muscle parasite infestation</MuscleParasiteInfestation.label>
   <!--EN: Mechanites that enhance the senses but cause intense pain, spread by close contact.-->
   <SensoryMechaniteStrain.description>Mechanites that enhance the senses but cause intense pain, spread by close contact.</SensoryMechaniteStrain.description>
-  <!--EN: nerve-lace mechanites-->
-  <SensoryMechaniteStrain.label>nerve-lace mechanites</SensoryMechaniteStrain.label>
+  <!--EN: sensory mechanite strain-->
+  <SensoryMechaniteStrain.label>sensory mechanite strain</SensoryMechaniteStrain.label>
 </LanguageData>

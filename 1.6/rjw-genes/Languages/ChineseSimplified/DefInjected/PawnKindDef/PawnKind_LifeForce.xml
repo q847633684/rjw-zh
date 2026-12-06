@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <!--EN: incubus-->
+  <!--EN: incubus-->
   <rjw_genes_incubus.label>梦魔</rjw_genes_incubus.label>
-    <!--EN: succubus-->
+  <!--EN: succubus-->
   <rjw_genes_succubus.label>魅魔</rjw_genes_succubus.label>
 </LanguageData>

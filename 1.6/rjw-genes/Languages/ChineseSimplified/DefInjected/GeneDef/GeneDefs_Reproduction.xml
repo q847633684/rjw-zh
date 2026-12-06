@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Carriers of this Gene are Bisexual.-->
   <rjw_genes_bisexual.description>携带此基因的小人是双性恋。</rjw_genes_bisexual.description>
@@ -28,8 +28,7 @@
   <rjw_genes_no_sex_need.description>携带此基因的小人对他人的性活动不感兴趣。他们仍能参与性行为，但其性需求不会随时间流逝而下降。</rjw_genes_no_sex_need.description>
   <!--EN: asexual-->
   <rjw_genes_no_sex_need.label>无性恋</rjw_genes_no_sex_need.label>
-  <!--EN: Carriers of this gene can 'overwrite' an existing pregnancy, keeping the
-            progress but effectively replacing the father.-->
+  <!--EN: Carriers of this gene can 'overwrite' an existing pregnancy, keeping the progress but effectively replacing the father.-->
   <rjw_genes_pregnancy_overwrite.description>携带此基因的小人可以“覆盖”现有的妊娠进度，在保留怀孕时间的同时，实际上取代了前者的父亲身份。</rjw_genes_pregnancy_overwrite.description>
   <!--EN: sperm displacement-->
   <rjw_genes_pregnancy_overwrite.label>精子替换</rjw_genes_pregnancy_overwrite.label>

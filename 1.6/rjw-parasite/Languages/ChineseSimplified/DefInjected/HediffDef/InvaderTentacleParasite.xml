@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Invader Tentacle Parasite: {0}-->
   <InvaderTentacleParasiteAnus.comps.0.discoverLetterLabel>Invader Tentacle Parasite: {0}</InvaderTentacleParasiteAnus.comps.0.discoverLetterLabel>
@@ -22,10 +22,10 @@
   <InvaderTentacleParasiteJaw.stages.0.label>lodged</InvaderTentacleParasiteJaw.stages.0.label>
   <!--EN: Invader Tentacle Parasite: {0}-->
   <InvaderTentacleParasiteVagina.comps.0.discoverLetterLabel>Invader Tentacle Parasite: {0}</InvaderTentacleParasiteVagina.comps.0.discoverLetterLabel>
-  <!--EN: An invader tentacle has forced itself into {0}'s vagina and lodged there. It pumps fertilized tentacle eggs and fluid into {0}'s womb ten times a day, more the longer it stays. The eggs hatch into new tentacles, and {0} cannot empty the womb while it is there.-->
-  <InvaderTentacleParasiteVagina.comps.0.discoverLetterText>An invader tentacle has forced itself into {0}'s vagina and lodged there. It pumps fertilized tentacle eggs and fluid into {0}'s womb ten times a day, more the longer it stays. The eggs hatch into new tentacles, and {0} cannot empty the womb while it is there.</InvaderTentacleParasiteVagina.comps.0.discoverLetterText>
-  <!--EN: An invader tentacle has forced itself into the vagina and made its home there. Ten times a day it pumps fertilized tentacle eggs and fluid into the womb, more the longer it stays. The eggs are born within a day and hatch into new tentacles (a pawn of the colony holds them until she lays them with the ability this gives her). While it is there the womb cannot be emptied or washed out, it counts as one body size bigger for how many eggs and how much cum it holds, and the tentacle forces eggs in even when the womb is full (the womb stretches under them).-->
-  <InvaderTentacleParasiteVagina.description>An invader tentacle has forced itself into the vagina and made its home there. Ten times a day it pumps fertilized tentacle eggs and fluid into the womb, more the longer it stays. The eggs are born within a day and hatch into new tentacles (a pawn of the colony holds them until she lays them with the ability this gives her). While it is there the womb cannot be emptied or washed out, it counts as one body size bigger for how many eggs and how much cum it holds, and the tentacle forces eggs in even when the womb is full (the womb stretches under them).</InvaderTentacleParasiteVagina.description>
+  <!--EN: An invader tentacle has forced itself into {0}'s vagina and lodged there. It pumps a fertilized tentacle egg and fluid into {0}'s womb five times a day. The eggs are born within a day and hatch into new tentacles, and {0} cannot empty the womb while it is there.-->
+  <InvaderTentacleParasiteVagina.comps.0.discoverLetterText>An invader tentacle has forced itself into {0}'s vagina and lodged there. It pumps a fertilized tentacle egg and fluid into {0}'s womb five times a day. The eggs are born within a day and hatch into new tentacles, and {0} cannot empty the womb while it is there.</InvaderTentacleParasiteVagina.comps.0.discoverLetterText>
+  <!--EN: An invader tentacle has forced itself into the vagina and made its home there. Five times a day it pumps a fertilized tentacle egg and fluid into the womb. The eggs are born within a day and hatch into new tentacles. While it is there the womb cannot be emptied or washed out, and it counts as one body size bigger for how many eggs and how much cum it holds.-->
+  <InvaderTentacleParasiteVagina.description>An invader tentacle has forced itself into the vagina and made its home there. Five times a day it pumps a fertilized tentacle egg and fluid into the womb. The eggs are born within a day and hatch into new tentacles. While it is there the womb cannot be emptied or washed out, and it counts as one body size bigger for how many eggs and how much cum it holds.</InvaderTentacleParasiteVagina.description>
   <!--EN: Invader Tentacle Parasite (vagina)-->
   <InvaderTentacleParasiteVagina.label>Invader Tentacle Parasite (vagina)</InvaderTentacleParasiteVagina.label>
   <!--EN: lodged-->

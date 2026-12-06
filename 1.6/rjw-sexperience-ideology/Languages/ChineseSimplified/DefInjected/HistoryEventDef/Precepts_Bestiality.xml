@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: sex with animal-->
-  <RSI_SexWithAnimal.label>sex with animal</RSI_SexWithAnimal.label>
+  <RSI_SexWithAnimal.label>与动物发生性行为</RSI_SexWithAnimal.label>
   <!--EN: Sex with bonded-->
-  <RSI_SexWithBondedAnimal.label>Sex with bonded</RSI_SexWithBondedAnimal.label>
+  <RSI_SexWithBondedAnimal.label>与牵绊动物发生性行为</RSI_SexWithBondedAnimal.label>
   <!--EN: Sex with non Bonded-->
-  <RSI_SexWithNonBondAnimal.label>Sex with non Bonded</RSI_SexWithNonBondAnimal.label>
+  <RSI_SexWithNonBondAnimal.label>与非牵绊动物发生性行为</RSI_SexWithNonBondAnimal.label>
   <!--EN: sex with non venerated animal-->
-  <RSI_SexWithNonVeneratedAnimal.label>sex with non venerated animal</RSI_SexWithNonVeneratedAnimal.label>
+  <RSI_SexWithNonVeneratedAnimal.label>与非圣兽发生性行为</RSI_SexWithNonVeneratedAnimal.label>
   <!--EN: sex with venerated animal-->
-  <RSI_SexWithVeneratedAnimal.label>sex with venerated animal</RSI_SexWithVeneratedAnimal.label>
+  <RSI_SexWithVeneratedAnimal.label>与圣兽发生性行为</RSI_SexWithVeneratedAnimal.label>
 </LanguageData>

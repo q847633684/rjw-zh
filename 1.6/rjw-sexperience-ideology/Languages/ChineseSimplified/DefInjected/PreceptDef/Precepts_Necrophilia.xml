@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Necrophilia is a deeply evil act.-->
-  <Necrophilia_Abhorrent.description>Necrophilia is a deeply evil act.</Necrophilia_Abhorrent.description>
+  <Necrophilia_Abhorrent.description>奸尸是极其邪恶的。</Necrophilia_Abhorrent.description>
   <!--EN: abhorrent-->
-  <Necrophilia_Abhorrent.label>abhorrent</Necrophilia_Abhorrent.label>
+  <Necrophilia_Abhorrent.label>厌恶</Necrophilia_Abhorrent.label>
   <!--EN: Necrophilia is a normal, unremarkable part of life.-->
-  <Necrophilia_Acceptable.description>Necrophilia is a normal, unremarkable part of life.</Necrophilia_Acceptable.description>
+  <Necrophilia_Acceptable.description>奸尸是日常生活中微不足道的一部分。</Necrophilia_Acceptable.description>
   <!--EN: acceptable-->
-  <Necrophilia_Acceptable.label>acceptable</Necrophilia_Acceptable.label>
+  <Necrophilia_Acceptable.label>认可</Necrophilia_Acceptable.label>
   <!--EN: Fucking a corpse is fine, who is it hurting?.-->
-  <Necrophilia_Approved.description>Fucking a corpse is fine, who is it hurting?.</Necrophilia_Approved.description>
+  <Necrophilia_Approved.description>奸尸是被认可的。</Necrophilia_Approved.description>
   <!--EN: approved-->
-  <Necrophilia_Approved.label>approved</Necrophilia_Approved.label>
+  <Necrophilia_Approved.label>推崇</Necrophilia_Approved.label>
   <!--EN: Necrophilia is extremely distasteful.-->
-  <Necrophilia_Disapproved.description>Necrophilia is extremely distasteful.</Necrophilia_Disapproved.description>
+  <Necrophilia_Disapproved.description>奸尸让人极为反感。</Necrophilia_Disapproved.description>
   <!--EN: disapproved-->
-  <Necrophilia_Disapproved.label>disapproved</Necrophilia_Disapproved.label>
+  <Necrophilia_Disapproved.label>反感</Necrophilia_Disapproved.label>
   <!--EN: Necrophilia is a horrible act.-->
-  <Necrophilia_Horrible.description>Necrophilia is a horrible act.</Necrophilia_Horrible.description>
+  <Necrophilia_Horrible.description>奸尸是件可怕的事情。</Necrophilia_Horrible.description>
   <!--EN: horrible-->
-  <Necrophilia_Horrible.label>horrible</Necrophilia_Horrible.label>
+  <Necrophilia_Horrible.label>畏惧</Necrophilia_Horrible.label>
 </LanguageData>

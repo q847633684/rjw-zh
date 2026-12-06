@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Remove the infection with a medical operation using regular medicine.-->
   <RemoveBoobitis.description>Remove the infection with a medical operation using regular medicine.</RemoveBoobitis.description>
@@ -8,10 +8,10 @@
   <RemoveBoobitis.label>treat boobitis</RemoveBoobitis.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
   <RemoveFibrousMechaniteStrain.description>Remove the infection with a medical operation using herbal medicine.</RemoveFibrousMechaniteStrain.description>
-  <!--EN: Treating sinew-weave mechanites.-->
-  <RemoveFibrousMechaniteStrain.jobString>Treating sinew-weave mechanites.</RemoveFibrousMechaniteStrain.jobString>
-  <!--EN: treat sinew-weave mechanites-->
-  <RemoveFibrousMechaniteStrain.label>treat sinew-weave mechanites</RemoveFibrousMechaniteStrain.label>
+  <!--EN: Treating fibrous mechanites.-->
+  <RemoveFibrousMechaniteStrain.jobString>Treating fibrous mechanites.</RemoveFibrousMechaniteStrain.jobString>
+  <!--EN: treat fibrous mechanites-->
+  <RemoveFibrousMechaniteStrain.label>treat fibrous mechanites</RemoveFibrousMechaniteStrain.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
   <RemoveHumpshroomBreastInfection.description>Remove the infection with a medical operation using herbal medicine.</RemoveHumpshroomBreastInfection.description>
   <!--EN: Treating humpshroom infection (breasts).-->
@@ -44,10 +44,10 @@
   <RemoveMuscleParasiteInfestation.label>treat muscle parasites</RemoveMuscleParasiteInfestation.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
   <RemoveSensoryMechaniteStrain.description>Remove the infection with a medical operation using herbal medicine.</RemoveSensoryMechaniteStrain.description>
-  <!--EN: Treating nerve-lace mechanites.-->
-  <RemoveSensoryMechaniteStrain.jobString>Treating nerve-lace mechanites.</RemoveSensoryMechaniteStrain.jobString>
-  <!--EN: treat nerve-lace mechanites-->
-  <RemoveSensoryMechaniteStrain.label>treat nerve-lace mechanites</RemoveSensoryMechaniteStrain.label>
+  <!--EN: Treating sensory mechanites.-->
+  <RemoveSensoryMechaniteStrain.jobString>Treating sensory mechanites.</RemoveSensoryMechaniteStrain.jobString>
+  <!--EN: treat sensory mechanites-->
+  <RemoveSensoryMechaniteStrain.label>treat sensory mechanites</RemoveSensoryMechaniteStrain.label>
   <!--EN: Remove the infestation with a medical operation using herbal medicine.-->
   <RemoveWombHumpshroomInfestation.description>Remove the infestation with a medical operation using herbal medicine.</RemoveWombHumpshroomInfestation.description>
   <!--EN: Treating womb humpshroom infestation.-->
@@ -60,12 +60,12 @@
   <RemoveWormInfestationGuts.jobString>Treating gut worms.</RemoveWormInfestationGuts.jobString>
   <!--EN: treat gut worms-->
   <RemoveWormInfestationGuts.label>treat gut worms</RemoveWormInfestationGuts.label>
-  <!--EN: Clear the worms out of the ballsack and the testicles they are taking over, with a medical operation using herbal medicine. Testicles the worms have already ruined stay ruined.-->
-  <RemoveWormInfestationTesticles.description>Clear the worms out of the ballsack and the testicles they are taking over, with a medical operation using herbal medicine. Testicles the worms have already ruined stay ruined.</RemoveWormInfestationTesticles.description>
-  <!--EN: Purging the ballsack of worms.-->
-  <RemoveWormInfestationTesticles.jobString>Purging the ballsack of worms.</RemoveWormInfestationTesticles.jobString>
-  <!--EN: purge the ballsack of worms-->
-  <RemoveWormInfestationTesticles.label>purge the ballsack of worms</RemoveWormInfestationTesticles.label>
+  <!--EN: Remove the infection with a medical operation using herbal medicine.-->
+  <RemoveWormInfestationTesticles.description>Remove the infection with a medical operation using herbal medicine.</RemoveWormInfestationTesticles.description>
+  <!--EN: Treating testicle worms.-->
+  <RemoveWormInfestationTesticles.jobString>Treating testicle worms.</RemoveWormInfestationTesticles.jobString>
+  <!--EN: treat testicle worms-->
+  <RemoveWormInfestationTesticles.label>treat testicle worms</RemoveWormInfestationTesticles.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
   <RemoveWormInfestationWomb.description>Remove the infection with a medical operation using herbal medicine.</RemoveWormInfestationWomb.description>
   <!--EN: Treating womb worms.-->

@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A garment worn to seduce and show off the body.-->
-  <SSAChinadress.description>A garment worn to seduce and show off the body.</SSAChinadress.description>
+  <SSAChinadress.description>一种用来引诱和展示身材的服装。</SSAChinadress.description>
   <!--EN: China dress-->
-  <SSAChinadress.label>China dress</SSAChinadress.label>
+  <SSAChinadress.label>旗袍</SSAChinadress.label>
   <!--EN: Exotic clothing worn by women of an ancient empire.-->
-  <SSAEgypt.description>Exotic clothing worn by women of an ancient empire.</SSAEgypt.description>
+  <SSAEgypt.description>古代帝国女性所穿的异域服饰。</SSAEgypt.description>
   <!--EN: Egypt-->
-  <SSAEgypt.label>Egypt</SSAEgypt.label>
+  <SSAEgypt.label>埃及风情</SSAEgypt.label>
   <!--EN: Common outfit typically worn by concubines in brothels.-->
-  <SSAHanbok.description>Common outfit typically worn by concubines in brothels.</SSAHanbok.description>
+  <SSAHanbok.description>青楼中妾室通常穿着的常见服装。</SSAHanbok.description>
   <!--EN: Hanbok-->
-  <SSAHanbok.label>Hanbok</SSAHanbok.label>
+  <SSAHanbok.label>韩服</SSAHanbok.label>
   <!--EN: This is the kimono worn by concubines in high end brothels.-->
-  <SSAKimono.description>This is the kimono worn by concubines in high end brothels.</SSAKimono.description>
+  <SSAKimono.description>这是高档青楼中妾室所穿的和服。</SSAKimono.description>
   <!--EN: Concubine's Kimono-->
-  <SSAKimono.label>Concubine's Kimono</SSAKimono.label>
+  <SSAKimono.label>妾室和服</SSAKimono.label>
   <!--EN: Sheer dress, while it technically covers the body, it is very thin and revealing.-->
-  <Sheerdress.description>Sheer dress, while it technically covers the body, it is very thin and revealing.</Sheerdress.description>
+  <Sheerdress.description>薄纱裙，虽然理论上能遮住身体，但质地非常薄且暴露。</Sheerdress.description>
   <!--EN: Sheer dress-->
-  <Sheerdress.label>Sheer dress</Sheerdress.label>
+  <Sheerdress.label>薄纱裙</Sheerdress.label>
   <!--EN: Bunny girl outfit, ready to objectify and humiliate even the most wilful slave.-->
-  <Slavebunnymktwo.description>Bunny girl outfit, ready to objectify and humiliate even the most wilful slave.</Slavebunnymktwo.description>
+  <Slavebunnymktwo.description>兔女郎装束，准备好物化甚至羞辱最任性的奴隶。</Slavebunnymktwo.description>
   <!--EN: Slave bunny-->
-  <Slavebunnymktwo.label>Slave bunny</Slavebunnymktwo.label>
+  <Slavebunnymktwo.label>奴隶兔女郎</Slavebunnymktwo.label>
 </LanguageData>

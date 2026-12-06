@@ -1,35 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Uhh, you need something?-->
-  <PartookInWhoring_Acceptable.stages.0.description>Uhh, you need something?</PartookInWhoring_Acceptable.stages.0.description>
+  <PartookInWhoring_Acceptable.stages.0.description>呃，你需要东西吗？</PartookInWhoring_Acceptable.stages.0.description>
   <!--EN: uncaring whore-->
-  <PartookInWhoring_Acceptable.stages.0.label>uncaring whore</PartookInWhoring_Acceptable.stages.0.label>
+  <PartookInWhoring_Acceptable.stages.0.label>冷漠的妓女</PartookInWhoring_Acceptable.stages.0.label>
   <!--EN: I hope you like what you see.-->
-  <PartookInWhoring_Approved.stages.0.description>I hope you like what you see.</PartookInWhoring_Approved.stages.0.description>
+  <PartookInWhoring_Approved.stages.0.description>我希望你喜欢你所看到的。</PartookInWhoring_Approved.stages.0.description>
   <!--EN: exhilerated by being a whore-->
-  <PartookInWhoring_Approved.stages.0.label>exhilerated by being a whore</PartookInWhoring_Approved.stages.0.label>
+  <PartookInWhoring_Approved.stages.0.label>因成为妓女而兴奋</PartookInWhoring_Approved.stages.0.label>
   <!--EN: Urgh, don't look!-->
-  <PartookInWhoring_Disapproved.stages.0.description>Urgh, don't look!</PartookInWhoring_Disapproved.stages.0.description>
+  <PartookInWhoring_Disapproved.stages.0.description>呃，别看！</PartookInWhoring_Disapproved.stages.0.description>
   <!--EN: seen while whoring-->
-  <PartookInWhoring_Disapproved.stages.0.label>seen while whoring</PartookInWhoring_Disapproved.stages.0.label>
+  <PartookInWhoring_Disapproved.stages.0.label>嫖娼时被看见</PartookInWhoring_Disapproved.stages.0.label>
   <!--EN: This is my calling!-->
-  <PartookInWhoring_Sacred.stages.0.description>This is my calling!</PartookInWhoring_Sacred.stages.0.description>
+  <PartookInWhoring_Sacred.stages.0.description>这是我的使命！</PartookInWhoring_Sacred.stages.0.description>
   <!--EN: performed the sacred duty of a whore-->
-  <PartookInWhoring_Sacred.stages.0.label>performed the sacred duty of a whore</PartookInWhoring_Sacred.stages.0.label>
+  <PartookInWhoring_Sacred.stages.0.label>履行了妓女的神圣职责</PartookInWhoring_Sacred.stages.0.label>
   <!--EN: Don't mind me, just passing by.-->
-  <SawWhoring_Acceptable.stages.0.description>Don't mind me, just passing by.</SawWhoring_Acceptable.stages.0.description>
+  <SawWhoring_Acceptable.stages.0.description>别介意我，只是路过而已。</SawWhoring_Acceptable.stages.0.description>
   <!--EN: unfazed pervert-->
-  <SawWhoring_Acceptable.stages.0.label>unfazed pervert</SawWhoring_Acceptable.stages.0.label>
+  <SawWhoring_Acceptable.stages.0.label>不为所动的变态</SawWhoring_Acceptable.stages.0.label>
   <!--EN: Damn, that's hot!-->
-  <SawWhoring_Approved.stages.0.description>Damn, that's hot!</SawWhoring_Approved.stages.0.description>
+  <SawWhoring_Approved.stages.0.description>妈的，这就是热！</SawWhoring_Approved.stages.0.description>
   <!--EN: aroused by prostitution-->
-  <SawWhoring_Approved.stages.0.label>aroused by prostitution</SawWhoring_Approved.stages.0.label>
+  <SawWhoring_Approved.stages.0.label>激起 卖淫</SawWhoring_Approved.stages.0.label>
   <!--EN: What a whore!-->
-  <SawWhoring_Disapproved.stages.0.description>What a whore!</SawWhoring_Disapproved.stages.0.description>
+  <SawWhoring_Disapproved.stages.0.description>真是个妓女！</SawWhoring_Disapproved.stages.0.description>
   <!--EN: saw whoring-->
-  <SawWhoring_Disapproved.stages.0.label>saw whoring</SawWhoring_Disapproved.stages.0.label>
+  <SawWhoring_Disapproved.stages.0.label>看到嫖娼</SawWhoring_Disapproved.stages.0.label>
   <!--EN: Our whores are proud at work performing their sacred duty.-->
-  <SawWhoring_Sacred.stages.0.description>Our whores are proud at work performing their sacred duty.</SawWhoring_Sacred.stages.0.description>
+  <SawWhoring_Sacred.stages.0.description>我们的妓女为履行她们神圣的职责而感到自豪。</SawWhoring_Sacred.stages.0.description>
   <!--EN: Proud of seing whoring-->
-  <SawWhoring_Sacred.stages.0.label>Proud of seing whoring</SawWhoring_Sacred.stages.0.label>
+  <SawWhoring_Sacred.stages.0.label>以看见嫖娼而感到自豪</SawWhoring_Sacred.stages.0.label>
 </LanguageData>

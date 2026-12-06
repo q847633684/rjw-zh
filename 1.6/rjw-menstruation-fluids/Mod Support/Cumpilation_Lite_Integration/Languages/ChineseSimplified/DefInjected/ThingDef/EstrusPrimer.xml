@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A brew made from a refined mixture of human and animal semen with added humpshroom. When taken during anestrus, it makes the ovaries responsive to sexual stimulation, giving each sex act a chance to trigger ovulation. Higher concentrations increase this chance. It also has a mild aphrodisiac effect and retains a somewhat milder, though still strong, taste of cum.-->
+  <MenstruationFluids_EstrusPrimer.description>A brew made from a refined mixture of human and animal semen with added humpshroom. When taken during anestrus, it makes the ovaries responsive to sexual stimulation, giving each sex act a chance to trigger ovulation. Higher concentrations increase this chance. It also has a mild aphrodisiac effect and retains a somewhat milder, though still strong, taste of cum.</MenstruationFluids_EstrusPrimer.description>
+  <!--EN: Drink {0}-->
+  <MenstruationFluids_EstrusPrimer.ingestible.ingestCommandString>Drink {0}</MenstruationFluids_EstrusPrimer.ingestible.ingestCommandString>
+  <!--EN: Drinking {0}.-->
+  <MenstruationFluids_EstrusPrimer.ingestible.ingestReportString>Drinking {0}.</MenstruationFluids_EstrusPrimer.ingestible.ingestReportString>
+  <!--EN: estrus primer-->
+  <MenstruationFluids_EstrusPrimer.label>estrus primer</MenstruationFluids_EstrusPrimer.label>
+  <!--EN: A carefully refined mixture of human and animal semen, primarily used as a base for more advanced brews. Drinking it raw helps the drinker grow accustomed to the strong taste of cum.-->
+  <MenstruationFluids_SemenBrew.description>A carefully refined mixture of human and animal semen, primarily used as a base for more advanced brews. Drinking it raw helps the drinker grow accustomed to the strong taste of cum.</MenstruationFluids_SemenBrew.description>
+  <!--EN: Drink {0}-->
+  <MenstruationFluids_SemenBrew.ingestible.ingestCommandString>Drink {0}</MenstruationFluids_SemenBrew.ingestible.ingestCommandString>
+  <!--EN: Drinking {0}.-->
+  <MenstruationFluids_SemenBrew.ingestible.ingestReportString>Drinking {0}.</MenstruationFluids_SemenBrew.ingestible.ingestReportString>
+  <!--EN: seminal brew-->
+  <MenstruationFluids_SemenBrew.label>seminal brew</MenstruationFluids_SemenBrew.label>
+</LanguageData>

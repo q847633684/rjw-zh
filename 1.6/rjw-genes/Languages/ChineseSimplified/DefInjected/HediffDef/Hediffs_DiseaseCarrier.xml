@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: This pawn is capable of carrying genetic diseases without being infected.-->
   <rjw_genes_disease_carrier_storage.description>该角色能够携带遗传性病而不被感染。</rjw_genes_disease_carrier_storage.description>

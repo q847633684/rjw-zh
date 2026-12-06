@@ -9,15 +9,15 @@
   <!--EN: stretch scar-->
   <RES_StretchTear.comps.2.permanentLabel>stretch scar</RES_StretchTear.comps.2.permanentLabel>
   <!--EN: Excessive girth during penetration caused internal tearing. The injury is painful and may bleed or become infected if not properly treated.-->
-  <RES_StretchTear.description>Excessive girth during penetration caused internal tearing. The injury is painful and may bleed or become infected if not properly treated.</RES_StretchTear.description>
+  <RES_StretchTear.description>过度粗大的插入导致内部撕裂。这种损伤很痛苦，如果不妥善处理可能会出血或感染。</RES_StretchTear.description>
   <!--EN: Torn-->
   <RES_StretchTear.injuryProps.destroyedLabel>Torn</RES_StretchTear.injuryProps.destroyedLabel>
   <!--EN: Torn-->
   <RES_StretchTear.injuryProps.destroyedOutLabel>Torn</RES_StretchTear.injuryProps.destroyedOutLabel>
   <!--EN: tear-->
-  <RES_StretchTear.label>tear</RES_StretchTear.label>
+  <RES_StretchTear.label>撕裂</RES_StretchTear.label>
   <!--EN: a tear-->
-  <RES_StretchTear.labelNoun>a tear</RES_StretchTear.labelNoun>
+  <RES_StretchTear.labelNoun>一处撕裂</RES_StretchTear.labelNoun>
   <!--EN: set-->
   <RES_StretchTearLenght.comps.0.labelSolidTendedWell>set</RES_StretchTearLenght.comps.0.labelSolidTendedWell>
   <!--EN: sutured-->
@@ -27,13 +27,13 @@
   <!--EN: stretch scar-->
   <RES_StretchTearLenght.comps.2.permanentLabel>stretch scar</RES_StretchTearLenght.comps.2.permanentLabel>
   <!--EN: Excessive length during penetration caused deep internal tearing beyond the outer orifice. The injury is painful and may bleed or become infected if not properly treated.-->
-  <RES_StretchTearLenght.description>Excessive length during penetration caused deep internal tearing beyond the outer orifice. The injury is painful and may bleed or become infected if not properly treated.</RES_StretchTearLenght.description>
+  <RES_StretchTearLenght.description>过长的插入导致外口以内的深处内部撕裂。这种损伤很痛苦，如果不妥善处理可能会出血或感染。</RES_StretchTearLenght.description>
   <!--EN: Torn-->
   <RES_StretchTearLenght.injuryProps.destroyedLabel>Torn</RES_StretchTearLenght.injuryProps.destroyedLabel>
   <!--EN: Torn-->
   <RES_StretchTearLenght.injuryProps.destroyedOutLabel>Torn</RES_StretchTearLenght.injuryProps.destroyedOutLabel>
   <!--EN: deep tear-->
-  <RES_StretchTearLenght.label>deep tear</RES_StretchTearLenght.label>
+  <RES_StretchTearLenght.label>深度撕裂</RES_StretchTearLenght.label>
   <!--EN: a deep tear-->
-  <RES_StretchTearLenght.labelNoun>a deep tear</RES_StretchTearLenght.labelNoun>
+  <RES_StretchTearLenght.labelNoun>一处深度撕裂</RES_StretchTearLenght.labelNoun>
 </LanguageData>

@@ -1,10 +1,8 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Worm infestation (guts): {0}-->
   <WormInfestationGuts.comps.0.discoverLetterLabel>Worm infestation (guts): {0}</WormInfestationGuts.comps.0.discoverLetterLabel>
-  <!--EN: Parasitic worms have been found nesting in {0}'s gut. They eat a share of {0}'s food, raising hunger, and bloat the belly more the longer they are left. Oddly, {0} no longer gets food poisoning from badly prepared or stored meals. The worms spread through tainted food and filth, and through sex with someone whose testicles are infested.
-
-They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
+  <!--EN: Parasitic worms have been found nesting in {0}'s gut. They eat a share of {0}'s food, raising hunger, and bloat the belly more the longer they are left. Oddly, {0} no longer gets food poisoning from badly prepared or stored meals. The worms spread through tainted food and filth, and through sex with someone whose testicles are infested. They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
   <WormInfestationGuts.comps.0.discoverLetterText>Parasitic worms have been found nesting in {0}'s gut. They eat a share of {0}'s food, raising hunger, and bloat the belly more the longer they are left. Oddly, {0} no longer gets food poisoning from badly prepared or stored meals. The worms spread through tainted food and filth, and through sex with someone whose testicles are infested.
 
 They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).</WormInfestationGuts.comps.0.discoverLetterText>
@@ -20,14 +18,12 @@ They do not clear up by themselves and cannot be tended. Have a doctor perform t
   <WormInfestationGuts.stages.2.label>heavy</WormInfestationGuts.stages.2.label>
   <!--EN: Worm infestation (testicles): {0}-->
   <WormInfestationTesticles.comps.0.discoverLetterLabel>Worm infestation (testicles): {0}</WormInfestationTesticles.comps.0.discoverLetterLabel>
-  <!--EN: Parasitic worms have been found nesting in {0}'s testicles. They feed on cum, which sharply raises {0}'s sex drive, and the more they multiply the more cum {0} produces and the more likely they are to be passed on in sex: a partner who is fucked in the ass or the mouth, or in the vagina, can catch them.
-
-They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
+  <!--EN: Parasitic worms have been found nesting in {0}'s testicles. They feed on cum, which sharply raises {0}'s sex drive, and the more they multiply the more cum {0} produces and the more likely they are to be passed on in sex: a partner who is fucked in the ass or the mouth, or in the vagina, can catch them. They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
   <WormInfestationTesticles.comps.0.discoverLetterText>Parasitic worms have been found nesting in {0}'s testicles. They feed on cum, which sharply raises {0}'s sex drive, and the more they multiply the more cum {0} produces and the more likely they are to be passed on in sex: a partner who is fucked in the ass or the mouth, or in the vagina, can catch them.
 
 They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).</WormInfestationTesticles.comps.0.discoverLetterText>
-  <!--EN: Parasitic worms nesting in the testicles. They feed on cum, which sharply raises the host's sex drive, and the more they multiply the more cum is produced and the more likely they are to be passed on in sex. The cum is worm-infested cum, which nobody likes to eat, be stuffed with or be covered in. They do not clear up by themselves.-->
-  <WormInfestationTesticles.description>Parasitic worms nesting in the testicles. They feed on cum, which sharply raises the host's sex drive, and the more they multiply the more cum is produced and the more likely they are to be passed on in sex. The cum is worm-infested cum, which nobody likes to eat, be stuffed with or be covered in. They do not clear up by themselves.</WormInfestationTesticles.description>
+  <!--EN: Parasitic worms nesting in the testicles. They feed on cum, which sharply raises the host's sex drive, and the more they multiply the more cum is produced and the more likely they are to be passed on in sex. They do not clear up by themselves.-->
+  <WormInfestationTesticles.description>Parasitic worms nesting in the testicles. They feed on cum, which sharply raises the host's sex drive, and the more they multiply the more cum is produced and the more likely they are to be passed on in sex. They do not clear up by themselves.</WormInfestationTesticles.description>
   <!--EN: worm infestation (testicles)-->
   <WormInfestationTesticles.label>worm infestation (testicles)</WormInfestationTesticles.label>
   <!--EN: infested-->
@@ -40,9 +36,7 @@ They do not clear up by themselves and cannot be tended. Have a doctor perform t
   <WormInfestationTesticles.stages.3.label>overrun</WormInfestationTesticles.stages.3.label>
   <!--EN: Worm infestation (womb): {0}-->
   <WormInfestationWomb.comps.0.discoverLetterLabel>Worm infestation (womb): {0}</WormInfestationWomb.comps.0.discoverLetterLabel>
-  <!--EN: Parasitic worms have been found nesting in {0}'s womb. They multiply and bloat the belly more the longer they are left. They spread through tainted food and filth, and through vaginal sex with someone whose testicles are infested.
-
-They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
+  <!--EN: Parasitic worms have been found nesting in {0}'s womb. They multiply and bloat the belly more the longer they are left. They spread through tainted food and filth, and through vaginal sex with someone whose testicles are infested. They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
   <WormInfestationWomb.comps.0.discoverLetterText>Parasitic worms have been found nesting in {0}'s womb. They multiply and bloat the belly more the longer they are left. They spread through tainted food and filth, and through vaginal sex with someone whose testicles are infested.
 
 They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).</WormInfestationWomb.comps.0.discoverLetterText>

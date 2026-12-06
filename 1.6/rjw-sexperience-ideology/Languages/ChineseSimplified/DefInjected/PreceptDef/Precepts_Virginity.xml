@@ -1,35 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Losing your virginity before marriage is evil and makes the soild female lesser.-->
-  <Virgin_OnlyForSpouseF.description>Losing your virginity before marriage is evil and makes the soild female lesser.</Virgin_OnlyForSpouseF.description>
+  <Virgin_OnlyForSpouseF.description>结婚前就失去第一次是邪恶的。</Virgin_OnlyForSpouseF.description>
   <!--EN: precious(strict)-->
-  <Virgin_OnlyForSpouseF.label>precious(strict)</Virgin_OnlyForSpouseF.label>
+  <Virgin_OnlyForSpouseF.label>珍贵（严格）</Virgin_OnlyForSpouseF.label>
   <!--EN: Losing your virginity before marriage is evil and makes the soiled male lesser.-->
-  <Virgin_OnlyForSpouseM.description>Losing your virginity before marriage is evil and makes the soiled male lesser.</Virgin_OnlyForSpouseM.description>
+  <Virgin_OnlyForSpouseM.description>结婚前就失去第一次是邪恶的。</Virgin_OnlyForSpouseM.description>
   <!--EN: precious(strict)-->
-  <Virgin_OnlyForSpouseM.label>precious(strict)</Virgin_OnlyForSpouseM.label>
+  <Virgin_OnlyForSpouseM.label>珍贵（严格）</Virgin_OnlyForSpouseM.label>
   <!--EN: Female virginity is precious.-->
-  <Virgin_PreciousF.description>Female virginity is precious.</Virgin_PreciousF.description>
+  <Virgin_PreciousF.description>女性的第一次是很珍贵的。</Virgin_PreciousF.description>
   <!--EN: precious-->
-  <Virgin_PreciousF.label>precious</Virgin_PreciousF.label>
+  <Virgin_PreciousF.label>珍贵</Virgin_PreciousF.label>
   <!--EN: Male virginity is precious.-->
-  <Virgin_PreciousM.description>Male virginity is precious.</Virgin_PreciousM.description>
+  <Virgin_PreciousM.description>男性的第一次是很珍贵的。</Virgin_PreciousM.description>
   <!--EN: precious-->
-  <Virgin_PreciousM.label>precious</Virgin_PreciousM.label>
+  <Virgin_PreciousM.label>珍贵</Virgin_PreciousM.label>
   <!--EN: Being a Virgin is a shameful state of being, worthy of derision.-->
-  <Virgin_ShamefulF.description>Being a Virgin is a shameful state of being, worthy of derision.</Virgin_ShamefulF.description>
+  <Virgin_ShamefulF.description>噗噗，你怎么还是处女呀？</Virgin_ShamefulF.description>
   <!--EN: shameful-->
-  <Virgin_ShamefulF.label>shameful</Virgin_ShamefulF.label>
+  <Virgin_ShamefulF.label>可耻</Virgin_ShamefulF.label>
   <!--EN: Being a Virgin is a shameful state of being, worthy of derision.-->
-  <Virgin_ShamefulM.description>Being a Virgin is a shameful state of being, worthy of derision.</Virgin_ShamefulM.description>
+  <Virgin_ShamefulM.description>噗噗，你怎么还是处男呀？</Virgin_ShamefulM.description>
   <!--EN: shameful-->
-  <Virgin_ShamefulM.label>shameful</Virgin_ShamefulM.label>
+  <Virgin_ShamefulM.label>可耻</Virgin_ShamefulM.label>
   <!--EN: Female virginity is useless.-->
-  <Virgin_UselessF.description>Female virginity is useless.</Virgin_UselessF.description>
+  <Virgin_UselessF.description>女性的第一次也就那样吧。</Virgin_UselessF.description>
   <!--EN: useless-->
-  <Virgin_UselessF.label>useless</Virgin_UselessF.label>
+  <Virgin_UselessF.label>无用</Virgin_UselessF.label>
   <!--EN: Male virginity is useless.-->
-  <Virgin_UselessM.description>Male virginity is useless.</Virgin_UselessM.description>
+  <Virgin_UselessM.description>男性的第一次也就那样吧。</Virgin_UselessM.description>
   <!--EN: useless-->
-  <Virgin_UselessM.label>useless</Virgin_UselessM.label>
+  <Virgin_UselessM.label>无用</Virgin_UselessM.label>
 </LanguageData>

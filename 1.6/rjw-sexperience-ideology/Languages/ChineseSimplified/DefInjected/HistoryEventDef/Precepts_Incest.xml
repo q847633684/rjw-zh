@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Marriage between close relatives-->
-  <RSI_CloseRelativeMarriage.label>Marriage between close relatives</RSI_CloseRelativeMarriage.label>
+  <RSI_CloseRelativeMarriage.label>近亲之间的婚姻</RSI_CloseRelativeMarriage.label>
   <!--EN: Sex between close relatives-->
-  <RSI_CloseRelativeSex.label>Sex between close relatives</RSI_CloseRelativeSex.label>
+  <RSI_CloseRelativeSex.label>近亲之间的性行为</RSI_CloseRelativeSex.label>
   <!--EN: Incestuous marriage-->
-  <RSI_IncestuosMarriage.label>Incestuous marriage</RSI_IncestuosMarriage.label>
+  <RSI_IncestuosMarriage.label>乱伦婚姻</RSI_IncestuosMarriage.label>
   <!--EN: Incestuous sex-->
-  <RSI_IncestuosSex.label>Incestuous sex</RSI_IncestuosSex.label>
+  <RSI_IncestuosSex.label>乱伦性行为</RSI_IncestuosSex.label>
   <!--EN: Non-Incestuous marriage-->
-  <RSI_NonIncestuosMarriage.label>Non-Incestuous marriage</RSI_NonIncestuosMarriage.label>
+  <RSI_NonIncestuosMarriage.label>非乱伦婚姻</RSI_NonIncestuosMarriage.label>
   <!--EN: Non-incestuous sex-->
-  <RSI_NonIncestuosSex.label>Non-incestuous sex</RSI_NonIncestuosSex.label>
+  <RSI_NonIncestuosSex.label>非乱伦性行为</RSI_NonIncestuosSex.label>
 </LanguageData>

@@ -1,15 +1,15 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <!--EN: Install an ovary agitator.-->
+  <!--EN: Install an ovary agitator.-->
   <InstallOvaryAgitator.description>植入卵巢激扰器。</InstallOvaryAgitator.description>
-    <!--EN: Installing ovary agitator.-->
+  <!--EN: Installing ovary agitator.-->
   <InstallOvaryAgitator.jobString>正在植入卵巢激扰器。</InstallOvaryAgitator.jobString>
-    <!--EN: install ovary agitator-->
+  <!--EN: install ovary agitator-->
   <InstallOvaryAgitator.label>植入卵巢激扰器</InstallOvaryAgitator.label>
-    <!--EN: Remove the ovary agitator.-->
+  <!--EN: Remove the ovary agitator.-->
   <RemoveOvaryAgitator.description>移除卵巢激扰器。</RemoveOvaryAgitator.description>
-    <!--EN: Removing ovary agitator.-->
+  <!--EN: Removing ovary agitator.-->
   <RemoveOvaryAgitator.jobString>正在移除卵巢激扰器。</RemoveOvaryAgitator.jobString>
-    <!--EN: remove ovary agitator-->
+  <!--EN: remove ovary agitator-->
   <RemoveOvaryAgitator.label>移除卵巢激扰器</RemoveOvaryAgitator.label>
 </LanguageData>

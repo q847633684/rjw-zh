@@ -10,4 +10,14 @@
   <GettinBred.reportString>被配种。</GettinBred.reportString>
   <!--EN: mating-->
   <RJW_Mate.reportString>交配。</RJW_Mate.reportString>
+  <!--EN: rapin' enemy-->
+  <RapeEnemy.reportString>强奸敌人。</RapeEnemy.reportString>
+  <!--EN: rapin' enemy-->
+  <RapeEnemyByAnimal.reportString>被动物强奸的敌人。</RapeEnemyByAnimal.reportString>
+  <!--EN: rapin' enemy-->
+  <RapeEnemyByInsect.reportString>被虫子强奸的敌人。</RapeEnemyByInsect.reportString>
+  <!--EN: rapin' enemy-->
+  <RapeEnemyByMech.reportString>被机械体强奸的敌人。</RapeEnemyByMech.reportString>
+  <!--EN: rapin' enemy-->
+  <RapeEnemyToParasite.reportString>强奸敌对寄生体。</RapeEnemyToParasite.reportString>
 </LanguageData>

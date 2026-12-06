@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: I am making our colony stronger by carrying our future.-->
-  <Pregnancy_Elevated_Pregnant.stages.0.description>I am making our colony stronger by carrying our future.</Pregnancy_Elevated_Pregnant.stages.0.description>
+  <Pregnancy_Elevated_Pregnant.stages.0.description>我很快就会让我们的殖民地变得更加强大。</Pregnancy_Elevated_Pregnant.stages.0.description>
   <!--EN: pregnant-->
-  <Pregnancy_Elevated_Pregnant.stages.0.label>pregnant</Pregnancy_Elevated_Pregnant.stages.0.label>
+  <Pregnancy_Elevated_Pregnant.stages.0.label>怀孕</Pregnancy_Elevated_Pregnant.stages.0.label>
   <!--EN: pregnant-->
-  <Pregnancy_Elevated_Pregnant_Social.stages.0.label>pregnant</Pregnancy_Elevated_Pregnant_Social.stages.0.label>
+  <Pregnancy_Elevated_Pregnant_Social.stages.0.label>怀孕</Pregnancy_Elevated_Pregnant_Social.stages.0.label>
   <!--EN: I wish to be pregnant.-->
-  <Pregnancy_Horrible_NonPregnant.stages.0.description>I wish to be pregnant.</Pregnancy_Horrible_NonPregnant.stages.0.description>
+  <Pregnancy_Horrible_NonPregnant.stages.0.description>我希望很快点怀孕。</Pregnancy_Horrible_NonPregnant.stages.0.description>
   <!--EN: not pregnant-->
-  <Pregnancy_Horrible_NonPregnant.stages.0.label>not pregnant</Pregnancy_Horrible_NonPregnant.stages.0.label>
+  <Pregnancy_Horrible_NonPregnant.stages.0.label>还没怀孕</Pregnancy_Horrible_NonPregnant.stages.0.label>
   <!--EN: unfertilized-->
-  <Pregnancy_Horrible_NonPregnant_Social.stages.0.label>unfertilized</Pregnancy_Horrible_NonPregnant_Social.stages.0.label>
+  <Pregnancy_Horrible_NonPregnant_Social.stages.0.label>未受精</Pregnancy_Horrible_NonPregnant_Social.stages.0.label>
   <!--EN: How did I end up like this? I never wanted to be pregnant!-->
-  <Pregnancy_Horrible_Pregnant.stages.0.description>How did I end up like this? I never wanted to be pregnant!</Pregnancy_Horrible_Pregnant.stages.0.description>
+  <Pregnancy_Horrible_Pregnant.stages.0.description>怎么会变成这样？我从没想过要怀孕！</Pregnancy_Horrible_Pregnant.stages.0.description>
   <!--EN: pregnant-->
-  <Pregnancy_Horrible_Pregnant.stages.0.label>pregnant</Pregnancy_Horrible_Pregnant.stages.0.label>
+  <Pregnancy_Horrible_Pregnant.stages.0.label>怀孕</Pregnancy_Horrible_Pregnant.stages.0.label>
   <!--EN: pregnant-->
-  <Pregnancy_Horrible_Pregnant_Social.stages.0.label>pregnant</Pregnancy_Horrible_Pregnant_Social.stages.0.label>
+  <Pregnancy_Horrible_Pregnant_Social.stages.0.label>怀孕</Pregnancy_Horrible_Pregnant_Social.stages.0.label>
   <!--EN: I am pregnant. This makes me a pillar of society.-->
-  <Pregnancy_Respected_Pregnant.stages.0.description>I am pregnant. This makes me a pillar of society.</Pregnancy_Respected_Pregnant.stages.0.description>
+  <Pregnancy_Respected_Pregnant.stages.0.description>我怀孕了，这让我为殖民地建设添砖加瓦！</Pregnancy_Respected_Pregnant.stages.0.description>
   <!--EN: pregnant-->
-  <Pregnancy_Respected_Pregnant.stages.0.label>pregnant</Pregnancy_Respected_Pregnant.stages.0.label>
+  <Pregnancy_Respected_Pregnant.stages.0.label>怀孕</Pregnancy_Respected_Pregnant.stages.0.label>
   <!--EN: pregnant-->
-  <Pregnancy_Respected_Pregnant_Social.stages.0.label>pregnant</Pregnancy_Respected_Pregnant_Social.stages.0.label>
+  <Pregnancy_Respected_Pregnant_Social.stages.0.label>怀孕</Pregnancy_Respected_Pregnant_Social.stages.0.label>
 </LanguageData>

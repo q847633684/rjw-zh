@@ -2,19 +2,19 @@
 <LanguageData>
   <!--EN: RimJobWorld - Pedophilia Edition-->
   <RJWPE_name>RJW - 幼儿(PE)</RJWPE_name>
-  <!--EN: Adult -&gt; Child-->
+  <!--EN: Adult -&amp;gt; Child-->
   <attraction_age_adult_to_child_title>成年 -&gt; 幼年</attraction_age_adult_to_child_title>
-  <!--EN: Child -&gt; Adult-->
+  <!--EN: Child -&amp;gt; Adult-->
   <attraction_age_child_to_adult_title>幼年 -&gt; 成年</attraction_age_child_to_adult_title>
-  <!--EN: Child -&gt; Child-->
+  <!--EN: Child -&amp;gt; Child-->
   <attraction_age_child_to_child_title>幼年 -&gt; 幼年</attraction_age_child_to_child_title>
   <!--EN: Default age attractiveness multiplier-->
   <attraction_age_header>默认年龄吸引力倍数</attraction_age_header>
-  <!--EN: Adult -&gt; Child-->
+  <!--EN: Adult -&amp;gt; Child-->
   <attraction_bodysize_adult_to_child_title>成年 -&gt; 幼年</attraction_bodysize_adult_to_child_title>
-  <!--EN: Child -&gt; Adult-->
+  <!--EN: Child -&amp;gt; Adult-->
   <attraction_bodysize_child_to_adult_title>幼年 -&gt; 成年</attraction_bodysize_child_to_adult_title>
-  <!--EN: Child -&gt; Child-->
+  <!--EN: Child -&amp;gt; Child-->
   <attraction_bodysize_child_to_child_title>幼年 -&gt; 幼年</attraction_bodysize_child_to_child_title>
   <!--EN: Default relative body size attractiveness multiplier-->
   <attraction_bodysize_header>默认相对体型吸引力倍数</attraction_bodysize_header>
@@ -46,7 +46,7 @@
   <bodypart_curve_genitals_edit>修改</bodypart_curve_genitals_edit>
   <!--EN: Genitals development-->
   <bodypart_curve_genitals_title>生殖器发育度</bodypart_curve_genitals_title>
-  <!--EN: -&gt; Age (for obvious reasons) cannot go below 0. \n-&gt;Development is a multiplier for the size of the body part, and as such limited from 0 to 1.-->
+  <!--EN: -&amp;gt; Age (for obvious reasons) cannot go below 0. \n-&amp;gt;Development is a multiplier for the size of the body part, and as such limited from 0 to 1.-->
   <bodypart_curve_info>-&gt; 年龄（显而易见）不能低于 0。\n-&gt; 发育度是身体部位尺寸的倍数，范围被限制在 0 到 1 之间。</bodypart_curve_info>
   <!--EN: Genitals-->
   <bodypart_genitals_title>生殖器</bodypart_genitals_title>
@@ -56,7 +56,7 @@
   <curve_editor_axis_x>X</curve_editor_axis_x>
   <!--EN: Y-->
   <curve_editor_axis_y>Y</curve_editor_axis_y>
-  <!--EN: The editor allows you to add or remove points in a visual graph. \n-&gt; Right-click to add or remove points. Left-click to drag the graph or move points. \n-&gt; Scroll to zoom. Hold shift to zoom horizontally. Hold ctrl to zoom vertically. \n-&gt; The points are automatically sorted, meaning if you drag a point left or right past another point, it will move that point along with the one you are dragging.-->
+  <!--EN: The editor allows you to add or remove points in a visual graph. \n-&amp;gt; Right-click to add or remove points. Left-click to drag the graph or move points. \n-&amp;gt; Scroll to zoom. Hold shift to zoom horizontally. Hold ctrl to zoom vertically. \n-&amp;gt; The points are automatically sorted, meaning if you drag a point left or right past another point, it will move that point along with the one you are dragging.-->
   <curve_editor_info>编辑器允许你在可视化图表中添加或移除点。\n-&gt; 右键点击：添加或移除点。左键点击：拖动图表或移动点。\n-&gt; 滚轮：缩放。按住 Shift 水平缩放。按住 Ctrl 垂直缩放。\n-&gt; 点位会自动排序，这意味着如果你将一个点左右拖动超过另一个点，它会连带移动该点。</curve_editor_info>
   <!--EN: Fertility editor-->
   <curve_editor_title>生育力编辑器</curve_editor_title>
@@ -92,7 +92,7 @@
   <fertility_curve_female_edit>女性</fertility_curve_female_edit>
   <!--EN: Female fertility-->
   <fertility_curve_female_title>女性生育能力</fertility_curve_female_title>
-  <!--EN: -&gt; You cannot go below 0 for either fertility or age. \n-&gt; A minimum of 0.1 fertility is required for a pawn to be able to reproduce.-->
+  <!--EN: -&amp;gt; You cannot go below 0 for either fertility or age. \n-&amp;gt; A minimum of 0.1 fertility is required for a pawn to be able to reproduce.-->
   <fertility_curve_info>-&gt; 年龄或生育能力均不能低于 0。\n-&gt; 小人至少需要 0.1 的生育能力才能进行繁殖。</fertility_curve_info>
   <!--EN: Male-->
   <fertility_curve_male_edit>男性</fertility_curve_male_edit>
@@ -196,7 +196,7 @@
   <need_factor_curve_female_edit>女性</need_factor_curve_female_edit>
   <!--EN: Female sex need factor-->
   <need_factor_curve_female_title>女性性需求系数</need_factor_curve_female_title>
-  <!--EN: -&gt; You cannot go below 0 for either factor or age.-->
+  <!--EN: -&amp;gt; You cannot go below 0 for either factor or age.-->
   <need_factor_curve_info>-&gt; 无论是因素还是年龄，都不能低于 0。</need_factor_curve_info>
   <!--EN: Male-->
   <need_factor_curve_male_edit>男性</need_factor_curve_male_edit>
@@ -261,7 +261,7 @@
   <romance_relative_curve_axis_y>修正值</romance_relative_curve_axis_y>
   <!--EN: Females-->
   <romance_relative_curve_female_edit>女性</romance_relative_curve_female_edit>
-  <!--EN: -&gt; Relative age is based on the age difference between pawns.-->
+  <!--EN: -&amp;gt; Relative age is based on the age difference between pawns.-->
   <romance_relative_curve_info>-&gt; 相对年龄基于小人之间的年龄差。</romance_relative_curve_info>
   <!--EN: Males-->
   <romance_relative_curve_male_edit>男性</romance_relative_curve_male_edit>
@@ -297,7 +297,7 @@
   <trait_curve_attraction_age_axis_y>倍数</trait_curve_attraction_age_axis_y>
   <!--EN: Age attraction multiplier-->
   <trait_curve_attraction_age_edit>年龄吸引力倍数</trait_curve_attraction_age_edit>
-  <!--EN: -&gt; Multiplier ranges from 0 to 10. -&gt;Values past the age of maturity for a race are not used.-->
+  <!--EN: -&amp;gt; Multiplier ranges from 0 to 10. -&amp;gt;Values past the age of maturity for a race are not used.-->
   <trait_curve_attraction_age_info>-&gt; 倍数范围为 0 到 10。\n-&gt; 超过种族成熟年龄的数值将失效。</trait_curve_attraction_age_info>
   <!--EN: Attraction editor-->
   <trait_curve_attraction_age_title>吸引力编辑器</trait_curve_attraction_age_title>
@@ -307,7 +307,7 @@
   <trait_curve_attraction_bodysize_axis_y>倍数</trait_curve_attraction_bodysize_axis_y>
   <!--EN: Body size attraction multiplier-->
   <trait_curve_attraction_bodysize_edit>体型吸引力倍数</trait_curve_attraction_bodysize_edit>
-  <!--EN: -&gt; Multiplier ranges from 0 to 10. -&gt;Values past the age of maturity for a race are not used.-->
+  <!--EN: -&amp;gt; Multiplier ranges from 0 to 10. -&amp;gt;Values past the age of maturity for a race are not used.-->
   <trait_curve_attraction_bodysize_info>-&gt; 倍数范围为 0 到 10。\n-&gt; 超过种族成熟年龄的数值将失效。</trait_curve_attraction_bodysize_info>
   <!--EN: Body size attraction editor-->
   <trait_curve_attraction_bodysize_title>体型吸引力编辑器</trait_curve_attraction_bodysize_title>

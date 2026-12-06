@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Unlock apparel-->
   <Holokey.comps.2.useLabel>解锁</Holokey.comps.2.useLabel>
@@ -6,12 +6,7 @@
   <Holokey.description>一个高科技的钥匙，用于打开配对的锁。</Holokey.description>
   <!--EN: Holokey-->
   <Holokey.label>全息钥匙</Holokey.label>
-  <!--EN: A high-tech locking mechanism. Features include:
-- Extremely hardy, plasteel-reinforced build
-- Key and lock paired using a cryptographic UID holographically embedded in a jade substrate, ensuring counterfeit keys are impossible to produce
-- Self-destruct failsafe triggers when the lock is tampered with, ensuring that the protected item is destroyed rather than captured by the enemy
-
-Originally designed for military use, the hololock has since become popular in the BDSM community, where it is customary to engrave a key and lock pair with matching names so they are easier to identify.-->
+  <!--EN: A high-tech locking mechanism. Features include: - Extremely hardy, plasteel-reinforced build - Key and lock paired using a cryptographic UID holographically embedded in a jade substrate, ensuring counterfeit keys are impossible to produce - Self-destruct failsafe triggers when the lock is tampered with, ensuring that the protected item is destroyed rather than captured by the enemy Originally designed for military use, the hololock has since become popular in the BDSM community, where it is customary to engrave a key and lock pair with matching names so they are easier to identify.-->
   <Hololock.description>高科技的锁定器，功能包括：
 -高度耐寒，玻璃钢装饰结构。
 -随机密钥进行高度的加密，确保无法仿制。

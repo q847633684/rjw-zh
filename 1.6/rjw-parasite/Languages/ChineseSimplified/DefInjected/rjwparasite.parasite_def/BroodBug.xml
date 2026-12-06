@@ -1,9 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!--EN: A specialized insect that anchors itself inside a womb, slowly hijacking the reproductive system to turn the afflicted individual's womb into an factory for the hive.-->
-  <BroodBug.description>A specialized insect that anchors itself inside a womb, slowly hijacking the reproductive system to turn the afflicted individual's womb into an factory for the hive.</BroodBug.description>
-  <!--EN: brood bug (womb)-->
-  <BroodBug.label>brood bug (womb)</BroodBug.label>
+  <!--EN: A specialized insect that anchors itself inside the womb, slowly hijacking the reproductive system to turn the afflicted individual's womb into an factory for the hive.-->
+  <BroodBug.description>A specialized insect that anchors itself inside the womb, slowly hijacking the reproductive system to turn the afflicted individual's womb into an factory for the hive.</BroodBug.description>
+  <!--EN: brood bug-->
+  <BroodBug.label>brood bug</BroodBug.label>
   <!--EN: A brood bug that has anchored itself in an ovary and takes it over for the hive. Once fully integrated it shortens the time between two layings of the bugs in the wombs; in a hive queen it adds to the eggs she makes. A pawn with ovary bugs and no womb grows a parasitic womb.-->
   <BroodBugOvary.description>A brood bug that has anchored itself in an ovary and takes it over for the hive. Once fully integrated it shortens the time between two layings of the bugs in the wombs; in a hive queen it adds to the eggs she makes. A pawn with ovary bugs and no womb grows a parasitic womb.</BroodBugOvary.description>
   <!--EN: brood bug (ovary)-->

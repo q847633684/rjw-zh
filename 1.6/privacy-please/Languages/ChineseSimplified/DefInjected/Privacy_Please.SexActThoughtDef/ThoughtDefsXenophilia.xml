@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: I'd always wondered how'd that would work...-->
-  <SawHAR_AlienDating_Acceptable.stages.0.description>I'd always wondered how'd that would work...</SawHAR_AlienDating_Acceptable.stages.0.description>
+  <SawHAR_AlienDating_Acceptable.stages.0.description>我一直想知道这会如何运作...</SawHAR_AlienDating_Acceptable.stages.0.description>
   <!--EN: witnessed xenophilia-->
-  <SawHAR_AlienDating_Acceptable.stages.0.label>witnessed xenophilia</SawHAR_AlienDating_Acceptable.stages.0.label>
+  <SawHAR_AlienDating_Acceptable.stages.0.label>目睹了仇外心理</SawHAR_AlienDating_Acceptable.stages.0.label>
   <!--EN: Blending their species will make us stronger.-->
-  <SawHAR_AlienDating_Honorable.stages.0.description>Blending their species will make us stronger.</SawHAR_AlienDating_Honorable.stages.0.description>
+  <SawHAR_AlienDating_Honorable.stages.0.description>融合他们的物种将使我们变得更强大。</SawHAR_AlienDating_Honorable.stages.0.description>
   <!--EN: approved of xenophilia-->
-  <SawHAR_AlienDating_Honorable.stages.0.label>approved of xenophilia</SawHAR_AlienDating_Honorable.stages.0.label>
+  <SawHAR_AlienDating_Honorable.stages.0.label>批准崇尚崇外主义</SawHAR_AlienDating_Honorable.stages.0.label>
   <!--EN: It's just not right...-->
-  <SawHAR_AlienDating_Horrible.stages.0.description>It's just not right...</SawHAR_AlienDating_Horrible.stages.0.description>
+  <SawHAR_AlienDating_Horrible.stages.0.description>这只是不对...</SawHAR_AlienDating_Horrible.stages.0.description>
   <!--EN: upset about xenophilia-->
-  <SawHAR_AlienDating_Horrible.stages.0.label>upset about xenophilia</SawHAR_AlienDating_Horrible.stages.0.label>
+  <SawHAR_AlienDating_Horrible.stages.0.label>对崇洋媚外感到不安</SawHAR_AlienDating_Horrible.stages.0.label>
   <!--EN: Huh. Wonder what their kids would look like?-->
-  <SawHAR_AlienDating_Preferred.stages.0.description>Huh. Wonder what their kids would look like?</SawHAR_AlienDating_Preferred.stages.0.description>
+  <SawHAR_AlienDating_Preferred.stages.0.description>呵呵。想知道他们的孩子会是什么样子？</SawHAR_AlienDating_Preferred.stages.0.description>
   <!--EN: amused by xenophilia-->
-  <SawHAR_AlienDating_Preferred.stages.0.label>amused by xenophilia</SawHAR_AlienDating_Preferred.stages.0.label>
+  <SawHAR_AlienDating_Preferred.stages.0.label>被仇外行为逗乐</SawHAR_AlienDating_Preferred.stages.0.label>
   <!--EN: Urgh. Filthy degenerates...-->
-  <SawHAR_AlienDating_Prohibited.stages.0.description>Urgh. Filthy degenerates...</SawHAR_AlienDating_Prohibited.stages.0.description>
+  <SawHAR_AlienDating_Prohibited.stages.0.description>呃。肮脏堕落...</SawHAR_AlienDating_Prohibited.stages.0.description>
   <!--EN: disturbed by xenophilia-->
-  <SawHAR_AlienDating_Prohibited.stages.0.label>disturbed by xenophilia</SawHAR_AlienDating_Prohibited.stages.0.label>
+  <SawHAR_AlienDating_Prohibited.stages.0.label>受仇外心理困扰</SawHAR_AlienDating_Prohibited.stages.0.label>
 </LanguageData>

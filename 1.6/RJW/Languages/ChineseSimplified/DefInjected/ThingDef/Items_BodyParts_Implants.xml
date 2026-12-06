@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: An artificial anus built by an archotech. It's indistinguishable from a normal anus. Unmatched strength and self-repairing properties make it almost impossible to destroy. Its internal workings are a mystery to all human minds.-->
   <ArchotechAnus.description>一个由超凡人工智能打造的人工肛门。
@@ -19,34 +19,25 @@
   <ArchotechVagina.description>远古科技制造的人工阴道，外观与血肉原版无异，性能却足以完美取代脆弱的有机体。先进润滑与柔韧性，加上自愈机制，能轻松承受任何插入物并顺利娩出各类后代。与宿主身体无缝结合，对大多数已知性病免疫。卓越的敏感度、温度调节与信息素能满足各类伴侣。其内部原理对人类而言仍是谜。</ArchotechVagina.description>
   <!--EN: archotech vagina-->
   <ArchotechVagina.label>超凡阴道</ArchotechVagina.label>
-  <!--EN: A high-tech prosthetic anus. Features include:
-- Resizes to any desired size
-- Auto-lubrication with boro-graphitic pseudofluid, smooth but never slimy (includes toggleable sliminess in case you're into that)-->
+  <!--EN: A high-tech prosthetic anus. Features include: - Resizes to any desired size - Auto-lubrication with boro-graphitic pseudofluid, smooth but never slimy (includes toggleable sliminess in case you're into that)-->
   <BionicAnus.description>一个高科技的人造肛门，功能包括：
 -调整到任何你需要的大小。
 -使用硼石墨润滑液进行自动润滑，平滑但不粘连（包括可切换的粘性，防止您陷入其中）</BionicAnus.description>
   <!--EN: bionic anus-->
   <BionicAnus.label>仿生肛门</BionicAnus.label>
-  <!--EN: High-tech prosthetic breasts. Features include:
-- Resizes to any desired size-->
+  <!--EN: High-tech prosthetic breasts. Features include: - Resizes to any desired size-->
   <BionicBreasts.description>一个高科技的人造乳房，功能包括：
 -调整到任何你需要的大小。</BionicBreasts.description>
   <!--EN: bionic breasts-->
   <BionicBreasts.label>仿生乳房</BionicBreasts.label>
-  <!--EN: A high-tech prosthetic penis. Features include:
-- Adjustable size allows you to fit in any vagina.
-- Over 50 different vibration modes, including 10 of the most stimulating waveforms known to science
-- State-of-the-art neural interface activates neural pathways you didn't even know you had to make you feel things you never even imagined.-->
+  <!--EN: A high-tech prosthetic penis. Features include: - Adjustable size allows you to fit in any vagina. - Over 50 different vibration modes, including 10 of the most stimulating waveforms known to science - State-of-the-art neural interface activates neural pathways you didn't even know you had to make you feel things you never even imagined.-->
   <BionicPenis.description>高科技的人造阴茎，功能包括：
 -可调整大小，适合各式各样的阴道。
 -超过50种不同的振动模式，包括10种科学已知最刺激的波形。
 -最先进的神经系统链接让你感受你从未享受过的快感。</BionicPenis.description>
   <!--EN: bionic penis-->
   <BionicPenis.label>仿生阴茎</BionicPenis.label>
-  <!--EN: A high-tech prosthetic vagina. Features include:
-- Interior lined with 150 million micro-g-spots
-- Resizes to fit any penis
-- Auto-lubrication with boro-graphitic pseudofluid, smooth but never slimy (includes toggleable sliminess in case you're into that)-->
+  <!--EN: A high-tech prosthetic vagina. Features include: - Interior lined with 150 million micro-g-spots - Resizes to fit any penis - Auto-lubrication with boro-graphitic pseudofluid, smooth but never slimy (includes toggleable sliminess in case you're into that)-->
   <BionicVagina.description>一个高科技的人造阴道，功能包括：
 -内部排列有1.5亿个微G点。
 -使用内部压力传感器来适应任何阴茎的大小、速度和压力。

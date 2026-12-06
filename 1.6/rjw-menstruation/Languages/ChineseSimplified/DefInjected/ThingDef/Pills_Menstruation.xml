@@ -1,33 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
-  <!--EN: An immunosuppressant.
-Can cure antisperm antibody, but reduces the body's ability to fight off infection and disease for 24 hours.-->
-  <Cyclosporine.description>An immunosuppressant.
-Can cure antisperm antibody, but reduces the body's ability to fight off infection and disease for 24 hours.</Cyclosporine.description>
+  <!--EN: An immunosuppressant. Can cure antisperm antibody, but reduces the body's ability to fight off infection and disease for 24 hours.-->
+  <Cyclosporine.description>一种免疫抑制剂。
+可以治疗抗精子抗体，但会在24小时内降低身体抵抗感染和疾病的能力。</Cyclosporine.description>
   <!--EN: cyclosporine-->
-  <Cyclosporine.label>cyclosporine</Cyclosporine.label>
-  <!--EN: Recovers the ovaries' health, restoring some quantity of eggs.
-Less effective on ovaries with few eggs remaining.
-Cannot recover menopause.-->
-  <OvaryRegenerationPill.description>Recovers the ovaries' health, restoring some quantity of eggs.
-Less effective on ovaries with few eggs remaining.
-Cannot recover menopause.</OvaryRegenerationPill.description>
+  <Cyclosporine.label>环孢素</Cyclosporine.label>
+  <!--EN: Recovers the ovaries' health, restoring some quantity of eggs. Less effective on ovaries with few eggs remaining. Cannot recover menopause.-->
+  <OvaryRegenerationPill.description>使卵巢再生以增加可排卵的卵子
+卵子消耗量越大，效果越差
+不能缓解更年期症状</OvaryRegenerationPill.description>
   <!--EN: Ovary regeneration pill-->
-  <OvaryRegenerationPill.label>Ovary regeneration pill</OvaryRegenerationPill.label>
-  <!--EN: Relieves menstrual pain for 24 hours.
+  <OvaryRegenerationPill.label>卵巢再生药物</OvaryRegenerationPill.label>
+  <!--EN: Relieves menstrual pain for 24 hours. Also effective on other sources of pain.-->
+  <PainReliever.description>缓解痛经24小时。
 
-Also effective on other sources of pain.-->
-  <PainReliever.description>Relieves menstrual pain for 24 hours.
-
-Also effective on other sources of pain.</PainReliever.description>
+对其他疼痛也有效。</PainReliever.description>
   <!--EN: Pain reliever-->
-  <PainReliever.label>Pain reliever</PainReliever.label>
-  <!--EN: Induce superovulation, causing the next ovulation to produce 1-4 extra eggs.
-
-May hasten the onset of menopause.-->
-  <SuperovulationInducingAgent.description>Induce superovulation, causing the next ovulation to produce 1-4 extra eggs.
-
-May hasten the onset of menopause.</SuperovulationInducingAgent.description>
+  <PainReliever.label>止痛药</PainReliever.label>
+  <!--EN: Induce superovulation, causing the next ovulation to produce 1-4 extra eggs. May hasten the onset of menopause.-->
+  <SuperovulationInducingAgent.description>诱导排卵的药物
+可导致更年期提前</SuperovulationInducingAgent.description>
   <!--EN: Superovulation inducing agent-->
-  <SuperovulationInducingAgent.label>Superovulation inducing agent</SuperovulationInducingAgent.label>
+  <SuperovulationInducingAgent.label>排卵药</SuperovulationInducingAgent.label>
 </LanguageData>

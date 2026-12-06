@@ -1,21 +1,20 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
-  <!--EN: Antisperm antibody.
-Increases death rate of sperm.-->
-  <Hediff_ASA.description>Antisperm antibody.
-Increases death rate of sperm.</Hediff_ASA.description>
+  <!--EN: Antisperm antibody. Increases death rate of sperm.-->
+  <Hediff_ASA.description>抗精子抗体。
+增加精子死亡率。</Hediff_ASA.description>
   <!--EN: Antisperm antibody-->
-  <Hediff_ASA.label>Antisperm antibody</Hediff_ASA.label>
+  <Hediff_ASA.label>抗精子抗体</Hediff_ASA.label>
   <!--EN: antisperm antibody-->
-  <Hediff_ASA.labelNoun>antisperm antibody</Hediff_ASA.labelNoun>
+  <Hediff_ASA.labelNoun>抗精子抗体</Hediff_ASA.labelNoun>
   <!--EN: {0} has an antisperm antibody-->
   <Hediff_ASA.labelNounPretty>{0} has an antisperm antibody</Hediff_ASA.labelNounPretty>
   <!--EN: fertile-->
-  <Hediff_ForceFertile.description>fertile</Hediff_ForceFertile.description>
+  <Hediff_ForceFertile.description>可育</Hediff_ForceFertile.description>
   <!--EN: Fertile-->
-  <Hediff_ForceFertile.label>Fertile</Hediff_ForceFertile.label>
+  <Hediff_ForceFertile.label>强制可育</Hediff_ForceFertile.label>
   <!--EN: fertile-->
-  <Hediff_ForceFertile.labelNoun>fertile</Hediff_ForceFertile.labelNoun>
+  <Hediff_ForceFertile.labelNoun>可育</Hediff_ForceFertile.labelNoun>
   <!--EN: {0} is fertile-->
   <Hediff_ForceFertile.labelNounPretty>{0} is fertile</Hediff_ForceFertile.labelNounPretty>
 </LanguageData>

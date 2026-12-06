@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Incest is disapproved socially.-->
-  <Incestuos_Disapproved.description>Incest is disapproved socially.</Incestuos_Disapproved.description>
+  <Incestuos_Disapproved.description>族内通婚违反公序良俗。</Incestuos_Disapproved.description>
   <!--EN: disapproved-->
-  <Incestuos_Disapproved.label>disapproved</Incestuos_Disapproved.label>
+  <Incestuos_Disapproved.label>反感</Incestuos_Disapproved.label>
   <!--EN: Incest is disapproved socially, but relations farther than cousin are not recognized as incest.-->
-  <Incestuos_Disapproved_CloseOnly.description>Incest is disapproved socially, but relations farther than cousin are not recognized as incest.</Incestuos_Disapproved_CloseOnly.description>
+  <Incestuos_Disapproved_CloseOnly.description>族内通婚不应被允许，但堂表亲不算族内通婚。</Incestuos_Disapproved_CloseOnly.description>
   <!--EN: disapproved on close relatives-->
-  <Incestuos_Disapproved_CloseOnly.label>disapproved on close relatives</Incestuos_Disapproved_CloseOnly.label>
+  <Incestuos_Disapproved_CloseOnly.label>不允许近亲</Incestuos_Disapproved_CloseOnly.label>
   <!--EN: Incest is forbidden socially.-->
-  <Incestuos_Forbidden.description>Incest is forbidden socially.</Incestuos_Forbidden.description>
+  <Incestuos_Forbidden.description>禁止族内通婚。</Incestuos_Forbidden.description>
   <!--EN: forbidden-->
-  <Incestuos_Forbidden.label>forbidden</Incestuos_Forbidden.label>
+  <Incestuos_Forbidden.label>禁忌</Incestuos_Forbidden.label>
   <!--EN: Sex is a natural part of life, it matters little with who you have it.-->
-  <Incestuos_Free.description>Sex is a natural part of life, it matters little with who you have it.</Incestuos_Free.description>
+  <Incestuos_Free.description>随便。</Incestuos_Free.description>
   <!--EN: free-->
-  <Incestuos_Free.label>free</Incestuos_Free.label>
+  <Incestuos_Free.label>放纵</Incestuos_Free.label>
   <!--EN: For the purpose preserving pure blood, only incest is allowed.-->
-  <Incestuos_IncestOnly.description>For the purpose preserving pure blood, only incest is allowed.</Incestuos_IncestOnly.description>
+  <Incestuos_IncestOnly.description>万世一系，血脉相融。</Incestuos_IncestOnly.description>
   <!--EN: incest only-->
-  <Incestuos_IncestOnly.label>incest only</Incestuos_IncestOnly.label>
+  <Incestuos_IncestOnly.label>仅族内通婚</Incestuos_IncestOnly.label>
 </LanguageData>

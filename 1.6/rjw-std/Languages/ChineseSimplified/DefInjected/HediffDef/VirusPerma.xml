@@ -3,11 +3,11 @@
   <!--EN: permanent viral damage-->
   <VirusPerma.comps.0.permanentLabel>permanent viral damage</VirusPerma.comps.0.permanentLabel>
   <!--EN: Viral damage.-->
-  <VirusPerma.description>Viral damage.</VirusPerma.description>
+  <VirusPerma.description>病毒损伤。</VirusPerma.description>
   <!--EN: Destroyed by disease-->
   <VirusPerma.injuryProps.destroyedLabel>Destroyed by disease</VirusPerma.injuryProps.destroyedLabel>
   <!--EN: Destroyed by disease-->
   <VirusPerma.injuryProps.destroyedOutLabel>Destroyed by disease</VirusPerma.injuryProps.destroyedOutLabel>
   <!--EN: viral damage-->
-  <VirusPerma.label>viral damage</VirusPerma.label>
+  <VirusPerma.label>病毒损伤</VirusPerma.label>
 </LanguageData>

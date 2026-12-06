@@ -1,39 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: came inside-->
-  <CameInside.label>came inside</CameInside.label>
-  <CameInside.rulePack.rulesStrings>
-    <!--EN: tale_noun->[FUCKER_nameDef] coming inside of [FUCKED_nameDef]-->
-    <li>tale_noun-&gt;[FUCKER_nameDef] coming inside of [FUCKED_nameDef]</li>
-    <!--EN: image->[FUCKER_nameFull]'s penis deep inside of [FUCKED_nameFull]'s vagina [circumstance_group]-->
-    <li>image-&gt;[FUCKER_nameFull]'s penis deep inside of [FUCKED_nameFull]'s vagina [circumstance_group]</li>
-    <!--EN: image->[FUCKER_nameFull]'s penis vanishing into [FUCKED_nameFull]'s vagina [circumstance_group]-->
-    <li>image-&gt;[FUCKER_nameFull]'s penis vanishing into [FUCKED_nameFull]'s vagina [circumstance_group]</li>
-    <!--EN: image->[FUCKED_nameFull]'s vagina being filled by [FUCKER_nameFull]'s penis [circumstance_group]-->
-    <li>image-&gt;[FUCKED_nameFull]'s vagina being filled by [FUCKER_nameFull]'s penis [circumstance_group]</li>
-    <!--EN: image->[FUCKED_nameFull]'s vagina gripping [FUCKER_nameFull]'s penis tight [circumstance_group]-->
-    <li>image-&gt;[FUCKED_nameFull]'s vagina gripping [FUCKER_nameFull]'s penis tight [circumstance_group]</li>
-    <!--EN: circumstance_phrase->while [FUCKER_nameDef] grits [FUCKER_possessive] teeth-->
-    <li>circumstance_phrase-&gt;while [FUCKER_nameDef] grits [FUCKER_possessive] teeth</li>
-    <!--EN: circumstance_phrase->while [FUCKER_nameDef] wears a triumphant smirk-->
-    <li>circumstance_phrase-&gt;while [FUCKER_nameDef] wears a triumphant smirk</li>
-    <!--EN: circumstance_phrase->as [FUCKED_nameDef] shudders in ecstasy-->
-    <li>circumstance_phrase-&gt;as [FUCKED_nameDef] shudders in ecstasy</li>
-    <!--EN: circumstance_phrase->as [FUCKER_nameDef] shoots [FUCKER_possessive] load into [FUCKED_nameDef]-->
-    <li>circumstance_phrase-&gt;as [FUCKER_nameDef] shoots [FUCKER_possessive] load into [FUCKED_nameDef]</li>
-    <!--EN: circumstance_phrase->while [FUCKED_nameDef] looks into [FUCKER_nameDef]'s eyes with a smile-->
-    <li>circumstance_phrase-&gt;while [FUCKED_nameDef] looks into [FUCKER_nameDef]'s eyes with a smile</li>
-    <!--EN: desc_sentence->[FUCKER_nameDef]'s cum oozes out of [FUCKED_nameDef]'s vagina and drips onto the floor.-->
-    <li>desc_sentence-&gt;[FUCKER_nameDef]'s cum oozes out of [FUCKED_nameDef]'s vagina and drips onto the floor.</li>
-    <!--EN: desc_sentence->[FUCKER_nameDef]'s sperm races into [FUCKED_nameDef]'s womb and enters [FUCKED_possessive] egg.-->
-    <li>desc_sentence-&gt;[FUCKER_nameDef]'s sperm races into [FUCKED_nameDef]'s womb and enters [FUCKED_possessive] egg.</li>
-    <!--EN: desc_sentence->[FUCKER_nameDef]'s cum shoots into [FUCKED_nameDef]'s womb.-->
-    <li>desc_sentence-&gt;[FUCKER_nameDef]'s cum shoots into [FUCKED_nameDef]'s womb.</li>
-    <!--EN: desc_sentence->[FUCKED_nameDef]'s womb is filled with cum.-->
-    <li>desc_sentence-&gt;[FUCKED_nameDef]'s womb is filled with cum.</li>
-    <!--EN: desc_sentence->Sweat runs down [FUCKER_nameDef]'s face.-->
-    <li>desc_sentence-&gt;Sweat runs down [FUCKER_nameDef]'s face.</li>
-    <!--EN: desc_sentence->[FUCKED_nameDef] is panting heavily.-->
-    <li>desc_sentence-&gt;[FUCKED_nameDef] is panting heavily.</li>
-  </CameInside.rulePack.rulesStrings>
+  <CameInside.label>内射</CameInside.label>
+  <!--EN: desc_sentence-&gt;[FUCKED_nameDef] is panting heavily.-->
+  <li>desc_sentence-&gt;[FUCKED_nameDef] 正喘着粗气。</li>
 </LanguageData>

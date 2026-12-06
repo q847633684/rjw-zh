@@ -1,45 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: interrupted sex-->
-  <InterruptedSex.label>interrupted sex</InterruptedSex.label>
-  <InterruptedSex.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->[INITIATOR_nameDef]'s sudden appearance startled [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef]'s sudden appearance startled [RECIPIENT_nameDef].</li>
-    <!--EN: r_logentry->[INITIATOR_nameDef] accidently gatecrashed [RECIPIENT_nameDef]'s private party.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] accidently gatecrashed [RECIPIENT_nameDef]'s private party.</li>
-    <!--EN: r_logentry->[INITIATOR_nameDef] unintentionally intruded upon [RECIPIENT_nameDef]'s privacy.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] unintentionally intruded upon [RECIPIENT_nameDef]'s privacy.</li>
-    <!--EN: r_logentry->[INITIATOR_nameDef] rudely interrupted while [RECIPIENT_nameDef] was getting it on.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] rudely interrupted while [RECIPIENT_nameDef] was getting it on.</li>
-  </InterruptedSex.logRulesInitiator.rulesStrings>
+  <InterruptedSex.label>打断了性</InterruptedSex.label>
   <!--EN: invited to have group sex-->
-  <InviteToHaveGroupSex.label>invited to have group sex</InviteToHaveGroupSex.label>
-  <InviteToHaveGroupSex.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->[INITIATOR_nameDef] huskily invited [RECIPIENT_nameDef] to join [INITIATOR_objective] for a threesome.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] huskily invited [RECIPIENT_nameDef] to join [INITIATOR_objective] for a threesome.</li>
-    <!--EN: r_logentry->[INITIATOR_nameDef] joking asked if [RECIPIENT_nameDef] wanted to do a 'group activity' together.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] joking asked if [RECIPIENT_nameDef] wanted to do a 'group activity' together.</li>
-    <!--EN: r_logentry->[INITIATOR_nameDef] archly inquired if [RECIPIENT_nameDef] would like to join [INITIATOR_objective] for some fun.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] archly inquired if [RECIPIENT_nameDef] would like to join [INITIATOR_objective] for some fun.</li>
-  </InviteToHaveGroupSex.logRulesInitiator.rulesStrings>
+  <InviteToHaveGroupSex.label>邀请参加小组性</InviteToHaveGroupSex.label>
   <!--EN: invited to have sex-->
-  <InviteToHaveSex.label>invited to have sex</InviteToHaveSex.label>
-  <InviteToHaveSex.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->[INITIATOR_nameDef] shyly invited [RECIPIENT_nameDef] to have sex with [INITIATOR_objective].-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] shyly invited [RECIPIENT_nameDef] to have sex with [INITIATOR_objective].</li>
-    <!--EN: r_logentry->[INITIATOR_nameDef] waved [RECIPIENT_nameDef] over to join in [INITIATOR_objective] fun.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] waved [RECIPIENT_nameDef] over to join in [INITIATOR_objective] fun.</li>
-    <!--EN: r_logentry->[INITIATOR_nameDef] enticed [RECIPIENT_nameDef] over to [INITIATOR_objective] side.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] enticed [RECIPIENT_nameDef] over to [INITIATOR_objective] side.</li>
-  </InviteToHaveSex.logRulesInitiator.rulesStrings>
+  <InviteToHaveSex.label>邀请参加性</InviteToHaveSex.label>
   <!--EN: invited to watch-->
-  <InviteVoyeurism.label>invited to watch</InviteVoyeurism.label>
-  <InviteVoyeurism.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->[INITIATOR_nameDef] bade [RECIPIENT_nameDef] to come closer and take a good look at what [INITIATOR_pronoun] was doing.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] bade [RECIPIENT_nameDef] to come closer and take a good look at what [INITIATOR_pronoun] was doing.</li>
-    <!--EN: r_logentry->[INITIATOR_nameDef] put on a lewd display for [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] put on a lewd display for [RECIPIENT_nameDef].</li>
-    <!--EN: r_logentry->[INITIATOR_nameDef] let [RECIPIENT_nameDef] know that [INITIATOR_pronoun] didn't mind if [RECIPIENT_pronoun] watched [INITIATOR_objective].-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] let [RECIPIENT_nameDef] know that [INITIATOR_pronoun] didn't mind if [RECIPIENT_pronoun] watched [INITIATOR_objective].</li>
-  </InviteVoyeurism.logRulesInitiator.rulesStrings>
+  <InviteVoyeurism.label>受邀观看</InviteVoyeurism.label>
+  <!--EN: r_logentry-&gt;[INITIATOR_nameDef] let [RECIPIENT_nameDef] know that [INITIATOR_pronoun] didn't mind if [RECIPIENT_pronoun] watched [INITIATOR_objective].-->
+  <li>r_logentry-&gt;[INITIATOR_nameDef] 让 [RECIPIENT_nameDef] 知道 [INITIATOR_pronoun] 不介意 [RECIPIENT_pronoun] 观看 [INITIATOR_objective]。</li>
 </LanguageData>

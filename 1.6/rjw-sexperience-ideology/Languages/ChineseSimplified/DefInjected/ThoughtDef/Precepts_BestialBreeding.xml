@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: I've impregnated an animal. It feels wrong, but there was some pleasure in it.-->
-  <BestialBreeding_Disliked.stages.0.description>I've impregnated an animal. It feels wrong, but there was some pleasure in it.</BestialBreeding_Disliked.stages.0.description>
+  <BestialBreeding_Disliked.stages.0.description>我让一只动物怀了孕。感觉不太对，但其中也有些快感。</BestialBreeding_Disliked.stages.0.description>
   <!--EN: impregnated an animal-->
-  <BestialBreeding_Disliked.stages.0.label>impregnated an animal</BestialBreeding_Disliked.stages.0.label>
+  <BestialBreeding_Disliked.stages.0.label>使动物受孕</BestialBreeding_Disliked.stages.0.label>
   <!--EN: impregnated an animal-->
-  <BestialBreeding_Disliked_Social.stages.0.label>impregnated an animal</BestialBreeding_Disliked_Social.stages.0.label>
+  <BestialBreeding_Disliked_Social.stages.0.label>使动物受孕</BestialBreeding_Disliked_Social.stages.0.label>
   <!--EN: I've impregnated an animal. This feels disgusting...-->
-  <BestialBreeding_Horrible.stages.0.description>I've impregnated an animal. This feels disgusting...</BestialBreeding_Horrible.stages.0.description>
+  <BestialBreeding_Horrible.stages.0.description>我让一只动物怀了孕。这感觉真恶心……</BestialBreeding_Horrible.stages.0.description>
   <!--EN: impregnated an animal-->
-  <BestialBreeding_Horrible.stages.0.label>impregnated an animal</BestialBreeding_Horrible.stages.0.label>
+  <BestialBreeding_Horrible.stages.0.label>使动物受孕</BestialBreeding_Horrible.stages.0.label>
   <!--EN: impregnated an animal-->
-  <BestialBreeding_Horrible_Social.stages.0.label>impregnated an animal</BestialBreeding_Horrible_Social.stages.0.label>
+  <BestialBreeding_Horrible_Social.stages.0.label>使动物受孕</BestialBreeding_Horrible_Social.stages.0.label>
   <!--EN: I've impregnated an animal. It felt good, and it will help with the animal population.-->
-  <BestialBreeding_Liked.stages.0.description>I've impregnated an animal. It felt good, and it will help with the animal population.</BestialBreeding_Liked.stages.0.description>
+  <BestialBreeding_Liked.stages.0.description>我让一只动物怀了孕。感觉很好，而且这有助于增加动物数量。</BestialBreeding_Liked.stages.0.description>
   <!--EN: impregnated an animal-->
-  <BestialBreeding_Liked.stages.0.label>impregnated an animal</BestialBreeding_Liked.stages.0.label>
+  <BestialBreeding_Liked.stages.0.label>使动物受孕</BestialBreeding_Liked.stages.0.label>
   <!--EN: impregnated an animal-->
-  <BestialBreeding_Liked_Social.stages.0.label>impregnated an animal</BestialBreeding_Liked_Social.stages.0.label>
+  <BestialBreeding_Liked_Social.stages.0.label>使动物受孕</BestialBreeding_Liked_Social.stages.0.label>
   <!--EN: I've impregnated an animal. This ensures the colony's survival and strengthens its genetic potential. The pleasure I feel is secondary to our future.-->
-  <BestialBreeding_Respected.stages.0.description>I've impregnated an animal. This ensures the colony's survival and strengthens its genetic potential. The pleasure I feel is secondary to our future.</BestialBreeding_Respected.stages.0.description>
+  <BestialBreeding_Respected.stages.0.description>我让一只动物怀了孕。这确保了殖民地的生存并增强了其基因潜力。我所感受到的快感远不及我们的未来重要。</BestialBreeding_Respected.stages.0.description>
   <!--EN: impregnated an animal-->
-  <BestialBreeding_Respected.stages.0.label>impregnated an animal</BestialBreeding_Respected.stages.0.label>
+  <BestialBreeding_Respected.stages.0.label>使动物受孕</BestialBreeding_Respected.stages.0.label>
   <!--EN: impregnated an animal-->
-  <BestialBreeding_Respected_Social.stages.0.label>impregnated an animal</BestialBreeding_Respected_Social.stages.0.label>
+  <BestialBreeding_Respected_Social.stages.0.label>使动物受孕</BestialBreeding_Respected_Social.stages.0.label>
 </LanguageData>

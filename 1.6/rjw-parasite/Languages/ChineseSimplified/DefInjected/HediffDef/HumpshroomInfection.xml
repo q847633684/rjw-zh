@@ -1,10 +1,8 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Humpshroom infection: {0}-->
   <HumpshroomInfection.comps.0.discoverLetterLabel>Humpshroom infection: {0}</HumpshroomInfection.comps.0.discoverLetterLabel>
-  <!--EN: Fungal spores from repeated humpshroom use have taken root on {0}'s cock and balls. The infection makes them swell, slowly at first and then much faster as it spreads. Every further humpshroom feeds it.
-
-If it reaches full strength it fuses with {0} permanently, and nothing can remove it after that. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works). Keep {0} off humpshrooms.-->
+  <!--EN: Fungal spores from repeated humpshroom use have taken root on {0}'s cock and balls. The infection makes them swell, slowly at first and then much faster as it spreads. Every further humpshroom feeds it. If it reaches full strength it fuses with {0} permanently, and nothing can remove it after that. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works). Keep {0} off humpshrooms.-->
   <HumpshroomInfection.comps.0.discoverLetterText>Fungal spores from repeated humpshroom use have taken root on {0}'s cock and balls. The infection makes them swell, slowly at first and then much faster as it spreads. Every further humpshroom feeds it.
 
 If it reaches full strength it fuses with {0} permanently, and nothing can remove it after that. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works). Keep {0} off humpshrooms.</HumpshroomInfection.comps.0.discoverLetterText>
@@ -32,8 +30,8 @@ If it reaches full strength it fuses with {0} permanently, and nothing can remov
   <HumpshroomInfectionBalls.stages.2.label>swelling</HumpshroomInfectionBalls.stages.2.label>
   <!--EN: fusing-->
   <HumpshroomInfectionBalls.stages.3.label>fusing</HumpshroomInfectionBalls.stages.3.label>
-  <!--EN: The humpshroom infestation has become a permanent part of the cock and balls. Only a long operation with glitterworld medicine can remove it. The morphed organs produce three times the normal amount of cum, and it is especially thick.-->
-  <HumpshroomMorphed.description>The humpshroom infestation has become a permanent part of the cock and balls. Only a long operation with glitterworld medicine can remove it. The morphed organs produce three times the normal amount of cum, and it is especially thick.</HumpshroomMorphed.description>
+  <!--EN: The humpshroom infestation has become a permanent part of the cock and balls. It cannot be treated or removed. The morphed organs produce three times the normal amount of cum, and it is especially thick.-->
+  <HumpshroomMorphed.description>The humpshroom infestation has become a permanent part of the cock and balls. It cannot be treated or removed. The morphed organs produce three times the normal amount of cum, and it is especially thick.</HumpshroomMorphed.description>
   <!--EN: humpshroom morphed-->
   <HumpshroomMorphed.label>humpshroom morphed</HumpshroomMorphed.label>
   <!--EN: permanent-->
