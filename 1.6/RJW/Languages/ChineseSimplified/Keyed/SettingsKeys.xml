@@ -219,9 +219,9 @@
   <!--EN: Equal to same-species.-->
   <InterspeciesMaximum>同物种间平等。</InterspeciesMaximum>
   <!--EN: Enable traps-->
-  <MaleTrap>启用人妖</MaleTrap>
+  <MaleTrap>启用男娘</MaleTrap>
   <!--EN: Spawn males as traps (+ breasts)-->
-  <MaleTrap_desc>雄性作为人妖出现（+胸部）</MaleTrap_desc>
+  <MaleTrap_desc>雄性作为男娘出现（+胸部）</MaleTrap_desc>
   <!--EN: Allowed male sex:-->
   <Malesex>允许的男性性行为：</Malesex>
   <!--EN: Enable mechanoid implants-->
@@ -317,13 +317,13 @@
   <!--EN: Use RJW pregnancy for ovipositor egg pregnancies.-->
   <RJWI_pregnancy_desc>使用RJW虫蛋妊娠。</RJWI_pregnancy_desc>
   <!--EN: RimJobWorld-->
-  <RJWSettingsCategory>RimJobWorld 模组</RJWSettingsCategory>
+  <RJWSettingsCategory>RJW</RJWSettingsCategory>
   <!--EN: Debug-->
   <RJWSettingsDebug>调试</RJWSettingsDebug>
   <!--EN: Only for developers ;)-->
   <RJWSettingsDebugTitle_OnlyForDevelopers>仅供开发者 ;)</RJWSettingsDebugTitle_OnlyForDevelopers>
   <!--EN: Casual Sex-->
-  <RJWSettingsHookup>爬床</RJWSettingsHookup>
+  <RJWSettingsHookup>约炮设置</RJWSettingsHookup>
   <!--EN: General-->
   <RJWSettingsMain>基础设置</RJWSettingsMain>
   <!--EN: Audio-->
@@ -337,9 +337,9 @@
   <!--EN: Sex need-->
   <RJWSettingsMainTitle_SexNeed>性需求</RJWSettingsMainTitle_SexNeed>
   <!--EN: Sex-->
-  <RJWSettingsPreference>性交</RJWSettingsPreference>
+  <RJWSettingsPreference>性行为设置</RJWSettingsPreference>
   <!--EN: Pregnancy-->
-  <RJWSettingsPregnancy>怀孕</RJWSettingsPregnancy>
+  <RJWSettingsPregnancy>怀孕设置</RJWSettingsPregnancy>
   <!--EN: Duration-->
   <RJWSettingsPregnancyTitle_Duration>持续时间</RJWSettingsPregnancyTitle_Duration>
   <!--EN: Eggs-->
@@ -744,6 +744,10 @@
   <handjob>手交频率</handjob>
   <!--EN: Frequency of handjobs. Requires working hands. Note that this frequency is further adjusted by factors such as whoring, etc.\n\nValid range: 1 - 300\nDefault: 80-->
   <handjob_desc>调节手交频率。前提你得有手。注意，此频率受其他因素影响，如：揽客等。有效范围：1-200。默认：80。</handjob_desc>
+  <!--EN: 69-->
+  <sixtynine>69式频率</sixtynine>
+  <!--EN: Frequency of 69 (mutual oral). Requires both partners to have genitalia. Note that this frequency is further adjusted by factors such as whoring, rape, etc.\n\nValid range: 1 - 300\nDefault: 69-->
+  <sixtynine_desc>69式（互相口交）频率。需要双方都有生殖器。注意，实际频率还会受卖淫、强奸等因素影响。\n有效范围：1 – 300\n默认：69</sixtynine_desc>
   <!--EN: Legacy parts Adder-->
   <legacy_PartsAdder>旧版部件添加器</legacy_PartsAdder>
   <!--EN: Built-in parts distributor, it tries to guess what parts Vanilla and HAR races get based on their name, maybe still useful if you dont have support patches for races.-->

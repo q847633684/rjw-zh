@@ -87,10 +87,6 @@
 		<li IfModActive="asmr.rjw.racesupport">1.6/rjw-race-support/1.6 Content</li>
 		<li IfModActive="FS.ReviaRace">1.6/rjw-race-support/Mods/Revia</li>
 		<li IfModActive="jackaufenhand.sergals">1.6/rjw-race-support/Mods/Sergal bits 1.6</li>
-		<!-- MilkCum / Equal Milking -->
-		<li IfModActive="tiantian.milkcum">1.6/milkcum</li>
-		<li IfModActive="tiantian.milkcum,oskarpotocki.vanillafactionsexpanded.core">1.6/milkcum/Integrations/PipeSystem</li>
-		<li IfModActive="akaster.equalmilking">1.6/equalmilking</li>
 		<!-- Gonadz / Parasite / LifeAndDeath -->
 		<li IfModActive="rjw.gonadzreloaded">1.6/rjw-gonadzreloaded</li>
 		<li IfModActive="rjw.parasite">1.6/rjw-parasite</li>
@@ -153,9 +149,6 @@
 		<li IfModActive="asmr.rjw.racesupport">1.6/rjw-race-support/1.6 Content</li>
 		<li IfModActive="FS.ReviaRace">1.6/rjw-race-support/Mods/Revia</li>
 		<li IfModActive="jackaufenhand.sergals">1.6/rjw-race-support/Mods/Sergal bits 1.6</li>
-		<li IfModActive="tiantian.milkcum">1.6/milkcum</li>
-		<li IfModActive="tiantian.milkcum,oskarpotocki.vanillafactionsexpanded.core">1.6/milkcum/Integrations/PipeSystem</li>
-		<li IfModActive="akaster.equalmilking">1.6/equalmilking</li>
 		<li IfModActive="rjw.gonadzreloaded">1.6/rjw-gonadzreloaded</li>
 		<li IfModActive="rjw.parasite">1.6/rjw-parasite</li>
 		<li IfModActive="rjw.lifeanddeath.animations">1.6/rjw-lifeanddeath-animations</li>
