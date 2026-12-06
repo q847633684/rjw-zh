@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Breeding animals is a practice that, while not entirely abhorrent, is generally disliked. It should be avoided whenever possible, as there are more acceptable alternatives.-->
+  <BestialBreeding_Disliked.description>Breeding animals is a practice that, while not entirely abhorrent, is generally disliked. It should be avoided whenever possible, as there are more acceptable alternatives.</BestialBreeding_Disliked.description>
+  <!--EN: disliked-->
+  <BestialBreeding_Disliked.label>disliked</BestialBreeding_Disliked.label>
+  <!--EN: Breeding animals is valued for sustaining their population, while also embracing the shared carnal pleasure it brings.-->
+  <BestialBreeding_Encouraged.description>Breeding animals is valued for sustaining their population, while also embracing the shared carnal pleasure it brings.</BestialBreeding_Encouraged.description>
+  <!--EN: encouraged-->
+  <BestialBreeding_Encouraged.label>encouraged</BestialBreeding_Encouraged.label>
+  <!--EN: Breeding animals is an unnatural and vile act, degrading both the animal and the participant. It serves no purpose other than corruption and defilement.-->
+  <BestialBreeding_Horrible.description>Breeding animals is an unnatural and vile act, degrading both the animal and the participant. It serves no purpose other than corruption and defilement.</BestialBreeding_Horrible.description>
+  <!--EN: horrible-->
+  <BestialBreeding_Horrible.label>horrible</BestialBreeding_Horrible.label>
+  <!--EN: Impregnating an animal is simply a natural and unremarkable aspect of life.-->
+  <BestialBreeding_Neutral.description>Impregnating an animal is simply a natural and unremarkable aspect of life.</BestialBreeding_Neutral.description>
+  <!--EN: indifferent-->
+  <BestialBreeding_Neutral.label>indifferent</BestialBreeding_Neutral.label>
+  <!--EN: Breeding animals is not just encouraged — it is an essential practice to sustain their population, enhance the colony's genetic potential through hybrids, and indulge in the carnal pleasures of the act.-->
+  <BestialBreeding_Required.description>Breeding animals is not just encouraged — it is an essential practice to sustain their population, enhance the colony's genetic potential through hybrids, and indulge in the carnal pleasures of the act.</BestialBreeding_Required.description>
+  <!--EN: required-->
+  <BestialBreeding_Required.label>required</BestialBreeding_Required.label>
+</LanguageData>

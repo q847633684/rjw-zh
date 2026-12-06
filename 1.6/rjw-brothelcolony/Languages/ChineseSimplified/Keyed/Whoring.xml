@@ -5,7 +5,7 @@
   <!--EN: Default 0.05. A client accepts if his evaluation of your whore is higher than a random number rolled between those two boundaries.-->
   <AcceptanceLower_desc>基础值为0.05，寻芳客将会在最低与最高的区间内生成随机数，若您的娼妓高于此随机数，寻芳客将开始嫖娼。</AcceptanceLower_desc>
   <!--EN: Acceptance, upper boundary-->
-  <AcceptanceUpper>最高嫖娼标准Acceptance, upper boundary</AcceptanceUpper>
+  <AcceptanceUpper>最高嫖娼标准</AcceptanceUpper>
   <!--EN: Default 1. A client accepts if his evaluation of your whore is higher than a random number rolled between those two boundaries.-->
   <AcceptanceUpper_desc>基础值为1，寻芳客将会在最低与最高的区间内生成随机数，若您的娼妓高于此随机数，寻芳客将开始嫖娼。</AcceptanceUpper_desc>
   <!--EN: Porn Mode - Whores always willing-->
@@ -97,7 +97,7 @@
   <!--EN: {0} wants to be serviced by {1}.-->
   <RJW_VisitorSolicitWhore>{0}尝试获取{1}的服务。</RJW_VisitorSolicitWhore>
   <!--EN: \n\n			Repopulationism-->
-  <RepopulationismSettings>\n\n			Repopulationism</RepopulationismSettings>
+  <RepopulationismSettings>\n\n			人口再造主义</RepopulationismSettings>
   <!--EN: Reset settings to default-->
   <ResetSettings>重置设置为默认值</ResetSettings>
   <!--EN: Resets all settings to their somewhat balanced default values-->

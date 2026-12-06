@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: handjob-->
+  <Sex_Reverse_Handjob_UAP.label>handjob</Sex_Reverse_Handjob_UAP.label>
+  <Sex_Reverse_Handjob_UAP.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Gave a handjob to [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Gave a handjob to [RECIPIENT_nameDef].</li>
+  </Sex_Reverse_Handjob_UAP.logRulesInitiator.rulesStrings>
+  <Sex_Reverse_Handjob_UAP.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Received a handjob from [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Received a handjob from [INITIATOR_nameDef].</li>
+  </Sex_Reverse_Handjob_UAP.logRulesRecipient.rulesStrings>
+  <!--EN: (U) Handjob-->
+  <Sex_Reverse_Handjob_UAP.modExtensions.0.RMBLabel>(U) Handjob</Sex_Reverse_Handjob_UAP.modExtensions.0.RMBLabel>
+</LanguageData>

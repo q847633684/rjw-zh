@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: fellatio-->
+  <Rape_Blowjob_UAP_2D.label>fellatio</Rape_Blowjob_UAP_2D.label>
+  <Rape_Blowjob_UAP_2D.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Forced [RECIPIENT_nameDef] to give fellatio.-->
+    <li>r_logentry-&gt;Forced [RECIPIENT_nameDef] to give fellatio.</li>
+  </Rape_Blowjob_UAP_2D.logRulesInitiator.rulesStrings>
+  <Rape_Blowjob_UAP_2D.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Was forced to fellate [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Was forced to fellate [INITIATOR_nameDef].</li>
+  </Rape_Blowjob_UAP_2D.logRulesRecipient.rulesStrings>
+  <!--EN: (U) Blowjob-->
+  <Rape_Blowjob_UAP_2D.modExtensions.0.RMBLabel>(U) Blowjob</Rape_Blowjob_UAP_2D.modExtensions.0.RMBLabel>
+</LanguageData>

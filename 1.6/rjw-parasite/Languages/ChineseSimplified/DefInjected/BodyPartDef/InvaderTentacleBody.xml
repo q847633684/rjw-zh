@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: tentacle body-->
+  <InvaderTentacleBody.label>tentacle body</InvaderTentacleBody.label>
+  <!--EN: head-->
+  <InvaderTentacleHead.label>head</InvaderTentacleHead.label>
+  <!--EN: tentacle tail-->
+  <InvaderTentacleTail.label>tentacle tail</InvaderTentacleTail.label>
+</LanguageData>

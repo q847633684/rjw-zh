@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Measures whether or not a pawn is capable of sex, and how good they are at it-->
+  <SexAbility.description>Measures whether or not a pawn is capable of sex, and how good they are at it</SexAbility.description>
+  <!--EN: sex ability-->
+  <SexAbility.label>sex ability</SexAbility.label>
+</LanguageData>

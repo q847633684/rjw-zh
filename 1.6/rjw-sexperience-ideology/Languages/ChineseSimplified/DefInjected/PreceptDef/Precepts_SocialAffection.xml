@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: To concern yourself with the tragedy of another member of your family is the sign of a weak character.-->
+  <SocialAffection_Dry.description>To concern yourself with the tragedy of another member of your family is the sign of a weak character.</SocialAffection_Dry.description>
+  <!--EN: not family-->
+  <SocialAffection_Dry.label>not family</SocialAffection_Dry.label>
+  <!--EN: To be social is to be human, and that is just fine.-->
+  <SocialAffection_Normal.description>To be social is to be human, and that is just fine.</SocialAffection_Normal.description>
+  <!--EN: normal(vanilla)-->
+  <SocialAffection_Normal.label>normal(vanilla)</SocialAffection_Normal.label>
+  <!--EN: To cry for another's kin is morally weak and humiliating.-->
+  <SocialAffection_OnlyFamily.description>To cry for another's kin is morally weak and humiliating.</SocialAffection_OnlyFamily.description>
+  <!--EN: only family-->
+  <SocialAffection_OnlyFamily.label>only family</SocialAffection_OnlyFamily.label>
+  <!--EN: Only one person matters in this universe, and it must be yourself.-->
+  <SocialAffection_Psychopath.description>Only one person matters in this universe, and it must be yourself.</SocialAffection_Psychopath.description>
+  <!--EN: Psychopath-->
+  <SocialAffection_Psychopath.label>Psychopath</SocialAffection_Psychopath.label>
+  <!--EN: To be social is to be vulnerable, and only your family can see that.-->
+  <SocialAffection_Small.description>To be social is to be vulnerable, and only your family can see that.</SocialAffection_Small.description>
+  <!--EN: only immediate family-->
+  <SocialAffection_Small.label>only immediate family</SocialAffection_Small.label>
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--EN: Hormones-->
+  <TabHormones>激素</TabHormones>
+  <!--EN: Hormones, eggs and cum-->
+  <gonadz_cat_hormones>激素、卵子与精液</gonadz_cat_hormones>
+  <!--EN: Hormone effects-->
+  <gonadz_hormone_effects>激素效果</gonadz_hormone_effects>
+  <!--EN: Gonads give their owner a testosterone or estrogen effect (melee skill, fertility) depending on their hormone levels. When off, everything about hormones is off: nobody gets these effects, the ones pawns have are removed, and the hormone tab and the hormone lines of the cards are gone. The options for hormones below are folded away.-->
+  <gonadz_hormone_effects_desc>性腺会依激素水平为其宿主提供睾酮或雌激素效果（近战技能、生育能力）。关闭时，激素相关全部停用：无人获得这些效果，小人已有的会被移除，激素分页与卡片上的激素行也会消失。下方激素选项会一并收起。</gonadz_hormone_effects_desc>
+  <!--EN: Hormone gain-->
+  <gonadz_hormone_gain>激素获取</gonadz_hormone_gain>
+  <!--EN: Multiplier of the hormone the gonads make (the base production of the body is not changed). 1 is normal, 0 means gonads add nothing.-->
+  <gonadz_hormone_gain_desc>性腺所产激素的倍数（身体基础产量不变）。1 为正常，0 表示性腺不额外提供激素。</gonadz_hormone_gain_desc>
+  <!--EN: Hormone loss-->
+  <gonadz_hormone_loss>激素流失</gonadz_hormone_loss>
+  <!--EN: Multiplier of how much malnutrition cuts the hormone levels. 1 is normal, 0 means malnutrition has no effect, 2 doubles the cut.-->
+  <gonadz_hormone_loss_desc>营养不良削减激素水平的倍数。1 为正常，0 表示营养不良无影响，2 为削减量翻倍。</gonadz_hormone_loss_desc>
+  <!--EN: Show the hormones page-->
+  <gonadz_hormone_tab>显示激素页面</gonadz_hormone_tab>
+  <!--EN: Shows the Hormones page (testosterone and estrogen levels) of humanlike pawns in the reproduction window, under Overview. Turning it off only hides the page: the hormone effects still work.-->
+  <gonadz_hormone_tab_desc>在生殖窗口的「概览」下显示人形小人的激素页面（睾酮与雌激素水平）。仅关闭显示页面，激素效果仍会生效。</gonadz_hormone_tab_desc>
+</LanguageData>

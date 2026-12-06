@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Necro Fellatio-->
+  <Necro_Fellatio.label>Necro Fellatio</Necro_Fellatio.label>
+  <Necro_Fellatio.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Deepthroated [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Deepthroated [RECIPIENT_nameDef].</li>
+  </Necro_Fellatio.logRulesInitiator.rulesStrings>
+  <Necro_Fellatio.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Was deepthroated by [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Was deepthroated by [INITIATOR_nameDef].</li>
+  </Necro_Fellatio.logRulesRecipient.rulesStrings>
+  <!--EN: Necro Fellatio-->
+  <Necro_Fellatio.modExtensions.0.RMBLabel>Necro Fellatio</Necro_Fellatio.modExtensions.0.RMBLabel>
+</LanguageData>

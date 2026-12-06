@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The old genital worms. They turn into the new worm infestation (testicles and/or womb) as soon as the game runs and do nothing in the meantime.-->
+  <GenitalWorms.description>The old genital worms. They turn into the new worm infestation (testicles and/or womb) as soon as the game runs and do nothing in the meantime.</GenitalWorms.description>
+  <!--EN: genital worms (old)-->
+  <GenitalWorms.label>genital worms (old)</GenitalWorms.label>
+  <!--EN: The old gut worm infestation. It turns into the new worm infestation (guts) as soon as the game runs and does nothing in the meantime.-->
+  <GutWormInfestation.description>The old gut worm infestation. It turns into the new worm infestation (guts) as soon as the game runs and does nothing in the meantime.</GutWormInfestation.description>
+  <!--EN: gut worm infestation (old)-->
+  <GutWormInfestation.label>gut worm infestation (old)</GutWormInfestation.label>
+</LanguageData>

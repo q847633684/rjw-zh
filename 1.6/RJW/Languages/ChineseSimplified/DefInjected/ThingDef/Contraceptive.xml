@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Suppresses fertility to near-zero levels for one quadrum. Convenient and discreet.-->
+  <RJW_Contraceptive.description>将一个象限月内的生育能力压制到接近零，方便隐蔽。</RJW_Contraceptive.description>
+  <!--EN: contraception pill-->
+  <RJW_Contraceptive.label>避孕药</RJW_Contraceptive.label>
+</LanguageData>

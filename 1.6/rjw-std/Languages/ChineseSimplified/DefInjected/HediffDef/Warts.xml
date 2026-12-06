@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Genital warts that spread through sexual contact.-->
+  <Warts.description>Genital warts that spread through sexual contact.</Warts.description>
+  <!--EN: Warts-->
+  <Warts.label>Warts</Warts.label>
+  <!--EN: minor-->
+  <Warts.stages.0.label>minor</Warts.stages.0.label>
+  <!--EN: major-->
+  <Warts.stages.1.label>major</Warts.stages.1.label>
+</LanguageData>

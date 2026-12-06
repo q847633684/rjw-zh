@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: How fast the egg reserve of this pawn's ovaries goes down with age, compared with the usual rate of the species of each ovary. Below 100% the eggs last longer.-->
+  <Gonadz_EggLossRate.description>How fast the egg reserve of this pawn's ovaries goes down with age, compared with the usual rate of the species of each ovary. Below 100% the eggs last longer.</Gonadz_EggLossRate.description>
+  <!--EN: egg loss rate-->
+  <Gonadz_EggLossRate.label>egg loss rate</Gonadz_EggLossRate.label>
+</LanguageData>

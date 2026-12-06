@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--EN: Colony animals-->
+  <ELT_SexReaction_Settings_Animals>殖民地动物</ELT_SexReaction_Settings_Animals>
+  <!--EN: Animals belonging to your colony can react to sex they witness. Wild animals and animals belonging to other factions are excluded.-->
+  <ELT_SexReaction_Settings_AnimalsTooltip>属于你殖民地的动物会对目击的性行为作出反应。野生动物与其他派系的动物除外。</ELT_SexReaction_Settings_AnimalsTooltip>
+  <!--EN: ElToro's Sex Reactions-->
+  <ELT_SexReaction_Settings_Category>ElToro 的性反应</ELT_SexReaction_Settings_Category>
+  <!--EN: Colonist-->
+  <ELT_SexReaction_Settings_Colonist>殖民者</ELT_SexReaction_Settings_Colonist>
+  <!--EN: Colonists who witness sex can react.-->
+  <ELT_SexReaction_Settings_ColonistTooltip>目击性行为的殖民者可以作出反应。</ELT_SexReaction_Settings_ColonistTooltip>
+  <!--EN: Debug mode-->
+  <ELT_SexReaction_Settings_DebugMode>调试模式</ELT_SexReaction_Settings_DebugMode>
+  <!--EN: When the None reaction is selected, show a vanilla exclamation icon above the witness and make them vomit, then flee when possible. Respects action interruption restrictions.-->
+  <ELT_SexReaction_Settings_DebugModeTooltip>当选择“无”反应时，在目击者头顶显示原版感叹号图标，并令其呕吐，随后尽可能逃跑。遵守行动打断限制。</ELT_SexReaction_Settings_DebugModeTooltip>
+  <!--EN: Outsider-->
+  <ELT_SexReaction_Settings_Outsider>外人</ELT_SexReaction_Settings_Outsider>
+  <!--EN: Other humanlike passersby who witness sex can react.-->
+  <ELT_SexReaction_Settings_OutsiderTooltip>目击性行为的其他类人过路者可以作出反应。</ELT_SexReaction_Settings_OutsiderTooltip>
+  <!--EN: Prisoner-->
+  <ELT_SexReaction_Settings_Prisoner>囚犯</ELT_SexReaction_Settings_Prisoner>
+  <!--EN: Your colony's prisoners who witness sex can react.-->
+  <ELT_SexReaction_Settings_PrisonerTooltip>你殖民地中目击性行为的囚犯可以作出反应。</ELT_SexReaction_Settings_PrisonerTooltip>
+  <!--EN: Slave-->
+  <ELT_SexReaction_Settings_Slave>奴隶</ELT_SexReaction_Settings_Slave>
+  <!--EN: Your colony's slaves who witness sex can react.-->
+  <ELT_SexReaction_Settings_SlaveTooltip>你殖民地中目击性行为的奴隶可以作出反应。</ELT_SexReaction_Settings_SlaveTooltip>
+  <!--EN: Who should react to sex?-->
+  <ELT_SexReaction_Settings_Witnesses>谁应对性行为作出反应？</ELT_SexReaction_Settings_Witnesses>
+  <!--EN: When enabled, passersby in that category react to sex they witness. These settings control the witnesses, not the pawns participating in sex.-->
+  <ELT_SexReaction_Settings_WitnessesDescription>启用后，该类别中的过路者会对目击的性行为作出反应。这些设置控制的是目击者，而非参与性行为的小人。</ELT_SexReaction_Settings_WitnessesDescription>
+</LanguageData>

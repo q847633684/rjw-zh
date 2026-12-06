@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: An unlocked armbinder that prevents any pawn it's attached to from using their arms.-->
+  <UnlockedArmbinder.description>An unlocked armbinder that prevents any pawn it's attached to from using their arms.</UnlockedArmbinder.description>
+  <!--EN: unlocked armbinder-->
+  <UnlockedArmbinder.label>unlocked armbinder</UnlockedArmbinder.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: vaginal-->
+  <Sex_Reverse_MissionaryInside_UAP.label>vaginal</Sex_Reverse_MissionaryInside_UAP.label>
+  <Sex_Reverse_MissionaryInside_UAP.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Was fucked vaginally by [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Was fucked vaginally by [RECIPIENT_nameDef].</li>
+  </Sex_Reverse_MissionaryInside_UAP.logRulesInitiator.rulesStrings>
+  <Sex_Reverse_MissionaryInside_UAP.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Fucked vaginally [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Fucked vaginally [INITIATOR_nameDef].</li>
+  </Sex_Reverse_MissionaryInside_UAP.logRulesRecipient.rulesStrings>
+  <!--EN: (V) Missionary BEV [Cum Inside]-->
+  <Sex_Reverse_MissionaryInside_UAP.modExtensions.0.RMBLabel>(V) Missionary BEV [Cum Inside]</Sex_Reverse_MissionaryInside_UAP.modExtensions.0.RMBLabel>
+</LanguageData>

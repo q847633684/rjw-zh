@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: [PAWN_nameDef] loves sex and always wants more. Can regain psyfocus only through sex.-->
+  <Nymphomaniac.degreeDatas.0.description>[PAWN_nameDef]热爱性爱且总是欲求不满。只能通过性行为恢复心灵敏感度。</Nymphomaniac.degreeDatas.0.description>
+  <!--EN: hypersexual-->
+  <Nymphomaniac.degreeDatas.0.label>性爱成瘾</Nymphomaniac.degreeDatas.0.label>
+</LanguageData>

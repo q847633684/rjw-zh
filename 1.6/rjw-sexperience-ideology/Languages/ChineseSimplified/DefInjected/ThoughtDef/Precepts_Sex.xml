@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: boring-->
+  <Sex_Know_NonPromiscuous.stages.0.label>boring</Sex_Know_NonPromiscuous.stages.0.label>
+  <!--EN: promiscuous-->
+  <Sex_Know_Promiscuous.stages.0.label>promiscuous</Sex_Know_Promiscuous.stages.0.label>
+  <!--EN: promiscuous-->
+  <Sex_Know_Promiscuous_Approval.stages.0.label>promiscuous</Sex_Know_Promiscuous_Approval.stages.0.label>
+  <!--EN: It cannot satisfy me.-->
+  <Sex_NonPromiscuous.stages.0.description>It cannot satisfy me.</Sex_NonPromiscuous.stages.0.description>
+  <!--EN: ordinary sex-->
+  <Sex_NonPromiscuous.stages.0.label>ordinary sex</Sex_NonPromiscuous.stages.0.label>
+  <!--EN: I was immoral. It makes me aroused.-->
+  <Sex_Promiscuous.stages.0.description>I was immoral. It makes me aroused.</Sex_Promiscuous.stages.0.description>
+  <!--EN: promiscuous sex-->
+  <Sex_Promiscuous.stages.0.label>promiscuous sex</Sex_Promiscuous.stages.0.label>
+</LanguageData>

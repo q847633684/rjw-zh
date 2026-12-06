@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Prevents a single case of pregnancy. Hint: Auto used from pawn inventory or stack next to bed.-->
+  <Condom.description>预防一例妊娠。提示：当嫖娼时，自动从小人身上或床边的储存区中使用。</Condom.description>
+  <!--EN: Condom-->
+  <Condom.label>避孕套</Condom.label>
+  <!--EN: A condom filled with sperm. Tastes... interesting.-->
+  <UsedCondom.description>装满精液的避孕套。味道……挺特别的。</UsedCondom.description>
+  <!--EN: Used Condom-->
+  <UsedCondom.label>用过的套套</UsedCondom.label>
+</LanguageData>

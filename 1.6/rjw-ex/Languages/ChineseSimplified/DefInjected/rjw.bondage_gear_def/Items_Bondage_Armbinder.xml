@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: An armbinder that prevents any pawn it's attached to from using their arms.-->
+  <Armbinder.description>An armbinder that prevents any pawn it's attached to from using their arms.</Armbinder.description>
+  <!--EN: armbinder-->
+  <Armbinder.label>armbinder</Armbinder.label>
+</LanguageData>

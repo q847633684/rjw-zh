@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: gettin' raped.-->
+  <GettinRaped.reportString>被强奸。</GettinRaped.reportString>
+  <!--EN: raping.-->
+  <RandomRape.reportString>随机强奸。</RandomRape.reportString>
+  <!--EN: rapin' CP-->
+  <RapeComfortPawn.reportString>强奸泄欲对象。</RapeComfortPawn.reportString>
+</LanguageData>

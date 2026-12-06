@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The jaw was forcibly dislocated during intercourse with an excessively large penetrator. The girth pried the joint beyond its natural limit, causing instability and severe pain until it heals.-->
+  <RES_JawDislocated.description>The jaw was forcibly dislocated during intercourse with an excessively large penetrator. The girth pried the joint beyond its natural limit, causing instability and severe pain until it heals.</RES_JawDislocated.description>
+  <!--EN: dislocated jaw-->
+  <RES_JawDislocated.label>dislocated jaw</RES_JawDislocated.label>
+  <!--EN: dislocated jaw-->
+  <RES_JawDislocated.labelNoun>dislocated jaw</RES_JawDislocated.labelNoun>
+  <!--EN: sprained-->
+  <RES_JawDislocated.stages.0.label>sprained</RES_JawDislocated.stages.0.label>
+  <!--EN: dislocated-->
+  <RES_JawDislocated.stages.1.label>dislocated</RES_JawDislocated.stages.1.label>
+  <!--EN: dislocated (painful)-->
+  <RES_JawDislocated.stages.2.label>dislocated (painful)</RES_JawDislocated.stages.2.label>
+  <!--EN: Penetration by a deep or girthy object strained the throat tissues beyond comfort. The resulting inflammation causes soreness and irritation that lingers until the area fully recovers.-->
+  <RES_SoreThroat.description>Penetration by a deep or girthy object strained the throat tissues beyond comfort. The resulting inflammation causes soreness and irritation that lingers until the area fully recovers.</RES_SoreThroat.description>
+  <!--EN: sore throat-->
+  <RES_SoreThroat.label>sore throat</RES_SoreThroat.label>
+  <!--EN: sore throat-->
+  <RES_SoreThroat.labelNoun>sore throat</RES_SoreThroat.labelNoun>
+  <!--EN: irritated-->
+  <RES_SoreThroat.stages.0.label>irritated</RES_SoreThroat.stages.0.label>
+  <!--EN: sore-->
+  <RES_SoreThroat.stages.1.label>sore</RES_SoreThroat.stages.1.label>
+  <!--EN: Blunt force from an excessively large penetrator bruised the throat during intercourse. The impact caused swelling and tissue trauma, making breathing and swallowing painful until the inflammation subsides.-->
+  <RES_ThroatBruise.description>Blunt force from an excessively large penetrator bruised the throat during intercourse. The impact caused swelling and tissue trauma, making breathing and swallowing painful until the inflammation subsides.</RES_ThroatBruise.description>
+  <!--EN: throat bruise-->
+  <RES_ThroatBruise.label>throat bruise</RES_ThroatBruise.label>
+  <!--EN: bruised throat-->
+  <RES_ThroatBruise.labelNoun>bruised throat</RES_ThroatBruise.labelNoun>
+  <!--EN: inflamed-->
+  <RES_ThroatBruise.stages.0.label>inflamed</RES_ThroatBruise.stages.0.label>
+  <!--EN: bruised-->
+  <RES_ThroatBruise.stages.1.label>bruised</RES_ThroatBruise.stages.1.label>
+  <!--EN: set-->
+  <RES_ThroatTear.comps.0.labelSolidTendedWell>set</RES_ThroatTear.comps.0.labelSolidTendedWell>
+  <!--EN: sutured-->
+  <RES_ThroatTear.comps.0.labelTendedWell>sutured</RES_ThroatTear.comps.0.labelTendedWell>
+  <!--EN: sutured-->
+  <RES_ThroatTear.comps.0.labelTendedWellInner>sutured</RES_ThroatTear.comps.0.labelTendedWellInner>
+  <!--EN: scarred throat-->
+  <RES_ThroatTear.comps.2.permanentLabel>scarred throat</RES_ThroatTear.comps.2.permanentLabel>
+  <!--EN: Aggressive penetration tore delicate tissues within the throat. The injury is painful and may lead to bleeding or infection if not properly treated.-->
+  <RES_ThroatTear.description>Aggressive penetration tore delicate tissues within the throat. The injury is painful and may lead to bleeding or infection if not properly treated.</RES_ThroatTear.description>
+  <!--EN: Torn-->
+  <RES_ThroatTear.injuryProps.destroyedLabel>Torn</RES_ThroatTear.injuryProps.destroyedLabel>
+  <!--EN: Torn-->
+  <RES_ThroatTear.injuryProps.destroyedOutLabel>Torn</RES_ThroatTear.injuryProps.destroyedOutLabel>
+  <!--EN: throat tear-->
+  <RES_ThroatTear.label>throat tear</RES_ThroatTear.label>
+  <!--EN: a throat tear-->
+  <RES_ThroatTear.labelNoun>a throat tear</RES_ThroatTear.labelNoun>
+</LanguageData>

@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--EN: {0} hours-->
+  <EM.AbsorptionDelayHours>{0} 小时</EM.AbsorptionDelayHours>
+  <!--EN: {0} minutes-->
+  <EM.AbsorptionDelayMinutes>{0} 分钟</EM.AbsorptionDelayMinutes>
+  <!--EN: Time remaining: {0}-->
+  <EM.AbsorptionDelayRemaining>剩余时间：{0}</EM.AbsorptionDelayRemaining>
+  <!--EN: Prioritize fuller targets when milking-->
+  <EM.AiPreferHighFullnessTargets>挤奶时优先较满目标</EM.AiPreferHighFullnessTargets>
+  <!--EN: When enabled, colonists will prefer to milk pawns with higher pool fullness first (reduces overflow risk).-->
+  <EM.AiPreferHighFullnessTargetsDesc>启用后，殖民者优先挤奶乳汁池更满的角色（降低溢出风险）。</EM.AiPreferHighFullnessTargetsDesc>
+  <!--EN: Lactating but RJW breast fluid multiplier 0; use Dev Mode, RJW: Edit parts.-->
+  <EM.AlertLactatingButFluidZero>处于泌乳状态但 RJW 乳房体液倍率为 0；请用开发者模式，RJW：编辑部位。</EM.AlertLactatingButFluidZero>
+  <!--EN: These colonists are near full pool, engorged, or have elevated mastitis risk — milk soon, improve hygiene, or treat.-->
+  <EM.AlertNearOverflowDesc>这些殖民者乳汁池接近满载、乳房胀满或乳腺炎风险升高——请尽快挤奶、改善卫生或治疗。</EM.AlertNearOverflowDesc>
+  <!--EN: Near milk overflow-->
+  <EM.AlertNearOverflowLabel>乳汁即将溢出</EM.AlertNearOverflowLabel>
+  <!--EN: {0}: fullness {1}, risk {2}-->
+  <EM.AlertNearOverflowLine>{0}：充盈度 {1}，风险 {2}</EM.AlertNearOverflowLine>
+  <!--EN: Colony animals are lactating, but these milking stations are not connected to a milk pipe storage. Animal milk can go into the pipe network when connected.-->
+  <EM.AlertPipeDisconnectedDesc>殖民地动物正在泌乳，但这些挤奶台未接入乳汁管道储存。连接后动物乳汁可送入管网。</EM.AlertPipeDisconnectedDesc>
+  <!--EN: Milking station not piped-->
+  <EM.AlertPipeDisconnectedLabel>挤奶台未接管道</EM.AlertPipeDisconnectedLabel>
+  <!--EN: Allow animal mastitis-->
+  <EM.AllowAnimalMastitis>允许动物乳腺炎</EM.AllowAnimalMastitis>
+  <!--EN: When on, lactating animals can roll mastitis (uses animal MTB multiplier). Off by default.-->
+  <EM.AllowAnimalMastitisDesc>开启后，泌乳动物可能触发乳腺炎（使用动物 MTB 倍率）。默认关闭。</EM.AllowAnimalMastitisDesc>
+  <!--EN: Allow mastitis / clog risk-->
+  <EM.AllowMastitis>允许乳腺炎/堵塞风险</EM.AllowMastitis>
+  <!--EN: When disabled, mastitis will not be triggered by full pool, hygiene or injury.-->
+  <EM.AllowMastitisDesc>关闭后，乳汁池满载、卫生不良或受伤不会触发乳腺炎。</EM.AllowMastitisDesc>
+  <!--EN: Tolerance affects milk efficiency-->
+  <EM.AllowToleranceAffectMilk>耐受影响泌乳效率</EM.AllowToleranceAffectMilk>
+  <!--EN: When disabled, prolactin tolerance does not reduce lactation flow or duration (E_tol = 1).-->
+  <EM.AllowToleranceAffectMilkDesc>关闭后，催乳素耐受不会降低泌乳流量或持续时间（E_tol = 1）。</EM.AllowToleranceAffectMilkDesc>
+  <!--EN: Animals: adult females always lactating-->
+  <EM.AnimalAdultFemaleAlwaysLactating>动物：成年雌性始终泌乳</EM.AnimalAdultFemaleAlwaysLactating>
+  <!--EN: Drug-induced baseline days: {0}-->
+  <EM.BaselineMilkDurationDays>药物诱导基准天数：{0}</EM.BaselineMilkDurationDays>
+  <!--EN: Drives L decay: remaining days for a single dose (L≈0.5) ≈ this value. Default 5 ≈ 5 days; multi-dose total &lt; doses × this.-->
+  <EM.BaselineMilkDurationDaysDesc>驱动 L 衰减：单剂（L≈0.5）剩余天数 ≈ 此值。默认 5 ≈ 5 天；多剂总量 &lt; 剂数 × 此值。</EM.BaselineMilkDurationDaysDesc>
+  <!--EN: Reference: drug-induced baseline {0} days, birth-induced {1} days (pool model).-->
+  <EM.BaselineMilkDurationReference>参考：药物诱导基准 {0} 天，分娩诱导 {1} 天（池模型）。</EM.BaselineMilkDurationReference>
+  <!--EN: Birth-induced baseline days: {0}-->
+  <EM.BirthInducedMilkDurationDays>分娩诱导基准天数：{0}</EM.BirthInducedMilkDurationDays>
+  <!--EN: Reference duration for birth-induced lactation (display only; L decay uses drug baseline).-->
+  <EM.BirthInducedMilkDurationDaysDesc>分娩诱导泌乳的参考持续时间（仅显示；L 衰减使用药物基准）。</EM.BirthInducedMilkDurationDaysDesc>
+  <!--EN: Breasts-->
+  <EM.BreastParentLabel>乳房</EM.BreastParentLabel>
+  <!--EN: Capacity, fill time and remaining days are determined by the sliders above; see parameter table and breast capacity doc.-->
+  <EM.BreastPoolParamsHint>容量、填满时间与剩余天数由上方滑块决定；参见参数表与乳房容量说明。</EM.BreastPoolParamsHint>
+  <!--EN: Drug/birth baseline days, capacity and flow are under the General tab (Breast &amp; pool section).-->
+  <EM.BreastPoolParamsInToleranceHint>药物/分娩基准天数、容量与流量在「常规」选项卡（乳房与乳汁池）。</EM.BreastPoolParamsInToleranceHint>
+  <!--EN: Breastfeed capacity factor-->
+  <EM.BreastfeedCapacityFactor>哺乳容量系数</EM.BreastfeedCapacityFactor>
+  <!--EN: Who can feed whom is set below by humanlike / animal / mechanoid. Single feeding duration and mechanoid nutrition→energy here.-->
+  <EM.BreastfeedOverviewDesc>下方按类人/动物/机械体设置谁可喂养谁。单次哺乳时长与机械体营养→能量在此设置。</EM.BreastfeedOverviewDesc>
+  <!--EN: Milkable-->
+  <EM.ColCanMilk>可挤奶</EM.ColCanMilk>
+  <!--EN: Creature-->
+  <EM.ColCreature>生物</EM.ColCreature>
+  <!--EN: Product-->
+  <EM.ColProduct>产物</EM.ColProduct>
+  <!--EN: Yield-->
+  <EM.ColYield>产量</EM.ColYield>
+  <!--EN: Active hygiene source: {0}-->
+  <EM.DbhActiveSource>当前卫生数据源：{0}</EM.DbhActiveSource>
+  <!--EN: Note: simple mastitis MTB only counts hygiene when risk ≥ 0.4; realistic inflammation uses continuous hygiene. Full-pool pressure on I only accumulates after ~1 day continuously full without milking.-->
+  <EM.DbhMtbHygieneThresholdHint>注：简易乳腺炎 MTB 仅在风险 ≥ 0.4 时计入卫生；写实炎症使用连续卫生值。满载对 I 的压力仅在约连续一天未挤奶的满载后累积。</EM.DbhMtbHygieneThresholdHint>
+  <!--EN: Hygiene NeedDef was not found — mastitis hygiene falls back to room cleanliness even if the checkbox is on.-->
+  <EM.DbhNeedMissingHint>未找到 Hygiene NeedDef——即使勾选开启，乳腺炎卫生仍回退为房间清洁度。</EM.DbhNeedMissingHint>
+  <!--EN: Room cleanliness (DBH NeedDef not found)-->
+  <EM.DbhSource_FallbackRoom>房间清洁度（未找到 DBH NeedDef）</EM.DbhSource_FallbackRoom>
+  <!--EN: DBH Hygiene bar-->
+  <EM.DbhSource_Need>DBH 卫生条</EM.DbhSource_Need>
+  <!--EN: Room cleanliness-->
+  <EM.DbhSource_Room>房间清洁度</EM.DbhSource_Room>
+  <!--EN: Flow multiplier: {0}-->
+  <EM.DefaultFlowMultiplierForHumanlike>流量倍率：{0}</EM.DefaultFlowMultiplierForHumanlike>
+  <!--EN: Multiplier for milk flow for all pawns (1 = normal). Use with RJW/Race mods for balance.-->
+  <EM.DefaultFlowMultiplierForHumanlikeDesc>所有角色乳汁流量的倍率（1 = 正常）。可与 RJW/种族模组搭配平衡。</EM.DefaultFlowMultiplierForHumanlikeDesc>
+  <!--EN: Global multiplier for milk flow (pool units/day). With capacity and baseline days, determines fill time and remaining days for a single dose. Default 2 ≈ single dose fills in ~1 game day.-->
+  <EM.DefaultFlowMultiplierForHumanlikeDescLong>乳汁流量全局倍率（池单位/天）。与容量、基准天数共同决定单剂填满时间与剩余天数。默认 2 ≈ 单剂约 1 游戏日填满。</EM.DefaultFlowMultiplierForHumanlikeDescLong>
+  <!--EN: Allow auto-fed (nursing)-->
+  <EM.DefaultSetting_CanBeFed>允许自动哺乳</EM.DefaultSetting_CanBeFed>
+  <!--EN: When this pawn is a baby/child: allow caregivers to auto breastfeed them. Off = they won't be chosen as nursing targets.-->
+  <EM.DefaultSetting_CanBeFedTip>当此角色为婴儿/儿童时：允许照护者自动哺乳。关闭 = 不会被选为哺乳对象。</EM.DefaultSetting_CanBeFedTip>
+  <!--EN: MilkCum defaults-->
+  <EM.DefaultsDefLabel>MilkCum 默认值</EM.DefaultsDefLabel>
+  <!--EN: Lactation status (DevMode, selected pawn)-->
+  <EM.DevModeLactationPanel>泌乳状态（开发者模式，选中角色）</EM.DevModeLactationPanel>
+  <!--EN: Not in play. Open a save to see selected pawn lactation info.-->
+  <EM.DevModeNoGame>未在游戏中。打开存档以查看选中角色的泌乳信息。</EM.DevModeNoGame>
+  <!--EN: No pawn selected. Select a pawn in-game to see L, pool L/R, E, hygiene risk, overflow.-->
+  <EM.DevModeNoPawnSelected>未选中角色。在游戏中选中角色以查看 L、池 L/R、E、卫生风险、溢出。</EM.DevModeNoPawnSelected>
+  <!--EN: {0} is not lactating (no MilkCum lactation hediff).-->
+  <EM.DevModeNotLactating>{0} 未泌乳（无 MilkCum 泌乳健康状态）。</EM.DevModeNotLactating>
+  <!--EN: To enter lactation: Prolactin or Lucilactin. To boost milk output when already lactating: Galactogogues.-->
+  <EM.DrugRoleHint>进入泌乳：催乳素或 Lucilactin。已泌乳时提升产奶：催乳剂。</EM.DrugRoleHint>
+  <!--EN: —- Dubs Bad Hygiene (mastitis hygiene trigger) —--->
+  <EM.DubsBadHygieneSection>--- Dubs Bad Hygiene（乳腺炎卫生触发）---</EM.DubsBadHygieneSection>
+  <!--EN: Gonadz estrogen flow bridge-->
+  <EM.EnableGonadzEstrogenFlowBridge>Gonadz 雌激素流量桥接</EM.EnableGonadzEstrogenFlowBridge>
+  <!--EN: Lightly scales milk flow from Gonadz estrogen (~0.9–1.15). Requires Gonadz Reloaded. No belly volume (belly ≠ breast).-->
+  <EM.EnableGonadzEstrogenFlowBridgeDesc>根据 Gonadz 雌激素轻度调节乳汁流量（约 0.9–1.15）。需要 Gonadz Reloaded。不涉及腹部容积（腹部 ≠ 乳房）。</EM.EnableGonadzEstrogenFlowBridgeDesc>
+  <!--EN: Hot spring hygiene bonus-->
+  <EM.EnableHotSpringHygieneBonus>温泉卫生加成</EM.EnableHotSpringHygieneBonus>
+  <!--EN: Rooms with a hot-spring building halve room-based mastitis hygiene risk.-->
+  <EM.EnableHotSpringHygieneBonusDesc>设有温泉建筑的房间，基于房间的乳腺炎卫生风险减半。</EM.EnableHotSpringHygieneBonusDesc>
+  <!--EN: Menstruation flow bridge-->
+  <EM.EnableMenstruationFlowBridge>月经周期流量桥接</EM.EnableMenstruationFlowBridge>
+  <!--EN: Cycle stage lightly adjusts milk flow (pregnant up, bleeding down). Requires RJW Menstruation.-->
+  <EM.EnableMenstruationFlowBridgeDesc>周期阶段轻度调节乳汁流量（怀孕升高、出血降低）。需要 RJW Menstruation。</EM.EnableMenstruationFlowBridgeDesc>
+  <!--EN: Menstruation Fluids drip bridge-->
+  <EM.EnableMenstruationFluidsBridge>月经体液滴落桥接</EM.EnableMenstruationFluidsBridge>
+  <!--EN: Milk-drip overlay uses dual-pool fullness ratio (not vanilla Charge). Requires Menstruation Fluids.-->
+  <EM.EnableMenstruationFluidsBridgeDesc>乳汁滴落叠加使用双池充盈比（非原版 Charge）。需要 Menstruation Fluids。</EM.EnableMenstruationFluidsBridgeDesc>
+  <!--EN: Menstruation milk UI / nipple bridge-->
+  <EM.EnableMenstruationMilkBridge>月经泌乳界面/乳头桥接</EM.EnableMenstruationMilkBridge>
+  <!--EN: Womb-status milk bottle self-milks via Equal Milking pools; milking advances menstruation nipple progress (replaces old MilkModule). Requires RJW Menstruation.-->
+  <EM.EnableMenstruationMilkBridgeDesc>子宫状态奶瓶经 Equal Milking 池自挤；挤奶推进月经乳头进度（替代旧 MilkModule）。需要 RJW Menstruation。</EM.EnableMenstruationMilkBridgeDesc>
+  <!--EN: Milking privacy (Privacy Please)-->
+  <EM.EnableMilkingPrivacyBridge>挤奶隐私（Privacy Please）</EM.EnableMilkingPrivacyBridge>
+  <!--EN: While milking, periodically run Privacy Please witness checks on the milked pawn.-->
+  <EM.EnableMilkingPrivacyBridgeDesc>挤奶期间定期对被挤奶角色执行 Privacy Please 目击检查。</EM.EnableMilkingPrivacyBridgeDesc>
+  <!--EN: Quirks lactation bridge-->
+  <EM.EnableQuirksLactationBridge>Quirks 泌乳桥接</EM.EnableQuirksLactationBridge>
+  <!--EN: Breast/lactation quirks slightly raise milking Sex XP when Quirks API is found.-->
+  <EM.EnableQuirksLactationBridgeDesc>检测到 Quirks API 时，乳房/泌乳怪癖略提高挤奶性技能经验。</EM.EnableQuirksLactationBridgeDesc>
+  <!--EN: Sexperience XP from milking-->
+  <EM.EnableSexperienceMilkingXp>挤奶获得 Sexperience 经验</EM.EnableSexperienceMilkingXp>
+  <!--EN: Milking and nursing grant a little Sex skill XP when Sexperience is loaded.-->
+  <EM.EnableSexperienceMilkingXpDesc>加载 Sexperience 时，挤奶与哺乳可获得少量性技能经验。</EM.EnableSexperienceMilkingXpDesc>
+  <!--EN: Equivalent dose: {0}-->
+  <EM.EquivalentDose>等效剂量：{0}</EM.EquivalentDose>
+  <!--EN: Equiv. dose-->
+  <EM.EquivalentDoseColumn>等效剂量</EM.EquivalentDoseColumn>
+  <!--EN: For the pawn being fed: choose which lactating pawns are allowed to feed this one. Empty list = any; non-empty = only listed.-->
+  <EM.FedByColumnTip>对于被喂养的角色：选择允许哺乳此人的泌乳角色。空列表 = 任意；非空 = 仅列表内。</EM.FedByColumnTip>
+  <!--EN: All-->
+  <EM.FilterAll>全部</EM.FilterAll>
+  <!--EN: Animal-->
+  <EM.FilterAnimal>动物</EM.FilterAnimal>
+  <!--EN: {0} shown-->
+  <EM.FilterCount>显示 {0} 项</EM.FilterCount>
+  <!--EN: No races match this filter.-->
+  <EM.FilterEmpty>没有种族匹配此筛选。</EM.FilterEmpty>
+  <!--EN: Humanlike-->
+  <EM.FilterHumanlike>类人</EM.FilterHumanlike>
+  <!--EN: Mechanoid-->
+  <EM.FilterMechanoid>机械体</EM.FilterMechanoid>
+  <!--EN: Enabled-->
+  <EM.FilterMilkableOnly>已启用</EM.FilterMilkableOnly>
+  <!--EN: Search name…-->
+  <EM.FilterNameHint>搜索名称…</EM.FilterNameHint>
+  <!--EN: Lactation hunger −{0}/day (filling) · ≈{1} per full cycle-->
+  <EM.FoodTipLactationCompactFilling>泌乳饥饿 −{0}/天（填充中）· 每满周期 ≈{1}</EM.FoodTipLactationCompactFilling>
+  <!--EN: Lactation hunger 0 (full) · ≈{0} per full cycle-->
+  <EM.FoodTipLactationCompactFull>泌乳饥饿 0（已满）· 每满周期 ≈{0}</EM.FoodTipLactationCompactFull>
+  <!--EN: Lactation · ≈{0} nutrition per full cycle-->
+  <EM.FoodTipLactationCompactIdle>泌乳 · 每满周期约 {0} 营养</EM.FoodTipLactationCompactIdle>
+  <!--EN: Lactation extra hunger: -{0} / day (while pool filling)-->
+  <EM.FoodTipLactationExtra>泌乳额外饥饿：-{0} / 天（池填充中）</EM.FoodTipLactationExtra>
+  <!--EN: ≈ {0} nutrition per empty→full refill-->
+  <EM.FoodTipLactationFillCycle>空→满一次约 {0} 营养</EM.FoodTipLactationFillCycle>
+  <!--EN: Lactation: pool full — no extra hunger drain-->
+  <EM.FoodTipLactationPoolFull>泌乳：池已满——无额外饥饿消耗</EM.FoodTipLactationPoolFull>
+  <!--EN: Lactation reabsorb: +{0} / day-->
+  <EM.FoodTipLactationReabsorb>泌乳回吸：+{0} / 天</EM.FoodTipLactationReabsorb>
+  <!--EN: reabsorb +{0}/day-->
+  <EM.FoodTipLactationReabsorbShort>回吸 +{0}/天</EM.FoodTipLactationReabsorbShort>
+  <!--EN: {0} has been at full milk pool for over a day; consider milking to avoid discomfort or overflow.-->
+  <EM.FullPoolLetterText>{0} 乳汁池已满超过一天；请考虑挤奶以避免不适或溢出。</EM.FullPoolLetterText>
+  <!--EN: Needs milking-->
+  <EM.FullPoolLetterTitle>需要挤奶</EM.FullPoolLetterTitle>
+  <!--EN: Who can use my milk / milk or cum products-->
+  <EM.HealthTabRestrictionsButton>谁可使用我的乳汁/乳汁或精液制品</EM.HealthTabRestrictionsButton>
+  <!--EN: Hygiene risk multiplier: {0}-->
+  <EM.HygieneRiskMultiplier>卫生风险倍率：{0}</EM.HygieneRiskMultiplier>
+  <!--EN: Allowed: {0}-->
+  <EM.ItemAllowedConsumers>允许：{0}</EM.ItemAllowedConsumers>
+  <!--EN: Allowed: owner only-->
+  <EM.ItemAllowedConsumersOwnerOnly>允许：仅本人</EM.ItemAllowedConsumersOwnerOnly>
+  <!--EN: Producer: {0}-->
+  <EM.ItemProducer>生产者：{0}</EM.ItemProducer>
+  <!--EN: Milking &amp; nursing yield multiplier: {0}-->
+  <EM.LactatingEfficiencyMultiplier>挤奶与哺乳产量倍率：{0}</EM.LactatingEfficiencyMultiplier>
+  <!--EN: How much milk one milking or one nursing/suckling yields (default 1.25). Higher = more milk per squeeze or per feed at the same pool fullness. Does not change how fast the pool fills (that is «Flow multiplier» above). More prolactin / higher Lactating stacks = this multiplier stacks more.-->
+  <EM.LactatingEfficiencyMultiplierDesc>单次挤奶或哺乳/吸吮的乳汁量（默认 1.25）。越高则在相同池充盈下每次挤/喂得越多。不改变池填充速度（见上方「流量倍率」）。更多催乳素/更高泌乳层数 = 此倍率叠加更多。</EM.LactatingEfficiencyMultiplierDesc>
+  <!--EN: Extra nutrition: {0} / day-->
+  <EM.LactatingExtraNutrition>额外营养：{0} / 天</EM.LactatingExtraNutrition>
+  <!--EN: ≈ {0} nutrition to refill empty→full once (not daily rate)-->
+  <EM.LactatingExtraNutritionFillCycle>空→满一次约 {0} 营养（非日速率）</EM.LactatingExtraNutritionFillCycle>
+  <!--EN: Extra nutrition (instant, pool filling): {0} / day-->
+  <EM.LactatingExtraNutritionInstant>额外营养（即时，池填充中）：{0} / 天</EM.LactatingExtraNutritionInstant>
+  <!--EN: Extra nutrition: 0 (pool full — not draining hunger)-->
+  <EM.LactatingExtraNutritionPoolFull>额外营养：0（池已满——不消耗饥饿）</EM.LactatingExtraNutritionPoolFull>
+  <!--EN: Extra nutrition: {0} / day-->
+  <EM.LactatingExtraNutritionShort>额外营养：{0} / 天</EM.LactatingExtraNutritionShort>
+  <!--EN: Lactating gain (Consciousness / Manipulation / Moving)-->
+  <EM.LactatingGain>泌乳增益（意识/操作/移动）</EM.LactatingGain>
+  <!--EN: When enabled, drug-induced lactation gives a small bonus. Percentage sets strength (0-20%).-->
+  <EM.LactatingGainDesc>启用后，药物诱导泌乳给予小幅加成。百分比设置强度（0–20%）。</EM.LactatingGainDesc>
+  <!--EN: Gain offset: {0}-->
+  <EM.LactatingGainPercent>增益偏移：{0}</EM.LactatingGainPercent>
+  <!--EN: {0}: x{1}-->
+  <EM.LactatingProductLine>{0}：×{1}</EM.LactatingProductLine>
+  <!--EN: ≈ {0} nutrition if gathered/drunk-->
+  <EM.LactatingProductNutritionLine>收集/饮用约 {0} 营养</EM.LactatingProductNutritionLine>
+  <!--EN: Product rate: {0} x{1}-->
+  <EM.LactatingProductRate>产物倍率：{0} ×{1}</EM.LactatingProductRate>
+  <!--EN: Pool full (consider milking)-->
+  <EM.LactatingStateFull>池已满（建议挤奶）</EM.LactatingStateFull>
+  <!--EN: Pool full, shrinking (reabsorbed milk adds to food)-->
+  <EM.LactatingStateFullShrinking>池已满、缩小中（回吸乳汁计入食物）</EM.LactatingStateFullShrinking>
+  <!--EN: Pool fullness: {0}-->
+  <EM.LactatingStateFullness>池充盈度：{0}</EM.LactatingStateFullness>
+  <!--EN: Producing-->
+  <EM.LactatingStateProducing>产乳中</EM.LactatingStateProducing>
+  <!--EN: Lactation efficiency and consciousness/manipulation/moving gain are under Integration → Breast &amp; pool, with capacity, flow and remaining days. Only animal "always lactating" remains here.-->
+  <EM.LactationEfficiencyMovedHint>泌乳效率及意识/操作/移动增益在「模组与高级」→「乳房与乳汁池」，含容量、流量与剩余天数。此处仅保留动物「始终泌乳」。</EM.LactationEfficiencyMovedHint>
+  <!--EN: Lactation extra hunger: {0} (0=off, 150=1:1, 300=double)-->
+  <EM.LactationExtraNutritionFactor>泌乳额外饥饿：{0}（0=关，150=1:1，300=双倍）</EM.LactationExtraNutritionFactor>
+  <!--EN: Load defaults from Def-->
+  <EM.LoadDefaultsFromDef>从 Def 加载默认值</EM.LoadDefaultsFromDef>
+  <!--EN: Apply key default values from the EM_Defaults Def (other mods can patch that Def to change defaults). Does not overwrite race lists.-->
+  <EM.LoadDefaultsFromDefDesc>从 EM_Defaults Def 应用关键默认值（其他模组可 patch 该 Def 修改默认）。不覆盖种族列表。</EM.LoadDefaultsFromDefDesc>
+  <!--EN: Mastitis &amp; tolerance (tunable)-->
+  <EM.MastitisAndToleranceSection>乳腺炎与耐受（可调）</EM.MastitisAndToleranceSection>
+  <!--EN: Mastitis base MTB (days): {0}-->
+  <EM.MastitisBaseMtbDays>乳腺炎基础 MTB（天）：{0}</EM.MastitisBaseMtbDays>
+  <!--EN: Animal mastitis MTB multiplier: {0}-->
+  <EM.MastitisMtbDaysMultiplierAnimal>动物乳腺炎 MTB 倍率：{0}</EM.MastitisMtbDaysMultiplierAnimal>
+  <!--EN: Multiply base mastitis MTB for non-humanlike (animals). Used when animal mastitis is enabled.-->
+  <EM.MastitisMtbDaysMultiplierAnimalDesc>非类人（动物）乳腺炎基础 MTB 的倍率。启用动物乳腺炎时使用。</EM.MastitisMtbDaysMultiplierAnimalDesc>
+  <!--EN: Humanlike mastitis MTB multiplier: {0}-->
+  <EM.MastitisMtbDaysMultiplierHumanlike>类人乳腺炎 MTB 倍率：{0}</EM.MastitisMtbDaysMultiplierHumanlike>
+  <!--EN: Multiply base mastitis MTB for humanlike pawns. &gt;1 = less frequent mastitis.-->
+  <EM.MastitisMtbDaysMultiplierHumanlikeDesc>类人角色乳腺炎基础 MTB 的倍率。&gt;1 = 乳腺炎更少。</EM.MastitisMtbDaysMultiplierHumanlikeDesc>
+  <!--EN: Menu: show give prolactin to {0}-->
+  <EM.MenuProlactinShow>菜单：显示向 {0} 给予催乳素</EM.MenuProlactinShow>
+  <!--EN: Breast volume-->
+  <EM.MilkFlowBreastVolume>乳房容积</EM.MilkFlowBreastVolume>
+  <!--EN: Conditions-->
+  <EM.MilkFlowConditions>条件</EM.MilkFlowConditions>
+  <!--EN: Drive-->
+  <EM.MilkFlowDrive>驱动</EM.MilkFlowDrive>
+  <!--EN: {0}×{1}-->
+  <EM.MilkFlowFactorItem>{0}×{1}</EM.MilkFlowFactorItem>
+  <!--EN: {0} ×{1}-->
+  <EM.MilkFlowFactorLine>{0} ×{1}</EM.MilkFlowFactorLine>
+  <!--EN: {0}-->
+  <EM.MilkFlowFactors>{0}</EM.MilkFlowFactors>
+  <!--EN: Genes-->
+  <EM.MilkFlowGenes>基因</EM.MilkFlowGenes>
+  <!--EN: Estrogen-->
+  <EM.MilkFlowGonadz>雌激素</EM.MilkFlowGonadz>
+  <!--EN: Hunger-->
+  <EM.MilkFlowHunger>饥饿</EM.MilkFlowHunger>
+  <!--EN: Letdown-->
+  <EM.MilkFlowLetdown>排乳</EM.MilkFlowLetdown>
+  <!--EN: Cycle-->
+  <EM.MilkFlowMenstruation>周期</EM.MilkFlowMenstruation>
+  <!--EN: Milk flow: {0}/day-->
+  <EM.MilkFlowPerDay>乳汁流量：{0}/天</EM.MilkFlowPerDay>
+  <!--EN: Pressure-->
+  <EM.MilkFlowPressure>压力</EM.MilkFlowPressure>
+  <!--EN: L+R-->
+  <EM.MilkFlowRjw>L+R</EM.MilkFlowRjw>
+  <!--EN: Setting-->
+  <EM.MilkFlowSetting>设置</EM.MilkFlowSetting>
+  <!--EN: No inflow (pool full)-->
+  <EM.MilkFlowStoppedFull>无流入（池已满）</EM.MilkFlowStoppedFull>
+  <!--EN: Milk flow: {0}({1})/day-->
+  <EM.MilkFlowValuePercent>乳汁流量：{0}({1})/天</EM.MilkFlowValuePercent>
+  <!--EN: Total flow: {0} / day ({1})-->
+  <EM.MilkFlowValuePercentLine>总流量：{0} / 天（{1}）</EM.MilkFlowValuePercentLine>
+  <!--EN: Milk overflow-->
+  <EM.MilkOverflowMote>乳汁溢出</EM.MilkOverflowMote>
+  <!--EN: Milk pool full-->
+  <EM.MilkPoolFull>乳汁池已满</EM.MilkPoolFull>
+  <!--EN: Milk quality: {0}-->
+  <EM.MilkQuality>乳汁品质：{0}</EM.MilkQuality>
+  <!--EN: quality {0}-->
+  <EM.MilkQualityLabelGood>品质 {0}</EM.MilkQualityLabelGood>
+  <!--EN: poor {0}-->
+  <EM.MilkQualityLabelPoor>较差 {0}</EM.MilkQualityLabelPoor>
+  <!--EN: market ×{0}-->
+  <EM.MilkQualityValueFactor>市价 ×{0}</EM.MilkQualityValueFactor>
+  <!--EN: Allow deflate-->
+  <EM.Milk_AllowDeflate>允许排放</EM.Milk_AllowDeflate>
+  <!--EN: Whether this pawn may take deflate jobs (to bucket / clean / ground). Off = no auto deflate.-->
+  <EM.Milk_AllowDeflateTip>此角色是否可执行排放工作（入桶/清洁设施/地面）。关 = 不自动排放。</EM.Milk_AllowDeflateTip>
+  <!--EN: Lactating (Dev)-->
+  <EM.Milk_Dev>泌乳（开发）</EM.Milk_Dev>
+  <!--EN: Seal-->
+  <EM.Milk_SealCum>封闭</EM.Milk_SealCum>
+  <!--EN: Whether to seal and prevent natural cum leakage. Only for humanlike pawns with vagina.-->
+  <EM.Milk_SealCumTip>是否封闭并阻止自然精液泄漏。仅适用于有阴道的类人角色。</EM.Milk_SealCumTip>
+  <!--EN: Milking capacity factor-->
+  <EM.MilkingCapacityFactor>挤奶容量系数</EM.MilkingCapacityFactor>
+  <!--EN: Milking work total base-->
+  <EM.MilkingWorkTotalBase>挤奶工作量基数</EM.MilkingWorkTotalBase>
+  <!--EN: MilkCum-->
+  <EM.ModName>MilkCum</EM.ModName>
+  <!--EN: Over-fullness risk multiplier: {0}-->
+  <EM.OverFullnessRiskMultiplier>过满风险倍率：{0}</EM.OverFullnessRiskMultiplier>
+  <!--EN: Filth def name when pool overflows-->
+  <EM.OverflowFilthDefName>池溢出时的污物 def 名称</EM.OverflowFilthDefName>
+  <!--EN: Overflow filth-->
+  <EM.OverflowFilthSection>溢出污物</EM.OverflowFilthSection>
+  <!--EN: DevMode only-->
+  <EM.PoolBreastDevModeOnly>仅开发者模式</EM.PoolBreastDevModeOnly>
+  <!--EN: Factors:-->
+  <EM.PoolBreastFactorsLabel>因素：</EM.PoolBreastFactorsLabel>
+  <!--EN: Left: {0}({1})/day Right: {2}({3})/day-->
+  <EM.PoolBreastFlowEfficiency>左：{0}({1})/天 右：{2}({3})/天</EM.PoolBreastFlowEfficiency>
+  <!--EN: :-->
+  <EM.PoolBreastLabelSuffix>：</EM.PoolBreastLabelSuffix>
+  <!--EN: Mechanism:-->
+  <EM.PoolBreastMechanismLabel>机制：</EM.PoolBreastMechanismLabel>
+  <!--EN: Milk {0} / base {1}, stretched {2}-->
+  <EM.PoolBreastMilkBaseStretch>乳汁 {0} / 基础 {1}，延展 {2}</EM.PoolBreastMilkBaseStretch>
+  <!--EN: Milk: {0} ({1}) / Cap {2}({3})-->
+  <EM.PoolBreastMilkCap>乳汁：{0}（{1}）/ 容量 {2}（{3}）</EM.PoolBreastMilkCap>
+  <!--EN: Total: milk {0} / cap {1}({2}) / flow {3}/day-->
+  <EM.PoolBreastPairSummary>合计：乳汁 {0} / 容量 {1}（{2}）/ 流量 {3}/天</EM.PoolBreastPairSummary>
+  <!--EN: Milk: {0} / {1} (stretched: {2})-->
+  <EM.PoolBreastPairSummaryLine1>乳汁：{0} / {1}（延展：{2}）</EM.PoolBreastPairSummaryLine1>
+  <!--EN: Flow: {0} / day-->
+  <EM.PoolBreastPairSummaryLine2>流量：{0} / 天</EM.PoolBreastPairSummaryLine2>
+  <!--EN: [{0}]-->
+  <EM.PoolBreastSectionHeader>[{0}]</EM.PoolBreastSectionHeader>
+  <!--EN: Cap: {0}({1})-->
+  <EM.PoolBreastSideCap>容量：{0}（{1}）</EM.PoolBreastSideCap>
+  <!--EN: Cap max: {0}-->
+  <EM.PoolBreastSideCapMax>最大容量：{0}</EM.PoolBreastSideCapMax>
+  <!--EN: Flow: {0}/day-->
+  <EM.PoolBreastSideFlow>流量：{0}/天</EM.PoolBreastSideFlow>
+  <!--EN: Flow: {0} / day-->
+  <EM.PoolBreastSideFlowLine>流量：{0} / 天</EM.PoolBreastSideFlowLine>
+  <!--EN: Milk: {0} ({1})-->
+  <EM.PoolBreastSideMilk>乳汁：{0}（{1}）</EM.PoolBreastSideMilk>
+  <!--EN: Milk: {0} / {1} ({2})-->
+  <EM.PoolBreastSideMilkLine>乳汁：{0} / {1}（{2}）</EM.PoolBreastSideMilkLine>
+  <!--EN: Stretched cap: {0}-->
+  <EM.PoolBreastStretchCapLine>延展容量：{0}</EM.PoolBreastStretchCapLine>
+  <!--EN: Total-->
+  <EM.PoolBreastSummaryLabel>合计</EM.PoolBreastSummaryLabel>
+  <!--EN: Total flow: {0} / day-->
+  <EM.PoolBreastTotalFlowLine>总流量：{0} / 天</EM.PoolBreastTotalFlowLine>
+  <!--EN: Total milk: {0} / {1} ({2})-->
+  <EM.PoolBreastTotalMilkLine>总乳汁：{0} / {1}（{2}）</EM.PoolBreastTotalMilkLine>
+  <!--EN: Current lactation-->
+  <EM.PoolCurrentLactation>当前泌乳</EM.PoolCurrentLactation>
+  <!--EN: Days:-->
+  <EM.PoolDaysPrefix>天数：</EM.PoolDaysPrefix>
+  <!--EN: ({0})-->
+  <EM.PoolEfficiencyFactorsBracket>（{0}）</EM.PoolEfficiencyFactorsBracket>
+  <!--EN: Left-->
+  <EM.PoolLeftBreast>左</EM.PoolLeftBreast>
+  <!--EN: Left milk flow: {0}({1}%)/day-->
+  <EM.PoolLeftEfficiencyHeader>左乳流量：{0}（{1}%）/天</EM.PoolLeftEfficiencyHeader>
+  <!--EN: Left flow: {0} / day-->
+  <EM.PoolLeftFlowLine>左侧流量：{0} / 天</EM.PoolLeftFlowLine>
+  <!--EN: Pair milk flow: {0}({1}%)/day-->
+  <EM.PoolPairEfficiencyHeader>双侧流量：{0}（{1}%）/天</EM.PoolPairEfficiencyHeader>
+  <!--EN: {0}: {1}(Left: {2}; Right: {3})-->
+  <EM.PoolPairFlowLine>{0}：{1}（左：{2}；右：{3}）</EM.PoolPairFlowLine>
+  <!--EN: Remaining days-->
+  <EM.PoolRemainingDays>剩余天数</EM.PoolRemainingDays>
+  <!--EN: Remaining days: {0}-->
+  <EM.PoolRemainingDaysLine>剩余天数：{0}</EM.PoolRemainingDaysLine>
+  <!--EN: Right-->
+  <EM.PoolRightBreast>右</EM.PoolRightBreast>
+  <!--EN: Right milk flow: {0}({1}%)/day-->
+  <EM.PoolRightEfficiencyHeader>右乳流量：{0}（{1}%）/天</EM.PoolRightEfficiencyHeader>
+  <!--EN: Right flow: {0} / day-->
+  <EM.PoolRightFlowLine>右侧流量：{0} / 天</EM.PoolRightFlowLine>
+  <!--EN: Consumption-->
+  <EM.PoolSectionConsumption>消耗</EM.PoolSectionConsumption>
+  <!--EN: Cycle-->
+  <EM.PoolSectionCycle>周期</EM.PoolSectionCycle>
+  <!--EN: Flow-->
+  <EM.PoolSectionFlow>流量</EM.PoolSectionFlow>
+  <!--EN: Product-->
+  <EM.PoolSectionProduct>产物</EM.PoolSectionProduct>
+  <!--EN: Storage-->
+  <EM.PoolSectionStorage>储存</EM.PoolSectionStorage>
+  <!--EN: Milk: {0} / Capacity: {1}-->
+  <EM.PoolTotalMilkCapacity>乳汁：{0} / 容量：{1}</EM.PoolTotalMilkCapacity>
+  <!--EN: Total milk: {0} ({1}) / Capacity {2}({3})-->
+  <EM.PoolTotalMilkCapacityFull>总乳汁：{0}（{1}）/ 容量 {2}（{3}）</EM.PoolTotalMilkCapacityFull>
+  <!--EN: Total milk: {0} / {1} (stretched cap: {2})-->
+  <EM.PoolTotalMilkCapacityFullLine>总乳汁：{0} / {1}（延展容量：{2}）</EM.PoolTotalMilkCapacityFullLine>
+  <!--EN: Easy-->
+  <EM.PresetEasy>简单</EM.PresetEasy>
+  <!--EN: Applied Easy difficulty preset.-->
+  <EM.PresetEasyApplied>已应用简单难度预设。</EM.PresetEasyApplied>
+  <!--EN: Weak mastitis, four-layer off, prefer milking full pools.-->
+  <EM.PresetEasyDesc>乳腺炎较弱、四层机制关闭、优先挤满池。</EM.PresetEasyDesc>
+  <!--EN: Hardcore-->
+  <EM.PresetHardcore>硬核</EM.PresetHardcore>
+  <!--EN: Applied Hardcore difficulty preset.-->
+  <EM.PresetHardcoreApplied>已应用硬核难度预设。</EM.PresetHardcoreApplied>
+  <!--EN: Short MTB, high risk multipliers, animal mastitis on.-->
+  <EM.PresetHardcoreDesc>短 MTB、高风险倍率、启用动物乳腺炎。</EM.PresetHardcoreDesc>
+  <!--EN: Preset: Ranch-->
+  <EM.PresetRanch>预设：牧场</EM.PresetRanch>
+  <!--EN: Applied Ranch preset.-->
+  <EM.PresetRanchApplied>已应用牧场预设。</EM.PresetRanchApplied>
+  <!--EN: Industrial/ranch focus: four-layer off; prefer high-fullness milking; animal mastitis on. Good with milking stations and milk pipes. Oscillation stays off.-->
+  <EM.PresetRanchDesc>工业/牧场向：四层关闭；优先高充盈挤奶；动物乳腺炎开启。适合挤奶台与乳汁管道。波动机制保持关闭。</EM.PresetRanchDesc>
+  <!--EN: Preset: Realistic-->
+  <EM.PresetRealistic>预设：写实</EM.PresetRealistic>
+  <!--EN: Applied Realistic preset.-->
+  <EM.PresetRealisticApplied>已应用写实预设。</EM.PresetRealisticApplied>
+  <!--EN: One-click four-layer realism: pressure, letdown reflex, inflammation, hormone saturation, tissue adaptation, milk quality, and dynamic tolerance. Also enables sex→letdown (R only). Oscillation stays off (optional satellite under Cumpilation).-->
+  <EM.PresetRealisticDesc>一键四层写实：压力、排乳反射、炎症、激素饱和、组织适应、乳汁品质与动态耐受。并启用性交→排乳（仅 R）。波动机制关闭（可在 Cumpilation 下选配）。</EM.PresetRealisticDesc>
+  <!--EN: Preset: Simple-->
+  <EM.PresetSimple>预设：简易</EM.PresetSimple>
+  <!--EN: Applied Simple preset.-->
+  <EM.PresetSimpleApplied>已应用简易预设。</EM.PresetSimpleApplied>
+  <!--EN: Recommended default. Dual-pool lactation + producer rules + Cumflation/gathering. Turns OFF four-layer realism (pressure, letdown, inflammation, hormone saturation, tissue adaptation, milk quality, dynamic tolerance) and Oscillation/extra consumption thoughts.-->
+  <EM.PresetSimpleDesc>推荐默认。双池泌乳 + 生产者规则 + 精液膨胀/收集。关闭四层写实（压力、排乳、炎症、激素饱和、组织适应、乳汁品质、动态耐受）及波动/额外消耗想法。</EM.PresetSimpleDesc>
+  <!--EN: Standard-->
+  <EM.PresetStandard>标准</EM.PresetStandard>
+  <!--EN: Applied Standard difficulty preset.-->
+  <EM.PresetStandardApplied>已应用标准难度预设。</EM.PresetStandardApplied>
+  <!--EN: Realistic four-layer + moderate mastitis MTB.-->
+  <EM.PresetStandardDesc>写实四层 + 中等乳腺炎 MTB。</EM.PresetStandardDesc>
+  <!--EN: Who can use my milk / eat my milk or cum products-->
+  <EM.ProducerRestrictionsColumn>谁可使用我的乳汁/食用我的乳汁或精液制品</EM.ProducerRestrictionsColumn>
+  <!--EN: Female (lactating): who can use my milk, who can eat my milk products. Male: who can eat my cum products. Different from "Fed by" which is set on the baby.-->
+  <EM.ProducerRestrictionsColumnTip>女性（泌乳）：谁可吸我的乳汁、谁可吃我的乳汁制品。男性：谁可吃我的精液制品。与在婴儿身上设置的「由谁喂养」不同。</EM.ProducerRestrictionsColumnTip>
+  <!--EN: Female: who can use my milk, who can eat my milk products. Male: who can eat my cum products. Set per producer in the Milk table — click "Specify" (…) on the row.-->
+  <EM.ProducerRestrictionsHint>女性：谁可使用我的乳汁、谁可吃乳汁制品。男性：谁可吃精液制品。在乳汁表中按生产者设置——点击该行「指定」（…）。</EM.ProducerRestrictionsHint>
+  <!--EN: {0}'s restrictions-->
+  <EM.ProducerRestrictionsTitle>{0} 的限制</EM.ProducerRestrictionsTitle>
+  <!--EN: Raises lactation drive L (after tolerance E_tol), which fills the dual milk pools over time. Does not by itself grant permanent lactation. Stacks with tolerance/addiction as chemical.-->
+  <EM.ProlactinPoolDesc>提高泌乳驱动 L（经耐受 E_tol 后），随时间填充双乳汁池。本身不会赋予永久泌乳。与化学耐受/成瘾叠加。</EM.ProlactinPoolDesc>
+  <!--EN: —- RJW (when rim.job.world active) —--->
+  <EM.RJWSection>--- RJW（启用 rim.job.world 时）---</EM.RJWSection>
+  <!--EN: Races that can always lactate (defName, comma-separated)-->
+  <EM.RaceCanAlwaysLactate>始终可泌乳的种族（defName，逗号分隔）</EM.RaceCanAlwaysLactate>
+  <!--EN: Races that cannot lactate (defName, comma-separated)-->
+  <EM.RaceCannotLactate>不可泌乳的种族（defName，逗号分隔）</EM.RaceCannotLactate>
+  <!--EN: Race overrides (whitelist / blacklist)-->
+  <EM.RaceOverridesSection>种族覆盖（白名单/黑名单）</EM.RaceOverridesSection>
+  <!--EN: Reabsorb efficiency: {0}-->
+  <EM.ReabsorbNutritionEfficiencyLabel>回吸效率：{0}</EM.ReabsorbNutritionEfficiencyLabel>
+  <!--EN: Reabsorb nutrition when pool shrinks (add to food need)-->
+  <EM.ReabsorbNutritionEnabled>池缩小时回吸营养（计入食物需求）</EM.ReabsorbNutritionEnabled>
+  <!--EN: Reabsorbed (pool shrinking): +{0} nutrition/day-->
+  <EM.ReabsorbedNutritionPerDay>回吸（池缩小）：+{0} 营养/天</EM.ReabsorbedNutritionPerDay>
+  <!--EN: Advice: milk sooner, improve hygiene, treat injury, or apply mastitis salve.-->
+  <EM.RiskAdvice>建议：尽快挤奶、改善卫生、治疗伤势或使用乳腺炎药膏。</EM.RiskAdvice>
+  <!--EN: Poor hygiene ({0})-->
+  <EM.RiskCauseHygiene>卫生不良（{0}）</EM.RiskCauseHygiene>
+  <!--EN: Inflammation I={0} / crit {1}-->
+  <EM.RiskCauseInflammation>炎症 I={0} / 临界 {1}</EM.RiskCauseInflammation>
+  <!--EN: Torso/breast injury-->
+  <EM.RiskCauseInjury>躯干/乳房受伤</EM.RiskCauseInjury>
+  <!--EN: Pool overfull for a while ({0})-->
+  <EM.RiskCauseLongFull>池过满已持续一段时间（{0}）</EM.RiskCauseLongFull>
+  <!--EN: Already has mastitis-->
+  <EM.RiskHasMastitis>已有乳腺炎</EM.RiskHasMastitis>
+  <!--EN: Mastitis risk: {0}-->
+  <EM.RiskHeader>乳腺炎风险：{0}</EM.RiskHeader>
+  <!--EN: No elevated risk drivers right now.-->
+  <EM.RiskNone>当前无升高的风险因素。</EM.RiskNone>
+  <!--EN: Breast capacity coefficient: {0}-->
+  <EM.RjwBreastCapacityCoefficient>乳房容量系数：{0}</EM.RjwBreastCapacityCoefficient>
+  <!--EN: Left/right pool capacity = RJW breast Severity × this value (1 = unchanged). Tune together with flow multiplier and lactation efficiency.-->
+  <EM.RjwBreastCapacityCoefficientDesc>左/右池容量 = RJW 乳房严重度 × 此值（1 = 不变）。与流量倍率、泌乳效率一并调节。</EM.RjwBreastCapacityCoefficientDesc>
+  <!--EN: Left/right pool capacity = RJW breast Severity × this value; total capacity = left + right. Higher = larger pool, longer to fill; default 2 with Severity 0.5 gives total capacity 2. See Docs.-->
+  <EM.RjwBreastCapacityCoefficientDescLong>左/右池容量 = RJW 乳房严重度 × 此值；总容量 = 左 + 右。越高池越大、填满越久；默认 2、严重度 0.5 时总容量为 2。见文档。</EM.RjwBreastCapacityCoefficientDescLong>
+  <!--EN: Lactating enlarges RJW breasts-->
+  <EM.RjwBreastSize>泌乳时放大 RJW 乳房</EM.RjwBreastSize>
+  <!--EN: When on: pool capacity/flow use RJW breast Severity × coefficient and Comp fluid multiplier; lactating adds a virtual +0.15 severity for capacity only (does not rewrite RJW Hediff). When off: still requires breasts, but each pair uses a fixed 0.5+0.5 symmetric dual pool.-->
+  <EM.RjwBreastSizeDesc>开启：池容量/流量使用 RJW 乳房严重度 × 系数及 Comp 体液倍率；泌乳仅为容量增加虚拟 +0.15 严重度（不改写 RJW 健康状态）。关闭：仍需乳房，但每对使用固定 0.5+0.5 对称双池。</EM.RjwBreastSizeDesc>
+  <!--EN: Dual-pool data source (checkbox below; check to enable):-->
+  <EM.RjwBreastSizeSectionHint>双池数据源（下方复选框，勾选启用）：</EM.RjwBreastSizeSectionHint>
+  <!--EN: Show lactating in sex interactions-->
+  <EM.RjwLactatingInSexDesc>性行为中显示泌乳</EM.RjwLactatingInSexDesc>
+  <!--EN: Lactating pawns may get different RJW sex descriptions.-->
+  <EM.RjwLactatingInSexDescDesc>泌乳角色可能获得不同的 RJW 性行为描述。</EM.RjwLactatingInSexDescDesc>
+  <!--EN: Lactation fertility: {0}-->
+  <EM.RjwLactationFertility>泌乳生育率：{0}</EM.RjwLactationFertility>
+  <!--EN: Pregnancy chance multiplier when mother is lactating (0-1).-->
+  <EM.RjwLactationFertilityDesc>母亲泌乳时的受孕几率倍率（0–1）。</EM.RjwLactationFertilityDesc>
+  <!--EN: Nursing adds lust (Need_Sex)-->
+  <EM.RjwLustFromNursing>哺乳增加性欲（Need_Sex）</EM.RjwLustFromNursing>
+  <!--EN: After nursing, mother and baby gain sex need satisfaction.-->
+  <EM.RjwLustFromNursingDesc>哺乳后，母亲与婴儿获得性需求满足。</EM.RjwLustFromNursingDesc>
+  <!--EN: RJW (rim.job.world) is not active — linkage options are hidden.-->
+  <EM.RjwNotActive>RJW（rim.job.world）未启用——联动选项已隐藏。</EM.RjwNotActive>
+  <!--EN: Sex adds lactation pool boost-->
+  <EM.RjwSexAddsLactationBoost>性交增加乳汁池</EM.RjwSexAddsLactationBoost>
+  <!--EN: When enabled, lactating pawns who have sex gain a small milk pool increase (ΔL). Uses tolerance and race multiplier.-->
+  <EM.RjwSexAddsLactationBoostDesc>启用后，泌乳角色性交后乳汁池小幅增加（ΔL）。使用耐受与种族倍率。</EM.RjwSexAddsLactationBoostDesc>
+  <!--EN: Sex boosts letdown reflex (R only)-->
+  <EM.RjwSexBoostLetdown>性交提升排乳反射（仅 R）</EM.RjwSexBoostLetdown>
+  <!--EN: After sex, temporarily raise letdown reflex R on all breast sides. Does not change L. Requires Letdown Reflex enabled.-->
+  <EM.RjwSexBoostLetdownDesc>性交后暂时提高各侧乳房排乳反射 R。不改变 L。需启用排乳反射。</EM.RjwSexBoostLetdownDesc>
+  <!--EN: Sex lactation Δs: {0}-->
+  <EM.RjwSexLactationBoostDeltaS>性交泌乳 Δ：{0}</EM.RjwSexLactationBoostDeltaS>
+  <!--EN: Lactating boosts sex need over time-->
+  <EM.RjwSexNeedLactatingBonus>泌乳随时间提升性需求</EM.RjwSexNeedLactatingBonus>
+  <!--EN: While lactating, small periodic bonus to Need_Sex.-->
+  <EM.RjwSexNeedLactatingBonusDesc>泌乳期间周期性小幅增加 Need_Sex。</EM.RjwSexNeedLactatingBonusDesc>
+  <!--EN: Sex after nursing gives extra satisfaction-->
+  <EM.RjwSexSatisfactionAfterNursing>哺乳后性交额外满足</EM.RjwSexSatisfactionAfterNursing>
+  <!--EN: Sex shortly after nursing gives additional Need_Sex.-->
+  <EM.RjwSexSatisfactionAfterNursingDesc>哺乳后不久性交额外增加 Need_Sex。</EM.RjwSexSatisfactionAfterNursingDesc>
+  <!--EN: The first option "Lactating enlarges RJW breasts" controls left/right pool capacity and flow source (on = RJW breast data, off = symmetric dual pool, both sides fill together). Below: capacity coefficient, flow multiplier, remaining days, lactation efficiency and gain. See Docs for multi-dose or larger breasts.-->
+  <EM.SectionDesc_BreastPool>首项「泌乳时放大 RJW 乳房」控制左/右池容量与流量来源（开 = RJW 乳房数据，关 = 对称双池、双侧同步填充）。下方为容量系数、流量倍率、剩余天数、泌乳效率与增益。多剂或更大乳房见文档。</EM.SectionDesc_BreastPool>
+  <!--EN: When Dubs Bad Hygiene is installed, choose whether mastitis/clog hygiene risk uses DBH's Hygiene need (pawn hygiene bar) or vanilla room cleanliness. Checked = DBH; unchecked = room cleanliness.-->
+  <EM.SectionDesc_DBH>安装 Dubs Bad Hygiene 时，选择乳腺炎/堵塞卫生风险使用 DBH 卫生需求（角色卫生条）还是原版房间清洁度。勾选 = DBH；不勾选 = 房间清洁度。</EM.SectionDesc_DBH>
+  <!--EN: These are the defaults for this role (colonist/slave/prisoner/animal/mechanoid/entity). New or unset pawns use these; you can override per pawn in the Milk main table.-->
+  <EM.SectionDesc_DefaultByRole>此身份（殖民者/奴隶/囚犯/动物/机械体/实体）的默认值。新建或未设置的角色使用这些；可在乳汁主表中按角色覆盖。</EM.SectionDesc_DefaultByRole>
+  <!--EN: Efficiency and milk amount multipliers by lactation severity; consciousness/manipulation/moving gain and cap percent; whether adult female animals are always lactating. Affects only this mod's lactation and milk output.-->
+  <EM.SectionDesc_Efficiency>按泌乳严重度的效率与产奶量倍率；意识/操作/移动增益与上限百分比；成年雌性动物是否始终泌乳。仅影响本模组的泌乳与产奶。</EM.SectionDesc_Efficiency>
+  <!--EN: Controls whether right-clicking a pawn of each type shows "Give prolactin", "Breastfeed/suckle", etc. in the float menu. Check by target identity (mechanoid/colonist/slave/prisoner/animal/misc) to reduce clutter.-->
+  <EM.SectionDesc_IdentityAndMenu>控制右键各类角色时浮动菜单是否显示「给予催乳素」「哺乳/吸吮」等。按目标身份（机械体/殖民者/奴隶/囚犯/动物/其他）勾选以减少杂乱。</EM.SectionDesc_IdentityAndMenu>
+  <!--EN: Click to apply key defaults from the EM_Defaults Def (mastitis, tolerance, baseline milk days, etc.) to current save. Does not overwrite race whitelist/blacklist. Other mods can patch that Def to change defaults.-->
+  <EM.SectionDesc_LoadFromDef>点击将 EM_Defaults Def 的关键默认值（乳腺炎、耐受、基准泌乳天数等）应用到当前存档。不覆盖种族白/黑名单。其他模组可 patch 该 Def 修改默认。</EM.SectionDesc_LoadFromDef>
+  <!--EN: Mastitis/clog: master switch enables the mechanic; sliders set base MTB, over-fullness and hygiene risk multipliers, and humanlike/animal multipliers. Hygiene data source (DBH bar / room) is chosen in the DBH block below on this page.-->
+  <EM.SectionDesc_Mastitis>乳腺炎/堵塞：总开关启用机制；滑块设置基础 MTB、过满与卫生风险倍率及类人/动物倍率。卫生数据源（DBH 条/房间）在本页下方 DBH 区块选择。</EM.SectionDesc_Mastitis>
+  <!--EN: "Milking (self)": allow this role to milk themselves (auto take milk-self job). Off = only others can milk them or manual assign. The Milk table column overrides per pawn.-->
+  <EM.SectionDesc_MilkingSelf>「自挤奶」：允许此身份自动接自挤工作。关 = 仅他人可挤或手动指派。乳汁表列可 per 角色覆盖。</EM.SectionDesc_MilkingSelf>
+  <!--EN: Optional mod bridges-->
+  <EM.SectionDesc_OptionalBridges>可选模组桥接</EM.SectionDesc_OptionalBridges>
+  <!--EN: Soft links to Privacy Please, Menstruation, Sexperience, Quirks, and DBH hot springs. Safe to leave on; no-ops if those mods are absent.-->
+  <EM.SectionDesc_OptionalBridgesDesc>与 Privacy Please、Menstruation、Sexperience、Quirks、DBH 温泉的软链接。可常开；对应模组缺失时无操作。</EM.SectionDesc_OptionalBridgesDesc>
+  <!--EN: Active when rim.job.world (RJW) is enabled. Controls lactation–breast size, sex need, post-nursing satisfaction, fertility, sex description, and post-sex milk pool boost.-->
+  <EM.SectionDesc_RJW>启用 rim.job.world（RJW）时生效。控制泌乳–乳房大小、性需求、哺乳后满足、生育、性描述与性交后乳汁池提升。</EM.SectionDesc_RJW>
+  <!--EN: Whether tolerance affects milk efficiency and the impact exponent; which filth def spawns when pool overflows; whether milking AI prefers fuller targets. Reference line shows pool model baselines.-->
+  <EM.SectionDesc_ToleranceOverflow>耐受是否影响泌乳效率及影响指数；池溢出时生成的污物 def；挤奶 AI 是否优先较满目标。参考行显示池模型基准。</EM.SectionDesc_ToleranceOverflow>
+  <!--EN: Presets-->
+  <EM.SectionPresets>预设</EM.SectionPresets>
+  <!--EN: Failed to load settings. Check the log for details.-->
+  <EM.SettingsLoadError>加载设置失败。请查看日志详情。</EM.SettingsLoadError>
+  <!--EN: Presets, pool, health and race milk table — search filters option pages-->
+  <EM.SettingsSubtitle>预设、池、健康与种族乳汁表——搜索筛选选项页</EM.SettingsSubtitle>
+  <!--EN: Specify-->
+  <EM.Specify>指定</EM.Specify>
+  <!--EN: Breast &amp; pool-->
+  <EM.SubTab.BreastPool>乳房与乳汁池</EM.SubTab.BreastPool>
+  <!--EN: Overview-->
+  <EM.SubTab.BreastfeedOverview>总览</EM.SubTab.BreastfeedOverview>
+  <!--EN: DBH-->
+  <EM.SubTab.DBH>DBH</EM.SubTab.DBH>
+  <!--EN: Efficiency-->
+  <EM.SubTab.Efficiency>效率</EM.SubTab.Efficiency>
+  <!--EN: Fluids (Cumpilation)-->
+  <EM.SubTab.Fluids>体液（Cumpilation）</EM.SubTab.Fluids>
+  <!--EN: Genes &amp; advanced-->
+  <EM.SubTab.GenesAndAdvanced>基因与高级</EM.SubTab.GenesAndAdvanced>
+  <!--EN: Identity &amp; menu-->
+  <EM.SubTab.IdentityAndMenu>身份与菜单</EM.SubTab.IdentityAndMenu>
+  <!--EN: Load from Def-->
+  <EM.SubTab.LoadFromDef>从 Def 加载</EM.SubTab.LoadFromDef>
+  <!--EN: Mastitis-->
+  <EM.SubTab.Mastitis>乳腺炎</EM.SubTab.Mastitis>
+  <!--EN: Milk table-->
+  <EM.SubTab.Milk>乳汁表</EM.SubTab.Milk>
+  <!--EN: Milk tags-->
+  <EM.SubTab.MilkTags>乳汁标签</EM.SubTab.MilkTags>
+  <!--EN: RJW-->
+  <EM.SubTab.RJW>RJW</EM.SubTab.RJW>
+  <!--EN: Race overrides-->
+  <EM.SubTab.RaceOverrides>种族覆盖</EM.SubTab.RaceOverrides>
+  <!--EN: Tolerance &amp; overflow-->
+  <EM.SubTab.ToleranceOverflow>耐受与溢出</EM.SubTab.ToleranceOverflow>
+  <!--EN: Breastfeed-->
+  <EM.Tab.Breastfeed>哺乳</EM.Tab.Breastfeed>
+  <!--EN: Efficiency &amp; interface-->
+  <EM.Tab.EfficiencyAndInterface>效率与界面</EM.Tab.EfficiencyAndInterface>
+  <!--EN: General-->
+  <EM.Tab.General>常规</EM.Tab.General>
+  <!--EN: Health &amp; risk-->
+  <EM.Tab.HealthAndRisk>健康与风险</EM.Tab.HealthAndRisk>
+  <!--EN: Mods &amp; advanced-->
+  <EM.Tab.IntegrationAndAdvanced>模组与高级</EM.Tab.IntegrationAndAdvanced>
+  <!--EN: Milk &amp; fluids-->
+  <EM.Tab.MilkAndFluids>乳汁与体液</EM.Tab.MilkAndFluids>
+  <!--EN: By race-->
+  <EM.Tab.Races>按种族</EM.Tab.Races>
+  <!--EN: Cycle {0} days-->
+  <EM.TipCycle>周期 {0} 天</EM.TipCycle>
+  <!--EN: Cycle {0} days · ≈{1} doses-->
+  <EM.TipCycleDose>周期 {0} 天 · 约 {1} 剂</EM.TipCycleDose>
+  <!--EN: Flow {0} / day-->
+  <EM.TipFlow>流量 {0} / 天</EM.TipFlow>
+  <!--EN: Flow 0 (full)-->
+  <EM.TipFlowFull>流量 0（已满）</EM.TipFlowFull>
+  <!--EN: Flow 0 (full) · reabsorb +{0}/day-->
+  <EM.TipFlowFullReabsorb>流量 0（已满）· 回吸 +{0}/天</EM.TipFlowFullReabsorb>
+  <!--EN: ≈ {0} nutrition per full cycle-->
+  <EM.TipHungerFillOnly>每满周期约 {0} 营养</EM.TipHungerFillOnly>
+  <!--EN: Hunger −{0}/day (filling) · ≈{1} per full cycle-->
+  <EM.TipHungerFilling>饥饿 −{0}/天（填充中）· 每满周期 ≈{1}</EM.TipHungerFilling>
+  <!--EN: Hunger 0 (full) · ≈{0} per full cycle-->
+  <EM.TipHungerFull>饥饿 0（已满）· 每满周期 ≈{0}</EM.TipHungerFull>
+  <!--EN: Allowed sucklers: {0} · product consumers: {1} (0 consumers = owner only)-->
+  <EM.TipProducerRules>允许吸吮者：{0} · 制品消费者：{1}（0 消费者 = 仅本人）</EM.TipProducerRules>
+  <!--EN: Yield {0} ×{1} (≈{2} nutrition)-->
+  <EM.TipProduct>产量 {0} ×{1}（≈{2} 营养）</EM.TipProduct>
+  <!--EN: Milk {0} / {1} ({2})-->
+  <EM.TipStorage>乳汁 {0} / {1}（{2}）</EM.TipStorage>
+  <!--EN: Milk {0} / {1} ({2}) · stretch {3}-->
+  <EM.TipStorageStretch>乳汁 {0} / {1}（{2}）· 延展 {3}</EM.TipStorageStretch>
+  <!--EN: Tolerance impact exponent: {0}-->
+  <EM.ToleranceFlowImpactExponent>耐受影响指数：{0}</EM.ToleranceFlowImpactExponent>
+  <!--EN: Use DBH Hygiene need for mastitis risk-->
+  <EM.UseDubsBadHygieneForMastitis>乳腺炎风险使用 DBH 卫生需求</EM.UseDubsBadHygieneForMastitis>
+  <!--EN: When enabled, low Hygiene (from Dubs Bad Hygiene) increases mastitis/clog risk. When disabled, room cleanliness is used instead. If Hygiene NeedDef is missing, room cleanliness is used automatically.-->
+  <EM.UseDubsBadHygieneForMastitisDesc>启用后，低卫生（来自 Dubs Bad Hygiene）会提高乳腺炎/堵塞风险。关闭则改用房间清洁度。若缺少 Hygiene NeedDef，自动使用房间清洁度。</EM.UseDubsBadHygieneForMastitisDesc>
+  <!--EN: Uncanny milk pressure-->
+  <EM.WeirdMilkPressureLetterLabel>异常的乳汁压力</EM.WeirdMilkPressureLetterLabel>
+  <!--EN: {PAWN_nameDef} developed an uncanny pressure after prolonged engorgement with untreated mastitis.-->
+  <EM.WeirdMilkPressureLetterText>{PAWN_nameDef} 在长期胀满且乳腺炎未治后出现了异常的乳汁压力。</EM.WeirdMilkPressureLetterText>
+  <!--EN: Who can use my milk-->
+  <EM.WhoCanSuckleFromMe>谁可使用我的乳汁</EM.WhoCanSuckleFromMe>
+  <!--EN: List below is pre-filled with children and partner by default; add or remove as needed.-->
+  <EM.WhoCanSuckleFromMeDefault>下方列表默认预填子女与伴侣；可按需增减。</EM.WhoCanSuckleFromMeDefault>
+  <!--EN: Who can eat my cum products-->
+  <EM.WhoCanUseMyCumProducts>谁可食用我的精液制品</EM.WhoCanUseMyCumProducts>
+  <!--EN: Default: only me. Add pawns to also allow them to eat my cum or cum-based products.-->
+  <EM.WhoCanUseMyCumProductsDefault>默认：仅本人。添加角色以允许其食用我的精液或精液制品。</EM.WhoCanUseMyCumProductsDefault>
+  <!--EN: Who can eat my milk products-->
+  <EM.WhoCanUseMyMilkProducts>谁可食用我的乳汁制品</EM.WhoCanUseMyMilkProducts>
+  <!--EN: Default: only me. Add pawns to also allow them to eat my milk or food made from my milk.-->
+  <EM.WhoCanUseMyMilkProductsDefault>默认：仅本人。添加角色以允许其食用我的乳汁或用我乳汁制成的食物。</EM.WhoCanUseMyMilkProductsDefault>
+  <!--EN: Other beds-->
+  <EM_CumBucket_BedsElsewhere>其他床铺</EM_CumBucket_BedsElsewhere>
+  <!--EN: Beds in same room-->
+  <EM_CumBucket_BedsInRoom>同房间床铺</EM_CumBucket_BedsInRoom>
+  <!--EN: The cum in the bucket does not belong to the bed owner; cannot link.-->
+  <EM_CumBucket_CannotLinkNotOwner>桶内精液不属于床主，无法关联。</EM_CumBucket_CannotLinkNotOwner>
+  <!--EN: Link to bed-->
+  <EM_CumBucket_LinkBed>关联床铺</EM_CumBucket_LinkBed>
+  <!--EN: Link this cum bucket to a bed. When empty, only the bed owner can use it; when occupied, others get "not their cum bucket". Shared bedroom (multiple beds in room) = everyone can use, output is mixed cum.-->
+  <EM_CumBucket_LinkBed_Desc>将此精液桶关联到床铺。空桶时仅床主可用；已有精液时他人会提示「非其精液桶」。合住卧室（同房多床）= 人人可用，产出为混合精液。</EM_CumBucket_LinkBed_Desc>
+  <!--EN: Not linked (anyone can use)-->
+  <EM_CumBucket_NotLinked>未关联（任何人可用）</EM_CumBucket_NotLinked>
+  <!--EN: {0} cannot use: not their cum bucket (already occupied).-->
+  <EM_CumBucket_NotYours>{0} 无法使用：非其精液桶（已被占用）。</EM_CumBucket_NotYours>
+  <!--EN: Owner: {0}-->
+  <EM_CumBucket_Owner>所有者：{0}</EM_CumBucket_Owner>
+  <!--EN: Select bed to link-->
+  <EM_CumBucket_SelectBed>选择要关联的床</EM_CumBucket_SelectBed>
+  <!--EN: Shared bedroom (everyone can use, mixed cum)-->
+  <EM_CumBucket_SharedRoom>合住卧室（人人可用，混合精液）</EM_CumBucket_SharedRoom>
+  <!--EN: Linked bed has no owner-->
+  <EM_CumBucket_UnassignedBed>关联的床无所有者</EM_CumBucket_UnassignedBed>
+  <!--EN: Unlink bed-->
+  <EM_CumBucket_UnlinkBed>取消关联床</EM_CumBucket_UnlinkBed>
+  <!--EN: Unlink this bucket from the bed; anyone can use it afterwards.-->
+  <EM_CumBucket_UnlinkBed_Desc>取消桶与床的关联；之后任何人可用。</EM_CumBucket_UnlinkBed_Desc>
+  <!--EN: MilkCum-->
+  <Equal_Milking>MilkCum</Equal_Milking>
+  <!--EN: Fluid multiplier is zero-->
+  <Fluid_Multiplier_Zero>体液倍率为零</Fluid_Multiplier_Zero>
+  <!--EN: Extra nutrition per day: {0}-->
+  <LactatingAddedNutritionPerDay>每日额外营养：{0}</LactatingAddedNutritionPerDay>
+  <!--EN: Milk fullness-->
+  <MilkFullness>乳汁充盈度</MilkFullness>
+  <!--EN: {PAWN_labelShort}'s {1}-->
+  <SomeonesRoom>{PAWN_labelShort} 的{1}</SomeonesRoom>
+</LanguageData>

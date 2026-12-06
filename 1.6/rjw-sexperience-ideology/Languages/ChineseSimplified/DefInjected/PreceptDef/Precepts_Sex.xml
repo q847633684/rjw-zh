@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Only anal sex is morally acceptable and other sexual acts are distasteful.-->
+  <Sex_AnalOnly.description>Only anal sex is morally acceptable and other sexual acts are distasteful.</Sex_AnalOnly.description>
+  <!--EN: anal only-->
+  <Sex_AnalOnly.label>anal only</Sex_AnalOnly.label>
+  <!--EN: Vaginal, Anal, Oral, doesn't matter so long as you have fun.-->
+  <Sex_Free.description>Vaginal, Anal, Oral, doesn't matter so long as you have fun.</Sex_Free.description>
+  <!--EN: free-->
+  <Sex_Free.label>free</Sex_Free.label>
+  <!--EN: Only oral sex is morally acceptable and other sexual acts are distasteful.-->
+  <Sex_OralOnly.description>Only oral sex is morally acceptable and other sexual acts are distasteful.</Sex_OralOnly.description>
+  <!--EN: oral only-->
+  <Sex_OralOnly.label>oral only</Sex_OralOnly.label>
+  <!--EN: A messy sex life is approved.-->
+  <Sex_Promiscuous.description>A messy sex life is approved.</Sex_Promiscuous.description>
+  <!--EN: promiscuous-->
+  <Sex_Promiscuous.label>promiscuous</Sex_Promiscuous.label>
+  <!--EN: Only vaginal sex is morally acceptable and other sexual acts are distasteful.-->
+  <Sex_VaginalOnly.description>Only vaginal sex is morally acceptable and other sexual acts are distasteful.</Sex_VaginalOnly.description>
+  <!--EN: vaginal only-->
+  <Sex_VaginalOnly.label>vaginal only</Sex_VaginalOnly.label>
+</LanguageData>

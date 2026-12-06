@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Sex is something to be explored freely, even if they cross the bounds set by traditional relationships.-->
+  <Infidelity_Acceptable.description>Sex is something to be explored freely, even if they cross the bounds set by traditional relationships.</Infidelity_Acceptable.description>
+  <!--EN: acceptable-->
+  <Infidelity_Acceptable.label>acceptable</Infidelity_Acceptable.label>
+  <!--EN: Cheating on a partner is considered disrespectful to them.-->
+  <Infidelity_Disapproved.description>Cheating on a partner is considered disrespectful to them.</Infidelity_Disapproved.description>
+  <!--EN: disapproved-->
+  <Infidelity_Disapproved.label>disapproved</Infidelity_Disapproved.label>
+  <!--EN: Infidelity is a betrayal that will not soon be forgiven, or forgotten.-->
+  <Infidelity_Heartbreaking.description>Infidelity is a betrayal that will not soon be forgiven, or forgotten.</Infidelity_Heartbreaking.description>
+  <!--EN: heartbreaking-->
+  <Infidelity_Heartbreaking.label>heartbreaking</Infidelity_Heartbreaking.label>
+</LanguageData>

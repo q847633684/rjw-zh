@@ -1,0 +1,1041 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A pair of avian ovary.-->
+  <AvianOvaries.description>A pair of avian ovary.</AvianOvaries.description>
+  <!--EN: avian ovary-->
+  <AvianOvaries.label>avian ovary</AvianOvaries.label>
+  <!--EN: avian ovary-->
+  <AvianOvaries.labelNoun>avian ovary</AvianOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <AvianOvaries.stages.0.label>Tiny</AvianOvaries.stages.0.label>
+  <!--EN: Small-->
+  <AvianOvaries.stages.1.label>Small</AvianOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <AvianOvaries.stages.10.label>Cataclysmic</AvianOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <AvianOvaries.stages.11.label>Apocalyptic</AvianOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <AvianOvaries.stages.12.label>Leviathan</AvianOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <AvianOvaries.stages.13.label>Kaiju</AvianOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <AvianOvaries.stages.14.label>Mythic</AvianOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <AvianOvaries.stages.15.label>Celestial</AvianOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <AvianOvaries.stages.16.label>Cosmic</AvianOvaries.stages.16.label>
+  <!--EN: Average-->
+  <AvianOvaries.stages.2.label>Average</AvianOvaries.stages.2.label>
+  <!--EN: Large-->
+  <AvianOvaries.stages.3.label>Large</AvianOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <AvianOvaries.stages.4.label>Huge</AvianOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <AvianOvaries.stages.5.label>Immense</AvianOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <AvianOvaries.stages.6.label>Colossal</AvianOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <AvianOvaries.stages.7.label>Gargantuan</AvianOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <AvianOvaries.stages.8.label>Behemoth</AvianOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <AvianOvaries.stages.9.label>Monolithic</AvianOvaries.stages.9.label>
+  <!--EN: A pair of bovine ovary.-->
+  <BovineOvaries.description>A pair of bovine ovary.</BovineOvaries.description>
+  <!--EN: bovine ovary-->
+  <BovineOvaries.label>bovine ovary</BovineOvaries.label>
+  <!--EN: bovine ovary-->
+  <BovineOvaries.labelNoun>bovine ovary</BovineOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <BovineOvaries.stages.0.label>Tiny</BovineOvaries.stages.0.label>
+  <!--EN: Small-->
+  <BovineOvaries.stages.1.label>Small</BovineOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <BovineOvaries.stages.10.label>Cataclysmic</BovineOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <BovineOvaries.stages.11.label>Apocalyptic</BovineOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <BovineOvaries.stages.12.label>Leviathan</BovineOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <BovineOvaries.stages.13.label>Kaiju</BovineOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <BovineOvaries.stages.14.label>Mythic</BovineOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <BovineOvaries.stages.15.label>Celestial</BovineOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <BovineOvaries.stages.16.label>Cosmic</BovineOvaries.stages.16.label>
+  <!--EN: Average-->
+  <BovineOvaries.stages.2.label>Average</BovineOvaries.stages.2.label>
+  <!--EN: Large-->
+  <BovineOvaries.stages.3.label>Large</BovineOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <BovineOvaries.stages.4.label>Huge</BovineOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <BovineOvaries.stages.5.label>Immense</BovineOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <BovineOvaries.stages.6.label>Colossal</BovineOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <BovineOvaries.stages.7.label>Gargantuan</BovineOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <BovineOvaries.stages.8.label>Behemoth</BovineOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <BovineOvaries.stages.9.label>Monolithic</BovineOvaries.stages.9.label>
+  <!--EN: A pair of bovine testicle.-->
+  <BovineTesticles.description>A pair of bovine testicle.</BovineTesticles.description>
+  <!--EN: bovine testicle-->
+  <BovineTesticles.label>bovine testicle</BovineTesticles.label>
+  <!--EN: bovine testicle-->
+  <BovineTesticles.labelNoun>bovine testicle</BovineTesticles.labelNoun>
+  <!--EN: Micro-->
+  <BovineTesticles.stages.0.label>Micro</BovineTesticles.stages.0.label>
+  <!--EN: Small-->
+  <BovineTesticles.stages.1.label>Small</BovineTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <BovineTesticles.stages.10.label>Cataclysmic</BovineTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <BovineTesticles.stages.11.label>Apocalyptic</BovineTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <BovineTesticles.stages.12.label>Leviathan</BovineTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <BovineTesticles.stages.13.label>Kaiju</BovineTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <BovineTesticles.stages.14.label>Mythic</BovineTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <BovineTesticles.stages.15.label>Celestial</BovineTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <BovineTesticles.stages.16.label>Cosmic</BovineTesticles.stages.16.label>
+  <!--EN: Average-->
+  <BovineTesticles.stages.2.label>Average</BovineTesticles.stages.2.label>
+  <!--EN: Large-->
+  <BovineTesticles.stages.3.label>Large</BovineTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <BovineTesticles.stages.4.label>Huge</BovineTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <BovineTesticles.stages.5.label>Titanic</BovineTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <BovineTesticles.stages.6.label>Colossal</BovineTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <BovineTesticles.stages.7.label>Gargantuan</BovineTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <BovineTesticles.stages.8.label>Behemoth</BovineTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <BovineTesticles.stages.9.label>Monolithic</BovineTesticles.stages.9.label>
+  <!--EN: A pair of canine ovary.-->
+  <CanineOvaries.description>A pair of canine ovary.</CanineOvaries.description>
+  <!--EN: canine ovary-->
+  <CanineOvaries.label>canine ovary</CanineOvaries.label>
+  <!--EN: canine ovary-->
+  <CanineOvaries.labelNoun>canine ovary</CanineOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <CanineOvaries.stages.0.label>Tiny</CanineOvaries.stages.0.label>
+  <!--EN: Small-->
+  <CanineOvaries.stages.1.label>Small</CanineOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <CanineOvaries.stages.10.label>Cataclysmic</CanineOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <CanineOvaries.stages.11.label>Apocalyptic</CanineOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <CanineOvaries.stages.12.label>Leviathan</CanineOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <CanineOvaries.stages.13.label>Kaiju</CanineOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <CanineOvaries.stages.14.label>Mythic</CanineOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <CanineOvaries.stages.15.label>Celestial</CanineOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <CanineOvaries.stages.16.label>Cosmic</CanineOvaries.stages.16.label>
+  <!--EN: Average-->
+  <CanineOvaries.stages.2.label>Average</CanineOvaries.stages.2.label>
+  <!--EN: Large-->
+  <CanineOvaries.stages.3.label>Large</CanineOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <CanineOvaries.stages.4.label>Huge</CanineOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <CanineOvaries.stages.5.label>Immense</CanineOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <CanineOvaries.stages.6.label>Colossal</CanineOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <CanineOvaries.stages.7.label>Gargantuan</CanineOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <CanineOvaries.stages.8.label>Behemoth</CanineOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <CanineOvaries.stages.9.label>Monolithic</CanineOvaries.stages.9.label>
+  <!--EN: A pair of canine testicle.-->
+  <CanineTesticles.description>A pair of canine testicle.</CanineTesticles.description>
+  <!--EN: canine testicle-->
+  <CanineTesticles.label>canine testicle</CanineTesticles.label>
+  <!--EN: canine testicle-->
+  <CanineTesticles.labelNoun>canine testicle</CanineTesticles.labelNoun>
+  <!--EN: Micro-->
+  <CanineTesticles.stages.0.label>Micro</CanineTesticles.stages.0.label>
+  <!--EN: Small-->
+  <CanineTesticles.stages.1.label>Small</CanineTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <CanineTesticles.stages.10.label>Cataclysmic</CanineTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <CanineTesticles.stages.11.label>Apocalyptic</CanineTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <CanineTesticles.stages.12.label>Leviathan</CanineTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <CanineTesticles.stages.13.label>Kaiju</CanineTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <CanineTesticles.stages.14.label>Mythic</CanineTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <CanineTesticles.stages.15.label>Celestial</CanineTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <CanineTesticles.stages.16.label>Cosmic</CanineTesticles.stages.16.label>
+  <!--EN: Average-->
+  <CanineTesticles.stages.2.label>Average</CanineTesticles.stages.2.label>
+  <!--EN: Large-->
+  <CanineTesticles.stages.3.label>Large</CanineTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <CanineTesticles.stages.4.label>Huge</CanineTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <CanineTesticles.stages.5.label>Titanic</CanineTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <CanineTesticles.stages.6.label>Colossal</CanineTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <CanineTesticles.stages.7.label>Gargantuan</CanineTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <CanineTesticles.stages.8.label>Behemoth</CanineTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <CanineTesticles.stages.9.label>Monolithic</CanineTesticles.stages.9.label>
+  <!--EN: A pair of crocodilian ovary.-->
+  <CrocodilusOvaries.description>A pair of crocodilian ovary.</CrocodilusOvaries.description>
+  <!--EN: crocodilian ovary-->
+  <CrocodilusOvaries.label>crocodilian ovary</CrocodilusOvaries.label>
+  <!--EN: crocodilian ovary-->
+  <CrocodilusOvaries.labelNoun>crocodilian ovary</CrocodilusOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <CrocodilusOvaries.stages.0.label>Tiny</CrocodilusOvaries.stages.0.label>
+  <!--EN: Small-->
+  <CrocodilusOvaries.stages.1.label>Small</CrocodilusOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <CrocodilusOvaries.stages.10.label>Cataclysmic</CrocodilusOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <CrocodilusOvaries.stages.11.label>Apocalyptic</CrocodilusOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <CrocodilusOvaries.stages.12.label>Leviathan</CrocodilusOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <CrocodilusOvaries.stages.13.label>Kaiju</CrocodilusOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <CrocodilusOvaries.stages.14.label>Mythic</CrocodilusOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <CrocodilusOvaries.stages.15.label>Celestial</CrocodilusOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <CrocodilusOvaries.stages.16.label>Cosmic</CrocodilusOvaries.stages.16.label>
+  <!--EN: Average-->
+  <CrocodilusOvaries.stages.2.label>Average</CrocodilusOvaries.stages.2.label>
+  <!--EN: Large-->
+  <CrocodilusOvaries.stages.3.label>Large</CrocodilusOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <CrocodilusOvaries.stages.4.label>Huge</CrocodilusOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <CrocodilusOvaries.stages.5.label>Immense</CrocodilusOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <CrocodilusOvaries.stages.6.label>Colossal</CrocodilusOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <CrocodilusOvaries.stages.7.label>Gargantuan</CrocodilusOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <CrocodilusOvaries.stages.8.label>Behemoth</CrocodilusOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <CrocodilusOvaries.stages.9.label>Monolithic</CrocodilusOvaries.stages.9.label>
+  <!--EN: Internal crocodilian testicle. Like all reptiles, located within the body cavity.-->
+  <CrocodilusTesticles.description>Internal crocodilian testicle. Like all reptiles, located within the body cavity.</CrocodilusTesticles.description>
+  <!--EN: crocodilian testicle-->
+  <CrocodilusTesticles.label>crocodilian testicle</CrocodilusTesticles.label>
+  <!--EN: crocodilian testicle-->
+  <CrocodilusTesticles.labelNoun>crocodilian testicle</CrocodilusTesticles.labelNoun>
+  <!--EN: Tiny-->
+  <CrocodilusTesticles.stages.0.label>Tiny</CrocodilusTesticles.stages.0.label>
+  <!--EN: Small-->
+  <CrocodilusTesticles.stages.1.label>Small</CrocodilusTesticles.stages.1.label>
+  <!--EN: Apocalyptic-->
+  <CrocodilusTesticles.stages.10.label>Apocalyptic</CrocodilusTesticles.stages.10.label>
+  <!--EN: Leviathan-->
+  <CrocodilusTesticles.stages.11.label>Leviathan</CrocodilusTesticles.stages.11.label>
+  <!--EN: Kaiju-->
+  <CrocodilusTesticles.stages.12.label>Kaiju</CrocodilusTesticles.stages.12.label>
+  <!--EN: Mythic-->
+  <CrocodilusTesticles.stages.13.label>Mythic</CrocodilusTesticles.stages.13.label>
+  <!--EN: Celestial-->
+  <CrocodilusTesticles.stages.14.label>Celestial</CrocodilusTesticles.stages.14.label>
+  <!--EN: Cosmic-->
+  <CrocodilusTesticles.stages.15.label>Cosmic</CrocodilusTesticles.stages.15.label>
+  <!--EN: Average-->
+  <CrocodilusTesticles.stages.2.label>Average</CrocodilusTesticles.stages.2.label>
+  <!--EN: Large-->
+  <CrocodilusTesticles.stages.3.label>Large</CrocodilusTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <CrocodilusTesticles.stages.4.label>Huge</CrocodilusTesticles.stages.4.label>
+  <!--EN: Colossal-->
+  <CrocodilusTesticles.stages.5.label>Colossal</CrocodilusTesticles.stages.5.label>
+  <!--EN: Gargantuan-->
+  <CrocodilusTesticles.stages.6.label>Gargantuan</CrocodilusTesticles.stages.6.label>
+  <!--EN: Behemoth-->
+  <CrocodilusTesticles.stages.7.label>Behemoth</CrocodilusTesticles.stages.7.label>
+  <!--EN: Monolithic-->
+  <CrocodilusTesticles.stages.8.label>Monolithic</CrocodilusTesticles.stages.8.label>
+  <!--EN: Cataclysmic-->
+  <CrocodilusTesticles.stages.9.label>Cataclysmic</CrocodilusTesticles.stages.9.label>
+  <!--EN: A pair of dragon ovary. Capable of producing extraordinary clutches of eggs.-->
+  <DragonOvaries.description>A pair of dragon ovary. Capable of producing extraordinary clutches of eggs.</DragonOvaries.description>
+  <!--EN: dragon ovary-->
+  <DragonOvaries.label>dragon ovary</DragonOvaries.label>
+  <!--EN: dragon ovary-->
+  <DragonOvaries.labelNoun>dragon ovary</DragonOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <DragonOvaries.stages.0.label>Tiny</DragonOvaries.stages.0.label>
+  <!--EN: Small-->
+  <DragonOvaries.stages.1.label>Small</DragonOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <DragonOvaries.stages.10.label>Cataclysmic</DragonOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <DragonOvaries.stages.11.label>Apocalyptic</DragonOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <DragonOvaries.stages.12.label>Leviathan</DragonOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <DragonOvaries.stages.13.label>Kaiju</DragonOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <DragonOvaries.stages.14.label>Mythic</DragonOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <DragonOvaries.stages.15.label>Celestial</DragonOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <DragonOvaries.stages.16.label>Cosmic</DragonOvaries.stages.16.label>
+  <!--EN: Average-->
+  <DragonOvaries.stages.2.label>Average</DragonOvaries.stages.2.label>
+  <!--EN: Large-->
+  <DragonOvaries.stages.3.label>Large</DragonOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <DragonOvaries.stages.4.label>Huge</DragonOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <DragonOvaries.stages.5.label>Immense</DragonOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <DragonOvaries.stages.6.label>Colossal</DragonOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <DragonOvaries.stages.7.label>Gargantuan</DragonOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <DragonOvaries.stages.8.label>Behemoth</DragonOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <DragonOvaries.stages.9.label>Monolithic</DragonOvaries.stages.9.label>
+  <!--EN: A pair of dragon testicle. Enormous, heat-resistant, and faintly luminescent.-->
+  <DragonTesticles.description>A pair of dragon testicle. Enormous, heat-resistant, and faintly luminescent.</DragonTesticles.description>
+  <!--EN: dragon testicle-->
+  <DragonTesticles.label>dragon testicle</DragonTesticles.label>
+  <!--EN: dragon testicle-->
+  <DragonTesticles.labelNoun>dragon testicle</DragonTesticles.labelNoun>
+  <!--EN: Micro-->
+  <DragonTesticles.stages.0.label>Micro</DragonTesticles.stages.0.label>
+  <!--EN: Small-->
+  <DragonTesticles.stages.1.label>Small</DragonTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <DragonTesticles.stages.10.label>Cataclysmic</DragonTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <DragonTesticles.stages.11.label>Apocalyptic</DragonTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <DragonTesticles.stages.12.label>Leviathan</DragonTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <DragonTesticles.stages.13.label>Kaiju</DragonTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <DragonTesticles.stages.14.label>Mythic</DragonTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <DragonTesticles.stages.15.label>Celestial</DragonTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <DragonTesticles.stages.16.label>Cosmic</DragonTesticles.stages.16.label>
+  <!--EN: Average-->
+  <DragonTesticles.stages.2.label>Average</DragonTesticles.stages.2.label>
+  <!--EN: Large-->
+  <DragonTesticles.stages.3.label>Large</DragonTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <DragonTesticles.stages.4.label>Huge</DragonTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <DragonTesticles.stages.5.label>Titanic</DragonTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <DragonTesticles.stages.6.label>Colossal</DragonTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <DragonTesticles.stages.7.label>Gargantuan</DragonTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <DragonTesticles.stages.8.label>Behemoth</DragonTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <DragonTesticles.stages.9.label>Monolithic</DragonTesticles.stages.9.label>
+  <!--EN: A pair of elephant ovary.-->
+  <ElephantOvaries.description>A pair of elephant ovary.</ElephantOvaries.description>
+  <!--EN: elephant ovary-->
+  <ElephantOvaries.label>elephant ovary</ElephantOvaries.label>
+  <!--EN: elephant ovary-->
+  <ElephantOvaries.labelNoun>elephant ovary</ElephantOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <ElephantOvaries.stages.0.label>Tiny</ElephantOvaries.stages.0.label>
+  <!--EN: Small-->
+  <ElephantOvaries.stages.1.label>Small</ElephantOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <ElephantOvaries.stages.10.label>Cataclysmic</ElephantOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <ElephantOvaries.stages.11.label>Apocalyptic</ElephantOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <ElephantOvaries.stages.12.label>Leviathan</ElephantOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <ElephantOvaries.stages.13.label>Kaiju</ElephantOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <ElephantOvaries.stages.14.label>Mythic</ElephantOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <ElephantOvaries.stages.15.label>Celestial</ElephantOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <ElephantOvaries.stages.16.label>Cosmic</ElephantOvaries.stages.16.label>
+  <!--EN: Average-->
+  <ElephantOvaries.stages.2.label>Average</ElephantOvaries.stages.2.label>
+  <!--EN: Large-->
+  <ElephantOvaries.stages.3.label>Large</ElephantOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <ElephantOvaries.stages.4.label>Huge</ElephantOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <ElephantOvaries.stages.5.label>Immense</ElephantOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <ElephantOvaries.stages.6.label>Colossal</ElephantOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <ElephantOvaries.stages.7.label>Gargantuan</ElephantOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <ElephantOvaries.stages.8.label>Behemoth</ElephantOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <ElephantOvaries.stages.9.label>Monolithic</ElephantOvaries.stages.9.label>
+  <!--EN: A pair of equine ovary.-->
+  <EquineOvaries.description>A pair of equine ovary.</EquineOvaries.description>
+  <!--EN: equine ovary-->
+  <EquineOvaries.label>equine ovary</EquineOvaries.label>
+  <!--EN: equine ovary-->
+  <EquineOvaries.labelNoun>equine ovary</EquineOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <EquineOvaries.stages.0.label>Tiny</EquineOvaries.stages.0.label>
+  <!--EN: Small-->
+  <EquineOvaries.stages.1.label>Small</EquineOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <EquineOvaries.stages.10.label>Cataclysmic</EquineOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <EquineOvaries.stages.11.label>Apocalyptic</EquineOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <EquineOvaries.stages.12.label>Leviathan</EquineOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <EquineOvaries.stages.13.label>Kaiju</EquineOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <EquineOvaries.stages.14.label>Mythic</EquineOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <EquineOvaries.stages.15.label>Celestial</EquineOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <EquineOvaries.stages.16.label>Cosmic</EquineOvaries.stages.16.label>
+  <!--EN: Average-->
+  <EquineOvaries.stages.2.label>Average</EquineOvaries.stages.2.label>
+  <!--EN: Large-->
+  <EquineOvaries.stages.3.label>Large</EquineOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <EquineOvaries.stages.4.label>Huge</EquineOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <EquineOvaries.stages.5.label>Immense</EquineOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <EquineOvaries.stages.6.label>Colossal</EquineOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <EquineOvaries.stages.7.label>Gargantuan</EquineOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <EquineOvaries.stages.8.label>Behemoth</EquineOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <EquineOvaries.stages.9.label>Monolithic</EquineOvaries.stages.9.label>
+  <!--EN: A pair of large equine testicle.-->
+  <EquineTesticles.description>A pair of large equine testicle.</EquineTesticles.description>
+  <!--EN: equine testicle-->
+  <EquineTesticles.label>equine testicle</EquineTesticles.label>
+  <!--EN: equine testicle-->
+  <EquineTesticles.labelNoun>equine testicle</EquineTesticles.labelNoun>
+  <!--EN: Micro-->
+  <EquineTesticles.stages.0.label>Micro</EquineTesticles.stages.0.label>
+  <!--EN: Small-->
+  <EquineTesticles.stages.1.label>Small</EquineTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <EquineTesticles.stages.10.label>Cataclysmic</EquineTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <EquineTesticles.stages.11.label>Apocalyptic</EquineTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <EquineTesticles.stages.12.label>Leviathan</EquineTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <EquineTesticles.stages.13.label>Kaiju</EquineTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <EquineTesticles.stages.14.label>Mythic</EquineTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <EquineTesticles.stages.15.label>Celestial</EquineTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <EquineTesticles.stages.16.label>Cosmic</EquineTesticles.stages.16.label>
+  <!--EN: Average-->
+  <EquineTesticles.stages.2.label>Average</EquineTesticles.stages.2.label>
+  <!--EN: Large-->
+  <EquineTesticles.stages.3.label>Large</EquineTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <EquineTesticles.stages.4.label>Huge</EquineTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <EquineTesticles.stages.5.label>Titanic</EquineTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <EquineTesticles.stages.6.label>Colossal</EquineTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <EquineTesticles.stages.7.label>Gargantuan</EquineTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <EquineTesticles.stages.8.label>Behemoth</EquineTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <EquineTesticles.stages.9.label>Monolithic</EquineTesticles.stages.9.label>
+  <!--EN: A pair of feline ovary.-->
+  <FelineOvaries.description>A pair of feline ovary.</FelineOvaries.description>
+  <!--EN: feline ovary-->
+  <FelineOvaries.label>feline ovary</FelineOvaries.label>
+  <!--EN: feline ovary-->
+  <FelineOvaries.labelNoun>feline ovary</FelineOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <FelineOvaries.stages.0.label>Tiny</FelineOvaries.stages.0.label>
+  <!--EN: Small-->
+  <FelineOvaries.stages.1.label>Small</FelineOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <FelineOvaries.stages.10.label>Cataclysmic</FelineOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <FelineOvaries.stages.11.label>Apocalyptic</FelineOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <FelineOvaries.stages.12.label>Leviathan</FelineOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <FelineOvaries.stages.13.label>Kaiju</FelineOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <FelineOvaries.stages.14.label>Mythic</FelineOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <FelineOvaries.stages.15.label>Celestial</FelineOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <FelineOvaries.stages.16.label>Cosmic</FelineOvaries.stages.16.label>
+  <!--EN: Average-->
+  <FelineOvaries.stages.2.label>Average</FelineOvaries.stages.2.label>
+  <!--EN: Large-->
+  <FelineOvaries.stages.3.label>Large</FelineOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <FelineOvaries.stages.4.label>Huge</FelineOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <FelineOvaries.stages.5.label>Immense</FelineOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <FelineOvaries.stages.6.label>Colossal</FelineOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <FelineOvaries.stages.7.label>Gargantuan</FelineOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <FelineOvaries.stages.8.label>Behemoth</FelineOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <FelineOvaries.stages.9.label>Monolithic</FelineOvaries.stages.9.label>
+  <!--EN: A pair of feline testicle.-->
+  <FelineTesticles.description>A pair of feline testicle.</FelineTesticles.description>
+  <!--EN: feline testicle-->
+  <FelineTesticles.label>feline testicle</FelineTesticles.label>
+  <!--EN: feline testicle-->
+  <FelineTesticles.labelNoun>feline testicle</FelineTesticles.labelNoun>
+  <!--EN: Micro-->
+  <FelineTesticles.stages.0.label>Micro</FelineTesticles.stages.0.label>
+  <!--EN: Small-->
+  <FelineTesticles.stages.1.label>Small</FelineTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <FelineTesticles.stages.10.label>Cataclysmic</FelineTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <FelineTesticles.stages.11.label>Apocalyptic</FelineTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <FelineTesticles.stages.12.label>Leviathan</FelineTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <FelineTesticles.stages.13.label>Kaiju</FelineTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <FelineTesticles.stages.14.label>Mythic</FelineTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <FelineTesticles.stages.15.label>Celestial</FelineTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <FelineTesticles.stages.16.label>Cosmic</FelineTesticles.stages.16.label>
+  <!--EN: Average-->
+  <FelineTesticles.stages.2.label>Average</FelineTesticles.stages.2.label>
+  <!--EN: Large-->
+  <FelineTesticles.stages.3.label>Large</FelineTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <FelineTesticles.stages.4.label>Huge</FelineTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <FelineTesticles.stages.5.label>Titanic</FelineTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <FelineTesticles.stages.6.label>Colossal</FelineTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <FelineTesticles.stages.7.label>Gargantuan</FelineTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <FelineTesticles.stages.8.label>Behemoth</FelineTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <FelineTesticles.stages.9.label>Monolithic</FelineTesticles.stages.9.label>
+  <!--EN: A pair of marine mammal ovary.-->
+  <MarineMammalOvaries.description>A pair of marine mammal ovary.</MarineMammalOvaries.description>
+  <!--EN: marine mammal ovary-->
+  <MarineMammalOvaries.label>marine mammal ovary</MarineMammalOvaries.label>
+  <!--EN: marine mammal ovary-->
+  <MarineMammalOvaries.labelNoun>marine mammal ovary</MarineMammalOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <MarineMammalOvaries.stages.0.label>Tiny</MarineMammalOvaries.stages.0.label>
+  <!--EN: Small-->
+  <MarineMammalOvaries.stages.1.label>Small</MarineMammalOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <MarineMammalOvaries.stages.10.label>Cataclysmic</MarineMammalOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <MarineMammalOvaries.stages.11.label>Apocalyptic</MarineMammalOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <MarineMammalOvaries.stages.12.label>Leviathan</MarineMammalOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <MarineMammalOvaries.stages.13.label>Kaiju</MarineMammalOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <MarineMammalOvaries.stages.14.label>Mythic</MarineMammalOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <MarineMammalOvaries.stages.15.label>Celestial</MarineMammalOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <MarineMammalOvaries.stages.16.label>Cosmic</MarineMammalOvaries.stages.16.label>
+  <!--EN: Average-->
+  <MarineMammalOvaries.stages.2.label>Average</MarineMammalOvaries.stages.2.label>
+  <!--EN: Large-->
+  <MarineMammalOvaries.stages.3.label>Large</MarineMammalOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <MarineMammalOvaries.stages.4.label>Huge</MarineMammalOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <MarineMammalOvaries.stages.5.label>Immense</MarineMammalOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <MarineMammalOvaries.stages.6.label>Colossal</MarineMammalOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <MarineMammalOvaries.stages.7.label>Gargantuan</MarineMammalOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <MarineMammalOvaries.stages.8.label>Behemoth</MarineMammalOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <MarineMammalOvaries.stages.9.label>Monolithic</MarineMammalOvaries.stages.9.label>
+  <!--EN: A pair of procyonine ovary.-->
+  <ProcyonineOvaries.description>A pair of procyonine ovary.</ProcyonineOvaries.description>
+  <!--EN: procyonine ovary-->
+  <ProcyonineOvaries.label>procyonine ovary</ProcyonineOvaries.label>
+  <!--EN: procyonine ovary-->
+  <ProcyonineOvaries.labelNoun>procyonine ovary</ProcyonineOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <ProcyonineOvaries.stages.0.label>Tiny</ProcyonineOvaries.stages.0.label>
+  <!--EN: Small-->
+  <ProcyonineOvaries.stages.1.label>Small</ProcyonineOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <ProcyonineOvaries.stages.10.label>Cataclysmic</ProcyonineOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <ProcyonineOvaries.stages.11.label>Apocalyptic</ProcyonineOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <ProcyonineOvaries.stages.12.label>Leviathan</ProcyonineOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <ProcyonineOvaries.stages.13.label>Kaiju</ProcyonineOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <ProcyonineOvaries.stages.14.label>Mythic</ProcyonineOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <ProcyonineOvaries.stages.15.label>Celestial</ProcyonineOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <ProcyonineOvaries.stages.16.label>Cosmic</ProcyonineOvaries.stages.16.label>
+  <!--EN: Average-->
+  <ProcyonineOvaries.stages.2.label>Average</ProcyonineOvaries.stages.2.label>
+  <!--EN: Large-->
+  <ProcyonineOvaries.stages.3.label>Large</ProcyonineOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <ProcyonineOvaries.stages.4.label>Huge</ProcyonineOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <ProcyonineOvaries.stages.5.label>Immense</ProcyonineOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <ProcyonineOvaries.stages.6.label>Colossal</ProcyonineOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <ProcyonineOvaries.stages.7.label>Gargantuan</ProcyonineOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <ProcyonineOvaries.stages.8.label>Behemoth</ProcyonineOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <ProcyonineOvaries.stages.9.label>Monolithic</ProcyonineOvaries.stages.9.label>
+  <!--EN: A pair of procyonine testicle.-->
+  <ProcyonineTesticles.description>A pair of procyonine testicle.</ProcyonineTesticles.description>
+  <!--EN: procyonine testicle-->
+  <ProcyonineTesticles.label>procyonine testicle</ProcyonineTesticles.label>
+  <!--EN: procyonine testicle-->
+  <ProcyonineTesticles.labelNoun>procyonine testicle</ProcyonineTesticles.labelNoun>
+  <!--EN: Micro-->
+  <ProcyonineTesticles.stages.0.label>Micro</ProcyonineTesticles.stages.0.label>
+  <!--EN: Small-->
+  <ProcyonineTesticles.stages.1.label>Small</ProcyonineTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <ProcyonineTesticles.stages.10.label>Cataclysmic</ProcyonineTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <ProcyonineTesticles.stages.11.label>Apocalyptic</ProcyonineTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <ProcyonineTesticles.stages.12.label>Leviathan</ProcyonineTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <ProcyonineTesticles.stages.13.label>Kaiju</ProcyonineTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <ProcyonineTesticles.stages.14.label>Mythic</ProcyonineTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <ProcyonineTesticles.stages.15.label>Celestial</ProcyonineTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <ProcyonineTesticles.stages.16.label>Cosmic</ProcyonineTesticles.stages.16.label>
+  <!--EN: Average-->
+  <ProcyonineTesticles.stages.2.label>Average</ProcyonineTesticles.stages.2.label>
+  <!--EN: Large-->
+  <ProcyonineTesticles.stages.3.label>Large</ProcyonineTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <ProcyonineTesticles.stages.4.label>Huge</ProcyonineTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <ProcyonineTesticles.stages.5.label>Titanic</ProcyonineTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <ProcyonineTesticles.stages.6.label>Colossal</ProcyonineTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <ProcyonineTesticles.stages.7.label>Gargantuan</ProcyonineTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <ProcyonineTesticles.stages.8.label>Behemoth</ProcyonineTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <ProcyonineTesticles.stages.9.label>Monolithic</ProcyonineTesticles.stages.9.label>
+  <!--EN: A pair of reptile ovary.-->
+  <ReptileOvaries.description>A pair of reptile ovary.</ReptileOvaries.description>
+  <!--EN: reptile ovary-->
+  <ReptileOvaries.label>reptile ovary</ReptileOvaries.label>
+  <!--EN: reptile ovary-->
+  <ReptileOvaries.labelNoun>reptile ovary</ReptileOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <ReptileOvaries.stages.0.label>Tiny</ReptileOvaries.stages.0.label>
+  <!--EN: Small-->
+  <ReptileOvaries.stages.1.label>Small</ReptileOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <ReptileOvaries.stages.10.label>Cataclysmic</ReptileOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <ReptileOvaries.stages.11.label>Apocalyptic</ReptileOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <ReptileOvaries.stages.12.label>Leviathan</ReptileOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <ReptileOvaries.stages.13.label>Kaiju</ReptileOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <ReptileOvaries.stages.14.label>Mythic</ReptileOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <ReptileOvaries.stages.15.label>Celestial</ReptileOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <ReptileOvaries.stages.16.label>Cosmic</ReptileOvaries.stages.16.label>
+  <!--EN: Average-->
+  <ReptileOvaries.stages.2.label>Average</ReptileOvaries.stages.2.label>
+  <!--EN: Large-->
+  <ReptileOvaries.stages.3.label>Large</ReptileOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <ReptileOvaries.stages.4.label>Huge</ReptileOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <ReptileOvaries.stages.5.label>Immense</ReptileOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <ReptileOvaries.stages.6.label>Colossal</ReptileOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <ReptileOvaries.stages.7.label>Gargantuan</ReptileOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <ReptileOvaries.stages.8.label>Behemoth</ReptileOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <ReptileOvaries.stages.9.label>Monolithic</ReptileOvaries.stages.9.label>
+  <!--EN: A pair of rodent ovary.-->
+  <RodentOvaries.description>A pair of rodent ovary.</RodentOvaries.description>
+  <!--EN: rodent ovary-->
+  <RodentOvaries.label>rodent ovary</RodentOvaries.label>
+  <!--EN: rodent ovary-->
+  <RodentOvaries.labelNoun>rodent ovary</RodentOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <RodentOvaries.stages.0.label>Tiny</RodentOvaries.stages.0.label>
+  <!--EN: Small-->
+  <RodentOvaries.stages.1.label>Small</RodentOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <RodentOvaries.stages.10.label>Cataclysmic</RodentOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <RodentOvaries.stages.11.label>Apocalyptic</RodentOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <RodentOvaries.stages.12.label>Leviathan</RodentOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <RodentOvaries.stages.13.label>Kaiju</RodentOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <RodentOvaries.stages.14.label>Mythic</RodentOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <RodentOvaries.stages.15.label>Celestial</RodentOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <RodentOvaries.stages.16.label>Cosmic</RodentOvaries.stages.16.label>
+  <!--EN: Average-->
+  <RodentOvaries.stages.2.label>Average</RodentOvaries.stages.2.label>
+  <!--EN: Large-->
+  <RodentOvaries.stages.3.label>Large</RodentOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <RodentOvaries.stages.4.label>Huge</RodentOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <RodentOvaries.stages.5.label>Immense</RodentOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <RodentOvaries.stages.6.label>Colossal</RodentOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <RodentOvaries.stages.7.label>Gargantuan</RodentOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <RodentOvaries.stages.8.label>Behemoth</RodentOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <RodentOvaries.stages.9.label>Monolithic</RodentOvaries.stages.9.label>
+  <!--EN: A pair of rodent testicle. Proportionally enormous for their body size.-->
+  <RodentTesticles.description>A pair of rodent testicle. Proportionally enormous for their body size.</RodentTesticles.description>
+  <!--EN: rodent testicle-->
+  <RodentTesticles.label>rodent testicle</RodentTesticles.label>
+  <!--EN: rodent testicle-->
+  <RodentTesticles.labelNoun>rodent testicle</RodentTesticles.labelNoun>
+  <!--EN: Micro-->
+  <RodentTesticles.stages.0.label>Micro</RodentTesticles.stages.0.label>
+  <!--EN: Small-->
+  <RodentTesticles.stages.1.label>Small</RodentTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <RodentTesticles.stages.10.label>Cataclysmic</RodentTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <RodentTesticles.stages.11.label>Apocalyptic</RodentTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <RodentTesticles.stages.12.label>Leviathan</RodentTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <RodentTesticles.stages.13.label>Kaiju</RodentTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <RodentTesticles.stages.14.label>Mythic</RodentTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <RodentTesticles.stages.15.label>Celestial</RodentTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <RodentTesticles.stages.16.label>Cosmic</RodentTesticles.stages.16.label>
+  <!--EN: Average-->
+  <RodentTesticles.stages.2.label>Average</RodentTesticles.stages.2.label>
+  <!--EN: Large-->
+  <RodentTesticles.stages.3.label>Large</RodentTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <RodentTesticles.stages.4.label>Huge</RodentTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <RodentTesticles.stages.5.label>Titanic</RodentTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <RodentTesticles.stages.6.label>Colossal</RodentTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <RodentTesticles.stages.7.label>Gargantuan</RodentTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <RodentTesticles.stages.8.label>Behemoth</RodentTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <RodentTesticles.stages.9.label>Monolithic</RodentTesticles.stages.9.label>
+  <!--EN: A pair of thrumbo ovary.-->
+  <ThrumboOvaries.description>A pair of thrumbo ovary.</ThrumboOvaries.description>
+  <!--EN: thrumbo ovary-->
+  <ThrumboOvaries.label>thrumbo ovary</ThrumboOvaries.label>
+  <!--EN: thrumbo ovary-->
+  <ThrumboOvaries.labelNoun>thrumbo ovary</ThrumboOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <ThrumboOvaries.stages.0.label>Tiny</ThrumboOvaries.stages.0.label>
+  <!--EN: Small-->
+  <ThrumboOvaries.stages.1.label>Small</ThrumboOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <ThrumboOvaries.stages.10.label>Cataclysmic</ThrumboOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <ThrumboOvaries.stages.11.label>Apocalyptic</ThrumboOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <ThrumboOvaries.stages.12.label>Leviathan</ThrumboOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <ThrumboOvaries.stages.13.label>Kaiju</ThrumboOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <ThrumboOvaries.stages.14.label>Mythic</ThrumboOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <ThrumboOvaries.stages.15.label>Celestial</ThrumboOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <ThrumboOvaries.stages.16.label>Cosmic</ThrumboOvaries.stages.16.label>
+  <!--EN: Average-->
+  <ThrumboOvaries.stages.2.label>Average</ThrumboOvaries.stages.2.label>
+  <!--EN: Large-->
+  <ThrumboOvaries.stages.3.label>Large</ThrumboOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <ThrumboOvaries.stages.4.label>Huge</ThrumboOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <ThrumboOvaries.stages.5.label>Immense</ThrumboOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <ThrumboOvaries.stages.6.label>Colossal</ThrumboOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <ThrumboOvaries.stages.7.label>Gargantuan</ThrumboOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <ThrumboOvaries.stages.8.label>Behemoth</ThrumboOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <ThrumboOvaries.stages.9.label>Monolithic</ThrumboOvaries.stages.9.label>
+  <!--EN: A pair of thrumbo testicle. Immensely valuable to certain collectors.-->
+  <ThrumboTesticles.description>A pair of thrumbo testicle. Immensely valuable to certain collectors.</ThrumboTesticles.description>
+  <!--EN: thrumbo testicle-->
+  <ThrumboTesticles.label>thrumbo testicle</ThrumboTesticles.label>
+  <!--EN: thrumbo testicle-->
+  <ThrumboTesticles.labelNoun>thrumbo testicle</ThrumboTesticles.labelNoun>
+  <!--EN: Micro-->
+  <ThrumboTesticles.stages.0.label>Micro</ThrumboTesticles.stages.0.label>
+  <!--EN: Small-->
+  <ThrumboTesticles.stages.1.label>Small</ThrumboTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <ThrumboTesticles.stages.10.label>Cataclysmic</ThrumboTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <ThrumboTesticles.stages.11.label>Apocalyptic</ThrumboTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <ThrumboTesticles.stages.12.label>Leviathan</ThrumboTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <ThrumboTesticles.stages.13.label>Kaiju</ThrumboTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <ThrumboTesticles.stages.14.label>Mythic</ThrumboTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <ThrumboTesticles.stages.15.label>Celestial</ThrumboTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <ThrumboTesticles.stages.16.label>Cosmic</ThrumboTesticles.stages.16.label>
+  <!--EN: Average-->
+  <ThrumboTesticles.stages.2.label>Average</ThrumboTesticles.stages.2.label>
+  <!--EN: Large-->
+  <ThrumboTesticles.stages.3.label>Large</ThrumboTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <ThrumboTesticles.stages.4.label>Huge</ThrumboTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <ThrumboTesticles.stages.5.label>Titanic</ThrumboTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <ThrumboTesticles.stages.6.label>Colossal</ThrumboTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <ThrumboTesticles.stages.7.label>Gargantuan</ThrumboTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <ThrumboTesticles.stages.8.label>Behemoth</ThrumboTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <ThrumboTesticles.stages.9.label>Monolithic</ThrumboTesticles.stages.9.label>
+  <!--EN: A pair of ursine ovary.-->
+  <UrsineOvaries.description>A pair of ursine ovary.</UrsineOvaries.description>
+  <!--EN: ursine ovary-->
+  <UrsineOvaries.label>ursine ovary</UrsineOvaries.label>
+  <!--EN: ursine ovary-->
+  <UrsineOvaries.labelNoun>ursine ovary</UrsineOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <UrsineOvaries.stages.0.label>Tiny</UrsineOvaries.stages.0.label>
+  <!--EN: Small-->
+  <UrsineOvaries.stages.1.label>Small</UrsineOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <UrsineOvaries.stages.10.label>Cataclysmic</UrsineOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <UrsineOvaries.stages.11.label>Apocalyptic</UrsineOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <UrsineOvaries.stages.12.label>Leviathan</UrsineOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <UrsineOvaries.stages.13.label>Kaiju</UrsineOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <UrsineOvaries.stages.14.label>Mythic</UrsineOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <UrsineOvaries.stages.15.label>Celestial</UrsineOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <UrsineOvaries.stages.16.label>Cosmic</UrsineOvaries.stages.16.label>
+  <!--EN: Average-->
+  <UrsineOvaries.stages.2.label>Average</UrsineOvaries.stages.2.label>
+  <!--EN: Large-->
+  <UrsineOvaries.stages.3.label>Large</UrsineOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <UrsineOvaries.stages.4.label>Huge</UrsineOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <UrsineOvaries.stages.5.label>Immense</UrsineOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <UrsineOvaries.stages.6.label>Colossal</UrsineOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <UrsineOvaries.stages.7.label>Gargantuan</UrsineOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <UrsineOvaries.stages.8.label>Behemoth</UrsineOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <UrsineOvaries.stages.9.label>Monolithic</UrsineOvaries.stages.9.label>
+  <!--EN: A pair of ursine testicle.-->
+  <UrsineTesticles.description>A pair of ursine testicle.</UrsineTesticles.description>
+  <!--EN: ursine testicle-->
+  <UrsineTesticles.label>ursine testicle</UrsineTesticles.label>
+  <!--EN: ursine testicle-->
+  <UrsineTesticles.labelNoun>ursine testicle</UrsineTesticles.labelNoun>
+  <!--EN: Micro-->
+  <UrsineTesticles.stages.0.label>Micro</UrsineTesticles.stages.0.label>
+  <!--EN: Small-->
+  <UrsineTesticles.stages.1.label>Small</UrsineTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <UrsineTesticles.stages.10.label>Cataclysmic</UrsineTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <UrsineTesticles.stages.11.label>Apocalyptic</UrsineTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <UrsineTesticles.stages.12.label>Leviathan</UrsineTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <UrsineTesticles.stages.13.label>Kaiju</UrsineTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <UrsineTesticles.stages.14.label>Mythic</UrsineTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <UrsineTesticles.stages.15.label>Celestial</UrsineTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <UrsineTesticles.stages.16.label>Cosmic</UrsineTesticles.stages.16.label>
+  <!--EN: Average-->
+  <UrsineTesticles.stages.2.label>Average</UrsineTesticles.stages.2.label>
+  <!--EN: Large-->
+  <UrsineTesticles.stages.3.label>Large</UrsineTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <UrsineTesticles.stages.4.label>Huge</UrsineTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <UrsineTesticles.stages.5.label>Titanic</UrsineTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <UrsineTesticles.stages.6.label>Colossal</UrsineTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <UrsineTesticles.stages.7.label>Gargantuan</UrsineTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <UrsineTesticles.stages.8.label>Behemoth</UrsineTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <UrsineTesticles.stages.9.label>Monolithic</UrsineTesticles.stages.9.label>
+  <!--EN: A pair of vulpine ovary.-->
+  <VulpesOvaries.description>A pair of vulpine ovary.</VulpesOvaries.description>
+  <!--EN: vulpine ovary-->
+  <VulpesOvaries.label>vulpine ovary</VulpesOvaries.label>
+  <!--EN: vulpine ovary-->
+  <VulpesOvaries.labelNoun>vulpine ovary</VulpesOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <VulpesOvaries.stages.0.label>Tiny</VulpesOvaries.stages.0.label>
+  <!--EN: Small-->
+  <VulpesOvaries.stages.1.label>Small</VulpesOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <VulpesOvaries.stages.10.label>Cataclysmic</VulpesOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <VulpesOvaries.stages.11.label>Apocalyptic</VulpesOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <VulpesOvaries.stages.12.label>Leviathan</VulpesOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <VulpesOvaries.stages.13.label>Kaiju</VulpesOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <VulpesOvaries.stages.14.label>Mythic</VulpesOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <VulpesOvaries.stages.15.label>Celestial</VulpesOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <VulpesOvaries.stages.16.label>Cosmic</VulpesOvaries.stages.16.label>
+  <!--EN: Average-->
+  <VulpesOvaries.stages.2.label>Average</VulpesOvaries.stages.2.label>
+  <!--EN: Large-->
+  <VulpesOvaries.stages.3.label>Large</VulpesOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <VulpesOvaries.stages.4.label>Huge</VulpesOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <VulpesOvaries.stages.5.label>Immense</VulpesOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <VulpesOvaries.stages.6.label>Colossal</VulpesOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <VulpesOvaries.stages.7.label>Gargantuan</VulpesOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <VulpesOvaries.stages.8.label>Behemoth</VulpesOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <VulpesOvaries.stages.9.label>Monolithic</VulpesOvaries.stages.9.label>
+  <!--EN: A pair of vulpine testicle.-->
+  <VulpesTesticles.description>A pair of vulpine testicle.</VulpesTesticles.description>
+  <!--EN: vulpine testicle-->
+  <VulpesTesticles.label>vulpine testicle</VulpesTesticles.label>
+  <!--EN: vulpine testicle-->
+  <VulpesTesticles.labelNoun>vulpine testicle</VulpesTesticles.labelNoun>
+  <!--EN: Micro-->
+  <VulpesTesticles.stages.0.label>Micro</VulpesTesticles.stages.0.label>
+  <!--EN: Small-->
+  <VulpesTesticles.stages.1.label>Small</VulpesTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <VulpesTesticles.stages.10.label>Cataclysmic</VulpesTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <VulpesTesticles.stages.11.label>Apocalyptic</VulpesTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <VulpesTesticles.stages.12.label>Leviathan</VulpesTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <VulpesTesticles.stages.13.label>Kaiju</VulpesTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <VulpesTesticles.stages.14.label>Mythic</VulpesTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <VulpesTesticles.stages.15.label>Celestial</VulpesTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <VulpesTesticles.stages.16.label>Cosmic</VulpesTesticles.stages.16.label>
+  <!--EN: Average-->
+  <VulpesTesticles.stages.2.label>Average</VulpesTesticles.stages.2.label>
+  <!--EN: Large-->
+  <VulpesTesticles.stages.3.label>Large</VulpesTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <VulpesTesticles.stages.4.label>Huge</VulpesTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <VulpesTesticles.stages.5.label>Titanic</VulpesTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <VulpesTesticles.stages.6.label>Colossal</VulpesTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <VulpesTesticles.stages.7.label>Gargantuan</VulpesTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <VulpesTesticles.stages.8.label>Behemoth</VulpesTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <VulpesTesticles.stages.9.label>Monolithic</VulpesTesticles.stages.9.label>
+</LanguageData>

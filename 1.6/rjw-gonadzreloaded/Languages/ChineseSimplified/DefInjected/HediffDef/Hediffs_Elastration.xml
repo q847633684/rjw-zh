@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: An elastic band has been applied to the testicles, cutting off blood flow. The testicles will slowly die and fall off over several days.-->
+  <Elastrated.description>An elastic band has been applied to the testicles, cutting off blood flow. The testicles will slowly die and fall off over several days.</Elastrated.description>
+  <!--EN: elastrated-->
+  <Elastrated.label>elastrated</Elastrated.label>
+  <!--EN: elastration-->
+  <Elastrated.labelNoun>elastration</Elastrated.labelNoun>
+  <!--EN: fresh-->
+  <Elastrated.stages.0.label>fresh</Elastrated.stages.0.label>
+  <!--EN: swelling-->
+  <Elastrated.stages.1.label>swelling</Elastrated.stages.1.label>
+  <!--EN: dying-->
+  <Elastrated.stages.2.label>dying</Elastrated.stages.2.label>
+  <!--EN: necrotic-->
+  <Elastrated.stages.3.label>necrotic</Elastrated.stages.3.label>
+  <!--EN: complete-->
+  <Elastrated.stages.4.label>complete</Elastrated.stages.4.label>
+  <!--EN: The elastration band was removed in time. The testicles are bruised and swollen but will recover.-->
+  <RecoveringFromElastration.description>The elastration band was removed in time. The testicles are bruised and swollen but will recover.</RecoveringFromElastration.description>
+  <!--EN: recovering from elastration-->
+  <RecoveringFromElastration.label>recovering from elastration</RecoveringFromElastration.label>
+  <!--EN: elastration recovery-->
+  <RecoveringFromElastration.labelNoun>elastration recovery</RecoveringFromElastration.labelNoun>
+  <!--EN: severe-->
+  <RecoveringFromElastration.stages.0.label>severe</RecoveringFromElastration.stages.0.label>
+  <!--EN: moderate-->
+  <RecoveringFromElastration.stages.1.label>moderate</RecoveringFromElastration.stages.1.label>
+  <!--EN: mild-->
+  <RecoveringFromElastration.stages.2.label>mild</RecoveringFromElastration.stages.2.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: anal-->
+  <Rape_DoggystyleOutside_UAP.label>anal</Rape_DoggystyleOutside_UAP.label>
+  <Rape_DoggystyleOutside_UAP.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Raped anally [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Raped anally [RECIPIENT_nameDef].</li>
+  </Rape_DoggystyleOutside_UAP.logRulesInitiator.rulesStrings>
+  <Rape_DoggystyleOutside_UAP.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Was anally raped by [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Was anally raped by [INITIATOR_nameDef].</li>
+  </Rape_DoggystyleOutside_UAP.logRulesRecipient.rulesStrings>
+  <!--EN: (A) Doggystyle BEV [Cum Outside]-->
+  <Rape_DoggystyleOutside_UAP.modExtensions.0.RMBLabel>(A) Doggystyle BEV [Cum Outside]</Rape_DoggystyleOutside_UAP.modExtensions.0.RMBLabel>
+</LanguageData>

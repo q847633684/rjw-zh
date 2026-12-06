@@ -1,7 +1,51 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <!--EN: Negative opinion.-->
+  <NMM.Opinion.Fallback.Negative>负面观感。</NMM.Opinion.Fallback.Negative>
+  <!--EN: Neutral opinion.-->
+  <NMM.Opinion.Fallback.Neutral>中性观感。</NMM.Opinion.Fallback.Neutral>
+  <!--EN: Positive opinion.-->
+  <NMM.Opinion.Fallback.Positive>正面观感。</NMM.Opinion.Fallback.Positive>
+  <!--EN: No opinion def found for {0}.-->
+  <NMM.Opinion.MissingDef>未找到 {0} 的观感定义。</NMM.Opinion.MissingDef>
+  <!--EN: Not observed yet.-->
+  <NMM.Opinion.NotObserved>尚未被观察。</NMM.Opinion.NotObserved>
+  <!--EN: Not observed yet.-->
+  <NMM.Opinion.NotObservedAnus>尚未被观察。</NMM.Opinion.NotObservedAnus>
+  <!--EN: prisoner-->
+  <NMM.PawnStatus.Prisoner>囚犯</NMM.PawnStatus.Prisoner>
+  <!--EN: slave-->
+  <NMM.PawnStatus.Slave>奴隶</NMM.PawnStatus.Slave>
+  <!--EN: {0} friend {1}-->
+  <NMM.Relation.Friend>{0} 的朋友 {1}</NMM.Relation.Friend>
+  <!--EN: {0} {1} {2}-->
+  <NMM.Relation.Named>{0}的{1}{2}</NMM.Relation.Named>
+  <!--EN: {0} {1}-->
+  <NMM.Relation.Parent>{0}的{1}</NMM.Relation.Parent>
+  <!--EN: {0} rival {1}-->
+  <NMM.Relation.Rival>{0} 的宿敌 {1}</NMM.Relation.Rival>
+  <!--EN: Average-->
+  <NMM.Size.Average>中等</NMM.Size.Average>
+  <!--EN: average-->
+  <NMM.Size.AverageLower>中等</NMM.Size.AverageLower>
+  <!--EN: Huge-->
+  <NMM.Size.Huge>巨大</NMM.Size.Huge>
+  <!--EN: huge-->
+  <NMM.Size.HugeLower>巨大</NMM.Size.HugeLower>
+  <!--EN: Large-->
+  <NMM.Size.Large>偏大</NMM.Size.Large>
+  <!--EN: large-->
+  <NMM.Size.LargeLower>偏大</NMM.Size.LargeLower>
+  <!--EN: Small-->
+  <NMM.Size.Small>偏小</NMM.Size.Small>
+  <!--EN: small-->
+  <NMM.Size.SmallLower>偏小</NMM.Size.SmallLower>
+  <!--EN: Tiny-->
+  <NMM.Size.Tiny>极小</NMM.Size.Tiny>
+  <!--EN: tiny-->
+  <NMM.Size.TinyLower>极小</NMM.Size.TinyLower>
   <!--EN: Cannot enter biosculpter pod while wearing any apparel.-->
-  <NMM_BiopodWarning>穿着任何衣物时无法进入生物 sculpting 舱。</NMM_BiopodWarning>
+  <NMM_BiopodWarning>穿着任何服装时无法进入生物塑形舱。</NMM_BiopodWarning>
   <!--EN: {0_labelShort}'s arms stay firmly planted on {0_possessive} body.-->
-  <NMM_PrudeDraft>{0_labelShort}的双臂紧紧地抱住身体。</NMM_PrudeDraft>
+  <NMM_PrudeDraft>{0_labelShort} 的双臂紧紧地贴在身体上。</NMM_PrudeDraft>
 </LanguageData>

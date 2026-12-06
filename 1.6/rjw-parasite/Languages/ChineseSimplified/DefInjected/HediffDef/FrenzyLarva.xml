@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A frenzied larva that forced its way into the balls and is feeding on the host while it swells.-->
+  <FrenzyLarvaBalls.description>A frenzied larva that forced its way into the balls and is feeding on the host while it swells.</FrenzyLarvaBalls.description>
+  <!--EN: frenzied larva (balls)-->
+  <FrenzyLarvaBalls.label>frenzied larva (balls)</FrenzyLarvaBalls.label>
+  <!--EN: feeding-->
+  <FrenzyLarvaBalls.stages.0.label>feeding</FrenzyLarvaBalls.stages.0.label>
+  <!--EN: swelling-->
+  <FrenzyLarvaBalls.stages.1.label>swelling</FrenzyLarvaBalls.stages.1.label>
+  <!--EN: about to burst-->
+  <FrenzyLarvaBalls.stages.2.label>about to burst</FrenzyLarvaBalls.stages.2.label>
+  <!--EN: A frenzied larva that forced its way into the stomach, through the mouth or the ass, and is feeding on whatever the host eats while it swells.-->
+  <FrenzyLarvaStomach.description>A frenzied larva that forced its way into the stomach, through the mouth or the ass, and is feeding on whatever the host eats while it swells.</FrenzyLarvaStomach.description>
+  <!--EN: frenzied larva (stomach)-->
+  <FrenzyLarvaStomach.label>frenzied larva (stomach)</FrenzyLarvaStomach.label>
+  <!--EN: feeding-->
+  <FrenzyLarvaStomach.stages.0.label>feeding</FrenzyLarvaStomach.stages.0.label>
+  <!--EN: swelling-->
+  <FrenzyLarvaStomach.stages.1.label>swelling</FrenzyLarvaStomach.stages.1.label>
+  <!--EN: about to burst-->
+  <FrenzyLarvaStomach.stages.2.label>about to burst</FrenzyLarvaStomach.stages.2.label>
+  <!--EN: A frenzied larva that forced its way into the womb and is feeding on the host while it swells.-->
+  <FrenzyLarvaWomb.description>A frenzied larva that forced its way into the womb and is feeding on the host while it swells.</FrenzyLarvaWomb.description>
+  <!--EN: frenzied larva (womb)-->
+  <FrenzyLarvaWomb.label>frenzied larva (womb)</FrenzyLarvaWomb.label>
+  <!--EN: feeding-->
+  <FrenzyLarvaWomb.stages.0.label>feeding</FrenzyLarvaWomb.stages.0.label>
+  <!--EN: swelling-->
+  <FrenzyLarvaWomb.stages.1.label>swelling</FrenzyLarvaWomb.stages.1.label>
+  <!--EN: about to burst-->
+  <FrenzyLarvaWomb.stages.2.label>about to burst</FrenzyLarvaWomb.stages.2.label>
+</LanguageData>

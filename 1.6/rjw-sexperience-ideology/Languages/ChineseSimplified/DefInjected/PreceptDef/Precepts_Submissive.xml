@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Females are submissive. They will obey and accept any and all treatment men decide.-->
+  <Submissive_Female.description>Females are submissive. They will obey and accept any and all treatment men decide.</Submissive_Female.description>
+  <!--EN: submissive female-->
+  <Submissive_Female.label>submissive female</Submissive_Female.label>
+  <!--EN: Males are submissive. They will obey and accept any and all treatment women decide.-->
+  <Submissive_Male.description>Males are submissive. They will obey and accept any and all treatment women decide.</Submissive_Male.description>
+  <!--EN: submissive male-->
+  <Submissive_Male.label>submissive male</Submissive_Male.label>
+  <!--EN: No gender should have obedience demanded of them.-->
+  <Submissive_None.description>No gender should have obedience demanded of them.</Submissive_None.description>
+  <!--EN: Normal-->
+  <Submissive_None.label>Normal</Submissive_None.label>
+</LanguageData>

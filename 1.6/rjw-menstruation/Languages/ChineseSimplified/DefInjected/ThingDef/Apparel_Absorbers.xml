@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A pad for absorbing fluids from a vagina.-->
+  <Absorber_Pad.description>A pad for absorbing fluids from a vagina.</Absorber_Pad.description>
+  <!--EN: sanitary pad-->
+  <Absorber_Pad.label>sanitary pad</Absorber_Pad.label>
+  <!--EN: A wet used pad.-->
+  <Absorber_Pad_Dirty.description>A wet used pad.</Absorber_Pad_Dirty.description>
+  <!--EN: wet sanitary pad-->
+  <Absorber_Pad_Dirty.label>wet sanitary pad</Absorber_Pad_Dirty.label>
+  <!--EN: A tampon for absorbing fluids from a vagina.
+May cause an infection if worn for too long.-->
+  <Absorber_Tampon.description>A tampon for absorbing fluids from a vagina.
+May cause an infection if worn for too long.</Absorber_Tampon.description>
+  <!--EN: tampon-->
+  <Absorber_Tampon.label>tampon</Absorber_Tampon.label>
+  <!--EN: A wet used tampon.
+May cause infection if left in.-->
+  <Absorber_Tampon_Dirty.description>A wet used tampon.
+May cause infection if left in.</Absorber_Tampon_Dirty.description>
+  <!--EN: dirty tampon-->
+  <Absorber_Tampon_Dirty.label>dirty tampon</Absorber_Tampon_Dirty.label>
+</LanguageData>

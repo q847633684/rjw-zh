@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A thorough medical examination of the whole body, for parasites that have not shown themselves yet.-->
+  <ExamineForWorms.description>A thorough medical examination of the whole body, for parasites that have not shown themselves yet.</ExamineForWorms.description>
+  <!--EN: Examining.-->
+  <ExamineForWorms.jobString>Examining.</ExamineForWorms.jobString>
+  <!--EN: examine for hidden parasites-->
+  <ExamineForWorms.label>examine for hidden parasites</ExamineForWorms.label>
+  <!--EN: Remove the worms from the core of the body with a long medical operation using medicine.-->
+  <RemoveWormCoreInfestation.description>Remove the worms from the core of the body with a long medical operation using medicine.</RemoveWormCoreInfestation.description>
+  <!--EN: Treating worms in the core.-->
+  <RemoveWormCoreInfestation.jobString>Treating worms in the core.</RemoveWormCoreInfestation.jobString>
+  <!--EN: treat worms in the core-->
+  <RemoveWormCoreInfestation.label>treat worms in the core</RemoveWormCoreInfestation.label>
+</LanguageData>

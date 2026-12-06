@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: I never imagined it would end like this — carrying an animal's offspring. This is a nightmare. What am I supposed to do now?-->
+  <Pregnancy_Horrible_PregnantAnimal.stages.0.description>I never imagined it would end like this — carrying an animal's offspring. This is a nightmare. What am I supposed to do now?</Pregnancy_Horrible_PregnantAnimal.stages.0.description>
+  <!--EN: pregnant from animal-->
+  <Pregnancy_Horrible_PregnantAnimal.stages.0.label>pregnant from animal</Pregnancy_Horrible_PregnantAnimal.stages.0.label>
+  <!--EN: pregnant from animal-->
+  <Pregnancy_Horrible_PregnantAnimal_Social.stages.0.label>pregnant from animal</Pregnancy_Horrible_PregnantAnimal_Social.stages.0.label>
+  <!--EN: The thought of being impregnated by an animal is thrilling — I want to experience it.-->
+  <Pregnancy_Respected_NonPregnantAnimal.stages.0.description>The thought of being impregnated by an animal is thrilling — I want to experience it.</Pregnancy_Respected_NonPregnantAnimal.stages.0.description>
+  <!--EN: not pregnant from animal-->
+  <Pregnancy_Respected_NonPregnantAnimal.stages.0.label>not pregnant from animal</Pregnancy_Respected_NonPregnantAnimal.stages.0.label>
+  <!--EN: not impregnated by an animal-->
+  <Pregnancy_Respected_NonPregnantAnimal_Social.stages.0.label>not impregnated by an animal</Pregnancy_Respected_NonPregnantAnimal_Social.stages.0.label>
+  <!--EN: I'm pregnant with an animal's offspring, and it feels right, like I'm meant to be this way.-->
+  <Pregnancy_Respected_PregnantAnimal.stages.0.description>I'm pregnant with an animal's offspring, and it feels right, like I'm meant to be this way.</Pregnancy_Respected_PregnantAnimal.stages.0.description>
+  <!--EN: pregnant from animal-->
+  <Pregnancy_Respected_PregnantAnimal.stages.0.label>pregnant from animal</Pregnancy_Respected_PregnantAnimal.stages.0.label>
+  <!--EN: pregnant from animal-->
+  <Pregnancy_Respected_PregnantAnimal_Social.stages.0.label>pregnant from animal</Pregnancy_Respected_PregnantAnimal_Social.stages.0.label>
+</LanguageData>

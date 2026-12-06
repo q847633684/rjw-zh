@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--EN: Organs Dictate Baby's Species-->
+  <gonadz_cat_species>器官决定婴儿种族</gonadz_cat_species>
+  <!--EN: The baby's genes come from the organs' DNA-->
+  <gonadz_organ_dna_genes>婴儿基因来自器官 DNA</gonadz_organ_dna_genes>
+  <!--EN: The organ each parent was rolled with for the species also gives the baby its genes, when that organ carries DNA of its own (a testicle or ovary taken from somebody else, or given genes). Biotech's rules for what a child inherits are used with those genes in place of the parent's. An organ that has no DNA of its own follows its pawn, so nothing changes for those. Needs Biotech and the organs deciding the species.-->
+  <gonadz_organ_dna_genes_desc>为种族掷骰选中的父母器官也会在器官自带 DNA 时（取自他人的睾丸/卵巢，或被赋予基因）决定婴儿基因。沿用生物科技 DLC 的遗传规则，以器官基因替代父母基因。无独立 DNA 的器官跟随宿主，此类情况不变。需要生物科技 DLC 与器官决定种族。</gonadz_organ_dna_genes_desc>
+  <!--EN: Whether a baby of two different species can happen at all is up to RJW: its DNA inheritance, bestiality pregnancy and animal pregnancy options (the pregnancy tab of its options) decide which animal pregnancies are possible and whose species the baby gets. Here the organs only decide which species each parent counts as.-->
+  <gonadz_species_note>异种婴儿是否可能出现由 RJW 决定：其 DNA 遗传、兽交妊娠与动物妊娠选项（选项中的妊娠分页）决定哪些动物妊娠可能及婴儿种族。此处器官仅决定每位父母算作哪种种族。</gonadz_species_note>
+  <!--EN: Organ size counts in the species roll-->
+  <gonadz_species_size_weighted>种族掷骰计入器官大小</gonadz_species_size_weighted>
+  <!--EN: Each organ weighs its size times the body size of the species it came from, so a large horse testicle in a human weighs far more than a small human one (two small human testicles and one large horse testicle: about 50 / 50). Off: every organ has the same chance.-->
+  <gonadz_species_size_weighted_desc>每个器官的权重为其大小乘以来源种族体型，故人体内大型马睾丸远重于小型人睾丸（两个小型人形睾丸加一个大马睾丸约各 50%）。关闭：各器官几率相同。</gonadz_species_size_weighted_desc>
+</LanguageData>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A condition caused by being around someone in estrus. Sex drive and satisfaction is increased by the scent of heat.-->
+  <Hediff_AffectedByPheromones.description>A condition caused by being around someone in estrus. Sex drive and satisfaction is increased by the scent of heat.</Hediff_AffectedByPheromones.description>
+  <!--EN: Affected by pheromones-->
+  <Hediff_AffectedByPheromones.label>Affected by pheromones</Hediff_AffectedByPheromones.label>
+  <!--EN: weak-->
+  <Hediff_AffectedByPheromones.stages.0.label>weak</Hediff_AffectedByPheromones.stages.0.label>
+  <!--EN: moderate-->
+  <Hediff_AffectedByPheromones.stages.1.label>moderate</Hediff_AffectedByPheromones.stages.1.label>
+  <!--EN: strong-->
+  <Hediff_AffectedByPheromones.stages.2.label>strong</Hediff_AffectedByPheromones.stages.2.label>
+  <!--EN: Under the effect of an immunosuppressant, hampering the body's ability to fight off infection and disease.-->
+  <Hediff_Cyclosporine.description>Under the effect of an immunosuppressant, hampering the body's ability to fight off infection and disease.</Hediff_Cyclosporine.description>
+  <!--EN: Cyclosporine-->
+  <Hediff_Cyclosporine.label>Cyclosporine</Hediff_Cyclosporine.label>
+  <!--EN: A condition caused by a womb entering the most fertile phase of its menstrual cycle. Sexual arousal and desire increase dramatically as the body yearns to become pregnant.
+Increased chance of vaginal sex occurring and potentially lower standards in mate selection.-->
+  <Hediff_Estrus.description>A condition caused by a womb entering the most fertile phase of its menstrual cycle. Sexual arousal and desire increase dramatically as the body yearns to become pregnant.
+Increased chance of vaginal sex occurring and potentially lower standards in mate selection.</Hediff_Estrus.description>
+  <!--EN: Estrus-->
+  <Hediff_Estrus.label>Estrus</Hediff_Estrus.label>
+  <!--EN: estrus-->
+  <Hediff_Estrus.labelNoun>estrus</Hediff_Estrus.labelNoun>
+  <!--EN: A condition caused by a womb its most fertile phase of the menstrual cycle. Sexual arousal and desire increase slightly.
+Slightly increased chance of vaginal sex.-->
+  <Hediff_Estrus_Concealed.description>A condition caused by a womb its most fertile phase of the menstrual cycle. Sexual arousal and desire increase slightly.
+Slightly increased chance of vaginal sex.</Hediff_Estrus_Concealed.description>
+  <!--EN: Estrus (concealed)-->
+  <Hediff_Estrus_Concealed.label>Estrus (concealed)</Hediff_Estrus_Concealed.label>
+  <!--EN: estrus-->
+  <Hediff_Estrus_Concealed.labelNoun>estrus</Hediff_Estrus_Concealed.labelNoun>
+  <!--EN: Bleeding from the vagina at the end of the menstrual cycle.
+Often painful.-->
+  <Hediff_MenstrualCramp.description>Bleeding from the vagina at the end of the menstrual cycle.
+Often painful.</Hediff_MenstrualCramp.description>
+  <!--EN: In period-->
+  <Hediff_MenstrualCramp.label>In period</Hediff_MenstrualCramp.label>
+  <!--EN: in period-->
+  <Hediff_MenstrualCramp.labelNoun>in period</Hediff_MenstrualCramp.labelNoun>
+  <!--EN: unpleasant-->
+  <Hediff_MenstrualCramp.stages.0.label>unpleasant</Hediff_MenstrualCramp.stages.0.label>
+  <!--EN: annoying-->
+  <Hediff_MenstrualCramp.stages.1.label>annoying</Hediff_MenstrualCramp.stages.1.label>
+  <!--EN: aching-->
+  <Hediff_MenstrualCramp.stages.2.label>aching</Hediff_MenstrualCramp.stages.2.label>
+  <!--EN: painful-->
+  <Hediff_MenstrualCramp.stages.3.label>painful</Hediff_MenstrualCramp.stages.3.label>
+  <!--EN: A mild reprieve from menstrual (and other) sources of pain.-->
+  <Hediff_PainReliever.description>A mild reprieve from menstrual (and other) sources of pain.</Hediff_PainReliever.description>
+  <!--EN: Pain reliever-->
+  <Hediff_PainReliever.label>Pain reliever</Hediff_PainReliever.label>
+</LanguageData>

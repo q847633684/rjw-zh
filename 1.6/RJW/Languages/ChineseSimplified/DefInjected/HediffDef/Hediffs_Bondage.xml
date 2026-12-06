@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Bound hands. Manipulation severely limited. Hope someone nearby has the key.-->
+  <BoundHands.description>双手被束缚，操作能力严重受限。希望附近有人拿着钥匙。</BoundHands.description>
+  <!--EN: bound hands-->
+  <BoundHands.label>绑手</BoundHands.label>
+  <!--EN: bound hands-->
+  <BoundHands.labelNoun>绑手</BoundHands.labelNoun>
+  <!--EN: Bound legs. Movement is impossible. Struggling only makes it tighter.-->
+  <BoundLegs.description>双腿被束缚，无法移动。挣扎只会勒得更紧。</BoundLegs.description>
+  <!--EN: bound legs-->
+  <BoundLegs.label>绑腿</BoundLegs.label>
+  <!--EN: bound legs-->
+  <BoundLegs.labelNoun>绑腿</BoundLegs.labelNoun>
+  <!--EN: A series of chains that tightly restrict the wearer's movement. Escape is not an option without outside help.-->
+  <Chains.description>一串锁链紧紧限制佩戴者的活动，没有外界帮助就别想逃脱。</Chains.description>
+  <!--EN: chains-->
+  <Chains.label>链条</Chains.label>
+  <!--EN: chains-->
+  <Chains.labelNoun>链条</Chains.labelNoun>
+  <!--EN: A cocoon that tends to its host until ready to procreate.-->
+  <RJW_Cocoon.description>虫在准备繁殖时束缚寄主的茧。</RJW_Cocoon.description>
+  <!--EN: Cocoon-->
+  <RJW_Cocoon.label>结茧</RJW_Cocoon.label>
+  <!--EN: A cocoon-->
+  <RJW_Cocoon.labelNoun>结茧</RJW_Cocoon.labelNoun>
+  <!--EN: A set of restraints that completely immobilizes the wearer. Not the most dignified position to be in.-->
+  <RJW_Restraints.description>一套束缚具让佩戴者完全动弹不得，这可不是什么体面的姿势。</RJW_Restraints.description>
+  <!--EN: Restraints-->
+  <RJW_Restraints.label>束缚</RJW_Restraints.label>
+  <!--EN: restraints-->
+  <RJW_Restraints.labelNoun>束缚</RJW_Restraints.labelNoun>
+</LanguageData>

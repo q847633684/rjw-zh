@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: supporting a group animation-->
+  <UAP_GroupAuxiliaryPenetrator.reportString>supporting a group animation</UAP_GroupAuxiliaryPenetrator.reportString>
+  <!--EN: participating in group animation-->
+  <UAP_GroupPassiveParticipant.reportString>participating in group animation</UAP_GroupPassiveParticipant.reportString>
+  <!--EN: group sex-->
+  <UAP_GroupSexInitiator.reportString>group sex</UAP_GroupSexInitiator.reportString>
+  <!--EN: group sex-->
+  <UAP_GroupSexReceiver.reportString>group sex</UAP_GroupSexReceiver.reportString>
+</LanguageData>

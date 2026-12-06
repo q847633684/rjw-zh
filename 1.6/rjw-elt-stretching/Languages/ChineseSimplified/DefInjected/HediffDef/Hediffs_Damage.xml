@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: set-->
+  <RES_StretchTear.comps.0.labelSolidTendedWell>set</RES_StretchTear.comps.0.labelSolidTendedWell>
+  <!--EN: sutured-->
+  <RES_StretchTear.comps.0.labelTendedWell>sutured</RES_StretchTear.comps.0.labelTendedWell>
+  <!--EN: sutured-->
+  <RES_StretchTear.comps.0.labelTendedWellInner>sutured</RES_StretchTear.comps.0.labelTendedWellInner>
+  <!--EN: stretch scar-->
+  <RES_StretchTear.comps.2.permanentLabel>stretch scar</RES_StretchTear.comps.2.permanentLabel>
+  <!--EN: Excessive girth during penetration caused internal tearing. The injury is painful and may bleed or become infected if not properly treated.-->
+  <RES_StretchTear.description>Excessive girth during penetration caused internal tearing. The injury is painful and may bleed or become infected if not properly treated.</RES_StretchTear.description>
+  <!--EN: Torn-->
+  <RES_StretchTear.injuryProps.destroyedLabel>Torn</RES_StretchTear.injuryProps.destroyedLabel>
+  <!--EN: Torn-->
+  <RES_StretchTear.injuryProps.destroyedOutLabel>Torn</RES_StretchTear.injuryProps.destroyedOutLabel>
+  <!--EN: tear-->
+  <RES_StretchTear.label>tear</RES_StretchTear.label>
+  <!--EN: a tear-->
+  <RES_StretchTear.labelNoun>a tear</RES_StretchTear.labelNoun>
+  <!--EN: set-->
+  <RES_StretchTearLenght.comps.0.labelSolidTendedWell>set</RES_StretchTearLenght.comps.0.labelSolidTendedWell>
+  <!--EN: sutured-->
+  <RES_StretchTearLenght.comps.0.labelTendedWell>sutured</RES_StretchTearLenght.comps.0.labelTendedWell>
+  <!--EN: sutured-->
+  <RES_StretchTearLenght.comps.0.labelTendedWellInner>sutured</RES_StretchTearLenght.comps.0.labelTendedWellInner>
+  <!--EN: stretch scar-->
+  <RES_StretchTearLenght.comps.2.permanentLabel>stretch scar</RES_StretchTearLenght.comps.2.permanentLabel>
+  <!--EN: Excessive length during penetration caused deep internal tearing beyond the outer orifice. The injury is painful and may bleed or become infected if not properly treated.-->
+  <RES_StretchTearLenght.description>Excessive length during penetration caused deep internal tearing beyond the outer orifice. The injury is painful and may bleed or become infected if not properly treated.</RES_StretchTearLenght.description>
+  <!--EN: Torn-->
+  <RES_StretchTearLenght.injuryProps.destroyedLabel>Torn</RES_StretchTearLenght.injuryProps.destroyedLabel>
+  <!--EN: Torn-->
+  <RES_StretchTearLenght.injuryProps.destroyedOutLabel>Torn</RES_StretchTearLenght.injuryProps.destroyedOutLabel>
+  <!--EN: deep tear-->
+  <RES_StretchTearLenght.label>deep tear</RES_StretchTearLenght.label>
+  <!--EN: a deep tear-->
+  <RES_StretchTearLenght.labelNoun>a deep tear</RES_StretchTearLenght.labelNoun>
+</LanguageData>

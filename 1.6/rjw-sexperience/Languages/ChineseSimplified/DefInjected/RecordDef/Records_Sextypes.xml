@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The number of times of anal sex.-->
+  <AnalSexCount.description>The number of times of anal sex.</AnalSexCount.description>
+  <!--EN: anal intercourses-->
+  <AnalSexCount.label>anal intercourses</AnalSexCount.label>
+  <!--EN: The number of times of blowjob.-->
+  <BlowjobCount.description>The number of times of blowjob.</BlowjobCount.description>
+  <!--EN: blowjobs-->
+  <BlowjobCount.label>blowjobs</BlowjobCount.label>
+  <!--EN: The number of times of cunnilingus.-->
+  <CunnilingusCount.description>The number of times of cunnilingus.</CunnilingusCount.description>
+  <!--EN: cunnilingus-->
+  <CunnilingusCount.label>cunnilingus</CunnilingusCount.label>
+  <!--EN: The number of times of fingering.-->
+  <FingeringCount.description>The number of times of fingering.</FingeringCount.description>
+  <!--EN: fingerings-->
+  <FingeringCount.label>fingerings</FingeringCount.label>
+  <!--EN: The number of times of footjob.-->
+  <FootjobCount.description>The number of times of footjob.</FootjobCount.description>
+  <!--EN: footjob-->
+  <FootjobCount.label>footjob</FootjobCount.label>
+  <!--EN: The number of times of handjob/fingering.-->
+  <GenitalCaressCount.description>The number of times of handjob/fingering.</GenitalCaressCount.description>
+  <!--EN: genital touched-->
+  <GenitalCaressCount.label>genital touched</GenitalCaressCount.label>
+  <!--EN: The number of times of handjob.-->
+  <HandjobCount.description>The number of times of handjob.</HandjobCount.description>
+  <!--EN: handjobs-->
+  <HandjobCount.label>handjobs</HandjobCount.label>
+  <!--EN: The number of times of something sexual.-->
+  <MiscSexualBehaviorCount.description>The number of times of something sexual.</MiscSexualBehaviorCount.description>
+  <!--EN: misc. intercourses-->
+  <MiscSexualBehaviorCount.label>misc. intercourses</MiscSexualBehaviorCount.label>
+  <!--EN: The number of times of received oral sex.-->
+  <OralSexCount.description>The number of times of received oral sex.</OralSexCount.description>
+  <!--EN: oral intercourses-->
+  <OralSexCount.label>oral intercourses</OralSexCount.label>
+  <!--EN: The number of times of orgasm.-->
+  <OrgasmCount.description>The number of times of orgasm.</OrgasmCount.description>
+  <!--EN: orgasms-->
+  <OrgasmCount.label>orgasms</OrgasmCount.label>
+  <!--EN: The number of sex partners.-->
+  <SexPartnerCount.description>The number of sex partners.</SexPartnerCount.description>
+  <!--EN: sex partners-->
+  <SexPartnerCount.label>sex partners</SexPartnerCount.label>
+  <!--EN: The number of times of vaginal sex.-->
+  <VaginalSexCount.description>The number of times of vaginal sex.</VaginalSexCount.description>
+  <!--EN: vaginal intercourses-->
+  <VaginalSexCount.label>vaginal intercourses</VaginalSexCount.label>
+</LanguageData>

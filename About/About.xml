@@ -6,6 +6,7 @@
 	<packageId>RJW.ZH.DD</packageId>
 	<supportedVersions>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 	<modDependencies>
 		<li>
@@ -28,6 +29,8 @@
 		<li>c0ffee.rimworld.animations</li>
 		<li>rjw.quirks</li>
 		<li>c0ffee.rjw.events</li>
+		<li>eltoro.sexreaction</li>
+		<li>eltoro.sexreaction.si</li>
 		<li>otyoty.sizedapparel</li>
 		<li>otyoty.sizedapparel.extended</li>
 		<li>rjw.dirtytalk</li>
@@ -38,6 +41,8 @@
 		<li>rjw.sexperience</li>
 		<li>rjw.sexperience.ideology</li>
 		<li>rjw.menstruation</li>
+		<li>eltoro.rjw.menstruation.resources</li>
+		<li>eltoro.rjw.menstruation.fluids</li>
 		<li>hehehew.sizedapparelforslaves</li>
 		<li>teacher.uap</li>
 		<li>rim.job.world.onahole.ext</li>
@@ -45,6 +50,11 @@
 		<li>moth.rjw.flavor</li>
 		<li>archersaiter.rjw.traits</li>
 		<li>asmr.rjw.racesupport</li>
+		<li>tiantian.milkcum</li>
+		<li>akaster.equalmilking</li>
+		<li>rjw.gonadzreloaded</li>
+		<li>rjw.parasite</li>
+		<li>rjw.lifeanddeath.animations</li>
 	</loadAfter>
 	<description>
 【简介】
@@ -57,16 +67,17 @@ RimJob World (RJW) 及相关同人模组的简体中文汉化整合包。按已�
 RJW 本体、Whore Beds、Romance Tweaks More Options、Cumpilation、Stretching、
 Nudity Matters More（含 Combined Edition / opinions 译文）、
 RJW FB / FC / Insects / STD、Animations、Quirks、Events、
-Sized Apparel / Extended、Dirty Talk、Privacy Please、Brothel Colony、
-RJW Ex、Genes、Sexperience / Ideology、Menstruation、
+Sex Reactions / SI、Sized Apparel / Extended、Dirty Talk、Privacy Please、Brothel Colony、
+RJW Ex、Genes、Sexperience / Ideology、Menstruation / Resources / Fluids、
 Sized Apparel for Slaves、UAP、Onahole Extension、RJW PE、
-Flavor Text、Traits、Race Support 等。
+Flavor Text、Traits、Race Support、MilkCum、Equal Milking、
+Gonadz Reloaded、Parasite、Life And Death Animations 等。
 
 【版本】
-目前提供 RimWorld 1.6 汉化。请将本包放在 RJW 及相关模组之后加载。
+支持 RimWorld 1.6 / 1.7。请将本包放在 RJW 及相关模组之后加载。
 
 【说明】
-部分 opinions / Race Support 译文仍含机器翻译，持续校对中。
+新提取条目多为英文占位，已有中文会保留；Race Support / opinions 等仍含机器翻译，持续校对中。
 汉化基于各原模组许可条款；感谢原作者与贡献者。
 	</description>
 </ModMetaData>

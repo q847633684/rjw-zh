@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: orgy-->
+  <Orgy.label>orgy</Orgy.label>
+  <!--EN: {ORGANIZER_labelShort} is hosting an orgy! Everyone who goes will gain social and sexual energy.-->
+  <Orgy.letterText>{ORGANIZER_labelShort} is hosting an orgy! Everyone who goes will gain social and sexual energy.</Orgy.letterText>
+</LanguageData>

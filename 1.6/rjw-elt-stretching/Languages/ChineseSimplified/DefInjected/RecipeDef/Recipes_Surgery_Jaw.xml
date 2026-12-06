@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Realign and stabilize a dislocated jaw. The procedure reduces pain and restores full function to the mouth.-->
+  <RES_RepairJaw.description>Realign and stabilize a dislocated jaw. The procedure reduces pain and restores full function to the mouth.</RES_RepairJaw.description>
+  <!--EN: Realigning jaw.-->
+  <RES_RepairJaw.jobString>Realigning jaw.</RES_RepairJaw.jobString>
+  <!--EN: realign jaw-->
+  <RES_RepairJaw.label>realign jaw</RES_RepairJaw.label>
+</LanguageData>

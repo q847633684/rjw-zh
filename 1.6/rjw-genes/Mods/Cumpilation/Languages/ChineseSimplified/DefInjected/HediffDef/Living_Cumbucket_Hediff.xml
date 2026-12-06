@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: This pawn is a (filled) living cum bucket. Thanks to a generous donation, this pawn will slowly generate cum for pickup.-->
+  <rjw_genes_filled_living_cumbucket.description>这个小人是（已装填的）活体精液桶。得益于慷慨的“捐献”，其会缓慢产出可拾取的精液。</rjw_genes_filled_living_cumbucket.description>
+  <!--EN: filled living cumbucket-->
+  <rjw_genes_filled_living_cumbucket.label>已装填的活体精液桶</rjw_genes_filled_living_cumbucket.label>
+  <!--EN: slight-->
+  <rjw_genes_filled_living_cumbucket.stages.0.label>少量</rjw_genes_filled_living_cumbucket.stages.0.label>
+  <!--EN: moderate-->
+  <rjw_genes_filled_living_cumbucket.stages.1.label>中等</rjw_genes_filled_living_cumbucket.stages.1.label>
+  <!--EN: full-->
+  <rjw_genes_filled_living_cumbucket.stages.2.label>全满</rjw_genes_filled_living_cumbucket.stages.2.label>
+  <!--EN: over-full-->
+  <rjw_genes_filled_living_cumbucket.stages.3.label>过满</rjw_genes_filled_living_cumbucket.stages.3.label>
+  <!--EN: living reservior-->
+  <rjw_genes_filled_living_cumbucket.stages.4.label>活体蓄池</rjw_genes_filled_living_cumbucket.stages.4.label>
+</LanguageData>

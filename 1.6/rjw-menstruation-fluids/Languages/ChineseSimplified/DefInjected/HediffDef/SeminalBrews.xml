@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A drug-induced state in which the ovaries are sensitized to sexual stimulation. Each sex act during anestrus may trigger ovulation.-->
+  <MenstruationFluids_EstrusPrimerHigh.description>A drug-induced state in which the ovaries are sensitized to sexual stimulation. Each sex act during anestrus may trigger ovulation.</MenstruationFluids_EstrusPrimerHigh.description>
+  <!--EN: estrus brew-->
+  <MenstruationFluids_EstrusPrimerHigh.label>estrus brew</MenstruationFluids_EstrusPrimerHigh.label>
+  <!--EN: low concentration-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.0.label>low concentration</MenstruationFluids_EstrusPrimerHigh.stages.0.label>
+  <!--EN: The drug has mildly sensitized the ovaries to sexual stimulation. Sex during anestrus has a low chance to trigger ovulation.-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.0.overrideTooltip>The drug has mildly sensitized the ovaries to sexual stimulation. Sex during anestrus has a low chance to trigger ovulation.</MenstruationFluids_EstrusPrimerHigh.stages.0.overrideTooltip>
+  <!--EN: moderate concentration-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.1.label>moderate concentration</MenstruationFluids_EstrusPrimerHigh.stages.1.label>
+  <!--EN: The ovaries have become more responsive to sexual stimulation. Sex during anestrus has a moderate chance to trigger ovulation.-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.1.overrideTooltip>The ovaries have become more responsive to sexual stimulation. Sex during anestrus has a moderate chance to trigger ovulation.</MenstruationFluids_EstrusPrimerHigh.stages.1.overrideTooltip>
+  <!--EN: high concentration-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.2.label>high concentration</MenstruationFluids_EstrusPrimerHigh.stages.2.label>
+  <!--EN: The ovaries are highly responsive to sexual stimulation. Sex during anestrus has a high chance to trigger ovulation. A persistent, irritating heat and pressure deep in the lower abdomen makes concentration and normal duties difficult.-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.2.overrideTooltip>The ovaries are highly responsive to sexual stimulation. Sex during anestrus has a high chance to trigger ovulation. A persistent, irritating heat and pressure deep in the lower abdomen makes concentration and normal duties difficult.</MenstruationFluids_EstrusPrimerHigh.stages.2.overrideTooltip>
+  <!--EN: critical concentration-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.3.label>critical concentration</MenstruationFluids_EstrusPrimerHigh.stages.3.label>
+  <!--EN: The ovaries are fully sensitized, guaranteeing ovulation following sex during anestrus. An intense, unrelenting heat and pressure deep in the lower abdomen makes it nearly impossible to concentrate on the task at hand.-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.3.overrideTooltip>The ovaries are fully sensitized, guaranteeing ovulation following sex during anestrus. An intense, unrelenting heat and pressure deep in the lower abdomen makes it nearly impossible to concentrate on the task at hand.</MenstruationFluids_EstrusPrimerHigh.stages.3.overrideTooltip>
+  <!--EN: A drug-enhanced state in which the body's reproductive functions are stimulated. The chances of becoming pregnant or impregnating a partner are increased.-->
+  <MenstruationFluids_FertilityBrewHigh.description>A drug-enhanced state in which the body's reproductive functions are stimulated. The chances of becoming pregnant or impregnating a partner are increased.</MenstruationFluids_FertilityBrewHigh.description>
+  <!--EN: fertility brew-->
+  <MenstruationFluids_FertilityBrewHigh.label>fertility brew</MenstruationFluids_FertilityBrewHigh.label>
+  <!--EN: low concentration-->
+  <MenstruationFluids_FertilityBrewHigh.stages.0.label>low concentration</MenstruationFluids_FertilityBrewHigh.stages.0.label>
+  <!--EN: The drug mildly stimulates the reproductive system, increasing the chances of successful conception.-->
+  <MenstruationFluids_FertilityBrewHigh.stages.0.overrideTooltip>The drug mildly stimulates the reproductive system, increasing the chances of successful conception.</MenstruationFluids_FertilityBrewHigh.stages.0.overrideTooltip>
+  <!--EN: moderate concentration-->
+  <MenstruationFluids_FertilityBrewHigh.stages.1.label>moderate concentration</MenstruationFluids_FertilityBrewHigh.stages.1.label>
+  <!--EN: The reproductive system is strongly stimulated, substantially increasing the chances of successful conception.-->
+  <MenstruationFluids_FertilityBrewHigh.stages.1.overrideTooltip>The reproductive system is strongly stimulated, substantially increasing the chances of successful conception.</MenstruationFluids_FertilityBrewHigh.stages.1.overrideTooltip>
+  <!--EN: high concentration-->
+  <MenstruationFluids_FertilityBrewHigh.stages.2.label>high concentration</MenstruationFluids_FertilityBrewHigh.stages.2.label>
+  <!--EN: The reproductive system is being overstimulated, greatly increasing the chances of successful conception. The reproductive organs have begun to swell and become tender, causing a persistent ache. The brew's extremely high seminal content leaves an overpowering taste that may provoke nausea and vomiting.-->
+  <MenstruationFluids_FertilityBrewHigh.stages.2.overrideTooltip>The reproductive system is being overstimulated, greatly increasing the chances of successful conception. The reproductive organs have begun to swell and become tender, causing a persistent ache. The brew's extremely high seminal content leaves an overpowering taste that may provoke nausea and vomiting.</MenstruationFluids_FertilityBrewHigh.stages.2.overrideTooltip>
+  <!--EN: critical concentration-->
+  <MenstruationFluids_FertilityBrewHigh.stages.3.label>critical concentration</MenstruationFluids_FertilityBrewHigh.stages.3.label>
+  <!--EN: The reproductive system has been dangerously overstimulated, further increasing the chances of successful conception. The reproductive organs are severely swollen and painfully tender, causing a constant deep ache, pressure, and frequent cramping. The overwhelming taste and quantity of seminal material are difficult to tolerate and frequently cause vomiting.-->
+  <MenstruationFluids_FertilityBrewHigh.stages.3.overrideTooltip>The reproductive system has been dangerously overstimulated, further increasing the chances of successful conception. The reproductive organs are severely swollen and painfully tender, causing a constant deep ache, pressure, and frequent cramping. The overwhelming taste and quantity of seminal material are difficult to tolerate and frequently cause vomiting.</MenstruationFluids_FertilityBrewHigh.stages.3.overrideTooltip>
+  <!--EN: A drug-enhanced state that accelerates the body's natural tissue repair, allowing injuries to heal significantly faster than normal.-->
+  <MenstruationFluids_HealingBrewHigh.description>A drug-enhanced state that accelerates the body's natural tissue repair, allowing injuries to heal significantly faster than normal.</MenstruationFluids_HealingBrewHigh.description>
+  <!--EN: healing brew-->
+  <MenstruationFluids_HealingBrewHigh.label>healing brew</MenstruationFluids_HealingBrewHigh.label>
+  <!--EN: low concentration-->
+  <MenstruationFluids_HealingBrewHigh.stages.0.label>low concentration</MenstruationFluids_HealingBrewHigh.stages.0.label>
+  <!--EN: The drug mildly accelerates the body's natural tissue repair, allowing injuries to heal somewhat faster than normal.-->
+  <MenstruationFluids_HealingBrewHigh.stages.0.overrideTooltip>The drug mildly accelerates the body's natural tissue repair, allowing injuries to heal somewhat faster than normal.</MenstruationFluids_HealingBrewHigh.stages.0.overrideTooltip>
+  <!--EN: moderate concentration-->
+  <MenstruationFluids_HealingBrewHigh.stages.1.label>moderate concentration</MenstruationFluids_HealingBrewHigh.stages.1.label>
+  <!--EN: The body's regenerative processes are strongly stimulated, allowing damaged tissue to heal considerably faster than normal.-->
+  <MenstruationFluids_HealingBrewHigh.stages.1.overrideTooltip>The body's regenerative processes are strongly stimulated, allowing damaged tissue to heal considerably faster than normal.</MenstruationFluids_HealingBrewHigh.stages.1.overrideTooltip>
+  <!--EN: high concentration-->
+  <MenstruationFluids_HealingBrewHigh.stages.2.label>high concentration</MenstruationFluids_HealingBrewHigh.stages.2.label>
+  <!--EN: The body is heavily prioritizing the rapid repair of damaged tissue. The increased metabolic demand causes persistent hunger and fatigue, while reproductive functions are significantly suppressed.-->
+  <MenstruationFluids_HealingBrewHigh.stages.2.overrideTooltip>The body is heavily prioritizing the rapid repair of damaged tissue. The increased metabolic demand causes persistent hunger and fatigue, while reproductive functions are significantly suppressed.</MenstruationFluids_HealingBrewHigh.stages.2.overrideTooltip>
+  <!--EN: critical concentration-->
+  <MenstruationFluids_HealingBrewHigh.stages.3.label>critical concentration</MenstruationFluids_HealingBrewHigh.stages.3.label>
+  <!--EN: The body's regenerative processes are operating at extreme intensity, rapidly rebuilding damaged tissue at the expense of nearly every available reserve. Hunger and exhaustion develop rapidly, and reproductive functions are completely suppressed.-->
+  <MenstruationFluids_HealingBrewHigh.stages.3.overrideTooltip>The body's regenerative processes are operating at extreme intensity, rapidly rebuilding damaged tissue at the expense of nearly every available reserve. Hunger and exhaustion develop rapidly, and reproductive functions are completely suppressed.</MenstruationFluids_HealingBrewHigh.stages.3.overrideTooltip>
+  <!--EN: A drug-enhanced state that stimulates the body's immune system, helping it fight diseases and infections more effectively.-->
+  <MenstruationFluids_ImmunityBrewHigh.description>A drug-enhanced state that stimulates the body's immune system, helping it fight diseases and infections more effectively.</MenstruationFluids_ImmunityBrewHigh.description>
+  <!--EN: immunity brew-->
+  <MenstruationFluids_ImmunityBrewHigh.label>immunity brew</MenstruationFluids_ImmunityBrewHigh.label>
+  <!--EN: low concentration-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.0.label>low concentration</MenstruationFluids_ImmunityBrewHigh.stages.0.label>
+  <!--EN: The drug mildly stimulates the body's immune system, helping it fight diseases and infections more effectively.-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.0.overrideTooltip>The drug mildly stimulates the body's immune system, helping it fight diseases and infections more effectively.</MenstruationFluids_ImmunityBrewHigh.stages.0.overrideTooltip>
+  <!--EN: moderate concentration-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.1.label>moderate concentration</MenstruationFluids_ImmunityBrewHigh.stages.1.label>
+  <!--EN: The immune system is strongly stimulated, allowing the body to overcome diseases and infections considerably faster than normal.-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.1.overrideTooltip>The immune system is strongly stimulated, allowing the body to overcome diseases and infections considerably faster than normal.</MenstruationFluids_ImmunityBrewHigh.stages.1.overrideTooltip>
+  <!--EN: high concentration-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.2.label>high concentration</MenstruationFluids_ImmunityBrewHigh.stages.2.label>
+  <!--EN: The immune system is being pushed into an intense state of activity. Diseases and infections are fought off more rapidly, but the increased metabolic demand causes persistent hunger and fatigue while reproductive functions are suppressed.-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.2.overrideTooltip>The immune system is being pushed into an intense state of activity. Diseases and infections are fought off more rapidly, but the increased metabolic demand causes persistent hunger and fatigue while reproductive functions are suppressed.</MenstruationFluids_ImmunityBrewHigh.stages.2.overrideTooltip>
+  <!--EN: critical concentration-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.3.label>critical concentration</MenstruationFluids_ImmunityBrewHigh.stages.3.label>
+  <!--EN: The immune system is operating at extreme intensity, aggressively attacking any infection it encounters. The resulting fever and systemic inflammation rapidly drain the body's energy, causing severe hunger, exhaustion, and complete suppression of reproductive functions.-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.3.overrideTooltip>The immune system is operating at extreme intensity, aggressively attacking any infection it encounters. The resulting fever and systemic inflammation rapidly drain the body's energy, causing severe hunger, exhaustion, and complete suppression of reproductive functions.</MenstruationFluids_ImmunityBrewHigh.stages.3.overrideTooltip>
+</LanguageData>

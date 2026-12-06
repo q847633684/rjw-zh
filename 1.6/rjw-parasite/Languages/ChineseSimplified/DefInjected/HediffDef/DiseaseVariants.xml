@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Sinew-weave mechanites: {0}-->
+  <FibrousMechaniteStrain.comps.0.discoverLetterLabel>Sinew-weave mechanites: {0}</FibrousMechaniteStrain.comps.0.discoverLetterLabel>
+  <!--EN: Sinew-weave mechanites have taken hold in {0}'s muscles. They make {0} stronger and faster, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth.
+
+They fade on their own after a few weeks, or a doctor can remove them sooner with an operation that needs herbal medicine (better medicine also works).-->
+  <FibrousMechaniteStrain.comps.0.discoverLetterText>Sinew-weave mechanites have taken hold in {0}'s muscles. They make {0} stronger and faster, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth.
+
+They fade on their own after a few weeks, or a doctor can remove them sooner with an operation that needs herbal medicine (better medicine also works).</FibrousMechaniteStrain.comps.0.discoverLetterText>
+  <!--EN: Semi-coherent mechanites which develop fibrous links in muscle tissue, spread by close contact. They enhance the host's strength, but also cause intense pain.-->
+  <FibrousMechaniteStrain.description>Semi-coherent mechanites which develop fibrous links in muscle tissue, spread by close contact. They enhance the host's strength, but also cause intense pain.</FibrousMechaniteStrain.description>
+  <!--EN: sinew-weave mechanites-->
+  <FibrousMechaniteStrain.label>sinew-weave mechanites</FibrousMechaniteStrain.label>
+  <!--EN: mild pain-->
+  <FibrousMechaniteStrain.stages.0.label>mild pain</FibrousMechaniteStrain.stages.0.label>
+  <!--EN: intense pain-->
+  <FibrousMechaniteStrain.stages.1.label>intense pain</FibrousMechaniteStrain.stages.1.label>
+  <!--EN: Muscle parasites: {0}-->
+  <MuscleParasiteInfestation.comps.0.discoverLetterLabel>Muscle parasites: {0}</MuscleParasiteInfestation.comps.0.discoverLetterLabel>
+  <!--EN: Parasitic creatures have been found in {0}'s muscles. They cause weakness, clumsiness and a need for more rest, and they spread the longer they are left. They can be passed on through sex and filth.
+
+They cannot be tended. Have a doctor perform the operation to remove them from {0}, which needs herbal medicine (better medicine also works).-->
+  <MuscleParasiteInfestation.comps.0.discoverLetterText>Parasitic creatures have been found in {0}'s muscles. They cause weakness, clumsiness and a need for more rest, and they spread the longer they are left. They can be passed on through sex and filth.
+
+They cannot be tended. Have a doctor perform the operation to remove them from {0}, which needs herbal medicine (better medicine also works).</MuscleParasiteInfestation.comps.0.discoverLetterText>
+  <!--EN: Parasitic creatures in the muscles, caught from close contact and filth. They cause weakness, a lack of coordination and a need for more rest, and spread through the muscles the longer they are left.-->
+  <MuscleParasiteInfestation.description>Parasitic creatures in the muscles, caught from close contact and filth. They cause weakness, a lack of coordination and a need for more rest, and spread through the muscles the longer they are left.</MuscleParasiteInfestation.description>
+  <!--EN: muscle parasite infestation-->
+  <MuscleParasiteInfestation.label>muscle parasite infestation</MuscleParasiteInfestation.label>
+  <!--EN: light-->
+  <MuscleParasiteInfestation.stages.0.label>light</MuscleParasiteInfestation.stages.0.label>
+  <!--EN: moderate-->
+  <MuscleParasiteInfestation.stages.1.label>moderate</MuscleParasiteInfestation.stages.1.label>
+  <!--EN: heavy-->
+  <MuscleParasiteInfestation.stages.2.label>heavy</MuscleParasiteInfestation.stages.2.label>
+  <!--EN: Nerve-lace mechanites: {0}-->
+  <SensoryMechaniteStrain.comps.0.discoverLetterLabel>Nerve-lace mechanites: {0}</SensoryMechaniteStrain.comps.0.discoverLetterLabel>
+  <!--EN: Nerve-lace mechanites have taken hold in {0}'s nervous system. They sharpen {0}'s senses and speech, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth.
+
+They fade on their own after a few weeks, or a doctor can remove them sooner with an operation that needs herbal medicine (better medicine also works).-->
+  <SensoryMechaniteStrain.comps.0.discoverLetterText>Nerve-lace mechanites have taken hold in {0}'s nervous system. They sharpen {0}'s senses and speech, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth.
+
+They fade on their own after a few weeks, or a doctor can remove them sooner with an operation that needs herbal medicine (better medicine also works).</SensoryMechaniteStrain.comps.0.discoverLetterText>
+  <!--EN: Semi-coherent mechanites which reside in the nervous system, spread by close contact. They enhance the host's senses, but also cause intense pain.-->
+  <SensoryMechaniteStrain.description>Semi-coherent mechanites which reside in the nervous system, spread by close contact. They enhance the host's senses, but also cause intense pain.</SensoryMechaniteStrain.description>
+  <!--EN: nerve-lace mechanites-->
+  <SensoryMechaniteStrain.label>nerve-lace mechanites</SensoryMechaniteStrain.label>
+  <!--EN: mild pain-->
+  <SensoryMechaniteStrain.stages.0.label>mild pain</SensoryMechaniteStrain.stages.0.label>
+  <!--EN: intense pain-->
+  <SensoryMechaniteStrain.stages.1.label>intense pain</SensoryMechaniteStrain.stages.1.label>
+</LanguageData>

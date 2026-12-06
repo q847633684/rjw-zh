@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: sent->[INITIATOR_nameDef] [reaction] as [fucked].-->
-  <CunnilingusRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef][reaction]当[fucked]时。</CunnilingusRP.rulePack.rulesStrings.0>
+  <CunnilingusRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef] [reaction]，当[fucked]时。</CunnilingusRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] [action], [fucked2].-->
-  <CunnilingusRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef][action]，[fucked2]。</CunnilingusRP.rulePack.rulesStrings.1>
+  <CunnilingusRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [action]，[fucked2]。</CunnilingusRP.rulePack.rulesStrings.1>
   <!--EN: adjective->thoroughly-->
   <CunnilingusRP.rulePack.rulesStrings.10>adjective->彻底地</CunnilingusRP.rulePack.rulesStrings.10>
   <!--EN: reaction->moaned and squirmed under [RECIPIENT_nameDef]-->
@@ -46,9 +46,9 @@
   <CunnilingusRP.rulePack.rulesStrings.9>adjective->急切地</CunnilingusRP.rulePack.rulesStrings.9>
 
   <!--EN: sent->[INITIATOR_nameDef] [fucked], [reaction].-->
-  <FellatioRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef][fucked]，[reaction]。</FellatioRP.rulePack.rulesStrings.0>
+  <FellatioRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef] [fucked]，[reaction]。</FellatioRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] [action] as [fucked2].-->
-  <FellatioRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef][action]当[fucked2]时。</FellatioRP.rulePack.rulesStrings.1>
+  <FellatioRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [action]，当[fucked2]。</FellatioRP.rulePack.rulesStrings.1>
   <!--EN: fucked->[adjective] fucked [RECIPIENT_nameDef]'s mouth-->
   <FellatioRP.rulePack.rulesStrings.10>fucked->[adjective]操弄[RECIPIENT_nameDef]的嘴</FellatioRP.rulePack.rulesStrings.10>
   <!--EN: fucked->[adjective] sank [INITIATOR_possessive] [penis] into [RECIPIENT_nameDef]'s mouth-->
@@ -89,9 +89,9 @@
   <FellatioRP.rulePack.rulesStrings.9>adjective->急切地</FellatioRP.rulePack.rulesStrings.9>
 
   <!--EN: sent->[INITIATOR_nameDef] [fucked], [reaction].-->
-  <RimmingRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef][fucked]，[reaction]。</RimmingRP.rulePack.rulesStrings.0>
+  <RimmingRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef] [fucked]，[reaction]。</RimmingRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] [action] [fucked2].-->
-  <RimmingRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef][action][fucked2]。</RimmingRP.rulePack.rulesStrings.1>
+  <RimmingRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [action] [fucked2]。</RimmingRP.rulePack.rulesStrings.1>
   <!--EN: fucked->got a rim job from [RECIPIENT_nameDef]-->
   <RimmingRP.rulePack.rulesStrings.10>fucked->被[RECIPIENT_nameDef]舔肛</RimmingRP.rulePack.rulesStrings.10>
   <!--EN: reaction->gasping at the press of [RECIPIENT_possessive] mouth against [INITIATOR_possessive] [anus]-->
@@ -130,9 +130,9 @@
   <RimmingRP.rulePack.rulesStrings.9>fucked->为[RECIPIENT_nameDef]张开[INITIATOR_objective]自己</RimmingRP.rulePack.rulesStrings.9>
 
   <!--EN: sent->[INITIATOR_nameDef] and [RECIPIENT_nameDef] [fucked], [reaction].-->
-  <SixtynineRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]和[RECIPIENT_nameDef][fucked]，[reaction]。</SixtynineRP.rulePack.rulesStrings.0>
+  <SixtynineRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]并[RECIPIENT_nameDef] [fucked]，[reaction]。</SixtynineRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] and [RECIPIENT_nameDef] [action], as [fucked2].-->
-  <SixtynineRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef]和[RECIPIENT_nameDef][action]，当[fucked2]时。</SixtynineRP.rulePack.rulesStrings.1>
+  <SixtynineRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef]并[RECIPIENT_nameDef] [action],，当[fucked2]。</SixtynineRP.rulePack.rulesStrings.1>
   <!--EN: reaction->loosing themselves in mutual pleasure-->
   <SixtynineRP.rulePack.rulesStrings.10>reaction->沉浸在相互的快感中</SixtynineRP.rulePack.rulesStrings.10>
   <!--EN: reaction->getting more heated with every stifled moan-->

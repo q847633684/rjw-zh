@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: fingering-->
+  <Rape_Fingering_UAP.label>fingering</Rape_Fingering_UAP.label>
+  <Rape_Fingering_UAP.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Forced [RECIPIENT_nameDef] to give fingering.-->
+    <li>r_logentry-&gt;Forced [RECIPIENT_nameDef] to give fingering.</li>
+  </Rape_Fingering_UAP.logRulesInitiator.rulesStrings>
+  <Rape_Fingering_UAP.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Was forced to finger [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Was forced to finger [INITIATOR_nameDef].</li>
+  </Rape_Fingering_UAP.logRulesRecipient.rulesStrings>
+  <!--EN: (U) Fingering-->
+  <Rape_Fingering_UAP.modExtensions.0.RMBLabel>(U) Fingering</Rape_Fingering_UAP.modExtensions.0.RMBLabel>
+</LanguageData>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The cervix has been violently forced open during intercourse with an unusually long penetrator, tearing the passage into the uterus. While partial recovery is possible, the orifice will never return to its original tightness.-->
+  <RES_CervixRupture.description>The cervix has been violently forced open during intercourse with an unusually long penetrator, tearing the passage into the uterus. While partial recovery is possible, the orifice will never return to its original tightness.</RES_CervixRupture.description>
+  <!--EN: cervix rupture-->
+  <RES_CervixRupture.label>cervix rupture</RES_CervixRupture.label>
+  <!--EN: a cervix rupture-->
+  <RES_CervixRupture.labelNoun>a cervix rupture</RES_CervixRupture.labelNoun>
+  <!--EN: healed-->
+  <RES_CervixRupture.stages.0.label>healed</RES_CervixRupture.stages.0.label>
+  <!--EN: recent-->
+  <RES_CervixRupture.stages.1.label>recent</RES_CervixRupture.stages.1.label>
+  <!--EN: Pelvic connective tissues were torn and the sigmoid colon was straightened during intercourse with an excessively long penetrator. While partial recovery is possible, the orifice will never return to its original length.-->
+  <RES_DeepRectalRupture.description>Pelvic connective tissues were torn and the sigmoid colon was straightened during intercourse with an excessively long penetrator. While partial recovery is possible, the orifice will never return to its original length.</RES_DeepRectalRupture.description>
+  <!--EN: deep rectal rupture-->
+  <RES_DeepRectalRupture.label>deep rectal rupture</RES_DeepRectalRupture.label>
+  <!--EN: a deep rectal rupture-->
+  <RES_DeepRectalRupture.labelNoun>a deep rectal rupture</RES_DeepRectalRupture.labelNoun>
+  <!--EN: healed-->
+  <RES_DeepRectalRupture.stages.0.label>healed</RES_DeepRectalRupture.stages.0.label>
+  <!--EN: recent-->
+  <RES_DeepRectalRupture.stages.1.label>recent</RES_DeepRectalRupture.stages.1.label>
+  <!--EN: The anal sphincter has been violently overstretched and torn during intercourse with an excessively large penetrator. While partial recovery is possible, the orifice will never return to its original tightness.-->
+  <RES_SphincterRupture.description>The anal sphincter has been violently overstretched and torn during intercourse with an excessively large penetrator. While partial recovery is possible, the orifice will never return to its original tightness.</RES_SphincterRupture.description>
+  <!--EN: sphincter rupture-->
+  <RES_SphincterRupture.label>sphincter rupture</RES_SphincterRupture.label>
+  <!--EN: a sphincter rupture-->
+  <RES_SphincterRupture.labelNoun>a sphincter rupture</RES_SphincterRupture.labelNoun>
+  <!--EN: healed-->
+  <RES_SphincterRupture.stages.0.label>healed</RES_SphincterRupture.stages.0.label>
+  <!--EN: recent-->
+  <RES_SphincterRupture.stages.1.label>recent</RES_SphincterRupture.stages.1.label>
+  <!--EN: The vaginal walls and surrounding pelvic tissue were torn during intercourse with an excessively large penetrator. While partial recovery is possible, the orifice will never return to its original tightness.-->
+  <RES_VaginalRupture.description>The vaginal walls and surrounding pelvic tissue were torn during intercourse with an excessively large penetrator. While partial recovery is possible, the orifice will never return to its original tightness.</RES_VaginalRupture.description>
+  <!--EN: vaginal rupture-->
+  <RES_VaginalRupture.label>vaginal rupture</RES_VaginalRupture.label>
+  <!--EN: a vaginal rupture-->
+  <RES_VaginalRupture.labelNoun>a vaginal rupture</RES_VaginalRupture.labelNoun>
+  <!--EN: healed-->
+  <RES_VaginalRupture.stages.0.label>healed</RES_VaginalRupture.stages.0.label>
+  <!--EN: recent-->
+  <RES_VaginalRupture.stages.1.label>recent</RES_VaginalRupture.stages.1.label>
+</LanguageData>

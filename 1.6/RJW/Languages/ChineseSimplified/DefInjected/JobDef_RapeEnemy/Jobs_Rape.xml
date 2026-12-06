@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: rapin' enemy-->
+  <RapeEnemy.reportString>强奸敌人。</RapeEnemy.reportString>
+  <!--EN: rapin' enemy-->
+  <RapeEnemyByAnimal.reportString>强奸敌人。</RapeEnemyByAnimal.reportString>
+  <!--EN: rapin' enemy-->
+  <RapeEnemyByInsect.reportString>强奸敌人。</RapeEnemyByInsect.reportString>
+  <!--EN: rapin' enemy-->
+  <RapeEnemyByMech.reportString>强奸敌人。</RapeEnemyByMech.reportString>
+  <!--EN: rapin' enemy-->
+  <RapeEnemyToParasite.reportString>强奸敌人。</RapeEnemyToParasite.reportString>
+</LanguageData>

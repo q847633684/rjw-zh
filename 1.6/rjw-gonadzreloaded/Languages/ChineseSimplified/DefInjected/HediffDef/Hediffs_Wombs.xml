@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A womb. A pawn needs at least one to carry a pregnancy.-->
+  <GenericWomb.description>A womb. A pawn needs at least one to carry a pregnancy.</GenericWomb.description>
+  <!--EN: womb-->
+  <GenericWomb.label>womb</GenericWomb.label>
+  <!--EN: a womb-->
+  <GenericWomb.labelNoun>a womb</GenericWomb.labelNoun>
+  <!--EN: The sac an insect keeps its eggs in. It does the job of a womb.-->
+  <InsectEggSac.description>The sac an insect keeps its eggs in. It does the job of a womb.</InsectEggSac.description>
+  <!--EN: egg sac-->
+  <InsectEggSac.label>egg sac</InsectEggSac.label>
+  <!--EN: an egg sac-->
+  <InsectEggSac.labelNoun>an egg sac</InsectEggSac.labelNoun>
+</LanguageData>

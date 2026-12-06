@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: gangbang speech-->
+  <Speech_Gangbang.label>gangbang speech</Speech_Gangbang.label>
+  <Speech_Gangbang.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <!--EN: r_logentry(p=0.2)->[INITIATOR_nameDef] [crazy].-->
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+    <!--EN: speechtopic->the meaning and true value of rape-->
+    <li>speechtopic-&gt;the meaning and true value of rape</li>
+    <!--EN: speechtopic->expressions of rape-->
+    <li>speechtopic-&gt;expressions of rape</li>
+    <!--EN: speechtopic->controlled lustful-->
+    <li>speechtopic-&gt;controlled lustful</li>
+    <!--EN: speechtopic->the warmth of pussy-->
+    <li>speechtopic-&gt;the warmth of pussy</li>
+    <!--EN: speechtopic->the meaning of cum-->
+    <li>speechtopic-&gt;the meaning of cum</li>
+    <!--EN: speechtopic->love and rape-->
+    <li>speechtopic-&gt;love and rape</li>
+    <!--EN: speechtopic->symbolizing rape-->
+    <li>speechtopic-&gt;symbolizing rape</li>
+    <!--EN: speechtopic->dick and pussy-->
+    <li>speechtopic-&gt;dick and pussy</li>
+    <!--EN: speechtopic->the art of rape-->
+    <li>speechtopic-&gt;the art of rape</li>
+    <!--EN: speechtopic->the seduction of victim-->
+    <li>speechtopic-&gt;the seduction of victim</li>
+    <!--EN: speechtopic->the music of screams-->
+    <li>speechtopic-&gt;the music of screams</li>
+    <!--EN: speechtopic->cums on the floor-->
+    <li>speechtopic-&gt;cums on the floor</li>
+    <!--EN: crazy->screamed maniacally-->
+    <li>crazy-&gt;screamed maniacally</li>
+    <!--EN: crazy->broke into a chant-->
+    <li>crazy-&gt;broke into a chant</li>
+    <!--EN: crazy->chanted towards the heavens-->
+    <li>crazy-&gt;chanted towards the heavens</li>
+    <!--EN: crazy->spat in the sacrifice's genital-->
+    <li>crazy-&gt;spat in the sacrifice's genital</li>
+    <!--EN: crazy->cackled-->
+    <li>crazy-&gt;cackled</li>
+    <!--EN: crazy->brandished a condom-->
+    <li>crazy-&gt;brandished a condom</li>
+    <!--EN: crazy->muttered repetitively while masturbating-->
+    <li>crazy-&gt;muttered repetitively while masturbating</li>
+  </Speech_Gangbang.logRulesInitiator.rulesStrings>
+  <!--EN: lewd speech-->
+  <Speech_Lewd.label>lewd speech</Speech_Lewd.label>
+  <Speech_Lewd.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <!--EN: r_logentry(p=0.2)->[INITIATOR_nameDef] [crazy].-->
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+    <!--EN: speechtopic->the meaning and true value of sex-->
+    <li>speechtopic-&gt;the meaning and true value of sex</li>
+    <!--EN: speechtopic->expressions of sex-->
+    <li>speechtopic-&gt;expressions of sex</li>
+    <!--EN: speechtopic->uncontrolled lustful-->
+    <li>speechtopic-&gt;uncontrolled lustful</li>
+    <!--EN: speechtopic->the warmth of pussy-->
+    <li>speechtopic-&gt;the warmth of pussy</li>
+    <!--EN: speechtopic->the meaning of cum-->
+    <li>speechtopic-&gt;the meaning of cum</li>
+    <!--EN: speechtopic->love and incest-->
+    <li>speechtopic-&gt;love and incest</li>
+    <!--EN: speechtopic->symbolizing rape-->
+    <li>speechtopic-&gt;symbolizing rape</li>
+    <!--EN: speechtopic->dick and pussy-->
+    <li>speechtopic-&gt;dick and pussy</li>
+    <!--EN: speechtopic->the art of sex-->
+    <li>speechtopic-&gt;the art of sex</li>
+    <!--EN: speechtopic->the seduction of [spokeof]-->
+    <li>speechtopic-&gt;the seduction of [spokeof]</li>
+    <!--EN: speechtopic->the music of moan-->
+    <li>speechtopic-&gt;the music of moan</li>
+    <!--EN: speechtopic->cums on the floor-->
+    <li>speechtopic-&gt;cums on the floor</li>
+    <!--EN: crazy->moaned maniacally-->
+    <li>crazy-&gt;moaned maniacally</li>
+    <!--EN: crazy->threw a dildo-->
+    <li>crazy-&gt;threw a dildo</li>
+    <!--EN: crazy->threw an onahole-->
+    <li>crazy-&gt;threw an onahole</li>
+    <!--EN: crazy->chanted towards the heavens-->
+    <li>crazy-&gt;chanted towards the heavens</li>
+    <!--EN: crazy->moaned-->
+    <li>crazy-&gt;moaned</li>
+    <!--EN: crazy->brandished a dildo-->
+    <li>crazy-&gt;brandished a dildo</li>
+    <!--EN: crazy->muttered repetitively while masturbating-->
+    <li>crazy-&gt;muttered repetitively while masturbating</li>
+  </Speech_Lewd.logRulesInitiator.rulesStrings>
+  <!--EN: zoophile speech-->
+  <Speech_Zoophile.label>zoophile speech</Speech_Zoophile.label>
+  <Speech_Zoophile.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <!--EN: speechtopic->the meaning and true value of bestiality-->
+    <li>speechtopic-&gt;the meaning and true value of bestiality</li>
+    <!--EN: speechtopic->expressions of bestiality-->
+    <li>speechtopic-&gt;expressions of bestiality</li>
+    <!--EN: speechtopic->controlled lustful-->
+    <li>speechtopic-&gt;controlled lustful</li>
+    <!--EN: speechtopic->the warmth of cum-->
+    <li>speechtopic-&gt;the warmth of cum</li>
+    <!--EN: speechtopic->the meaning of interspecies breeding-->
+    <li>speechtopic-&gt;the meaning of interspecies breeding</li>
+    <!--EN: speechtopic->animal and love-->
+    <li>speechtopic-&gt;animal and love</li>
+    <!--EN: speechtopic->symbolizing bestiality-->
+    <li>speechtopic-&gt;symbolizing bestiality</li>
+    <!--EN: speechtopic->breed and birth-->
+    <li>speechtopic-&gt;breed and birth</li>
+    <!--EN: speechtopic->the art of breeding-->
+    <li>speechtopic-&gt;the art of breeding</li>
+    <!--EN: speechtopic->the seduction of animals-->
+    <li>speechtopic-&gt;the seduction of animals</li>
+    <!--EN: speechtopic->cums on the floor-->
+    <li>speechtopic-&gt;cums on the floor</li>
+  </Speech_Zoophile.logRulesInitiator.rulesStrings>
+</LanguageData>

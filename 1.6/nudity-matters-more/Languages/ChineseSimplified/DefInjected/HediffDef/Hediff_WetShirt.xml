@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Their clothes are clinging to their body, getting more transparent the wetter they get.-->
+  <WetShirt.description>Their clothes are clinging to their body, getting more transparent the wetter they get.</WetShirt.description>
+  <!--EN: wet clothing-->
+  <WetShirt.label>wet clothing</WetShirt.label>
+  <!--EN: damp-->
+  <WetShirt.stages.0.label>damp</WetShirt.stages.0.label>
+  <!--EN: nearly see-through-->
+  <WetShirt.stages.1.label>nearly see-through</WetShirt.stages.1.label>
+  <!--EN: see-through-->
+  <WetShirt.stages.2.label>see-through</WetShirt.stages.2.label>
+</LanguageData>

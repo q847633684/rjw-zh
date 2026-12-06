@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Impossibly perfect archotech prosthetic ovaries. They produce hormones far beyond biological limits and feel completely natural. A gift from beyond.-->
+  <ArchotechOvaries.description>Impossibly perfect archotech prosthetic ovaries. They produce hormones far beyond biological limits and feel completely natural. A gift from beyond.</ArchotechOvaries.description>
+  <!--EN: archotech ovaries-->
+  <ArchotechOvaries.label>archotech ovaries</ArchotechOvaries.label>
+  <!--EN: archotech enhanced-->
+  <ArchotechOvaries.stages.0.label>archotech enhanced</ArchotechOvaries.stages.0.label>
+  <!--EN: Impossibly perfect archotech prosthetic testicles. They hum with unknowable energy, produce hormones far beyond biological limits, and feel completely natural. A gift from beyond.-->
+  <ArchotechTesticles.description>Impossibly perfect archotech prosthetic testicles. They hum with unknowable energy, produce hormones far beyond biological limits, and feel completely natural. A gift from beyond.</ArchotechTesticles.description>
+  <!--EN: archotech testicles-->
+  <ArchotechTesticles.label>archotech testicles</ArchotechTesticles.label>
+  <!--EN: archotech enhanced-->
+  <ArchotechTesticles.stages.0.label>archotech enhanced</ArchotechTesticles.stages.0.label>
+  <!--EN: Precision-machined cobalt-chromium alloy prosthetic testicles. Heavy, cold, and completely indestructible. A true statement piece.-->
+  <SteelTesticles.description>Precision-machined cobalt-chromium alloy prosthetic testicles. Heavy, cold, and completely indestructible. A true statement piece.</SteelTesticles.description>
+  <!--EN: steel testicles-->
+  <SteelTesticles.label>steel testicles</SteelTesticles.label>
+  <!--EN: steel balls-->
+  <SteelTesticles.stages.0.label>steel balls</SteelTesticles.stages.0.label>
+  <!--EN: Crude carved wooden prosthetic testicles. They don't do much biologically, but they fill the space - and the soul.-->
+  <WoodTesticles.description>Crude carved wooden prosthetic testicles. They don't do much biologically, but they fill the space - and the soul.</WoodTesticles.description>
+  <!--EN: wooden testicles-->
+  <WoodTesticles.label>wooden testicles</WoodTesticles.label>
+  <!--EN: neutered (wood balls)-->
+  <WoodTesticles.stages.0.label>neutered (wood balls)</WoodTesticles.stages.0.label>
+</LanguageData>

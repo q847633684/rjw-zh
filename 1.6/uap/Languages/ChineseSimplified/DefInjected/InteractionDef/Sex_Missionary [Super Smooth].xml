@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: vaginal-->
+  <Sex_MSS_UAP.label>vaginal</Sex_MSS_UAP.label>
+  <Sex_MSS_UAP.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Had vaginal sex with [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Had vaginal sex with [RECIPIENT_nameDef].</li>
+  </Sex_MSS_UAP.logRulesInitiator.rulesStrings>
+  <Sex_MSS_UAP.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Had vaginal sex with [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Had vaginal sex with [INITIATOR_nameDef].</li>
+  </Sex_MSS_UAP.logRulesRecipient.rulesStrings>
+  <!--EN: (V) Missionary [SS]-->
+  <Sex_MSS_UAP.modExtensions.0.RMBLabel>(V) Missionary [SS]</Sex_MSS_UAP.modExtensions.0.RMBLabel>
+</LanguageData>

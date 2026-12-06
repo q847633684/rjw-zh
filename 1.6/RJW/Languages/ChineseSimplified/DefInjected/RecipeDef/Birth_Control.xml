@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Craft 10 condoms.-->
+  <MakeCondom.description>制作10个避孕套。</MakeCondom.description>
+  <!--EN: Making condoms.-->
+  <MakeCondom.jobString>制作避孕套。</MakeCondom.jobString>
+  <!--EN: make condom x10-->
+  <MakeCondom.label>制作10个避孕套</MakeCondom.label>
+</LanguageData>

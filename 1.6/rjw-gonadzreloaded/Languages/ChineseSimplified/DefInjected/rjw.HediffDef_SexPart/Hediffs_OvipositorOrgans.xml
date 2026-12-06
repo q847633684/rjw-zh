@@ -1,0 +1,643 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A vast, glistening sac behind the ovipositor of a broodmother queen, supercharged by the essence of a real hive queen. It makes and holds far more eggs than a plain broodmother sack, and replaces it.-->
+  <BroodmotherQueenBroodsac.description>A vast, glistening sac behind the ovipositor of a broodmother queen, supercharged by the essence of a real hive queen. It makes and holds far more eggs than a plain broodmother sack, and replaces it.</BroodmotherQueenBroodsac.description>
+  <!--EN: broodmother queen broodsac-->
+  <BroodmotherQueenBroodsac.label>broodmother queen broodsac</BroodmotherQueenBroodsac.label>
+  <!--EN: a broodmother queen broodsac-->
+  <BroodmotherQueenBroodsac.labelNoun>a broodmother queen broodsac</BroodmotherQueenBroodsac.labelNoun>
+  <!--EN: Micro-->
+  <BroodmotherQueenBroodsac.stages.0.label>Micro</BroodmotherQueenBroodsac.stages.0.label>
+  <!--EN: Tiny-->
+  <BroodmotherQueenBroodsac.stages.1.label>Tiny</BroodmotherQueenBroodsac.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <BroodmotherQueenBroodsac.stages.10.label>Cataclysmic</BroodmotherQueenBroodsac.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <BroodmotherQueenBroodsac.stages.11.label>Apocalyptic</BroodmotherQueenBroodsac.stages.11.label>
+  <!--EN: Leviathan-->
+  <BroodmotherQueenBroodsac.stages.12.label>Leviathan</BroodmotherQueenBroodsac.stages.12.label>
+  <!--EN: Kaiju-->
+  <BroodmotherQueenBroodsac.stages.13.label>Kaiju</BroodmotherQueenBroodsac.stages.13.label>
+  <!--EN: Mythic-->
+  <BroodmotherQueenBroodsac.stages.14.label>Mythic</BroodmotherQueenBroodsac.stages.14.label>
+  <!--EN: Celestial-->
+  <BroodmotherQueenBroodsac.stages.15.label>Celestial</BroodmotherQueenBroodsac.stages.15.label>
+  <!--EN: Cosmic-->
+  <BroodmotherQueenBroodsac.stages.16.label>Cosmic</BroodmotherQueenBroodsac.stages.16.label>
+  <!--EN: Average-->
+  <BroodmotherQueenBroodsac.stages.2.label>Average</BroodmotherQueenBroodsac.stages.2.label>
+  <!--EN: Large-->
+  <BroodmotherQueenBroodsac.stages.3.label>Large</BroodmotherQueenBroodsac.stages.3.label>
+  <!--EN: Huge-->
+  <BroodmotherQueenBroodsac.stages.4.label>Huge</BroodmotherQueenBroodsac.stages.4.label>
+  <!--EN: Titanic-->
+  <BroodmotherQueenBroodsac.stages.5.label>Titanic</BroodmotherQueenBroodsac.stages.5.label>
+  <!--EN: Colossal-->
+  <BroodmotherQueenBroodsac.stages.6.label>Colossal</BroodmotherQueenBroodsac.stages.6.label>
+  <!--EN: Gargantuan-->
+  <BroodmotherQueenBroodsac.stages.7.label>Gargantuan</BroodmotherQueenBroodsac.stages.7.label>
+  <!--EN: Behemoth-->
+  <BroodmotherQueenBroodsac.stages.8.label>Behemoth</BroodmotherQueenBroodsac.stages.8.label>
+  <!--EN: Monolithic-->
+  <BroodmotherQueenBroodsac.stages.9.label>Monolithic</BroodmotherQueenBroodsac.stages.9.label>
+  <!--EN: The ovarioles behind the ovipositor of a insect: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
+  <GenericOvarioles.description>The ovarioles behind the ovipositor of a insect: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</GenericOvarioles.description>
+  <!--EN: insect ovarioles-->
+  <GenericOvarioles.label>insect ovarioles</GenericOvarioles.label>
+  <!--EN: a set of insect ovarioles-->
+  <GenericOvarioles.labelNoun>a set of insect ovarioles</GenericOvarioles.labelNoun>
+  <!--EN: Micro-->
+  <GenericOvarioles.stages.0.label>Micro</GenericOvarioles.stages.0.label>
+  <!--EN: Tiny-->
+  <GenericOvarioles.stages.1.label>Tiny</GenericOvarioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <GenericOvarioles.stages.10.label>Cataclysmic</GenericOvarioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <GenericOvarioles.stages.11.label>Apocalyptic</GenericOvarioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <GenericOvarioles.stages.12.label>Leviathan</GenericOvarioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <GenericOvarioles.stages.13.label>Kaiju</GenericOvarioles.stages.13.label>
+  <!--EN: Mythic-->
+  <GenericOvarioles.stages.14.label>Mythic</GenericOvarioles.stages.14.label>
+  <!--EN: Celestial-->
+  <GenericOvarioles.stages.15.label>Celestial</GenericOvarioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <GenericOvarioles.stages.16.label>Cosmic</GenericOvarioles.stages.16.label>
+  <!--EN: Average-->
+  <GenericOvarioles.stages.2.label>Average</GenericOvarioles.stages.2.label>
+  <!--EN: Large-->
+  <GenericOvarioles.stages.3.label>Large</GenericOvarioles.stages.3.label>
+  <!--EN: Huge-->
+  <GenericOvarioles.stages.4.label>Huge</GenericOvarioles.stages.4.label>
+  <!--EN: Titanic-->
+  <GenericOvarioles.stages.5.label>Titanic</GenericOvarioles.stages.5.label>
+  <!--EN: Colossal-->
+  <GenericOvarioles.stages.6.label>Colossal</GenericOvarioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <GenericOvarioles.stages.7.label>Gargantuan</GenericOvarioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <GenericOvarioles.stages.8.label>Behemoth</GenericOvarioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <GenericOvarioles.stages.9.label>Monolithic</GenericOvarioles.stages.9.label>
+  <!--EN: The testioles behind the ovipositor of a insect: where the sperm that fertilizes eggs is made.-->
+  <GenericTestioles.description>The testioles behind the ovipositor of a insect: where the sperm that fertilizes eggs is made.</GenericTestioles.description>
+  <!--EN: insect testioles-->
+  <GenericTestioles.label>insect testioles</GenericTestioles.label>
+  <!--EN: a set of insect testioles-->
+  <GenericTestioles.labelNoun>a set of insect testioles</GenericTestioles.labelNoun>
+  <!--EN: Micro-->
+  <GenericTestioles.stages.0.label>Micro</GenericTestioles.stages.0.label>
+  <!--EN: Tiny-->
+  <GenericTestioles.stages.1.label>Tiny</GenericTestioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <GenericTestioles.stages.10.label>Cataclysmic</GenericTestioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <GenericTestioles.stages.11.label>Apocalyptic</GenericTestioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <GenericTestioles.stages.12.label>Leviathan</GenericTestioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <GenericTestioles.stages.13.label>Kaiju</GenericTestioles.stages.13.label>
+  <!--EN: Mythic-->
+  <GenericTestioles.stages.14.label>Mythic</GenericTestioles.stages.14.label>
+  <!--EN: Celestial-->
+  <GenericTestioles.stages.15.label>Celestial</GenericTestioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <GenericTestioles.stages.16.label>Cosmic</GenericTestioles.stages.16.label>
+  <!--EN: Average-->
+  <GenericTestioles.stages.2.label>Average</GenericTestioles.stages.2.label>
+  <!--EN: Large-->
+  <GenericTestioles.stages.3.label>Large</GenericTestioles.stages.3.label>
+  <!--EN: Huge-->
+  <GenericTestioles.stages.4.label>Huge</GenericTestioles.stages.4.label>
+  <!--EN: Titanic-->
+  <GenericTestioles.stages.5.label>Titanic</GenericTestioles.stages.5.label>
+  <!--EN: Colossal-->
+  <GenericTestioles.stages.6.label>Colossal</GenericTestioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <GenericTestioles.stages.7.label>Gargantuan</GenericTestioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <GenericTestioles.stages.8.label>Behemoth</GenericTestioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <GenericTestioles.stages.9.label>Monolithic</GenericTestioles.stages.9.label>
+  <!--EN: The ovarioles behind the ovipositor of a hive queen: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
+  <HiveQueenOvarioles.description>The ovarioles behind the ovipositor of a hive queen: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</HiveQueenOvarioles.description>
+  <!--EN: hive queen ovarioles-->
+  <HiveQueenOvarioles.label>hive queen ovarioles</HiveQueenOvarioles.label>
+  <!--EN: a set of hive queen ovarioles-->
+  <HiveQueenOvarioles.labelNoun>a set of hive queen ovarioles</HiveQueenOvarioles.labelNoun>
+  <!--EN: Micro-->
+  <HiveQueenOvarioles.stages.0.label>Micro</HiveQueenOvarioles.stages.0.label>
+  <!--EN: Tiny-->
+  <HiveQueenOvarioles.stages.1.label>Tiny</HiveQueenOvarioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <HiveQueenOvarioles.stages.10.label>Cataclysmic</HiveQueenOvarioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <HiveQueenOvarioles.stages.11.label>Apocalyptic</HiveQueenOvarioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <HiveQueenOvarioles.stages.12.label>Leviathan</HiveQueenOvarioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <HiveQueenOvarioles.stages.13.label>Kaiju</HiveQueenOvarioles.stages.13.label>
+  <!--EN: Mythic-->
+  <HiveQueenOvarioles.stages.14.label>Mythic</HiveQueenOvarioles.stages.14.label>
+  <!--EN: Celestial-->
+  <HiveQueenOvarioles.stages.15.label>Celestial</HiveQueenOvarioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <HiveQueenOvarioles.stages.16.label>Cosmic</HiveQueenOvarioles.stages.16.label>
+  <!--EN: Average-->
+  <HiveQueenOvarioles.stages.2.label>Average</HiveQueenOvarioles.stages.2.label>
+  <!--EN: Large-->
+  <HiveQueenOvarioles.stages.3.label>Large</HiveQueenOvarioles.stages.3.label>
+  <!--EN: Huge-->
+  <HiveQueenOvarioles.stages.4.label>Huge</HiveQueenOvarioles.stages.4.label>
+  <!--EN: Titanic-->
+  <HiveQueenOvarioles.stages.5.label>Titanic</HiveQueenOvarioles.stages.5.label>
+  <!--EN: Colossal-->
+  <HiveQueenOvarioles.stages.6.label>Colossal</HiveQueenOvarioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <HiveQueenOvarioles.stages.7.label>Gargantuan</HiveQueenOvarioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <HiveQueenOvarioles.stages.8.label>Behemoth</HiveQueenOvarioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <HiveQueenOvarioles.stages.9.label>Monolithic</HiveQueenOvarioles.stages.9.label>
+  <!--EN: A womb that has become a second sac for the eggs of a hive queen. It makes her main broodsac hold more eggs.-->
+  <InsectAuxiliaryBroodsac.description>A womb that has become a second sac for the eggs of a hive queen. It makes her main broodsac hold more eggs.</InsectAuxiliaryBroodsac.description>
+  <!--EN: auxiliary broodsac-->
+  <InsectAuxiliaryBroodsac.label>auxiliary broodsac</InsectAuxiliaryBroodsac.label>
+  <!--EN: an auxiliary broodsac-->
+  <InsectAuxiliaryBroodsac.labelNoun>an auxiliary broodsac</InsectAuxiliaryBroodsac.labelNoun>
+  <!--EN: Micro-->
+  <InsectAuxiliaryBroodsac.stages.0.label>Micro</InsectAuxiliaryBroodsac.stages.0.label>
+  <!--EN: Tiny-->
+  <InsectAuxiliaryBroodsac.stages.1.label>Tiny</InsectAuxiliaryBroodsac.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <InsectAuxiliaryBroodsac.stages.10.label>Cataclysmic</InsectAuxiliaryBroodsac.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <InsectAuxiliaryBroodsac.stages.11.label>Apocalyptic</InsectAuxiliaryBroodsac.stages.11.label>
+  <!--EN: Leviathan-->
+  <InsectAuxiliaryBroodsac.stages.12.label>Leviathan</InsectAuxiliaryBroodsac.stages.12.label>
+  <!--EN: Kaiju-->
+  <InsectAuxiliaryBroodsac.stages.13.label>Kaiju</InsectAuxiliaryBroodsac.stages.13.label>
+  <!--EN: Mythic-->
+  <InsectAuxiliaryBroodsac.stages.14.label>Mythic</InsectAuxiliaryBroodsac.stages.14.label>
+  <!--EN: Celestial-->
+  <InsectAuxiliaryBroodsac.stages.15.label>Celestial</InsectAuxiliaryBroodsac.stages.15.label>
+  <!--EN: Cosmic-->
+  <InsectAuxiliaryBroodsac.stages.16.label>Cosmic</InsectAuxiliaryBroodsac.stages.16.label>
+  <!--EN: Average-->
+  <InsectAuxiliaryBroodsac.stages.2.label>Average</InsectAuxiliaryBroodsac.stages.2.label>
+  <!--EN: Large-->
+  <InsectAuxiliaryBroodsac.stages.3.label>Large</InsectAuxiliaryBroodsac.stages.3.label>
+  <!--EN: Huge-->
+  <InsectAuxiliaryBroodsac.stages.4.label>Huge</InsectAuxiliaryBroodsac.stages.4.label>
+  <!--EN: Titanic-->
+  <InsectAuxiliaryBroodsac.stages.5.label>Titanic</InsectAuxiliaryBroodsac.stages.5.label>
+  <!--EN: Colossal-->
+  <InsectAuxiliaryBroodsac.stages.6.label>Colossal</InsectAuxiliaryBroodsac.stages.6.label>
+  <!--EN: Gargantuan-->
+  <InsectAuxiliaryBroodsac.stages.7.label>Gargantuan</InsectAuxiliaryBroodsac.stages.7.label>
+  <!--EN: Behemoth-->
+  <InsectAuxiliaryBroodsac.stages.8.label>Behemoth</InsectAuxiliaryBroodsac.stages.8.label>
+  <!--EN: Monolithic-->
+  <InsectAuxiliaryBroodsac.stages.9.label>Monolithic</InsectAuxiliaryBroodsac.stages.9.label>
+  <!--EN: A bloated, glistening sac behind the ovipositor of a hive queen, where eggs are made and stored until the body lays them. It replaces the ovaries.-->
+  <InsectBroodmotherSack.description>A bloated, glistening sac behind the ovipositor of a hive queen, where eggs are made and stored until the body lays them. It replaces the ovaries.</InsectBroodmotherSack.description>
+  <!--EN: insect broodmother sack-->
+  <InsectBroodmotherSack.label>insect broodmother sack</InsectBroodmotherSack.label>
+  <!--EN: an insect broodmother sack-->
+  <InsectBroodmotherSack.labelNoun>an insect broodmother sack</InsectBroodmotherSack.labelNoun>
+  <!--EN: Micro-->
+  <InsectBroodmotherSack.stages.0.label>Micro</InsectBroodmotherSack.stages.0.label>
+  <!--EN: Tiny-->
+  <InsectBroodmotherSack.stages.1.label>Tiny</InsectBroodmotherSack.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <InsectBroodmotherSack.stages.10.label>Cataclysmic</InsectBroodmotherSack.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <InsectBroodmotherSack.stages.11.label>Apocalyptic</InsectBroodmotherSack.stages.11.label>
+  <!--EN: Leviathan-->
+  <InsectBroodmotherSack.stages.12.label>Leviathan</InsectBroodmotherSack.stages.12.label>
+  <!--EN: Kaiju-->
+  <InsectBroodmotherSack.stages.13.label>Kaiju</InsectBroodmotherSack.stages.13.label>
+  <!--EN: Mythic-->
+  <InsectBroodmotherSack.stages.14.label>Mythic</InsectBroodmotherSack.stages.14.label>
+  <!--EN: Celestial-->
+  <InsectBroodmotherSack.stages.15.label>Celestial</InsectBroodmotherSack.stages.15.label>
+  <!--EN: Cosmic-->
+  <InsectBroodmotherSack.stages.16.label>Cosmic</InsectBroodmotherSack.stages.16.label>
+  <!--EN: Average-->
+  <InsectBroodmotherSack.stages.2.label>Average</InsectBroodmotherSack.stages.2.label>
+  <!--EN: Large-->
+  <InsectBroodmotherSack.stages.3.label>Large</InsectBroodmotherSack.stages.3.label>
+  <!--EN: Huge-->
+  <InsectBroodmotherSack.stages.4.label>Huge</InsectBroodmotherSack.stages.4.label>
+  <!--EN: Titanic-->
+  <InsectBroodmotherSack.stages.5.label>Titanic</InsectBroodmotherSack.stages.5.label>
+  <!--EN: Colossal-->
+  <InsectBroodmotherSack.stages.6.label>Colossal</InsectBroodmotherSack.stages.6.label>
+  <!--EN: Gargantuan-->
+  <InsectBroodmotherSack.stages.7.label>Gargantuan</InsectBroodmotherSack.stages.7.label>
+  <!--EN: Behemoth-->
+  <InsectBroodmotherSack.stages.8.label>Behemoth</InsectBroodmotherSack.stages.8.label>
+  <!--EN: Monolithic-->
+  <InsectBroodmotherSack.stages.9.label>Monolithic</InsectBroodmotherSack.stages.9.label>
+  <!--EN: The ovarioles behind the ovipositor of a locust: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
+  <LocustOvarioles.description>The ovarioles behind the ovipositor of a locust: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</LocustOvarioles.description>
+  <!--EN: locust ovarioles-->
+  <LocustOvarioles.label>locust ovarioles</LocustOvarioles.label>
+  <!--EN: a set of locust ovarioles-->
+  <LocustOvarioles.labelNoun>a set of locust ovarioles</LocustOvarioles.labelNoun>
+  <!--EN: Micro-->
+  <LocustOvarioles.stages.0.label>Micro</LocustOvarioles.stages.0.label>
+  <!--EN: Tiny-->
+  <LocustOvarioles.stages.1.label>Tiny</LocustOvarioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <LocustOvarioles.stages.10.label>Cataclysmic</LocustOvarioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <LocustOvarioles.stages.11.label>Apocalyptic</LocustOvarioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <LocustOvarioles.stages.12.label>Leviathan</LocustOvarioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <LocustOvarioles.stages.13.label>Kaiju</LocustOvarioles.stages.13.label>
+  <!--EN: Mythic-->
+  <LocustOvarioles.stages.14.label>Mythic</LocustOvarioles.stages.14.label>
+  <!--EN: Celestial-->
+  <LocustOvarioles.stages.15.label>Celestial</LocustOvarioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <LocustOvarioles.stages.16.label>Cosmic</LocustOvarioles.stages.16.label>
+  <!--EN: Average-->
+  <LocustOvarioles.stages.2.label>Average</LocustOvarioles.stages.2.label>
+  <!--EN: Large-->
+  <LocustOvarioles.stages.3.label>Large</LocustOvarioles.stages.3.label>
+  <!--EN: Huge-->
+  <LocustOvarioles.stages.4.label>Huge</LocustOvarioles.stages.4.label>
+  <!--EN: Titanic-->
+  <LocustOvarioles.stages.5.label>Titanic</LocustOvarioles.stages.5.label>
+  <!--EN: Colossal-->
+  <LocustOvarioles.stages.6.label>Colossal</LocustOvarioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <LocustOvarioles.stages.7.label>Gargantuan</LocustOvarioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <LocustOvarioles.stages.8.label>Behemoth</LocustOvarioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <LocustOvarioles.stages.9.label>Monolithic</LocustOvarioles.stages.9.label>
+  <!--EN: The testioles behind the ovipositor of a locust: where the sperm that fertilizes eggs is made.-->
+  <LocustTestioles.description>The testioles behind the ovipositor of a locust: where the sperm that fertilizes eggs is made.</LocustTestioles.description>
+  <!--EN: locust testioles-->
+  <LocustTestioles.label>locust testioles</LocustTestioles.label>
+  <!--EN: a set of locust testioles-->
+  <LocustTestioles.labelNoun>a set of locust testioles</LocustTestioles.labelNoun>
+  <!--EN: Micro-->
+  <LocustTestioles.stages.0.label>Micro</LocustTestioles.stages.0.label>
+  <!--EN: Tiny-->
+  <LocustTestioles.stages.1.label>Tiny</LocustTestioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <LocustTestioles.stages.10.label>Cataclysmic</LocustTestioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <LocustTestioles.stages.11.label>Apocalyptic</LocustTestioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <LocustTestioles.stages.12.label>Leviathan</LocustTestioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <LocustTestioles.stages.13.label>Kaiju</LocustTestioles.stages.13.label>
+  <!--EN: Mythic-->
+  <LocustTestioles.stages.14.label>Mythic</LocustTestioles.stages.14.label>
+  <!--EN: Celestial-->
+  <LocustTestioles.stages.15.label>Celestial</LocustTestioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <LocustTestioles.stages.16.label>Cosmic</LocustTestioles.stages.16.label>
+  <!--EN: Average-->
+  <LocustTestioles.stages.2.label>Average</LocustTestioles.stages.2.label>
+  <!--EN: Large-->
+  <LocustTestioles.stages.3.label>Large</LocustTestioles.stages.3.label>
+  <!--EN: Huge-->
+  <LocustTestioles.stages.4.label>Huge</LocustTestioles.stages.4.label>
+  <!--EN: Titanic-->
+  <LocustTestioles.stages.5.label>Titanic</LocustTestioles.stages.5.label>
+  <!--EN: Colossal-->
+  <LocustTestioles.stages.6.label>Colossal</LocustTestioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <LocustTestioles.stages.7.label>Gargantuan</LocustTestioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <LocustTestioles.stages.8.label>Behemoth</LocustTestioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <LocustTestioles.stages.9.label>Monolithic</LocustTestioles.stages.9.label>
+  <!--EN: The ovarioles behind the ovipositor of a megascarab: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
+  <MegascarabOvarioles.description>The ovarioles behind the ovipositor of a megascarab: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</MegascarabOvarioles.description>
+  <!--EN: megascarab ovarioles-->
+  <MegascarabOvarioles.label>megascarab ovarioles</MegascarabOvarioles.label>
+  <!--EN: a set of megascarab ovarioles-->
+  <MegascarabOvarioles.labelNoun>a set of megascarab ovarioles</MegascarabOvarioles.labelNoun>
+  <!--EN: Micro-->
+  <MegascarabOvarioles.stages.0.label>Micro</MegascarabOvarioles.stages.0.label>
+  <!--EN: Tiny-->
+  <MegascarabOvarioles.stages.1.label>Tiny</MegascarabOvarioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <MegascarabOvarioles.stages.10.label>Cataclysmic</MegascarabOvarioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <MegascarabOvarioles.stages.11.label>Apocalyptic</MegascarabOvarioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <MegascarabOvarioles.stages.12.label>Leviathan</MegascarabOvarioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <MegascarabOvarioles.stages.13.label>Kaiju</MegascarabOvarioles.stages.13.label>
+  <!--EN: Mythic-->
+  <MegascarabOvarioles.stages.14.label>Mythic</MegascarabOvarioles.stages.14.label>
+  <!--EN: Celestial-->
+  <MegascarabOvarioles.stages.15.label>Celestial</MegascarabOvarioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <MegascarabOvarioles.stages.16.label>Cosmic</MegascarabOvarioles.stages.16.label>
+  <!--EN: Average-->
+  <MegascarabOvarioles.stages.2.label>Average</MegascarabOvarioles.stages.2.label>
+  <!--EN: Large-->
+  <MegascarabOvarioles.stages.3.label>Large</MegascarabOvarioles.stages.3.label>
+  <!--EN: Huge-->
+  <MegascarabOvarioles.stages.4.label>Huge</MegascarabOvarioles.stages.4.label>
+  <!--EN: Titanic-->
+  <MegascarabOvarioles.stages.5.label>Titanic</MegascarabOvarioles.stages.5.label>
+  <!--EN: Colossal-->
+  <MegascarabOvarioles.stages.6.label>Colossal</MegascarabOvarioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <MegascarabOvarioles.stages.7.label>Gargantuan</MegascarabOvarioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <MegascarabOvarioles.stages.8.label>Behemoth</MegascarabOvarioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <MegascarabOvarioles.stages.9.label>Monolithic</MegascarabOvarioles.stages.9.label>
+  <!--EN: The testioles behind the ovipositor of a megascarab: where the sperm that fertilizes eggs is made.-->
+  <MegascarabTestioles.description>The testioles behind the ovipositor of a megascarab: where the sperm that fertilizes eggs is made.</MegascarabTestioles.description>
+  <!--EN: megascarab testioles-->
+  <MegascarabTestioles.label>megascarab testioles</MegascarabTestioles.label>
+  <!--EN: a set of megascarab testioles-->
+  <MegascarabTestioles.labelNoun>a set of megascarab testioles</MegascarabTestioles.labelNoun>
+  <!--EN: Micro-->
+  <MegascarabTestioles.stages.0.label>Micro</MegascarabTestioles.stages.0.label>
+  <!--EN: Tiny-->
+  <MegascarabTestioles.stages.1.label>Tiny</MegascarabTestioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <MegascarabTestioles.stages.10.label>Cataclysmic</MegascarabTestioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <MegascarabTestioles.stages.11.label>Apocalyptic</MegascarabTestioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <MegascarabTestioles.stages.12.label>Leviathan</MegascarabTestioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <MegascarabTestioles.stages.13.label>Kaiju</MegascarabTestioles.stages.13.label>
+  <!--EN: Mythic-->
+  <MegascarabTestioles.stages.14.label>Mythic</MegascarabTestioles.stages.14.label>
+  <!--EN: Celestial-->
+  <MegascarabTestioles.stages.15.label>Celestial</MegascarabTestioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <MegascarabTestioles.stages.16.label>Cosmic</MegascarabTestioles.stages.16.label>
+  <!--EN: Average-->
+  <MegascarabTestioles.stages.2.label>Average</MegascarabTestioles.stages.2.label>
+  <!--EN: Large-->
+  <MegascarabTestioles.stages.3.label>Large</MegascarabTestioles.stages.3.label>
+  <!--EN: Huge-->
+  <MegascarabTestioles.stages.4.label>Huge</MegascarabTestioles.stages.4.label>
+  <!--EN: Titanic-->
+  <MegascarabTestioles.stages.5.label>Titanic</MegascarabTestioles.stages.5.label>
+  <!--EN: Colossal-->
+  <MegascarabTestioles.stages.6.label>Colossal</MegascarabTestioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <MegascarabTestioles.stages.7.label>Gargantuan</MegascarabTestioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <MegascarabTestioles.stages.8.label>Behemoth</MegascarabTestioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <MegascarabTestioles.stages.9.label>Monolithic</MegascarabTestioles.stages.9.label>
+  <!--EN: The ovarioles behind the ovipositor of a megaspider: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
+  <MegaspiderOvarioles.description>The ovarioles behind the ovipositor of a megaspider: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</MegaspiderOvarioles.description>
+  <!--EN: megaspider ovarioles-->
+  <MegaspiderOvarioles.label>megaspider ovarioles</MegaspiderOvarioles.label>
+  <!--EN: a set of megaspider ovarioles-->
+  <MegaspiderOvarioles.labelNoun>a set of megaspider ovarioles</MegaspiderOvarioles.labelNoun>
+  <!--EN: Micro-->
+  <MegaspiderOvarioles.stages.0.label>Micro</MegaspiderOvarioles.stages.0.label>
+  <!--EN: Tiny-->
+  <MegaspiderOvarioles.stages.1.label>Tiny</MegaspiderOvarioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <MegaspiderOvarioles.stages.10.label>Cataclysmic</MegaspiderOvarioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <MegaspiderOvarioles.stages.11.label>Apocalyptic</MegaspiderOvarioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <MegaspiderOvarioles.stages.12.label>Leviathan</MegaspiderOvarioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <MegaspiderOvarioles.stages.13.label>Kaiju</MegaspiderOvarioles.stages.13.label>
+  <!--EN: Mythic-->
+  <MegaspiderOvarioles.stages.14.label>Mythic</MegaspiderOvarioles.stages.14.label>
+  <!--EN: Celestial-->
+  <MegaspiderOvarioles.stages.15.label>Celestial</MegaspiderOvarioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <MegaspiderOvarioles.stages.16.label>Cosmic</MegaspiderOvarioles.stages.16.label>
+  <!--EN: Average-->
+  <MegaspiderOvarioles.stages.2.label>Average</MegaspiderOvarioles.stages.2.label>
+  <!--EN: Large-->
+  <MegaspiderOvarioles.stages.3.label>Large</MegaspiderOvarioles.stages.3.label>
+  <!--EN: Huge-->
+  <MegaspiderOvarioles.stages.4.label>Huge</MegaspiderOvarioles.stages.4.label>
+  <!--EN: Titanic-->
+  <MegaspiderOvarioles.stages.5.label>Titanic</MegaspiderOvarioles.stages.5.label>
+  <!--EN: Colossal-->
+  <MegaspiderOvarioles.stages.6.label>Colossal</MegaspiderOvarioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <MegaspiderOvarioles.stages.7.label>Gargantuan</MegaspiderOvarioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <MegaspiderOvarioles.stages.8.label>Behemoth</MegaspiderOvarioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <MegaspiderOvarioles.stages.9.label>Monolithic</MegaspiderOvarioles.stages.9.label>
+  <!--EN: The testioles behind the ovipositor of a megaspider: where the sperm that fertilizes eggs is made.-->
+  <MegaspiderTestioles.description>The testioles behind the ovipositor of a megaspider: where the sperm that fertilizes eggs is made.</MegaspiderTestioles.description>
+  <!--EN: megaspider testioles-->
+  <MegaspiderTestioles.label>megaspider testioles</MegaspiderTestioles.label>
+  <!--EN: a set of megaspider testioles-->
+  <MegaspiderTestioles.labelNoun>a set of megaspider testioles</MegaspiderTestioles.labelNoun>
+  <!--EN: Micro-->
+  <MegaspiderTestioles.stages.0.label>Micro</MegaspiderTestioles.stages.0.label>
+  <!--EN: Tiny-->
+  <MegaspiderTestioles.stages.1.label>Tiny</MegaspiderTestioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <MegaspiderTestioles.stages.10.label>Cataclysmic</MegaspiderTestioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <MegaspiderTestioles.stages.11.label>Apocalyptic</MegaspiderTestioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <MegaspiderTestioles.stages.12.label>Leviathan</MegaspiderTestioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <MegaspiderTestioles.stages.13.label>Kaiju</MegaspiderTestioles.stages.13.label>
+  <!--EN: Mythic-->
+  <MegaspiderTestioles.stages.14.label>Mythic</MegaspiderTestioles.stages.14.label>
+  <!--EN: Celestial-->
+  <MegaspiderTestioles.stages.15.label>Celestial</MegaspiderTestioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <MegaspiderTestioles.stages.16.label>Cosmic</MegaspiderTestioles.stages.16.label>
+  <!--EN: Average-->
+  <MegaspiderTestioles.stages.2.label>Average</MegaspiderTestioles.stages.2.label>
+  <!--EN: Large-->
+  <MegaspiderTestioles.stages.3.label>Large</MegaspiderTestioles.stages.3.label>
+  <!--EN: Huge-->
+  <MegaspiderTestioles.stages.4.label>Huge</MegaspiderTestioles.stages.4.label>
+  <!--EN: Titanic-->
+  <MegaspiderTestioles.stages.5.label>Titanic</MegaspiderTestioles.stages.5.label>
+  <!--EN: Colossal-->
+  <MegaspiderTestioles.stages.6.label>Colossal</MegaspiderTestioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <MegaspiderTestioles.stages.7.label>Gargantuan</MegaspiderTestioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <MegaspiderTestioles.stages.8.label>Behemoth</MegaspiderTestioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <MegaspiderTestioles.stages.9.label>Monolithic</MegaspiderTestioles.stages.9.label>
+  <!--EN: The organ behind a female ovipositor. Placeholder: it does nothing yet.-->
+  <PlaceholderOvipositorOrganFemale.description>The organ behind a female ovipositor. Placeholder: it does nothing yet.</PlaceholderOvipositorOrganFemale.description>
+  <!--EN: female ovipositor organ (placeholder)-->
+  <PlaceholderOvipositorOrganFemale.label>female ovipositor organ (placeholder)</PlaceholderOvipositorOrganFemale.label>
+  <!--EN: a female ovipositor organ-->
+  <PlaceholderOvipositorOrganFemale.labelNoun>a female ovipositor organ</PlaceholderOvipositorOrganFemale.labelNoun>
+  <!--EN: Micro-->
+  <PlaceholderOvipositorOrganFemale.stages.0.label>Micro</PlaceholderOvipositorOrganFemale.stages.0.label>
+  <!--EN: Tiny-->
+  <PlaceholderOvipositorOrganFemale.stages.1.label>Tiny</PlaceholderOvipositorOrganFemale.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <PlaceholderOvipositorOrganFemale.stages.10.label>Cataclysmic</PlaceholderOvipositorOrganFemale.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <PlaceholderOvipositorOrganFemale.stages.11.label>Apocalyptic</PlaceholderOvipositorOrganFemale.stages.11.label>
+  <!--EN: Leviathan-->
+  <PlaceholderOvipositorOrganFemale.stages.12.label>Leviathan</PlaceholderOvipositorOrganFemale.stages.12.label>
+  <!--EN: Kaiju-->
+  <PlaceholderOvipositorOrganFemale.stages.13.label>Kaiju</PlaceholderOvipositorOrganFemale.stages.13.label>
+  <!--EN: Mythic-->
+  <PlaceholderOvipositorOrganFemale.stages.14.label>Mythic</PlaceholderOvipositorOrganFemale.stages.14.label>
+  <!--EN: Celestial-->
+  <PlaceholderOvipositorOrganFemale.stages.15.label>Celestial</PlaceholderOvipositorOrganFemale.stages.15.label>
+  <!--EN: Cosmic-->
+  <PlaceholderOvipositorOrganFemale.stages.16.label>Cosmic</PlaceholderOvipositorOrganFemale.stages.16.label>
+  <!--EN: Average-->
+  <PlaceholderOvipositorOrganFemale.stages.2.label>Average</PlaceholderOvipositorOrganFemale.stages.2.label>
+  <!--EN: Large-->
+  <PlaceholderOvipositorOrganFemale.stages.3.label>Large</PlaceholderOvipositorOrganFemale.stages.3.label>
+  <!--EN: Huge-->
+  <PlaceholderOvipositorOrganFemale.stages.4.label>Huge</PlaceholderOvipositorOrganFemale.stages.4.label>
+  <!--EN: Titanic-->
+  <PlaceholderOvipositorOrganFemale.stages.5.label>Titanic</PlaceholderOvipositorOrganFemale.stages.5.label>
+  <!--EN: Colossal-->
+  <PlaceholderOvipositorOrganFemale.stages.6.label>Colossal</PlaceholderOvipositorOrganFemale.stages.6.label>
+  <!--EN: Gargantuan-->
+  <PlaceholderOvipositorOrganFemale.stages.7.label>Gargantuan</PlaceholderOvipositorOrganFemale.stages.7.label>
+  <!--EN: Behemoth-->
+  <PlaceholderOvipositorOrganFemale.stages.8.label>Behemoth</PlaceholderOvipositorOrganFemale.stages.8.label>
+  <!--EN: Monolithic-->
+  <PlaceholderOvipositorOrganFemale.stages.9.label>Monolithic</PlaceholderOvipositorOrganFemale.stages.9.label>
+  <!--EN: The organ behind a male ovipositor. Placeholder: it does nothing yet.-->
+  <PlaceholderOvipositorOrganMale.description>The organ behind a male ovipositor. Placeholder: it does nothing yet.</PlaceholderOvipositorOrganMale.description>
+  <!--EN: male ovipositor organ (placeholder)-->
+  <PlaceholderOvipositorOrganMale.label>male ovipositor organ (placeholder)</PlaceholderOvipositorOrganMale.label>
+  <!--EN: a male ovipositor organ-->
+  <PlaceholderOvipositorOrganMale.labelNoun>a male ovipositor organ</PlaceholderOvipositorOrganMale.labelNoun>
+  <!--EN: Micro-->
+  <PlaceholderOvipositorOrganMale.stages.0.label>Micro</PlaceholderOvipositorOrganMale.stages.0.label>
+  <!--EN: Tiny-->
+  <PlaceholderOvipositorOrganMale.stages.1.label>Tiny</PlaceholderOvipositorOrganMale.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <PlaceholderOvipositorOrganMale.stages.10.label>Cataclysmic</PlaceholderOvipositorOrganMale.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <PlaceholderOvipositorOrganMale.stages.11.label>Apocalyptic</PlaceholderOvipositorOrganMale.stages.11.label>
+  <!--EN: Leviathan-->
+  <PlaceholderOvipositorOrganMale.stages.12.label>Leviathan</PlaceholderOvipositorOrganMale.stages.12.label>
+  <!--EN: Kaiju-->
+  <PlaceholderOvipositorOrganMale.stages.13.label>Kaiju</PlaceholderOvipositorOrganMale.stages.13.label>
+  <!--EN: Mythic-->
+  <PlaceholderOvipositorOrganMale.stages.14.label>Mythic</PlaceholderOvipositorOrganMale.stages.14.label>
+  <!--EN: Celestial-->
+  <PlaceholderOvipositorOrganMale.stages.15.label>Celestial</PlaceholderOvipositorOrganMale.stages.15.label>
+  <!--EN: Cosmic-->
+  <PlaceholderOvipositorOrganMale.stages.16.label>Cosmic</PlaceholderOvipositorOrganMale.stages.16.label>
+  <!--EN: Average-->
+  <PlaceholderOvipositorOrganMale.stages.2.label>Average</PlaceholderOvipositorOrganMale.stages.2.label>
+  <!--EN: Large-->
+  <PlaceholderOvipositorOrganMale.stages.3.label>Large</PlaceholderOvipositorOrganMale.stages.3.label>
+  <!--EN: Huge-->
+  <PlaceholderOvipositorOrganMale.stages.4.label>Huge</PlaceholderOvipositorOrganMale.stages.4.label>
+  <!--EN: Titanic-->
+  <PlaceholderOvipositorOrganMale.stages.5.label>Titanic</PlaceholderOvipositorOrganMale.stages.5.label>
+  <!--EN: Colossal-->
+  <PlaceholderOvipositorOrganMale.stages.6.label>Colossal</PlaceholderOvipositorOrganMale.stages.6.label>
+  <!--EN: Gargantuan-->
+  <PlaceholderOvipositorOrganMale.stages.7.label>Gargantuan</PlaceholderOvipositorOrganMale.stages.7.label>
+  <!--EN: Behemoth-->
+  <PlaceholderOvipositorOrganMale.stages.8.label>Behemoth</PlaceholderOvipositorOrganMale.stages.8.label>
+  <!--EN: Monolithic-->
+  <PlaceholderOvipositorOrganMale.stages.9.label>Monolithic</PlaceholderOvipositorOrganMale.stages.9.label>
+  <!--EN: The ovarioles behind the ovipositor of a spelopede: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
+  <SpelopedeOvarioles.description>The ovarioles behind the ovipositor of a spelopede: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</SpelopedeOvarioles.description>
+  <!--EN: spelopede ovarioles-->
+  <SpelopedeOvarioles.label>spelopede ovarioles</SpelopedeOvarioles.label>
+  <!--EN: a set of spelopede ovarioles-->
+  <SpelopedeOvarioles.labelNoun>a set of spelopede ovarioles</SpelopedeOvarioles.labelNoun>
+  <!--EN: Micro-->
+  <SpelopedeOvarioles.stages.0.label>Micro</SpelopedeOvarioles.stages.0.label>
+  <!--EN: Tiny-->
+  <SpelopedeOvarioles.stages.1.label>Tiny</SpelopedeOvarioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <SpelopedeOvarioles.stages.10.label>Cataclysmic</SpelopedeOvarioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <SpelopedeOvarioles.stages.11.label>Apocalyptic</SpelopedeOvarioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <SpelopedeOvarioles.stages.12.label>Leviathan</SpelopedeOvarioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <SpelopedeOvarioles.stages.13.label>Kaiju</SpelopedeOvarioles.stages.13.label>
+  <!--EN: Mythic-->
+  <SpelopedeOvarioles.stages.14.label>Mythic</SpelopedeOvarioles.stages.14.label>
+  <!--EN: Celestial-->
+  <SpelopedeOvarioles.stages.15.label>Celestial</SpelopedeOvarioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <SpelopedeOvarioles.stages.16.label>Cosmic</SpelopedeOvarioles.stages.16.label>
+  <!--EN: Average-->
+  <SpelopedeOvarioles.stages.2.label>Average</SpelopedeOvarioles.stages.2.label>
+  <!--EN: Large-->
+  <SpelopedeOvarioles.stages.3.label>Large</SpelopedeOvarioles.stages.3.label>
+  <!--EN: Huge-->
+  <SpelopedeOvarioles.stages.4.label>Huge</SpelopedeOvarioles.stages.4.label>
+  <!--EN: Titanic-->
+  <SpelopedeOvarioles.stages.5.label>Titanic</SpelopedeOvarioles.stages.5.label>
+  <!--EN: Colossal-->
+  <SpelopedeOvarioles.stages.6.label>Colossal</SpelopedeOvarioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <SpelopedeOvarioles.stages.7.label>Gargantuan</SpelopedeOvarioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <SpelopedeOvarioles.stages.8.label>Behemoth</SpelopedeOvarioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <SpelopedeOvarioles.stages.9.label>Monolithic</SpelopedeOvarioles.stages.9.label>
+  <!--EN: The testioles behind the ovipositor of a spelopede: where the sperm that fertilizes eggs is made.-->
+  <SpelopedeTestioles.description>The testioles behind the ovipositor of a spelopede: where the sperm that fertilizes eggs is made.</SpelopedeTestioles.description>
+  <!--EN: spelopede testioles-->
+  <SpelopedeTestioles.label>spelopede testioles</SpelopedeTestioles.label>
+  <!--EN: a set of spelopede testioles-->
+  <SpelopedeTestioles.labelNoun>a set of spelopede testioles</SpelopedeTestioles.labelNoun>
+  <!--EN: Micro-->
+  <SpelopedeTestioles.stages.0.label>Micro</SpelopedeTestioles.stages.0.label>
+  <!--EN: Tiny-->
+  <SpelopedeTestioles.stages.1.label>Tiny</SpelopedeTestioles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <SpelopedeTestioles.stages.10.label>Cataclysmic</SpelopedeTestioles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <SpelopedeTestioles.stages.11.label>Apocalyptic</SpelopedeTestioles.stages.11.label>
+  <!--EN: Leviathan-->
+  <SpelopedeTestioles.stages.12.label>Leviathan</SpelopedeTestioles.stages.12.label>
+  <!--EN: Kaiju-->
+  <SpelopedeTestioles.stages.13.label>Kaiju</SpelopedeTestioles.stages.13.label>
+  <!--EN: Mythic-->
+  <SpelopedeTestioles.stages.14.label>Mythic</SpelopedeTestioles.stages.14.label>
+  <!--EN: Celestial-->
+  <SpelopedeTestioles.stages.15.label>Celestial</SpelopedeTestioles.stages.15.label>
+  <!--EN: Cosmic-->
+  <SpelopedeTestioles.stages.16.label>Cosmic</SpelopedeTestioles.stages.16.label>
+  <!--EN: Average-->
+  <SpelopedeTestioles.stages.2.label>Average</SpelopedeTestioles.stages.2.label>
+  <!--EN: Large-->
+  <SpelopedeTestioles.stages.3.label>Large</SpelopedeTestioles.stages.3.label>
+  <!--EN: Huge-->
+  <SpelopedeTestioles.stages.4.label>Huge</SpelopedeTestioles.stages.4.label>
+  <!--EN: Titanic-->
+  <SpelopedeTestioles.stages.5.label>Titanic</SpelopedeTestioles.stages.5.label>
+  <!--EN: Colossal-->
+  <SpelopedeTestioles.stages.6.label>Colossal</SpelopedeTestioles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <SpelopedeTestioles.stages.7.label>Gargantuan</SpelopedeTestioles.stages.7.label>
+  <!--EN: Behemoth-->
+  <SpelopedeTestioles.stages.8.label>Behemoth</SpelopedeTestioles.stages.8.label>
+  <!--EN: Monolithic-->
+  <SpelopedeTestioles.stages.9.label>Monolithic</SpelopedeTestioles.stages.9.label>
+</LanguageData>

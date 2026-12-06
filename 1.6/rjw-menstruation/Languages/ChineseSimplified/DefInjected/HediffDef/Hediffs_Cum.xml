@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Antisperm antibody.
+Increases death rate of sperm.-->
+  <Hediff_ASA.description>Antisperm antibody.
+Increases death rate of sperm.</Hediff_ASA.description>
+  <!--EN: Antisperm antibody-->
+  <Hediff_ASA.label>Antisperm antibody</Hediff_ASA.label>
+  <!--EN: antisperm antibody-->
+  <Hediff_ASA.labelNoun>antisperm antibody</Hediff_ASA.labelNoun>
+  <!--EN: {0} has an antisperm antibody-->
+  <Hediff_ASA.labelNounPretty>{0} has an antisperm antibody</Hediff_ASA.labelNounPretty>
+  <!--EN: fertile-->
+  <Hediff_ForceFertile.description>fertile</Hediff_ForceFertile.description>
+  <!--EN: Fertile-->
+  <Hediff_ForceFertile.label>Fertile</Hediff_ForceFertile.label>
+  <!--EN: fertile-->
+  <Hediff_ForceFertile.labelNoun>fertile</Hediff_ForceFertile.labelNoun>
+  <!--EN: {0} is fertile-->
+  <Hediff_ForceFertile.labelNounPretty>{0} is fertile</Hediff_ForceFertile.labelNounPretty>
+</LanguageData>

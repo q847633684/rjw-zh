@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: [PAWN_nameDef]'s brain is unusually simple for their kind, and is not capable of even somewhat complex thinking or work, very little besides food bothers them.-->
+  <RJW_Traits_Animal_Mind.degreeDatas.0.description>[PAWN_nameDef]'s brain is unusually simple for their kind, and is not capable of even somewhat complex thinking or work, very little besides food bothers them.</RJW_Traits_Animal_Mind.degreeDatas.0.description>
+  <!--EN: animalistic-->
+  <RJW_Traits_Animal_Mind.degreeDatas.0.label>animalistic</RJW_Traits_Animal_Mind.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] is an attractive being, who can't seem to think about anything except {PAWN_possessive} own physical appearance. {PAWN_objective} is  as empty-headed as a soap bubble, completely absorbed in {PAWN_possessive} own vanity and will do just about anything to stay attractive, including {PAWN_possessive} own dignity. [PAWN_nameDef] is utterly clueless and has no idea how {PAWN_possessive} actions affect those around them. Better keep a close eye on {PAWN_objective}, or {PAWN_pronoun} might just get {PAWN_objective} into trouble... or a mess. Again. And again. And again. However, despite the lack of learning and basic intellectual capabilities {PAWN_pronoun} is quite good at providing sexual pleasure.-->
+  <RJW_Traits_Bimbo.degreeDatas.0.description>[PAWN_nameDef] is an attractive being, who can't seem to think about anything except {PAWN_possessive} own physical appearance. {PAWN_objective} is  as empty-headed as a soap bubble, completely absorbed in {PAWN_possessive} own vanity and will do just about anything to stay attractive, including {PAWN_possessive} own dignity. [PAWN_nameDef] is utterly clueless and has no idea how {PAWN_possessive} actions affect those around them. Better keep a close eye on {PAWN_objective}, or {PAWN_pronoun} might just get {PAWN_objective} into trouble... or a mess. Again. And again. And again. However, despite the lack of learning and basic intellectual capabilities {PAWN_pronoun} is quite good at providing sexual pleasure.</RJW_Traits_Bimbo.degreeDatas.0.description>
+  <!--EN: himbo-->
+  <RJW_Traits_Bimbo.degreeDatas.0.label>himbo</RJW_Traits_Bimbo.degreeDatas.0.label>
+  <!--EN: bimbo-->
+  <RJW_Traits_Bimbo.degreeDatas.0.labelFemale>bimbo</RJW_Traits_Bimbo.degreeDatas.0.labelFemale>
+  <!--EN: {PAWN_nameDef} eerily enjoys the sight of blood, pained screams, and inflicting harm, especially torture. {PAWN_pronoun} will often try to satisfy {PAWN_objective}self forcibly, much to the detriment of vulnerable.-->
+  <RJW_Traits_Brutal_Sadist.degreeDatas.0.description>{PAWN_nameDef} eerily enjoys the sight of blood, pained screams, and inflicting harm, especially torture. {PAWN_pronoun} will often try to satisfy {PAWN_objective}self forcibly, much to the detriment of vulnerable.</RJW_Traits_Brutal_Sadist.degreeDatas.0.description>
+  <!--EN: brutal sadist-->
+  <RJW_Traits_Brutal_Sadist.degreeDatas.0.label>brutal sadist</RJW_Traits_Brutal_Sadist.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] thrives on being looked down upon. Insults and humiliation do not wound {PAWN_objective} - they leave {PAWN_objective} strangely delighted, and {PAWN_pronoun} grows fond of whoever degrades {PAWN_objective}.-->
+  <RJW_Traits_Degradee.degreeDatas.0.description>[PAWN_nameDef] thrives on being looked down upon. Insults and humiliation do not wound {PAWN_objective} - they leave {PAWN_objective} strangely delighted, and {PAWN_pronoun} grows fond of whoever degrades {PAWN_objective}.</RJW_Traits_Degradee.degreeDatas.0.description>
+  <!--EN: degradee-->
+  <RJW_Traits_Degradee.degreeDatas.0.label>degradee</RJW_Traits_Degradee.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] gets a thrill out of belittling and humiliating those {PAWN_pronoun} secretly desires. {PAWN_pronoun} is likely to lash out with cruel insults at {PAWN_possessive} love interests.-->
+  <RJW_Traits_Degrader.degreeDatas.0.description>[PAWN_nameDef] gets a thrill out of belittling and humiliating those {PAWN_pronoun} secretly desires. {PAWN_pronoun} is likely to lash out with cruel insults at {PAWN_possessive} love interests.</RJW_Traits_Degrader.degreeDatas.0.description>
+  <!--EN: degrader-->
+  <RJW_Traits_Degrader.degreeDatas.0.label>degrader</RJW_Traits_Degrader.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] has quite femine apperance, as well as mentality, despite being a male. He doesn't mind dressing in traditionally feminine attire and adopting mannerisms that are stereotypically feminine.-->
+  <RJW_Traits_Femboy.degreeDatas.0.description>[PAWN_nameDef] has quite femine apperance, as well as mentality, despite being a male. He doesn't mind dressing in traditionally feminine attire and adopting mannerisms that are stereotypically feminine.</RJW_Traits_Femboy.degreeDatas.0.description>
+  <!--EN: femboy-->
+  <RJW_Traits_Femboy.degreeDatas.0.label>femboy</RJW_Traits_Femboy.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] is utterly unbothered by existing relationships. The taken are the most tempting of all, and {PAWN_pronoun} stops at nothing to seduce them, never once feeling shame for {PAWN_possessive} advances or the mess left behind. [PAWN_nameDef] doesn't care if {PAWN_pronoun} fails an attempt, and will keep trying until {PAWN_pronoun} gets what {PAWN_pronoun} wants.-->
+  <RJW_Traits_Homewrecker.degreeDatas.0.description>[PAWN_nameDef] is utterly unbothered by existing relationships. The taken are the most tempting of all, and {PAWN_pronoun} stops at nothing to seduce them, never once feeling shame for {PAWN_possessive} advances or the mess left behind. [PAWN_nameDef] doesn't care if {PAWN_pronoun} fails an attempt, and will keep trying until {PAWN_pronoun} gets what {PAWN_pronoun} wants.</RJW_Traits_Homewrecker.degreeDatas.0.description>
+  <!--EN: homewrecker-->
+  <RJW_Traits_Homewrecker.degreeDatas.0.label>homewrecker</RJW_Traits_Homewrecker.degreeDatas.0.label>
+  <!--EN: insatiable-->
+  <RJW_Traits_Insatiable.degreeDatas.0.label>insatiable</RJW_Traits_Insatiable.degreeDatas.0.label>
+  <!--EN: {PAWN_nameDef} is a bit sadistic. Inflicting pain, letting blood, and  other forms of violent work turn {PAWN_pronoun} on. If unsatisfied, {PAWN_nameDef} will not think twice about abusing the vulnerable.-->
+  <RJW_Traits_Playful_Sadist.degreeDatas.0.description>{PAWN_nameDef} is a bit sadistic. Inflicting pain, letting blood, and  other forms of violent work turn {PAWN_pronoun} on. If unsatisfied, {PAWN_nameDef} will not think twice about abusing the vulnerable.</RJW_Traits_Playful_Sadist.degreeDatas.0.description>
+  <!--EN: playful sadist-->
+  <RJW_Traits_Playful_Sadist.degreeDatas.0.label>playful sadist</RJW_Traits_Playful_Sadist.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] comes across as weak, yet attractive, often to {PAWN_possessive} own detriment. {PAWN_pronoun} is much more likely to be harassed.-->
+  <RJW_Traits_Pliable.degreeDatas.0.description>[PAWN_nameDef] comes across as weak, yet attractive, often to {PAWN_possessive} own detriment. {PAWN_pronoun} is much more likely to be harassed.</RJW_Traits_Pliable.degreeDatas.0.description>
+  <!--EN: pliable-->
+  <RJW_Traits_Pliable.degreeDatas.0.label>pliable</RJW_Traits_Pliable.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] looks like a delicate work of art, extremely beautiful and exceedingly fragile. {PAWN_pronoun} is so alluring and vulnerable, as if {PAWN_pronoun} was made to be abused.-->
+  <RJW_Traits_Rapetoy.degreeDatas.0.description>[PAWN_nameDef] looks like a delicate work of art, extremely beautiful and exceedingly fragile. {PAWN_pronoun} is so alluring and vulnerable, as if {PAWN_pronoun} was made to be abused.</RJW_Traits_Rapetoy.degreeDatas.0.description>
+  <!--EN: rapetoy-->
+  <RJW_Traits_Rapetoy.degreeDatas.0.label>rapetoy</RJW_Traits_Rapetoy.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] is a rapist waiting to happen. The more pent-up {PAWN_pronoun} becomes, the sharper PAWN_pronoun} senses grow and the more likely it is that {PAWN_possessive} urges drown out every other thought and [PAWN_nameDef] will try to take what {PAWN_pronoun} wants, without regard for the feelings of others. {PAWN_possessive} ability to spot vulnerabilities, however, makes {PAWN_objective} better at applying force in combat.-->
+  <RJW_Traits_Sexual_Predator.degreeDatas.0.description>[PAWN_nameDef] is a rapist waiting to happen. The more pent-up {PAWN_pronoun} becomes, the sharper PAWN_pronoun} senses grow and the more likely it is that {PAWN_possessive} urges drown out every other thought and [PAWN_nameDef] will try to take what {PAWN_pronoun} wants, without regard for the feelings of others. {PAWN_possessive} ability to spot vulnerabilities, however, makes {PAWN_objective} better at applying force in combat.</RJW_Traits_Sexual_Predator.degreeDatas.0.description>
+  <!--EN: sexual predator-->
+  <RJW_Traits_Sexual_Predator.degreeDatas.0.label>sexual predator</RJW_Traits_Sexual_Predator.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] neither likes nor dislikes any type of sex. {PAWN_pronoun} does not need it, does not feel it, and will not care if someone exploits {PAWN_objective}.-->
+  <RJW_Traits_Sexually_Numb.degreeDatas.0.description>[PAWN_nameDef] neither likes nor dislikes any type of sex. {PAWN_pronoun} does not need it, does not feel it, and will not care if someone exploits {PAWN_objective}.</RJW_Traits_Sexually_Numb.degreeDatas.0.description>
+  <!--EN: sexually indifferent-->
+  <RJW_Traits_Sexually_Numb.degreeDatas.0.label>sexually indifferent</RJW_Traits_Sexually_Numb.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] is too submissive to fight back and puts up with offence. However, {PAWN_pronoun} doesn't enjoy the abuse, and will feel broken if overwhelmed.-->
+  <RJW_Traits_Submissive.degreeDatas.0.description>[PAWN_nameDef] is too submissive to fight back and puts up with offence. However, {PAWN_pronoun} doesn't enjoy the abuse, and will feel broken if overwhelmed.</RJW_Traits_Submissive.degreeDatas.0.description>
+  <!--EN: meek-->
+  <RJW_Traits_Submissive.degreeDatas.0.label>meek</RJW_Traits_Submissive.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] has somewhat masculine apperance, as well as mentality, despite being a female. She doesn't mind dressing in traditionally masculine attire and adopting mannerisms that are stereotypically masculine.-->
+  <RJW_Traits_Tomboy.degreeDatas.0.description>[PAWN_nameDef] has somewhat masculine apperance, as well as mentality, despite being a female. She doesn't mind dressing in traditionally masculine attire and adopting mannerisms that are stereotypically masculine.</RJW_Traits_Tomboy.degreeDatas.0.description>
+  <!--EN: tomboy-->
+  <RJW_Traits_Tomboy.degreeDatas.0.label>tomboy</RJW_Traits_Tomboy.degreeDatas.0.label>
+  <!--EN: [PAWN_nameDef] has a deep resentment towards the opposite sex due to perceived rejection. {PAWN_pronoun} struggles with social interactions and harbors negative attitudes about relationships.-->
+  <RJW_Traits_xxCel.degreeDatas.0.description>[PAWN_nameDef] has a deep resentment towards the opposite sex due to perceived rejection. {PAWN_pronoun} struggles with social interactions and harbors negative attitudes about relationships.</RJW_Traits_xxCel.degreeDatas.0.description>
+  <!--EN: incel-->
+  <RJW_Traits_xxCel.degreeDatas.0.label>incel</RJW_Traits_xxCel.degreeDatas.0.label>
+  <!--EN: femcel-->
+  <RJW_Traits_xxCel.degreeDatas.0.labelFemale>femcel</RJW_Traits_xxCel.degreeDatas.0.labelFemale>
+</LanguageData>

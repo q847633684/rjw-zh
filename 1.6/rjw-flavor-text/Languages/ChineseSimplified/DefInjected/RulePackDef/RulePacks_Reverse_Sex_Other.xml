@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <MainReverseRP.rulePack.rulesStrings>
+    <!--EN: sent->[RECIPIENT_nameDef]坐在[INITIATOR_nameDef]腿上扭动。-->
+    <li>sent-&gt;[RECIPIENT_nameDef]坐在[INITIATOR_nameDef]腿上扭动。</li>
+    <!--EN: sent->[RECIPIENT_nameDef] teased [INITIATOR_nameDef] until [INITIATOR_pronoun] couldn't take it anymore and ravished [RECIPIENT_objective].-->
+    <li>sent-&gt;[RECIPIENT_nameDef]挑逗着[INITIATOR_nameDef]，直到[INITIATOR_pronoun]再也忍不下去，狠狠地占有了[RECIPIENT_objective]。</li>
+    <!--EN: sent->[RECIPIENT_nameDef] tackled [INITIATOR_nameDef] down and pounded [RECIPIENT_objective] into the bed.-->
+    <li>sent-&gt;[RECIPIENT_nameDef]把[INITIATOR_nameDef]扑倒在床上，狠狠地顶弄着[RECIPIENT_objective]。</li>
+  </MainReverseRP.rulePack.rulesStrings>
+  <DefaultSexReverseRP.rulePack.rulesStrings>
+    <!--EN: sent->[RECIPIENT_nameDef]与[INITIATOR_nameDef][adjective]地做爱。-->
+    <li>sent-&gt;[RECIPIENT_nameDef]与[INITIATOR_nameDef][adjective]地做爱。</li>
+    <!--EN: adjective->loving-->
+    <li>adjective-&gt;充满爱意</li>
+    <!--EN: adjective->rough-->
+    <li>adjective-&gt;粗暴</li>
+    <!--EN: adjective->heated-->
+    <li>adjective-&gt;热烈</li>
+    <!--EN: adjective->passionate-->
+    <li>adjective-&gt;激情</li>
+    <!--EN: adjective->tender-->
+    <li>adjective-&gt;温柔</li>
+    <!--EN: adjective->slow and steamy-->
+    <li>adjective-&gt;缓慢而火热</li>
+  </DefaultSexReverseRP.rulePack.rulesStrings>
+  <BreastjobReverseRP.rulePack.rulesStrings>
+    <!--EN: sent->[INITIATOR_nameDef] [fucked], [reaction].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [fucked]，[reaction]。</li>
+    <!--EN: sent->[INITIATOR_nameDef] [fucked2] and [action].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [fucked2]并[action]。</li>
+    <!--EN: penis->dick-->
+    <li>penis-&gt;鸡巴</li>
+    <!--EN: penis->cock-->
+    <li>penis-&gt;肉棒</li>
+    <!--EN: penis->length-->
+    <li>penis-&gt;阳物</li>
+    <!--EN: penis->member-->
+    <li>penis-&gt;阳具</li>
+    <!--EN: breasts->breasts-->
+    <li>breasts-&gt;乳房</li>
+    <!--EN: breasts->boobs-->
+    <li>breasts-&gt;胸部</li>
+    <!--EN: breasts->tits-->
+    <li>breasts-&gt;奶子</li>
+    <!--EN: adjective->heatedly-->
+    <li>adjective-&gt;热烈地</li>
+    <!--EN: adjective->passionately-->
+    <li>adjective-&gt;充满激情地</li>
+    <!--EN: adjective->tenderly-->
+    <li>adjective-&gt;温柔地</li>
+    <!--EN: adjective->fervently-->
+    <li>adjective-&gt;狂热地</li>
+    <!--EN: adjective->lovingly-->
+    <li>adjective-&gt;充满爱意地</li>
+    <!--EN: adjective->readily-->
+    <li>adjective-&gt;欣然地</li>
+    <!--EN: fucked->stroked [RECIPIENT_nameDef]'s [penis] between [INITIATOR_possessive] [breasts]-->
+    <li>fucked-&gt;用[INITIATOR_possessive]的[breasts]夹住并抚弄[RECIPIENT_nameDef]的[penis]</li>
+    <!--EN: fucked->gave [RECIPIENT_nameDef] a breastjob-->
+    <li>fucked-&gt;为[RECIPIENT_nameDef]做了乳交</li>
+    <!--EN: reaction->enjoying [RECIPIENT_possessive] helplessly aroused expression-->
+    <li>reaction-&gt;享受着[RECIPIENT_possessive]无助而兴奋的表情</li>
+    <!--EN: reaction->whispering dirty encouragements at each of [RECIPIENT_possessive] gasps-->
+    <li>reaction-&gt;在[RECIPIENT_possessive]的每一次喘息中低语着下流的鼓励</li>
+    <!--EN: fucked2->felt [RECIPIENT_nameDef]'s throbbing [penis] between [INITIATOR_possessive] breasts-->
+    <li>fucked2-&gt;感受到[RECIPIENT_nameDef]跳动的[penis]夹在[INITIATOR_possessive]的双乳之间</li>
+    <!--EN: fucked2->wrapped [INITIATOR_possessive] [breasts] around [RECIPIENT_nameDef]'s [penis]-->
+    <li>fucked2-&gt;用[INITIATOR_possessive]的[breasts]包裹住[RECIPIENT_nameDef]的[penis]</li>
+    <!--EN: action->[adjective] worked to get [RECIPIENT_objective] off-->
+    <li>action-&gt;[adjective]努力让[RECIPIENT_objective]释放</li>
+    <!--EN: action->soon had [RECIPIENT_objective] helpless and spent-->
+    <li>action-&gt;很快就让[RECIPIENT_objective]无力地释放了</li>
+  </BreastjobReverseRP.rulePack.rulesStrings>
+  <FootjobReverseRP.rulePack.rulesStrings>
+    <!--EN: sent->[INITIATOR_nameDef] [fucked], [action].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [fucked]，[action]。</li>
+    <!--EN: sent->[INITIATOR_nameDef] [reaction] [fucked2].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [reaction] [fucked2]。</li>
+    <!--EN: penis->dick-->
+    <li>penis-&gt;鸡巴</li>
+    <!--EN: penis->cock-->
+    <li>penis-&gt;肉棒</li>
+    <!--EN: penis->length-->
+    <li>penis-&gt;阳物</li>
+    <!--EN: penis->member-->
+    <li>penis-&gt;阳具</li>
+    <!--EN: adjective->loving-->
+    <li>adjective-&gt;充满爱意</li>
+    <!--EN: adjective->heated-->
+    <li>adjective-&gt;热烈</li>
+    <!--EN: adjective->passionate-->
+    <li>adjective-&gt;激情</li>
+    <!--EN: adjective->tender-->
+    <li>adjective-&gt;温柔</li>
+    <!--EN: fucked->stroked [RECIPIENT_nameDef]'s [penis] with [INITIATOR_possessive] feet-->
+    <li>fucked-&gt;用[INITIATOR_possessive]的脚抚弄[RECIPIENT_nameDef]的[penis]</li>
+    <!--EN: fucked->gave [RECIPIENT_nameDef] a footjob-->
+    <li>fucked-&gt;为[RECIPIENT_nameDef]做了足交</li>
+    <!--EN: action->[adjective] working to release [RECIPIENT_possessive] tension-->
+    <li>action-&gt;[adjective]努力释放[RECIPIENT_possessive]的紧张</li>
+    <!--EN: action->watching [RECIPIENT_objective] squirm in pleasure under [INITIATOR_possessive] touch-->
+    <li>action-&gt;看着[RECIPIENT_objective]在[INITIATOR_possessive]的触碰下快感地扭动</li>
+    <!--EN: reaction->had [RECIPIENT_nameDef] shuddering-->
+    <li>reaction-&gt;让[RECIPIENT_nameDef]颤抖</li>
+    <!--EN: reaction->lustfully whispered [RECIPIENT_nameDef]'s name-->
+    <li>reaction-&gt;充满欲望地低语着[RECIPIENT_nameDef]的名字</li>
+    <!--EN: fucked2->as [INITIATOR_possessive] feet stroked the length of [RECIPIENT_possessive] dick-->
+    <li>fucked2-&gt;当[INITIATOR_possessive]的脚抚过[RECIPIENT_possessive]整根肉棒时</li>
+    <!--EN: fucked2->as [INITIATOR_pronoun] gave [RECIPIENT_objective] a [adjective] footjob-->
+    <li>fucked2-&gt;当[INITIATOR_pronoun]为[RECIPIENT_objective]进行[adjective]的足交时</li>
+  </FootjobReverseRP.rulePack.rulesStrings>
+</LanguageData>

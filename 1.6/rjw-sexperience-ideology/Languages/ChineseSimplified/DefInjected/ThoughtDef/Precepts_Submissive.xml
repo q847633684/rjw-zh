@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: How dare...-->
+  <BeenRaped_NotSubmissive.stages.0.description>How dare...</BeenRaped_NotSubmissive.stages.0.description>
+  <!--EN: {0} raped me-->
+  <BeenRaped_NotSubmissive.stages.0.label>{0} raped me</BeenRaped_NotSubmissive.stages.0.label>
+  <!--EN: I had to accept. But I don't feel so good.-->
+  <BeenRaped_Submissive.stages.0.description>I had to accept. But I don't feel so good.</BeenRaped_Submissive.stages.0.description>
+  <!--EN: had been raped-->
+  <BeenRaped_Submissive.stages.0.label>had been raped</BeenRaped_Submissive.stages.0.label>
+  <!--EN: not obedient-->
+  <Raped_Know_NotBeingSubmissive.stages.0.label>not obedient</Raped_Know_NotBeingSubmissive.stages.0.label>
+</LanguageData>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Unfertilized eggs with this gene last twice as long.-->
+  <Menstruation_DoubleEggLifetime.description>Unfertilized eggs with this gene last twice as long.</Menstruation_DoubleEggLifetime.description>
+  <!--EN: double egg lifetime-->
+  <Menstruation_DoubleEggLifetime.label>double egg lifetime</Menstruation_DoubleEggLifetime.label>
+  <!--EN: Carriers of this gene will ovulate twice as many eggs.-->
+  <Menstruation_DoubleOvulation.description>Carriers of this gene will ovulate twice as many eggs.</Menstruation_DoubleOvulation.description>
+  <!--EN: double ovulation-->
+  <Menstruation_DoubleOvulation.label>double ovulation</Menstruation_DoubleOvulation.label>
+  <!--EN: Carriers of this gene will enter full estrus every menstrual cycle, regardless of vagina type.-->
+  <Menstruation_FullEstrus.description>Carriers of this gene will enter full estrus every menstrual cycle, regardless of vagina type.</Menstruation_FullEstrus.description>
+  <!--EN: full estrus-->
+  <Menstruation_FullEstrus.label>full estrus</Menstruation_FullEstrus.label>
+  <!--EN: Carriers of this gene will never go into estrus.-->
+  <Menstruation_NeverEstrus.description>Carriers of this gene will never go into estrus.</Menstruation_NeverEstrus.description>
+  <!--EN: never estrus-->
+  <Menstruation_NeverEstrus.label>never estrus</Menstruation_NeverEstrus.label>
+  <!--EN: Carriers of this gene will not bleed at the end of their cycle.-->
+  <Menstruation_NoBleeding.description>Carriers of this gene will not bleed at the end of their cycle.</Menstruation_NoBleeding.description>
+  <!--EN: no bleeding-->
+  <Menstruation_NoBleeding.label>no bleeding</Menstruation_NoBleeding.label>
+  <!--EN: Eggs with this gene last four times as long.-->
+  <Menstruation_QuadEggLifetime.description>Eggs with this gene last four times as long.</Menstruation_QuadEggLifetime.description>
+  <!--EN: quadrule egg lifetime-->
+  <Menstruation_QuadEggLifetime.label>quadrule egg lifetime</Menstruation_QuadEggLifetime.label>
+  <!--EN: Carriers of this gene will ovulate four times as many eggs.-->
+  <Menstruation_QuadOvulation.description>Carriers of this gene will ovulate four times as many eggs.</Menstruation_QuadOvulation.description>
+  <!--EN: quadruple ovulation-->
+  <Menstruation_QuadOvulation.label>quadruple ovulation</Menstruation_QuadOvulation.label>
+  <!--EN: Unfertilized eggs with this gene last three-quarters as long.-->
+  <Menstruation_ShortEggLifetime.description>Unfertilized eggs with this gene last three-quarters as long.</Menstruation_ShortEggLifetime.description>
+  <!--EN: short egg lifetime-->
+  <Menstruation_ShortEggLifetime.label>short egg lifetime</Menstruation_ShortEggLifetime.label>
+</LanguageData>

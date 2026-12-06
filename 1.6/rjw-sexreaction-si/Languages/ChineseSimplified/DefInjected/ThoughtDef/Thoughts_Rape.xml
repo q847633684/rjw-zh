@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Someone saw what I did. I feel uneasy about seeing them again.-->
+  <ELT_SexReaction_CaughtRapeMood.stages.0.description>Someone saw what I did. I feel uneasy about seeing them again.</ELT_SexReaction_CaughtRapeMood.stages.0.description>
+  <!--EN: caught raping someone-->
+  <ELT_SexReaction_CaughtRapeMood.stages.0.label>caught raping someone</ELT_SexReaction_CaughtRapeMood.stages.0.label>
+  <!--EN: They saw what I did, and I feel ashamed. I don't know how I'll face them.-->
+  <ELT_SexReaction_CaughtRapeMood.stages.1.description>They saw what I did, and I feel ashamed. I don't know how I'll face them.</ELT_SexReaction_CaughtRapeMood.stages.1.description>
+  <!--EN: caught raping someone-->
+  <ELT_SexReaction_CaughtRapeMood.stages.1.label>caught raping someone</ELT_SexReaction_CaughtRapeMood.stages.1.label>
+  <!--EN: I can't bear to think about what they saw. I'm ashamed, and the thought of facing them makes me feel sick.-->
+  <ELT_SexReaction_CaughtRapeMood.stages.2.description>I can't bear to think about what they saw. I'm ashamed, and the thought of facing them makes me feel sick.</ELT_SexReaction_CaughtRapeMood.stages.2.description>
+  <!--EN: caught raping someone-->
+  <ELT_SexReaction_CaughtRapeMood.stages.2.label>caught raping someone</ELT_SexReaction_CaughtRapeMood.stages.2.label>
+  <!--EN: I keep thinking about how scared they must have been. I wish I could stop seeing it play out in my head.-->
+  <ELT_SexReaction_RapeMood.stages.0.description>I keep thinking about how scared they must have been. I wish I could stop seeing it play out in my head.</ELT_SexReaction_RapeMood.stages.0.description>
+  <!--EN: witnessed rape-->
+  <ELT_SexReaction_RapeMood.stages.0.label>witnessed rape</ELT_SexReaction_RapeMood.stages.0.label>
+  <!--EN: I felt uneasy afterward. It's been hard to put what happened out of my mind.-->
+  <ELT_SexReaction_RapeMood.stages.1.description>I felt uneasy afterward. It's been hard to put what happened out of my mind.</ELT_SexReaction_RapeMood.stages.1.description>
+  <!--EN: witnessed rape-->
+  <ELT_SexReaction_RapeMood.stages.1.label>witnessed rape</ELT_SexReaction_RapeMood.stages.1.label>
+  <!--EN: Seeing someone get their way by force earned my respect. I admire that kind of strength.-->
+  <ELT_SexReaction_RapeMood.stages.2.description>Seeing someone get their way by force earned my respect. I admire that kind of strength.</ELT_SexReaction_RapeMood.stages.2.description>
+  <!--EN: witnessed rape-->
+  <ELT_SexReaction_RapeMood.stages.2.label>witnessed rape</ELT_SexReaction_RapeMood.stages.2.label>
+  <!--EN: I saw what happened. I had enough to deal with already.-->
+  <ELT_SexReaction_RapeMood.stages.3.description>I saw what happened. I had enough to deal with already.</ELT_SexReaction_RapeMood.stages.3.description>
+  <!--EN: witnessed rape-->
+  <ELT_SexReaction_RapeMood.stages.3.label>witnessed rape</ELT_SexReaction_RapeMood.stages.3.label>
+  <!--EN: seen raping someone-->
+  <ELT_SexReaction_RapeOpinion.stages.0.label>seen raping someone</ELT_SexReaction_RapeOpinion.stages.0.label>
+  <!--EN: seen raping someone-->
+  <ELT_SexReaction_RapeOpinion.stages.1.label>seen raping someone</ELT_SexReaction_RapeOpinion.stages.1.label>
+  <!--EN: seen raping someone-->
+  <ELT_SexReaction_RapeOpinion.stages.2.label>seen raping someone</ELT_SexReaction_RapeOpinion.stages.2.label>
+  <!--EN: I'm relieved they're keeping quiet. I still feel ashamed of what I did.-->
+  <ELT_SexReaction_SecretRapeParticipantMood.stages.0.description>I'm relieved they're keeping quiet. I still feel ashamed of what I did.</ELT_SexReaction_SecretRapeParticipantMood.stages.0.description>
+  <!--EN: caught raping someone-->
+  <ELT_SexReaction_SecretRapeParticipantMood.stages.0.label>caught raping someone</ELT_SexReaction_SecretRapeParticipantMood.stages.0.label>
+  <!--EN: I decided to keep quiet about what I saw. I still feel uneasy about that decision.-->
+  <ELT_SexReaction_SecretRapeWitnessMood.stages.0.description>I decided to keep quiet about what I saw. I still feel uneasy about that decision.</ELT_SexReaction_SecretRapeWitnessMood.stages.0.description>
+  <!--EN: witnessed rape-->
+  <ELT_SexReaction_SecretRapeWitnessMood.stages.0.label>witnessed rape</ELT_SexReaction_SecretRapeWitnessMood.stages.0.label>
+  <!--EN: I got my way. I felt powerful afterward, even with no one there to see it.-->
+  <ELT_SexReaction_UnseenBloodlustStoleSomeLovin.stages.0.description>I got my way. I felt powerful afterward, even with no one there to see it.</ELT_SexReaction_UnseenBloodlustStoleSomeLovin.stages.0.description>
+  <!--EN: raped someone-->
+  <ELT_SexReaction_UnseenBloodlustStoleSomeLovin.stages.0.label>raped someone</ELT_SexReaction_UnseenBloodlustStoleSomeLovin.stages.0.label>
+  <!--EN: I cared more about getting my way than about who I was hurting. I'm ashamed, and I keep thinking about the harm I caused.-->
+  <ELT_SexReaction_UnseenRape_Abhorrent.stages.0.description>I cared more about getting my way than about who I was hurting. I'm ashamed, and I keep thinking about the harm I caused.</ELT_SexReaction_UnseenRape_Abhorrent.stages.0.description>
+  <!--EN: raped someone-->
+  <ELT_SexReaction_UnseenRape_Abhorrent.stages.0.label>raped someone</ELT_SexReaction_UnseenRape_Abhorrent.stages.0.label>
+  <!--EN: I was thinking about what I wanted and went ahead anyway. It sits badly with me now.-->
+  <ELT_SexReaction_UnseenRape_Disapproved.stages.0.description>I was thinking about what I wanted and went ahead anyway. It sits badly with me now.</ELT_SexReaction_UnseenRape_Disapproved.stages.0.description>
+  <!--EN: raped someone-->
+  <ELT_SexReaction_UnseenRape_Disapproved.stages.0.label>raped someone</ELT_SexReaction_UnseenRape_Disapproved.stages.0.label>
+  <!--EN: I wanted my way so badly that I kept going when I knew I should stop. I keep coming back to that choice.-->
+  <ELT_SexReaction_UnseenRape_Horrible.stages.0.description>I wanted my way so badly that I kept going when I knew I should stop. I keep coming back to that choice.</ELT_SexReaction_UnseenRape_Horrible.stages.0.description>
+  <!--EN: raped someone-->
+  <ELT_SexReaction_UnseenRape_Horrible.stages.0.label>raped someone</ELT_SexReaction_UnseenRape_Horrible.stages.0.label>
+</LanguageData>

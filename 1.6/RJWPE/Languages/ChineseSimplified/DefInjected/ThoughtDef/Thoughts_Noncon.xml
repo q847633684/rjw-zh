@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: I raped a child. There was nothing they could do to overpower me.-->
+  <AdultRapedChild.stages.0.description>I raped a child. There was nothing they could do to overpower me.</AdultRapedChild.stages.0.description>
+  <!--EN: raped a child-->
+  <AdultRapedChild.stages.0.label>raped a child</AdultRapedChild.stages.0.label>
+  <!--EN: I had to resort to raping some kid. Sex is sex, I guess.-->
+  <AdultRapedChildDispleased.stages.0.description>I had to resort to raping some kid. Sex is sex, I guess.</AdultRapedChildDispleased.stages.0.description>
+  <!--EN: raped a child-->
+  <AdultRapedChildDispleased.stages.0.label>raped a child</AdultRapedChildDispleased.stages.0.label>
+  <!--EN: I thought I could trust them...-->
+  <ChildRapedByAdult.stages.0.description>I thought I could trust them...</ChildRapedByAdult.stages.0.description>
+  <!--EN: raped by an adult-->
+  <ChildRapedByAdult.stages.0.label>raped by an adult</ChildRapedByAdult.stages.0.label>
+  <!--EN: I was pinned down and violated by someone older, and all I want is more.-->
+  <MasochistChildRapedByAdult.stages.0.description>I was pinned down and violated by someone older, and all I want is more.</MasochistChildRapedByAdult.stages.0.description>
+  <!--EN: raped by an adult (Masochist)-->
+  <MasochistChildRapedByAdult.stages.0.label>raped by an adult (Masochist)</MasochistChildRapedByAdult.stages.0.label>
+  <!--EN: {0} raped one of my children-->
+  <RapedMyChild.stages.0.description>{0} raped one of my children</RapedMyChild.stages.0.description>
+  <!--EN: raped my child-->
+  <RapedMyChild.stages.0.label>raped my child</RapedMyChild.stages.0.label>
+</LanguageData>

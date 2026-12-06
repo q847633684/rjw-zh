@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: An addiction to humpshroom. Without regular doses, the addict's satisfaction crashes.-->
+  <HumpShroomAddiction.description>对驼峰菇上瘾。若不定期服用，成瘾者的性满足度会急剧下跌。</HumpShroomAddiction.description>
+  <!--EN: humpshroom addiction-->
+  <HumpShroomAddiction.label>驼峰菇成瘾</HumpShroomAddiction.label>
+  <!--EN: withdrawal-->
+  <HumpShroomAddiction.stages.1.label>未满足</HumpShroomAddiction.stages.1.label>
+  <!--EN: A heightened state of arousal caused by humpshroom consumption. Everything seems more... interesting.-->
+  <HumpShroomEffect.description>因服用驼峰菇而性欲高涨，一切都显得更……有意思。</HumpShroomEffect.description>
+  <!--EN: induced libido-->
+  <HumpShroomEffect.label>催情</HumpShroomEffect.label>
+  <!--EN: A built-up tolerance to humpshroom. Higher doses are required to achieve the same effect.-->
+  <HumpShroomTolerance.description>对驼峰菇产生了耐受，需要更大剂量才能达到同样效果。</HumpShroomTolerance.description>
+  <!--EN: humpshroom tolerance-->
+  <HumpShroomTolerance.label>驼峰菇耐受</HumpShroomTolerance.label>
+</LanguageData>

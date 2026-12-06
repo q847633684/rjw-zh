@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The size matters.-->
+  <GenitalSize_Big_Better.description>The size matters.</GenitalSize_Big_Better.description>
+  <!--EN: Bigger is Better-->
+  <GenitalSize_Big_Better.label>Bigger is Better</GenitalSize_Big_Better.label>
+  <!--EN: It isn't the size of the ship, its the motion of the ocean.-->
+  <GenitalSize_NoRules.description>It isn't the size of the ship, its the motion of the ocean.</GenitalSize_NoRules.description>
+  <!--EN: No Rules-->
+  <GenitalSize_NoRules.label>No Rules</GenitalSize_NoRules.label>
+  <!--EN: The ancients actually believed, that large genitals are an animalistic feature. Influential figures were known for their small genitals.-->
+  <GenitalSize_Smaller_Better.description>The ancients actually believed, that large genitals are an animalistic feature. Influential figures were known for their small genitals.</GenitalSize_Smaller_Better.description>
+  <!--EN: Smaller is Better-->
+  <GenitalSize_Smaller_Better.label>Smaller is Better</GenitalSize_Smaller_Better.label>
+</LanguageData>

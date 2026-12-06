@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Cut a brain slug out of the brain. The further the slug has integrated, the lower the chance of success. Impossible once it is fully integrated.-->
+  <RemoveBrainSlug.description>Cut a brain slug out of the brain. The further the slug has integrated, the lower the chance of success. Impossible once it is fully integrated.</RemoveBrainSlug.description>
+  <!--EN: Removing brain slug.-->
+  <RemoveBrainSlug.jobString>Removing brain slug.</RemoveBrainSlug.jobString>
+  <!--EN: remove brain slug-->
+  <RemoveBrainSlug.label>remove brain slug</RemoveBrainSlug.label>
+</LanguageData>

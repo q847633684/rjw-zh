@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Uncon Anal-->
+  <Uncon_Anal.label>Uncon Anal</Uncon_Anal.label>
+  <Uncon_Anal.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Raped anally [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Raped anally [RECIPIENT_nameDef].</li>
+  </Uncon_Anal.logRulesInitiator.rulesStrings>
+  <Uncon_Anal.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Was anally raped by [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Was anally raped by [INITIATOR_nameDef].</li>
+  </Uncon_Anal.logRulesRecipient.rulesStrings>
+  <!--EN: Uncon Anal-->
+  <Uncon_Anal.modExtensions.0.RMBLabel>Uncon Anal</Uncon_Anal.modExtensions.0.RMBLabel>
+</LanguageData>

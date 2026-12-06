@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: I have to be okay with the way I am, I know no one else is.-->
+  <GenitalSize_Approved.stages.0.description>I have to be okay with the way I am, I know no one else is.</GenitalSize_Approved.stages.0.description>
+  <!--EN: Despised Genitalsize-->
+  <GenitalSize_Approved.stages.0.label>Despised Genitalsize</GenitalSize_Approved.stages.0.label>
+  <!--EN: I think I am below average.-->
+  <GenitalSize_Approved.stages.1.description>I think I am below average.</GenitalSize_Approved.stages.1.description>
+  <!--EN: Unwanted Genitalsize-->
+  <GenitalSize_Approved.stages.1.label>Unwanted Genitalsize</GenitalSize_Approved.stages.1.label>
+  <!--EN: I guess I am the average.-->
+  <GenitalSize_Approved.stages.2.description>I guess I am the average.</GenitalSize_Approved.stages.2.description>
+  <!--EN: Normal Genitals-->
+  <GenitalSize_Approved.stages.2.label>Normal Genitals</GenitalSize_Approved.stages.2.label>
+  <!--EN: I think I am above average.-->
+  <GenitalSize_Approved.stages.3.description>I think I am above average.</GenitalSize_Approved.stages.3.description>
+  <!--EN: Appreciated Genitals-->
+  <GenitalSize_Approved.stages.3.label>Appreciated Genitals</GenitalSize_Approved.stages.3.label>
+  <!--EN: My genitals are the ideal size and health, I am the perfect example.-->
+  <GenitalSize_Approved.stages.4.description>My genitals are the ideal size and health, I am the perfect example.</GenitalSize_Approved.stages.4.description>
+  <!--EN: Venerated Genitals-->
+  <GenitalSize_Approved.stages.4.label>Venerated Genitals</GenitalSize_Approved.stages.4.label>
+  <!--EN: Unwanted Genitals-->
+  <GenitalSize_Approved_Social.stages.0.label>Unwanted Genitals</GenitalSize_Approved_Social.stages.0.label>
+  <!--EN: Normal Genitals-->
+  <GenitalSize_Approved_Social.stages.1.label>Normal Genitals</GenitalSize_Approved_Social.stages.1.label>
+  <!--EN: Favorable Genitals-->
+  <GenitalSize_Approved_Social.stages.2.label>Favorable Genitals</GenitalSize_Approved_Social.stages.2.label>
+  <!--EN: I do not need great genitals, as I am a being of supreme intellect and grace.-->
+  <GenitalSize_Disapproved.stages.0.description>I do not need great genitals, as I am a being of supreme intellect and grace.</GenitalSize_Disapproved.stages.0.description>
+  <!--EN: Venerated Genitals-->
+  <GenitalSize_Disapproved.stages.0.label>Venerated Genitals</GenitalSize_Disapproved.stages.0.label>
+  <!--EN: I think I am below average.-->
+  <GenitalSize_Disapproved.stages.1.description>I think I am below average.</GenitalSize_Disapproved.stages.1.description>
+  <!--EN: Appreciated Genitals-->
+  <GenitalSize_Disapproved.stages.1.label>Appreciated Genitals</GenitalSize_Disapproved.stages.1.label>
+  <!--EN: I guess I am the average.-->
+  <GenitalSize_Disapproved.stages.2.description>I guess I am the average.</GenitalSize_Disapproved.stages.2.description>
+  <!--EN: Normal Genitals-->
+  <GenitalSize_Disapproved.stages.2.label>Normal Genitals</GenitalSize_Disapproved.stages.2.label>
+  <!--EN: I think I am above average.-->
+  <GenitalSize_Disapproved.stages.3.description>I think I am above average.</GenitalSize_Disapproved.stages.3.description>
+  <!--EN: Unwanted Genitals-->
+  <GenitalSize_Disapproved.stages.3.label>Unwanted Genitals</GenitalSize_Disapproved.stages.3.label>
+  <!--EN: I am closer to an animal, than to a human. Why did I have to be born this way?-->
+  <GenitalSize_Disapproved.stages.4.description>I am closer to an animal, than to a human. Why did I have to be born this way?</GenitalSize_Disapproved.stages.4.description>
+  <!--EN: Despised Genitals-->
+  <GenitalSize_Disapproved.stages.4.label>Despised Genitals</GenitalSize_Disapproved.stages.4.label>
+  <!--EN: Favorable Genitals-->
+  <GenitalSize_Disapproved_Social.stages.0.label>Favorable Genitals</GenitalSize_Disapproved_Social.stages.0.label>
+  <!--EN: Normal Genitals-->
+  <GenitalSize_Disapproved_Social.stages.1.label>Normal Genitals</GenitalSize_Disapproved_Social.stages.1.label>
+  <!--EN: Unwanted Genitals-->
+  <GenitalSize_Disapproved_Social.stages.2.label>Unwanted Genitals</GenitalSize_Disapproved_Social.stages.2.label>
+</LanguageData>

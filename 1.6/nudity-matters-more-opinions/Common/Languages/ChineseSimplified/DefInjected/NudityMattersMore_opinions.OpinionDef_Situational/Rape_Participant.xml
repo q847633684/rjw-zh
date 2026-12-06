@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: NMM_SexAct_Rape_Participant_Observed_Negative-->
+  <NMM_SexAct_Rape_Participant_Observed_Negative.label>强奸参与被体验（负面）</NMM_SexAct_Rape_Participant_Observed_Negative.label>
+  <NMM_SexAct_Rape_Participant_Observed_Negative.opinionTexts>
+    <!--EN: {OBSERVER_nameShort} was too close. I wanted the act without {OBSERVER_pronoun} breathing on me, clinging, making it ugly.-->
+    <li>{OBSERVER_nameShort}贴得太近。我想要这场事，却不要{OBSERVER_pronoun}的呼吸、纠缠，把一切都弄丑。</li>
+    <!--EN: I resent {OBSERVER_nameShort} for being the body in my hands. The heat was real and I hated {OBSERVER_pronoun} for it.-->
+    <li>我恨{OBSERVER_nameShort}偏偏是那具在我手里的身体。热是真的，我却恨{OBSERVER_pronoun}。</li>
+    <!--EN: {OBSERVER_nameShort} looked at me like I owed {OBSERVER_pronoun} something. Naked, shaking, in the way. I wanted {OBSERVER_pronoun} gone.-->
+    <li>{OBSERVER_nameShort}看我像欠了{OBSERVER_pronoun}什么。光着、发抖、碍事。我想{OBSERVER_pronoun}滚开。</li>
+    <!--EN: Every sound from {OBSERVER_nameShort} grated. I kept moving and wished {OBSERVER_pronoun} would shut up and disappear.-->
+    <li>{OBSERVER_nameShort}每声喘息都刺耳。我还在动，却巴望{OBSERVER_pronoun}闭嘴消失。</li>
+    <!--EN: {OBSERVER_pronoun} made the sweat feel dirty in the bad way. I am not keeping a tender thought about {OBSERVER_nameShort}.-->
+    <li>{OBSERVER_pronoun}让汗水变成一种恶心的脏。我不会对{OBSERVER_nameShort}留半点温情。</li>
+    <!--EN: I used the moment and still ended up stuck with {OBSERVER_nameShort}. I want that skin off my memory.-->
+    <li>我利用了这一刻，末了却还是跟{OBSERVER_nameShort}缠在一起。我想把那皮肤从记忆里剐掉。</li>
+    <!--EN: {OBSERVER_nameShort} clung, or stared, or both. Either way I was sick of {OBSERVER_pronoun} before it ended.-->
+    <li>{OBSERVER_nameShort}要么攀着，要么盯着，或两样都有。反正结束前我就腻了{OBSERVER_pronoun}。</li>
+    <!--EN: Finishing near {OBSERVER_nameShort} left a sour taste. {OBSERVER_pronoun} can keep the bruises. I do not want the company.-->
+    <li>在{OBSERVER_nameShort}旁边结束，嘴里全是酸味。{OBSERVER_pronoun}留着那些淤青吧，我不想要这伴儿。</li>
+  </NMM_SexAct_Rape_Participant_Observed_Negative.opinionTexts>
+  <!--EN: NMM_SexAct_Rape_Participant_Observed_Neutral-->
+  <NMM_SexAct_Rape_Participant_Observed_Neutral.label>强奸参与被体验（中性）</NMM_SexAct_Rape_Participant_Observed_Neutral.label>
+  <NMM_SexAct_Rape_Participant_Observed_Neutral.opinionTexts>
+    <!--EN: {OBSERVER_nameShort} was in the act with me. {OBSERVER_pronoun} was close, naked, part of the heat. I kept the pace.-->
+    <li>{OBSERVER_nameShort}跟我在这事里。{OBSERVER_pronoun}贴着、光着，是热度的一部分。我没改节奏。</li>
+    <!--EN: I felt {OBSERVER_nameShort} more than I studied {OBSERVER_pronoun}. Grip, breath, skin. The work continued.-->
+    <li>我感受{OBSERVER_nameShort}多于端详{OBSERVER_pronoun}。抓握、呼吸、皮肤。活计继续。</li>
+    <!--EN: {OBSERVER_pronoun} stayed where the act put {OBSERVER_pronoun}. I noted {OBSERVER_nameShort} and went back to moving.-->
+    <li>{OBSERVER_pronoun}待在事发现场该在的位置。我记下{OBSERVER_nameShort}，回去继续动。</li>
+    <!--EN: We were both in it. {OBSERVER_nameShort} made the sounds bodies make. I did not dress that up.-->
+    <li>我俩都在里面。{OBSERVER_nameShort}发出身体该发的声。我不粉饰。</li>
+    <!--EN: I know {OBSERVER_nameShort} was there because the contact was {OBSERVER_pronoun}. Sweat, weight, a finish.-->
+    <li>接触是{OBSERVER_pronoun}，我就知道{OBSERVER_nameShort}在。汗、重量、一个结束。</li>
+    <!--EN: {OBSERVER_nameShort} looked flushed and occupied. Useful as a fact. Not a speech.-->
+    <li>{OBSERVER_nameShort}脸红、忙着。当个事实够用。不必演说。</li>
+    <!--EN: The rhythm included {OBSERVER_nameShort}. I did not stop to rank {OBSERVER_pronoun}.-->
+    <li>节奏里夹着{OBSERVER_nameShort}。我没停下给{OBSERVER_pronoun}打分。</li>
+    <!--EN: After, {OBSERVER_nameShort} was still the person who had been against me. That is the record I kept.-->
+    <li>事后{OBSERVER_nameShort}仍是那个贴在我身上的对象。我只留这条记录。</li>
+  </NMM_SexAct_Rape_Participant_Observed_Neutral.opinionTexts>
+  <!--EN: NMM_SexAct_Rape_Participant_Observed_Positive-->
+  <NMM_SexAct_Rape_Participant_Observed_Positive.label>强奸参与被体验（正面）</NMM_SexAct_Rape_Participant_Observed_Positive.label>
+  <NMM_SexAct_Rape_Participant_Observed_Positive.opinionTexts>
+    <!--EN: {OBSERVER_nameShort} was in it with me, close enough that I felt {OBSERVER_pronoun} shake. I liked having {OBSERVER_pronoun} right there.-->
+    <li>{OBSERVER_nameShort}跟我贴在一起，近得感觉得到{OBSERVER_pronoun}发抖。我就爱{OBSERVER_pronoun}就在眼前。</li>
+    <!--EN: I kept my grip and {OBSERVER_nameShort} stayed in the heat. The way {OBSERVER_pronoun} sounded made me rougher.-->
+    <li>我掐牢不放，{OBSERVER_nameShort}留在热浪里。{OBSERVER_pronoun}发出的声音让我更粗暴。</li>
+    <!--EN: {OBSERVER_nameShort} was naked against the act, breath breaking, and I wanted another minute of {OBSERVER_pronoun}.-->
+    <li>{OBSERVER_nameShort}赤裸撞进这场事，呼吸都碎了，我还想再要{OBSERVER_pronoun}一分钟。</li>
+    <!--EN: Feeling {OBSERVER_nameShort} that close turned the whole thing meaner and better. I did not let {OBSERVER_pronoun} drift out of reach.-->
+    <li>{OBSERVER_nameShort}贴这么近，整件事又狠又爽。我不让{OBSERVER_pronoun}溜出手心。</li>
+    <!--EN: {OBSERVER_pronoun} looked wrecked and I was the one doing it beside {OBSERVER_nameShort}. Flushed skin, clutching, perfect.-->
+    <li>{OBSERVER_pronoun}毁得狼狈，而干这事的人是我，就在{OBSERVER_nameShort}身旁。潮红皮肤、死死抓住，完美。</li>
+    <!--EN: I kissed sweat off the moment and found {OBSERVER_nameShort} in it. {OBSERVER_pronoun} makes the taking feel sharper.-->
+    <li>我吻走这一刻的汗，{OBSERVER_nameShort}就在其中。{OBSERVER_pronoun}让强占更利。</li>
+    <!--EN: Every time {OBSERVER_nameShort} moved with me I got greedier. I am not finished with {OBSERVER_pronoun}.-->
+    <li>{OBSERVER_nameShort}每次跟我一起动，我就更贪。跟{OBSERVER_pronoun}还没完。</li>
+    <!--EN: {OBSERVER_nameShort} fit the rhythm I wanted. Hot, unwilling to be gentle, exactly the body I was hungry for.-->
+    <li>{OBSERVER_nameShort}合我要的节奏。烫、不肯温柔，正是我馋的那具身体。</li>
+  </NMM_SexAct_Rape_Participant_Observed_Positive.opinionTexts>
+  <!--EN: NMM_SexAct_Rape_Participant_Observer_Negative-->
+  <NMM_SexAct_Rape_Participant_Observer_Negative.label>强奸参与对方视角（负面）</NMM_SexAct_Rape_Participant_Observer_Negative.label>
+  <NMM_SexAct_Rape_Participant_Observer_Negative.opinionTexts>
+    <!--EN: {OBSERVED_nameShort} forced it and I wanted that naked weight off me. Breath in my ear, hips that would not stop, and a sour taste.-->
+    <li>{OBSERVED_nameShort}硬来，我只想甩掉那赤裸的重量。耳边的呼吸、停不下的腰，还有酸味。</li>
+    <!--EN: I hate {OBSERVED_nameShort} for the grip. {OBSERVED_nameShortPossessive} hands left me sore and small and furious.-->
+    <li>我恨{OBSERVED_nameShort}那双手。{OBSERVED_nameShortPossessive}掐得我酸痛、渺小、暴怒。</li>
+    <!--EN: Every thrust from {OBSERVED_nameShort} felt like being used. I went somewhere else in my head and my body stayed to resent it.-->
+    <li>{OBSERVED_nameShort}每顶一下都像被用。脑子逃开，身体留着怨恨。</li>
+    <!--EN: {OBSERVED_nameShort} groaned like this was a gift. It was not. I want the sweat of {OBSERVED_nameShort} off my skin.-->
+    <li>{OBSERVED_nameShort}哼得像天赐。不是。我想把{OBSERVED_nameShort}的汗从皮肤搓掉。</li>
+    <!--EN: I was in the act because {OBSERVED_nameShort} put me there. The heat did not make it better. It made {OBSERVED_nameShort} harder to forgive.-->
+    <li>是{OBSERVED_nameShort}把我放进这事里。热也好不了。只让{OBSERVED_nameShort}更难原谅。</li>
+    <!--EN: {OBSERVED_nameShortPossessive} face was too close and too pleased. I will flinch at {OBSERVED_nameShort} for a long time.-->
+    <li>{OBSERVED_nameShortPossessive}脸太近、太满意。我会很久看见{OBSERVED_nameShort}就一缩。</li>
+    <!--EN: The sounds I made belonged to {OBSERVED_nameShort} more than to me. I am angry, sticky, and done with {OBSERVED_nameShort}.-->
+    <li>我发出的声更像{OBSERVED_nameShort}的，不像我的。我愤怒、黏腻，跟{OBSERVED_nameShort}够了。</li>
+    <!--EN: {OBSERVED_nameShort} finished and I felt smaller. Naked, aching, and full of a disgust that has {OBSERVED_nameShortPossessive} name on it.-->
+    <li>{OBSERVED_nameShort}完事，我更渺小了。光着、酸痛，恶心上写着{OBSERVED_nameShortPossessive}名字。</li>
+  </NMM_SexAct_Rape_Participant_Observer_Negative.opinionTexts>
+  <!--EN: NMM_SexAct_Rape_Participant_Observer_Neutral-->
+  <NMM_SexAct_Rape_Participant_Observer_Neutral.label>强奸参与对方视角（中性）</NMM_SexAct_Rape_Participant_Observer_Neutral.label>
+  <NMM_SexAct_Rape_Participant_Observer_Neutral.opinionTexts>
+    <!--EN: {OBSERVED_nameShort} was the one driving it. Naked, close, breathing hard. I was in the act with {OBSERVED_nameShort} and kept the fact plain.-->
+    <li>驱动这事的是{OBSERVED_nameShort}。光着、贴近、喘得厉害。我跟{OBSERVED_nameShort}在这事里，只记事实。</li>
+    <!--EN: I felt {OBSERVED_nameShortPossessive} weight and the pace {OBSERVED_nameShort} chose. Heat, grip, a body doing what it decided.-->
+    <li>我感到{OBSERVED_nameShortPossessive}重量和{OBSERVED_nameShort}定的节奏。热、抓握，身体照它决定的做。</li>
+    <!--EN: {OBSERVED_nameShort} looked concentrated. Flushed, occupied, not a lover and not a speech. Just the motion.-->
+    <li>{OBSERVED_nameShort}一脸专注。潮红、忙碌，不是情人，也不是演说。只有动作。</li>
+    <!--EN: We were in it together because {OBSERVED_nameShort} made it so. Skin on skin. I counted breaths and waited on the rhythm.-->
+    <li>因为{OBSERVED_nameShort}，我俩都在里面。皮肉相贴。我数呼吸，等节奏。</li>
+    <!--EN: I know the set of {OBSERVED_nameShortPossessive} hips now, and the sound {OBSERVED_nameShort} makes at the end. That is the record.-->
+    <li>我现在认得{OBSERVED_nameShortPossessive}腰怎么摆，{OBSERVED_nameShort}结尾时的声音。记录就这些。</li>
+    <!--EN: {OBSERVED_nameShort} did not ask. I noted the hold, the sweat, the finish. My opinion can sit down until the body work is over.-->
+    <li>{OBSERVED_nameShort}没问。我记下钳制、汗水、结束。意见先坐着，等身体活干完。</li>
+    <!--EN: The room smelled like sex and {OBSERVED_nameShort} was the moving half. I stayed where the act put me.-->
+    <li>满室性交味，{OBSERVED_nameShort}是动的那一半。我待在事发现场。</li>
+    <!--EN: I saw {OBSERVED_nameShort} the way you see someone already on you. Close, naked, intent. Then it ended.-->
+    <li>我看{OBSERVED_nameShort}，像看已经压上来的人。近、赤裸、一心在行。然后结束。</li>
+  </NMM_SexAct_Rape_Participant_Observer_Neutral.opinionTexts>
+  <!--EN: NMM_SexAct_Rape_Participant_Observer_Positive-->
+  <NMM_SexAct_Rape_Participant_Observer_Positive.label>强奸参与对方视角（正面）</NMM_SexAct_Rape_Participant_Observer_Positive.label>
+  <NMM_SexAct_Rape_Participant_Observer_Positive.opinionTexts>
+    <!--EN: {OBSERVED_nameShort} was naked and relentless against me, and my body answered the pace even while I shook.-->
+    <li>{OBSERVED_nameShort}赤裸、无情地压着我，我发抖，身体却还是接了那节奏。</li>
+    <!--EN: I had {OBSERVED_nameShort} that close, sweat and grip and the slap of {OBSERVED_nameShortPossessive} hips. The heat made me stupid.-->
+    <li>{OBSERVED_nameShort}贴得这么近，汗、钳制、{OBSERVED_nameShortPossessive}腰臀拍打。热把我弄糊涂。</li>
+    <!--EN: {OBSERVED_nameShort} looked feral doing it. I watched {OBSERVED_nameShortPossessive} face and felt the pull low and mean.-->
+    <li>{OBSERVED_nameShort}干起来像野兽。我瞧{OBSERVED_nameShortPossessive}脸，低处又狠又拽。</li>
+    <!--EN: Every thrust from {OBSERVED_nameShort} dragged a sound out of the act. I was in it with {OBSERVED_nameShort}, and I did not want the rhythm to break.-->
+    <li>{OBSERVED_nameShort}每顶一下都扯出一声。我跟{OBSERVED_nameShort}在这事里，不想节奏断。</li>
+    <!--EN: {OBSERVED_nameShortPossessive} hands were rough and sure. I leaned into the force and hated how good the friction felt.-->
+    <li>{OBSERVED_nameShortPossessive}手又粗又准。我迎上那股劲，恨摩擦竟这么爽。</li>
+    <!--EN: I could taste {OBSERVED_nameShort}. Salt, breath, the intent in {OBSERVED_nameShortPossessive} body. I wanted another minute of it.-->
+    <li>我尝得到{OBSERVED_nameShort}。盐、呼吸、{OBSERVED_nameShortPossessive}身体里的意图。还想再来一分钟。</li>
+    <!--EN: {OBSERVED_nameShort} set a brutal pace and I met it. Naked skin, no room, that broken edge in the breathing.-->
+    <li>{OBSERVED_nameShort}定下凶狠节拍，我迎上去。赤裸皮肤、没空隙、呼吸里碎掉的边。</li>
+    <!--EN: Being under the weight of what {OBSERVED_nameShort} was doing left me throbbing. I am going to remember {OBSERVED_nameShort} exactly like that.-->
+    <li>压在{OBSERVED_nameShort}所为之下的重量让我跳疼。我会永远记得{OBSERVED_nameShort}那样子。</li>
+  </NMM_SexAct_Rape_Participant_Observer_Positive.opinionTexts>
+</LanguageData>

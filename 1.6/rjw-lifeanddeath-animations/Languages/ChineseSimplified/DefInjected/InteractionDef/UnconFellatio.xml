@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Uncon Fellatio-->
+  <Uncon_Fellatio.label>Uncon Fellatio</Uncon_Fellatio.label>
+  <Uncon_Fellatio.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Deepthroated [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Deepthroated [RECIPIENT_nameDef].</li>
+  </Uncon_Fellatio.logRulesInitiator.rulesStrings>
+  <Uncon_Fellatio.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Was deepthroated by [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Was deepthroated by [INITIATOR_nameDef].</li>
+  </Uncon_Fellatio.logRulesRecipient.rulesStrings>
+  <!--EN: Uncon Fellatio-->
+  <Uncon_Fellatio.modExtensions.0.RMBLabel>Uncon Fellatio</Uncon_Fellatio.modExtensions.0.RMBLabel>
+</LanguageData>

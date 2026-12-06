@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Losing your virginity before marriage is evil and makes the soild female lesser.-->
+  <Virgin_OnlyForSpouseF.description>Losing your virginity before marriage is evil and makes the soild female lesser.</Virgin_OnlyForSpouseF.description>
+  <!--EN: precious(strict)-->
+  <Virgin_OnlyForSpouseF.label>precious(strict)</Virgin_OnlyForSpouseF.label>
+  <!--EN: Losing your virginity before marriage is evil and makes the soiled male lesser.-->
+  <Virgin_OnlyForSpouseM.description>Losing your virginity before marriage is evil and makes the soiled male lesser.</Virgin_OnlyForSpouseM.description>
+  <!--EN: precious(strict)-->
+  <Virgin_OnlyForSpouseM.label>precious(strict)</Virgin_OnlyForSpouseM.label>
+  <!--EN: Female virginity is precious.-->
+  <Virgin_PreciousF.description>Female virginity is precious.</Virgin_PreciousF.description>
+  <!--EN: precious-->
+  <Virgin_PreciousF.label>precious</Virgin_PreciousF.label>
+  <!--EN: Male virginity is precious.-->
+  <Virgin_PreciousM.description>Male virginity is precious.</Virgin_PreciousM.description>
+  <!--EN: precious-->
+  <Virgin_PreciousM.label>precious</Virgin_PreciousM.label>
+  <!--EN: Being a Virgin is a shameful state of being, worthy of derision.-->
+  <Virgin_ShamefulF.description>Being a Virgin is a shameful state of being, worthy of derision.</Virgin_ShamefulF.description>
+  <!--EN: shameful-->
+  <Virgin_ShamefulF.label>shameful</Virgin_ShamefulF.label>
+  <!--EN: Being a Virgin is a shameful state of being, worthy of derision.-->
+  <Virgin_ShamefulM.description>Being a Virgin is a shameful state of being, worthy of derision.</Virgin_ShamefulM.description>
+  <!--EN: shameful-->
+  <Virgin_ShamefulM.label>shameful</Virgin_ShamefulM.label>
+  <!--EN: Female virginity is useless.-->
+  <Virgin_UselessF.description>Female virginity is useless.</Virgin_UselessF.description>
+  <!--EN: useless-->
+  <Virgin_UselessF.label>useless</Virgin_UselessF.label>
+  <!--EN: Male virginity is useless.-->
+  <Virgin_UselessM.description>Male virginity is useless.</Virgin_UselessM.description>
+  <!--EN: useless-->
+  <Virgin_UselessM.label>useless</Virgin_UselessM.label>
+</LanguageData>

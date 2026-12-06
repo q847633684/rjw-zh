@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: An immunosuppressant.
+Can cure antisperm antibody, but reduces the body's ability to fight off infection and disease for 24 hours.-->
+  <Cyclosporine.description>An immunosuppressant.
+Can cure antisperm antibody, but reduces the body's ability to fight off infection and disease for 24 hours.</Cyclosporine.description>
+  <!--EN: cyclosporine-->
+  <Cyclosporine.label>cyclosporine</Cyclosporine.label>
+  <!--EN: Recovers the ovaries' health, restoring some quantity of eggs.
+Less effective on ovaries with few eggs remaining.
+Cannot recover menopause.-->
+  <OvaryRegenerationPill.description>Recovers the ovaries' health, restoring some quantity of eggs.
+Less effective on ovaries with few eggs remaining.
+Cannot recover menopause.</OvaryRegenerationPill.description>
+  <!--EN: Ovary regeneration pill-->
+  <OvaryRegenerationPill.label>Ovary regeneration pill</OvaryRegenerationPill.label>
+  <!--EN: Relieves menstrual pain for 24 hours.
+
+Also effective on other sources of pain.-->
+  <PainReliever.description>Relieves menstrual pain for 24 hours.
+
+Also effective on other sources of pain.</PainReliever.description>
+  <!--EN: Pain reliever-->
+  <PainReliever.label>Pain reliever</PainReliever.label>
+  <!--EN: Induce superovulation, causing the next ovulation to produce 1-4 extra eggs.
+
+May hasten the onset of menopause.-->
+  <SuperovulationInducingAgent.description>Induce superovulation, causing the next ovulation to produce 1-4 extra eggs.
+
+May hasten the onset of menopause.</SuperovulationInducingAgent.description>
+  <!--EN: Superovulation inducing agent-->
+  <SuperovulationInducingAgent.label>Superovulation inducing agent</SuperovulationInducingAgent.label>
+</LanguageData>

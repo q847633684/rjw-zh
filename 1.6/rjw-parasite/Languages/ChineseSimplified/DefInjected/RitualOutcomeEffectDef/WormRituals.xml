@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: moral guide present-->
+  <WormFeeding.comps.0.label>moral guide present</WormFeeding.comps.0.label>
+  <!--EN: participant count-->
+  <WormFeeding.comps.1.label>participant count</WormFeeding.comps.1.label>
+  <!--EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.-->
+  <WormFeeding.description>Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.</WormFeeding.description>
+  <!--EN: The {0} was terrible! The dead was fed to the worms clumsily.-->
+  <WormFeeding.outcomeChances.0.description>The {0} was terrible! The dead was fed to the worms clumsily.</WormFeeding.outcomeChances.0.description>
+  <!--EN: Terrible-->
+  <WormFeeding.outcomeChances.0.label>Terrible</WormFeeding.outcomeChances.0.label>
+  <!--EN: The {0} was dull. It was done, and that was all.-->
+  <WormFeeding.outcomeChances.1.description>The {0} was dull. It was done, and that was all.</WormFeeding.outcomeChances.1.description>
+  <!--EN: Dull-->
+  <WormFeeding.outcomeChances.1.label>Dull</WormFeeding.outcomeChances.1.label>
+  <!--EN: The {0} was good. The worms took the dead, and the faithful with them.-->
+  <WormFeeding.outcomeChances.2.description>The {0} was good. The worms took the dead, and the faithful with them.</WormFeeding.outcomeChances.2.description>
+  <!--EN: Good-->
+  <WormFeeding.outcomeChances.2.label>Good</WormFeeding.outcomeChances.2.label>
+  <!--EN: The {0} was wonderful! Nothing was lost.-->
+  <WormFeeding.outcomeChances.3.description>The {0} was wonderful! Nothing was lost.</WormFeeding.outcomeChances.3.description>
+  <!--EN: Great-->
+  <WormFeeding.outcomeChances.3.label>Great</WormFeeding.outcomeChances.3.label>
+  <!--EN: leader present-->
+  <WormKneading.comps.2.label>leader present</WormKneading.comps.2.label>
+  <!--EN: participant count-->
+  <WormKneading.comps.3.label>participant count</WormKneading.comps.3.label>
+  <!--EN: an altar-->
+  <WormKneading.comps.4.expectedThingLabelTip>an altar</WormKneading.comps.4.expectedThingLabelTip>
+  <!--EN: started at altar-->
+  <WormKneading.comps.4.label>started at altar</WormKneading.comps.4.label>
+  <!--EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.-->
+  <WormKneading.description>Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.</WormKneading.description>
+  <!--EN: The {0} was terrible! Nobody could find the rhythm.-->
+  <WormKneading.outcomeChances.0.description>The {0} was terrible! Nobody could find the rhythm.</WormKneading.outcomeChances.0.description>
+  <!--EN: Terrible-->
+  <WormKneading.outcomeChances.0.label>Terrible</WormKneading.outcomeChances.0.label>
+  <!--EN: The {0} was dull. Hands got tired and nothing stirred.-->
+  <WormKneading.outcomeChances.1.description>The {0} was dull. Hands got tired and nothing stirred.</WormKneading.outcomeChances.1.description>
+  <!--EN: Dull-->
+  <WormKneading.outcomeChances.1.label>Dull</WormKneading.outcomeChances.1.label>
+  <!--EN: The {0} was good. Everyone moved as one belly.-->
+  <WormKneading.outcomeChances.2.description>The {0} was good. Everyone moved as one belly.</WormKneading.outcomeChances.2.description>
+  <!--EN: Good-->
+  <WormKneading.outcomeChances.2.label>Good</WormKneading.outcomeChances.2.label>
+  <!--EN: The {0} was wonderful! The whole room moved as one.-->
+  <WormKneading.outcomeChances.3.description>The {0} was wonderful! The whole room moved as one.</WormKneading.outcomeChances.3.description>
+  <!--EN: Great-->
+  <WormKneading.outcomeChances.3.label>Great</WormKneading.outcomeChances.3.label>
+  <!--EN: moral guide present-->
+  <WormSeeding.comps.2.label>moral guide present</WormSeeding.comps.2.label>
+  <!--EN: participant count-->
+  <WormSeeding.comps.3.label>participant count</WormSeeding.comps.3.label>
+  <!--EN: an altar-->
+  <WormSeeding.comps.4.expectedThingLabelTip>an altar</WormSeeding.comps.4.expectedThingLabelTip>
+  <!--EN: started at altar-->
+  <WormSeeding.comps.4.label>started at altar</WormSeeding.comps.4.label>
+  <!--EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.-->
+  <WormSeeding.description>Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.</WormSeeding.description>
+  <!--EN: The {0} was terrible! The speech stumbled and the worms felt like an afterthought.-->
+  <WormSeeding.outcomeChances.0.description>The {0} was terrible! The speech stumbled and the worms felt like an afterthought.</WormSeeding.outcomeChances.0.description>
+  <!--EN: Terrible-->
+  <WormSeeding.outcomeChances.0.label>Terrible</WormSeeding.outcomeChances.0.label>
+  <!--EN: The {0} was dull. It did not feel holy.-->
+  <WormSeeding.outcomeChances.1.description>The {0} was dull. It did not feel holy.</WormSeeding.outcomeChances.1.description>
+  <!--EN: Dull-->
+  <WormSeeding.outcomeChances.1.label>Dull</WormSeeding.outcomeChances.1.label>
+  <!--EN: The {0} was good. The worms were felt in the room.-->
+  <WormSeeding.outcomeChances.2.description>The {0} was good. The worms were felt in the room.</WormSeeding.outcomeChances.2.description>
+  <!--EN: Good-->
+  <WormSeeding.outcomeChances.2.label>Good</WormSeeding.outcomeChances.2.label>
+  <!--EN: The {0} was wonderful! The worms took a new host and everyone felt them.-->
+  <WormSeeding.outcomeChances.3.description>The {0} was wonderful! The worms took a new host and everyone felt them.</WormSeeding.outcomeChances.3.description>
+  <!--EN: Great-->
+  <WormSeeding.outcomeChances.3.label>Great</WormSeeding.outcomeChances.3.label>
+</LanguageData>

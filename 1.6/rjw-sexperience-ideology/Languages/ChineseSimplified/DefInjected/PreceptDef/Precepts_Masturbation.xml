@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Masturbation is unacceptable morally.-->
+  <Masturbation_Abhorrent.description>Masturbation is unacceptable morally.</Masturbation_Abhorrent.description>
+  <!--EN: abhorrent-->
+  <Masturbation_Abhorrent.label>abhorrent</Masturbation_Abhorrent.label>
+  <!--EN: Masturbation is somewhat shameful.-->
+  <Masturbation_Disapproved.description>Masturbation is somewhat shameful.</Masturbation_Disapproved.description>
+  <!--EN: disapproved-->
+  <Masturbation_Disapproved.label>disapproved</Masturbation_Disapproved.label>
+</LanguageData>

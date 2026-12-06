@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Humpshroom infection: {0}-->
+  <HumpshroomBreastInfection.comps.0.discoverLetterLabel>Humpshroom infection: {0}</HumpshroomBreastInfection.comps.0.discoverLetterLabel>
+  <!--EN: Fungal spores from repeated humpshroom use have taken root in {0}'s breasts. The infection makes them swell, slowly at first and then much faster as it spreads. Every further humpshroom feeds it.
+
+If it reaches full strength it fuses with {0} permanently, and nothing can remove it after that. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works). Keep {0} off humpshrooms.-->
+  <HumpshroomBreastInfection.comps.0.discoverLetterText>Fungal spores from repeated humpshroom use have taken root in {0}'s breasts. The infection makes them swell, slowly at first and then much faster as it spreads. Every further humpshroom feeds it.
+
+If it reaches full strength it fuses with {0} permanently, and nothing can remove it after that. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works). Keep {0} off humpshrooms.</HumpshroomBreastInfection.comps.0.discoverLetterText>
+  <!--EN: Fungal spores have taken root in the breasts. They make them swell, faster and faster as the infection spreads, and will eventually fuse with the host permanently.-->
+  <HumpshroomBreastInfection.description>Fungal spores have taken root in the breasts. They make them swell, faster and faster as the infection spreads, and will eventually fuse with the host permanently.</HumpshroomBreastInfection.description>
+  <!--EN: humpshroom breast infection-->
+  <HumpshroomBreastInfection.label>humpshroom breast infection</HumpshroomBreastInfection.label>
+  <!--EN: spores-->
+  <HumpshroomBreastInfection.stages.0.label>spores</HumpshroomBreastInfection.stages.0.label>
+  <!--EN: budding-->
+  <HumpshroomBreastInfection.stages.1.label>budding</HumpshroomBreastInfection.stages.1.label>
+  <!--EN: swelling-->
+  <HumpshroomBreastInfection.stages.2.label>swelling</HumpshroomBreastInfection.stages.2.label>
+  <!--EN: fusing-->
+  <HumpshroomBreastInfection.stages.3.label>fusing</HumpshroomBreastInfection.stages.3.label>
+  <!--EN: The humpshroom infestation has become a permanent part of the breasts. Only a long operation with glitterworld medicine can remove it. The morphed breasts produce three times the normal amount of milk.-->
+  <HumpshroomBreastMorphed.description>The humpshroom infestation has become a permanent part of the breasts. Only a long operation with glitterworld medicine can remove it. The morphed breasts produce three times the normal amount of milk.</HumpshroomBreastMorphed.description>
+  <!--EN: humpshroom breasts morphed-->
+  <HumpshroomBreastMorphed.label>humpshroom breasts morphed</HumpshroomBreastMorphed.label>
+  <!--EN: permanent-->
+  <HumpshroomBreastMorphed.stages.0.label>permanent</HumpshroomBreastMorphed.stages.0.label>
+</LanguageData>

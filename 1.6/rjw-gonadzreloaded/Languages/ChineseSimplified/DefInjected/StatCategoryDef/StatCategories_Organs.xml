@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: condition-->
+  <Gonadz_StatCondition.label>condition</Gonadz_StatCondition.label>
+  <!--EN: what lives in them-->
+  <Gonadz_StatContents.label>what lives in them</Gonadz_StatContents.label>
+  <!--EN: egg storage-->
+  <Gonadz_StatEggStorage.label>egg storage</Gonadz_StatEggStorage.label>
+  <!--EN: egg production-->
+  <Gonadz_StatEggs.label>egg production</Gonadz_StatEggs.label>
+  <!--EN: fertility-->
+  <Gonadz_StatFertility.label>fertility</Gonadz_StatFertility.label>
+  <!--EN: fluids-->
+  <Gonadz_StatFluids.label>fluids</Gonadz_StatFluids.label>
+  <!--EN: hormones-->
+  <Gonadz_StatHormones.label>hormones</Gonadz_StatHormones.label>
+  <!--EN: organs-->
+  <Gonadz_StatOrgans.label>organs</Gonadz_StatOrgans.label>
+  <!--EN: the sack-->
+  <Gonadz_StatSack.label>the sack</Gonadz_StatSack.label>
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: How could they just... violate... that poor animal like that?-->
+  <SawBestiality_Abhorrent.stages.0.description>How could they just... violate... that poor animal like that?</SawBestiality_Abhorrent.stages.0.description>
+  <!--EN: horrified by bestiality-->
+  <SawBestiality_Abhorrent.stages.0.label>horrified by bestiality</SawBestiality_Abhorrent.stages.0.label>
+  <!--EN: Hope they don't make too much mess.-->
+  <SawBestiality_Acceptable.stages.0.description>Hope they don't make too much mess.</SawBestiality_Acceptable.stages.0.description>
+  <!--EN: witnessed bestiality-->
+  <SawBestiality_Acceptable.stages.0.label>witnessed bestiality</SawBestiality_Acceptable.stages.0.label>
+  <!--EN: That was animal abuse, plain and simple.-->
+  <SawBestiality_Disapproved.stages.0.description>That was animal abuse, plain and simple.</SawBestiality_Disapproved.stages.0.description>
+  <!--EN: upset about bestiality-->
+  <SawBestiality_Disapproved.stages.0.label>upset about bestiality</SawBestiality_Disapproved.stages.0.label>
+  <!--EN: The bond between us and our animals makes us strong.-->
+  <SawBestiality_Honorable.stages.0.description>The bond between us and our animals makes us strong.</SawBestiality_Honorable.stages.0.description>
+  <!--EN: approved of bestiality-->
+  <SawBestiality_Honorable.stages.0.label>approved of bestiality</SawBestiality_Honorable.stages.0.label>
+  <!--EN: Leave that poor thing alone!-->
+  <SawBestiality_Horrible.stages.0.description>Leave that poor thing alone!</SawBestiality_Horrible.stages.0.description>
+  <!--EN: disturbed by bestiality-->
+  <SawBestiality_Horrible.stages.0.label>disturbed by bestiality</SawBestiality_Horrible.stages.0.label>
+  <!--EN: They mated with some common beast! Disgraceful.-->
+  <SawBestiality_OrdinaryAnimal.stages.0.description>They mated with some common beast! Disgraceful.</SawBestiality_OrdinaryAnimal.stages.0.description>
+  <!--EN: displeased by common bestiality-->
+  <SawBestiality_OrdinaryAnimal.stages.0.label>displeased by common bestiality</SawBestiality_OrdinaryAnimal.stages.0.label>
+</LanguageData>

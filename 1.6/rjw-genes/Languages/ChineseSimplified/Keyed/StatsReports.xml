@@ -1,5 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <!--EN: Unable to geneticaly adapt or alter {PAWN_nameDef}'s genitals.-->
+  <RJW_Genes_GenitalsNotAlterable>无法通过基因改造或改变 {PAWN_nameDef} 的生殖器。</RJW_Genes_GenitalsNotAlterable>
   <!--EN: Pawn has a decent amount of children.-->
   <StatsReport_ManyChildren>角色有相当数量的孩子。</StatsReport_ManyChildren>
   <!--EN: Pawn doesn't have any children.-->

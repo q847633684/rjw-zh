@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: I was sure I was alone. I froze when I realized someone could see me.-->
+  <ELT_SexReaction_CaughtNecrophiliaMood.stages.0.description>I was sure I was alone. I froze when I realized someone could see me.</ELT_SexReaction_CaughtNecrophiliaMood.stages.0.description>
+  <!--EN: caught having sex with a corpse-->
+  <ELT_SexReaction_CaughtNecrophiliaMood.stages.0.label>caught having sex with a corpse</ELT_SexReaction_CaughtNecrophiliaMood.stages.0.label>
+  <!--EN: Someone saw me with the corpse. I feel ashamed thinking about what they must have made of it.-->
+  <ELT_SexReaction_CaughtNecrophiliaMood.stages.1.description>Someone saw me with the corpse. I feel ashamed thinking about what they must have made of it.</ELT_SexReaction_CaughtNecrophiliaMood.stages.1.description>
+  <!--EN: caught having sex with a corpse-->
+  <ELT_SexReaction_CaughtNecrophiliaMood.stages.1.label>caught having sex with a corpse</ELT_SexReaction_CaughtNecrophiliaMood.stages.1.label>
+  <!--EN: I keep replaying the moment they found me. I can hardly bear the thought of them looking at me again.-->
+  <ELT_SexReaction_CaughtNecrophiliaMood.stages.2.description>I keep replaying the moment they found me. I can hardly bear the thought of them looking at me again.</ELT_SexReaction_CaughtNecrophiliaMood.stages.2.description>
+  <!--EN: caught having sex with a corpse-->
+  <ELT_SexReaction_CaughtNecrophiliaMood.stages.2.label>caught having sex with a corpse</ELT_SexReaction_CaughtNecrophiliaMood.stages.2.label>
+  <!--EN: I keep seeing it when I close my eyes. I wish they'd let the dead rest.-->
+  <ELT_SexReaction_NecrophiliaMood.stages.0.description>I keep seeing it when I close my eyes. I wish they'd let the dead rest.</ELT_SexReaction_NecrophiliaMood.stages.0.description>
+  <!--EN: witnessed necrophilia-->
+  <ELT_SexReaction_NecrophiliaMood.stages.0.label>witnessed necrophilia</ELT_SexReaction_NecrophiliaMood.stages.0.label>
+  <!--EN: It bothered me to see them with a corpse. I wish they'd found a living partner.-->
+  <ELT_SexReaction_NecrophiliaMood.stages.1.description>It bothered me to see them with a corpse. I wish they'd found a living partner.</ELT_SexReaction_NecrophiliaMood.stages.1.description>
+  <!--EN: witnessed necrophilia-->
+  <ELT_SexReaction_NecrophiliaMood.stages.1.label>witnessed necrophilia</ELT_SexReaction_NecrophiliaMood.stages.1.label>
+  <!--EN: I was glad to see them enjoying themselves. As far as I could see, they weren't hurting anyone.-->
+  <ELT_SexReaction_NecrophiliaMood.stages.2.description>I was glad to see them enjoying themselves. As far as I could see, they weren't hurting anyone.</ELT_SexReaction_NecrophiliaMood.stages.2.description>
+  <!--EN: witnessed necrophilia-->
+  <ELT_SexReaction_NecrophiliaMood.stages.2.label>witnessed necrophilia</ELT_SexReaction_NecrophiliaMood.stages.2.label>
+  <!--EN: Well, there's a use for the morgue I hadn't considered.-->
+  <ELT_SexReaction_NecrophiliaMood.stages.3.description>Well, there's a use for the morgue I hadn't considered.</ELT_SexReaction_NecrophiliaMood.stages.3.description>
+  <!--EN: witnessed necrophilia-->
+  <ELT_SexReaction_NecrophiliaMood.stages.3.label>witnessed necrophilia</ELT_SexReaction_NecrophiliaMood.stages.3.label>
+  <!--EN: seen having sex with a corpse-->
+  <ELT_SexReaction_NecrophiliaOpinion.stages.0.label>seen having sex with a corpse</ELT_SexReaction_NecrophiliaOpinion.stages.0.label>
+  <!--EN: seen having sex with a corpse-->
+  <ELT_SexReaction_NecrophiliaOpinion.stages.1.label>seen having sex with a corpse</ELT_SexReaction_NecrophiliaOpinion.stages.1.label>
+  <!--EN: seen having sex with a corpse-->
+  <ELT_SexReaction_NecrophiliaOpinion.stages.2.label>seen having sex with a corpse</ELT_SexReaction_NecrophiliaOpinion.stages.2.label>
+  <!--EN: I'm relieved they're keeping quiet. I still tense up when I remember realizing someone was watching.-->
+  <ELT_SexReaction_SecretNecrophiliaParticipantMood.stages.0.description>I'm relieved they're keeping quiet. I still tense up when I remember realizing someone was watching.</ELT_SexReaction_SecretNecrophiliaParticipantMood.stages.0.description>
+  <!--EN: caught with a corpse-->
+  <ELT_SexReaction_SecretNecrophiliaParticipantMood.stages.0.label>caught with a corpse</ELT_SexReaction_SecretNecrophiliaParticipantMood.stages.0.label>
+  <!--EN: I wish I hadn't seen it. I've decided to keep quiet, though I still feel unsettled.-->
+  <ELT_SexReaction_SecretNecrophiliaWitnessMood.stages.0.description>I wish I hadn't seen it. I've decided to keep quiet, though I still feel unsettled.</ELT_SexReaction_SecretNecrophiliaWitnessMood.stages.0.description>
+  <!--EN: witnessed necrophilia-->
+  <ELT_SexReaction_SecretNecrophiliaWitnessMood.stages.0.label>witnessed necrophilia</ELT_SexReaction_SecretNecrophiliaWitnessMood.stages.0.label>
+  <!--EN: I let lust talk me into something I knew was wrong. I feel sick every time I remember it.-->
+  <ELT_SexReaction_UnseenNecrophilia_Abhorrent.stages.0.description>I let lust talk me into something I knew was wrong. I feel sick every time I remember it.</ELT_SexReaction_UnseenNecrophilia_Abhorrent.stages.0.description>
+  <!--EN: sex with a corpse-->
+  <ELT_SexReaction_UnseenNecrophilia_Abhorrent.stages.0.label>sex with a corpse</ELT_SexReaction_UnseenNecrophilia_Abhorrent.stages.0.label>
+  <!--EN: It was a quiet, pleasant moment. I still feel at peace when I think about it.-->
+  <ELT_SexReaction_UnseenNecrophilia_Approved.stages.0.description>It was a quiet, pleasant moment. I still feel at peace when I think about it.</ELT_SexReaction_UnseenNecrophilia_Approved.stages.0.description>
+  <!--EN: sex with a corpse-->
+  <ELT_SexReaction_UnseenNecrophilia_Approved.stages.0.label>sex with a corpse</ELT_SexReaction_UnseenNecrophilia_Approved.stages.0.label>
+  <!--EN: I was horny and went with the first impulse I had. I wish I'd found someone living.-->
+  <ELT_SexReaction_UnseenNecrophilia_Disapproved.stages.0.description>I was horny and went with the first impulse I had. I wish I'd found someone living.</ELT_SexReaction_UnseenNecrophilia_Disapproved.stages.0.description>
+  <!--EN: sex with a corpse-->
+  <ELT_SexReaction_UnseenNecrophilia_Disapproved.stages.0.label>sex with a corpse</ELT_SexReaction_UnseenNecrophilia_Disapproved.stages.0.label>
+  <!--EN: I wanted it and told myself it didn't matter. I can't stop thinking about how easily I talked myself into it.-->
+  <ELT_SexReaction_UnseenNecrophilia_Horrible.stages.0.description>I wanted it and told myself it didn't matter. I can't stop thinking about how easily I talked myself into it.</ELT_SexReaction_UnseenNecrophilia_Horrible.stages.0.description>
+  <!--EN: sex with a corpse-->
+  <ELT_SexReaction_UnseenNecrophilia_Horrible.stages.0.label>sex with a corpse</ELT_SexReaction_UnseenNecrophilia_Horrible.stages.0.label>
+</LanguageData>

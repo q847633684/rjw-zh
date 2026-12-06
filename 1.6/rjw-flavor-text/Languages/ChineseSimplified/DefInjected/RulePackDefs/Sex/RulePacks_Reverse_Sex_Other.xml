@@ -3,7 +3,7 @@
   <!--EN: sent->[INITIATOR_nameDef] [fucked], [reaction].-->
   <BreastjobReverseRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef] [fucked]，[reaction]。</BreastjobReverseRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] [fucked2] and [action].-->
-  <BreastjobReverseRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [fucked2] 并 [action]。</BreastjobReverseRP.rulePack.rulesStrings.1>
+  <BreastjobReverseRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [fucked2]并[action]。</BreastjobReverseRP.rulePack.rulesStrings.1>
   <!--EN: adjective->passionately-->
   <BreastjobReverseRP.rulePack.rulesStrings.10>adjective->充满激情地</BreastjobReverseRP.rulePack.rulesStrings.10>
   <!--EN: adjective->tenderly-->
@@ -47,8 +47,8 @@
   <!--EN: adjective->heatedly-->
   <BreastjobReverseRP.rulePack.rulesStrings.9>adjective->热烈地</BreastjobReverseRP.rulePack.rulesStrings.9>
 
-  <!--EN: sent->[RECIPIENT_nameDef] had [adjective] sex with [INITIATOR_nameDef].-->
-  <DefaultSexReverseRP.rulePack.rulesStrings.0>sent->[RECIPIENT_nameDef] 与 [INITIATOR_nameDef] 进行了[adjective]的性爱。</DefaultSexReverseRP.rulePack.rulesStrings.0>
+  <!--EN: sent->[RECIPIENT_nameDef]与[INITIATOR_nameDef][adjective]地做爱。-->
+  <DefaultSexReverseRP.rulePack.rulesStrings.0>sent->[RECIPIENT_nameDef]与[INITIATOR_nameDef][adjective]地做爱。</DefaultSexReverseRP.rulePack.rulesStrings.0>
   <!--EN: adjective->loving-->
   <DefaultSexReverseRP.rulePack.rulesStrings.1>adjective->充满爱意</DefaultSexReverseRP.rulePack.rulesStrings.1>
   <!--EN: adjective->rough-->
@@ -99,10 +99,10 @@
   <!--EN: adjective->tender-->
   <FootjobReverseRP.rulePack.rulesStrings.9>adjective->温柔</FootjobReverseRP.rulePack.rulesStrings.9>
 
-  <!--EN: sent->[RECIPIENT_nameDef] rode in [INITIATOR_nameDef]'s lap.-->
-  <MainReverseRP.rulePack.rulesStrings.0>sent->[RECIPIENT_nameDef] 坐在 [INITIATOR_nameDef] 腿上扭动。</MainReverseRP.rulePack.rulesStrings.0>
+  <!--EN: sent->[RECIPIENT_nameDef]坐在[INITIATOR_nameDef]腿上扭动。-->
+  <MainReverseRP.rulePack.rulesStrings.0>sent->[RECIPIENT_nameDef]坐在[INITIATOR_nameDef]腿上扭动。</MainReverseRP.rulePack.rulesStrings.0>
   <!--EN: sent->[RECIPIENT_nameDef] teased [INITIATOR_nameDef] until [INITIATOR_pronoun] couldn't take it anymore and ravished [RECIPIENT_objective].-->
-  <MainReverseRP.rulePack.rulesStrings.1>sent->[RECIPIENT_nameDef] 挑逗 [INITIATOR_nameDef] 直到 [INITIATOR_pronoun] 无法忍受并占有了 [RECIPIENT_objective]。</MainReverseRP.rulePack.rulesStrings.1>
+  <MainReverseRP.rulePack.rulesStrings.1>sent->[RECIPIENT_nameDef]挑逗着[INITIATOR_nameDef]，直到[INITIATOR_pronoun]再也忍不下去，狠狠地占有了[RECIPIENT_objective]。</MainReverseRP.rulePack.rulesStrings.1>
   <!--EN: sent->[RECIPIENT_nameDef] tackled [INITIATOR_nameDef] down and pounded [RECIPIENT_objective] into the bed.-->
-  <MainReverseRP.rulePack.rulesStrings.2>sent->[RECIPIENT_nameDef] 扑倒 [INITIATOR_nameDef] 并猛烈地撞击 [RECIPIENT_objective] 陷入床中。</MainReverseRP.rulePack.rulesStrings.2>
+  <MainReverseRP.rulePack.rulesStrings.2>sent->[RECIPIENT_nameDef]把[INITIATOR_nameDef]扑倒在床上，狠狠地顶弄着[RECIPIENT_objective]。</MainReverseRP.rulePack.rulesStrings.2>
 </LanguageData>

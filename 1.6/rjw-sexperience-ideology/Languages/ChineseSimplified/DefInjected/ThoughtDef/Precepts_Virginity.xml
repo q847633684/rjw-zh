@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: slut-->
+  <Virgin_OnlyForSpouse_Know_Taken.stages.0.label>slut</Virgin_OnlyForSpouse_Know_Taken.stages.0.label>
+  <!--EN: I am no longer a virgin.-->
+  <Virgin_Precious_Taken.stages.0.description>I am no longer a virgin.</Virgin_Precious_Taken.stages.0.description>
+  <!--EN: Lost virginity to {0}-->
+  <Virgin_Precious_Taken.stages.0.label>Lost virginity to {0}</Virgin_Precious_Taken.stages.0.label>
+  <!--EN: I am no longer a virgin.-->
+  <Virgin_Precious_Taken.stages.1.description>I am no longer a virgin.</Virgin_Precious_Taken.stages.1.description>
+  <!--EN: Lost virginity to {0}-->
+  <Virgin_Precious_Taken.stages.1.label>Lost virginity to {0}</Virgin_Precious_Taken.stages.1.label>
+  <!--EN: I am no longer a virgin.-->
+  <Virgin_Precious_Taken.stages.2.description>I am no longer a virgin.</Virgin_Precious_Taken.stages.2.description>
+  <!--EN: Lost virginity to {0}-->
+  <Virgin_Precious_Taken.stages.2.label>Lost virginity to {0}</Virgin_Precious_Taken.stages.2.label>
+  <!--EN: I gave my virginity to my love.-->
+  <Virgin_Precious_Taken.stages.3.description>I gave my virginity to my love.</Virgin_Precious_Taken.stages.3.description>
+  <!--EN: Gave virginity to {0}-->
+  <Virgin_Precious_Taken.stages.3.label>Gave virginity to {0}</Virgin_Precious_Taken.stages.3.label>
+  <!--EN: My virginity was taken forcefully.-->
+  <Virgin_Precious_Taken_Forcefully.stages.0.description>My virginity was taken forcefully.</Virgin_Precious_Taken_Forcefully.stages.0.description>
+  <!--EN: Virginity stolen-->
+  <Virgin_Precious_Taken_Forcefully.stages.0.label>Virginity stolen</Virgin_Precious_Taken_Forcefully.stages.0.label>
+  <!--EN: Finally!-->
+  <Virgin_Shameful_Taken.stages.0.description>Finally!</Virgin_Shameful_Taken.stages.0.description>
+  <!--EN: Lost virginity to {0}-->
+  <Virgin_Shameful_Taken.stages.0.label>Lost virginity to {0}</Virgin_Shameful_Taken.stages.0.label>
+  <!--EN: Finally!-->
+  <Virgin_Shameful_Taken.stages.1.description>Finally!</Virgin_Shameful_Taken.stages.1.description>
+  <!--EN: Lost virginity to {0}-->
+  <Virgin_Shameful_Taken.stages.1.label>Lost virginity to {0}</Virgin_Shameful_Taken.stages.1.label>
+  <!--EN: Finally!-->
+  <Virgin_Shameful_Taken.stages.2.description>Finally!</Virgin_Shameful_Taken.stages.2.description>
+  <!--EN: Lost virginity to {0}-->
+  <Virgin_Shameful_Taken.stages.2.label>Lost virginity to {0}</Virgin_Shameful_Taken.stages.2.label>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Hyperfertility enhances the body's natural reproductive functions. Pregnancy is significantly more likely.-->
+  <RJW_FertPill.description>超生育力增强身体的自然生殖机能，怀孕概率显著升高。</RJW_FertPill.description>
+  <!--EN: fertpill-->
+  <RJW_FertPill.label>排卵药物</RJW_FertPill.label>
+  <!--EN: Hyperfertility-->
+  <RJW_FertPill.stages.0.label>高生育率</RJW_FertPill.stages.0.label>
+</LanguageData>

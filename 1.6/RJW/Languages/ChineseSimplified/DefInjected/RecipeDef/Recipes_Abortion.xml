@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Safely neutralize mechanoid nanites.-->
+  <RJW_AbortionMech.description>安全中和纳米机械。</RJW_AbortionMech.description>
+  <!--EN: Neutralize mechanoid-->
+  <RJW_AbortionMech.label>中和机械胚胎</RJW_AbortionMech.label>
+  <!--EN: Hack mechanoid AI, cutting it off from the global mechanoid AI, resulting in a docile (unless provoked) mechanoid.-->
+  <RJW_HackMech.description>入侵机械体AI，使其脱离全球机械体网络，得到一头温顺的机械体（除非被激怒）。</RJW_HackMech.description>
+  <!--EN: Hacking mechanoid.-->
+  <RJW_HackMech.jobString>破解机械。</RJW_HackMech.jobString>
+  <!--EN: Hack mechanoid-->
+  <RJW_HackMech.label>破解机械</RJW_HackMech.label>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A cluster of small invader tentacle eggs, pumped into the womb by an invader tentacle parasite (the number after the name is how many). The eggs will be laid within a day and each hatches into a new tentacle.-->
+  <TentacleEgg.description>A cluster of small invader tentacle eggs, pumped into the womb by an invader tentacle parasite (the number after the name is how many). The eggs will be laid within a day and each hatches into a new tentacle.</TentacleEgg.description>
+  <!--EN: invader tentacle egg-->
+  <TentacleEgg.label>invader tentacle egg</TentacleEgg.label>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Addicted to Prolactin. Must satisfy need regularly or lactation severity will decay; when satisfied, severity does not decay.-->
+  <EM_Prolactin_Addiction.description>Addicted to Prolactin. Must satisfy need regularly or lactation severity will decay; when satisfied, severity does not decay.</EM_Prolactin_Addiction.description>
+  <!--EN: satisfied-->
+  <EM_Prolactin_Addiction.stages.0.label>satisfied</EM_Prolactin_Addiction.stages.0.label>
+  <!--EN: withdrawal-->
+  <EM_Prolactin_Addiction.stages.1.label>withdrawal</EM_Prolactin_Addiction.stages.1.label>
+  <!--EN: Short-term euphoria from Prolactin; slight impairment to coordination and awareness.-->
+  <EM_Prolactin_High.description>Short-term euphoria from Prolactin; slight impairment to coordination and awareness.</EM_Prolactin_High.description>
+  <!--EN: Developing tolerance to Prolactin. Reduces drug effect and increases daily lactation severity decay.-->
+  <EM_Prolactin_Tolerance.description>Developing tolerance to Prolactin. Reduces drug effect and increases daily lactation severity decay.</EM_Prolactin_Tolerance.description>
+  <!--EN: small tolerance-->
+  <EM_Prolactin_Tolerance.stages.0.label>small tolerance</EM_Prolactin_Tolerance.stages.0.label>
+  <!--EN: moderate tolerance-->
+  <EM_Prolactin_Tolerance.stages.1.label>moderate tolerance</EM_Prolactin_Tolerance.stages.1.label>
+  <!--EN: high tolerance-->
+  <EM_Prolactin_Tolerance.stages.2.label>high tolerance</EM_Prolactin_Tolerance.stages.2.label>
+  <!--EN: Triggered by lactating drugs or birth. Duration is determined by internal lactation amount L and daily decay, not vanilla severity. Milk fills left/right breast pools and can be milked or suckled; when full, flow is reduced and excess recedes while adding to nutrition. Milking or suckling temporarily increases flow (letdown reflex); starvation stops production. Permanent lactation gene or settings can make it ongoing.-->
+  <Lactating.description>Triggered by lactating drugs or birth. Duration is determined by internal lactation amount L and daily decay, not vanilla severity. Milk fills left/right breast pools and can be milked or suckled; when full, flow is reduced and excess recedes while adding to nutrition. Milking or suckling temporarily increases flow (letdown reflex); starvation stops production. Permanent lactation gene or settings can make it ongoing.</Lactating.description>
+</LanguageData>

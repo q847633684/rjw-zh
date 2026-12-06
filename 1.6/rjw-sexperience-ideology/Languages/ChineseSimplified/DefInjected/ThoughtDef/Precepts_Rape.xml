@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: I raped someone. I shouldn't do that.-->
+  <Rape_Abhorrent.stages.0.description>I raped someone. I shouldn't do that.</Rape_Abhorrent.stages.0.description>
+  <!--EN: raped someone-->
+  <Rape_Abhorrent.stages.0.label>raped someone</Rape_Abhorrent.stages.0.label>
+  <!--EN: I raped someone. I shouldn't do that.-->
+  <Rape_Disapproved.stages.0.description>I raped someone. I shouldn't do that.</Rape_Disapproved.stages.0.description>
+  <!--EN: raped someone-->
+  <Rape_Disapproved.stages.0.label>raped someone</Rape_Disapproved.stages.0.label>
+  <!--EN: I raped someone. I shouldn't do that.-->
+  <Rape_Horrible.stages.0.description>I raped someone. I shouldn't do that.</Rape_Horrible.stages.0.description>
+  <!--EN: raped someone-->
+  <Rape_Horrible.stages.0.label>raped someone</Rape_Horrible.stages.0.label>
+  <!--EN: raped someone-->
+  <Rape_Know_Abhorrent.stages.0.label>raped someone</Rape_Know_Abhorrent.stages.0.label>
+  <!--EN: raped someone-->
+  <Rape_Know_Disapproved.stages.0.label>raped someone</Rape_Know_Disapproved.stages.0.label>
+  <!--EN: raped someone-->
+  <Rape_Know_Honorable.stages.0.label>raped someone</Rape_Know_Honorable.stages.0.label>
+  <!--EN: raped someone-->
+  <Rape_Know_Horrible.stages.0.label>raped someone</Rape_Know_Horrible.stages.0.label>
+</LanguageData>

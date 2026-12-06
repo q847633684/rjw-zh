@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: sent->[INITIATOR_nameDef][fucked] [reaction].-->
-  <BreastjobRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef][被乳交] [反应].</BreastjobRP.rulePack.rulesStrings.0>
+  <BreastjobRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef][fucked] [reaction]。</BreastjobRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] [reaction2] [fucked2].-->
-  <BreastjobRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [反应2] [被乳交2].</BreastjobRP.rulePack.rulesStrings.1>
+  <BreastjobRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [reaction2] [fucked2]。</BreastjobRP.rulePack.rulesStrings.1>
   <!--EN: adjective->passionately-->
   <BreastjobRP.rulePack.rulesStrings.10>adjective->激情地</BreastjobRP.rulePack.rulesStrings.10>
   <!--EN: adjective->tenderly-->
@@ -47,9 +47,9 @@
   <!--EN: adjective->heatedly-->
   <BreastjobRP.rulePack.rulesStrings.9>adjective->激烈地</BreastjobRP.rulePack.rulesStrings.9>
   <!--EN: sent->[INITIATOR_nameDef][fucked] [reaction].-->
-  <FootjobRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef][被足交] [反应].</FootjobRP.rulePack.rulesStrings.0>
+  <FootjobRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef][fucked] [reaction]。</FootjobRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] [action] and [fucked2].-->
-  <FootjobRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [动作]并[被足交2].</FootjobRP.rulePack.rulesStrings.1>
+  <FootjobRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [action]并[fucked2]。</FootjobRP.rulePack.rulesStrings.1>
   <!--EN: adjective->tender-->
   <FootjobRP.rulePack.rulesStrings.10>adjective->温柔的</FootjobRP.rulePack.rulesStrings.10>
   <!--EN: fucked-> received a footjob [RECIPIENT_nameDef]-->
@@ -85,7 +85,7 @@
   <!--EN: adjective->passionate-->
   <FootjobRP.rulePack.rulesStrings.9>adjective->激情的</FootjobRP.rulePack.rulesStrings.9>
   <!--EN: sent->[INITIATOR_nameDef] and [RECIPIENT_nameDef] held hands [adjective].-->
-  <MutualHandholdingRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]和[RECIPIENT_nameDef][形容词]地牵着手。</MutualHandholdingRP.rulePack.rulesStrings.0>
+  <MutualHandholdingRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]并[RECIPIENT_nameDef] held hands [adjective]。</MutualHandholdingRP.rulePack.rulesStrings.0>
   <!--EN: adjective->lovingly-->
   <MutualHandholdingRP.rulePack.rulesStrings.1>adjective->充满爱意地</MutualHandholdingRP.rulePack.rulesStrings.1>
   <!--EN: adjective->tenderly-->
@@ -95,7 +95,7 @@
   <!--EN: adjective->pationately-->
   <MutualHandholdingRP.rulePack.rulesStrings.4>adjective->深情地</MutualHandholdingRP.rulePack.rulesStrings.4>
   <!--EN: sent->[INITIATOR_nameDef] and [RECIPIENT_nameDef] [adjective] intertwined tails.-->
-  <MutualTailholdingRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]和[RECIPIENT_nameDef][形容词]地缠绕着尾巴。</MutualTailholdingRP.rulePack.rulesStrings.0>
+  <MutualTailholdingRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]并[RECIPIENT_nameDef] [adjective] intertwined tails。</MutualTailholdingRP.rulePack.rulesStrings.0>
   <!--EN: adjective->lovingly-->
   <MutualTailholdingRP.rulePack.rulesStrings.1>adjective->充满爱意地</MutualTailholdingRP.rulePack.rulesStrings.1>
   <!--EN: adjective->tenderly-->
@@ -104,8 +104,8 @@
   <MutualTailholdingRP.rulePack.rulesStrings.3>adjective->轻轻地</MutualTailholdingRP.rulePack.rulesStrings.3>
   <!--EN: adjective->pationately-->
   <MutualTailholdingRP.rulePack.rulesStrings.4>adjective->深情地</MutualTailholdingRP.rulePack.rulesStrings.4>
-  <!--EN: sent->[INITIATOR_nameDef] had [adjective] sex with [RECIPIENT_nameDef].-->
-  <OtherSexRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]和[RECIPIENT_nameDef]进行了[形容词]的性爱。</OtherSexRP.rulePack.rulesStrings.0>
+  <!--EN: sent->[INITIATOR_nameDef]与[RECIPIENT_nameDef][adjective]地做爱。-->
+  <OtherSexRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]与[RECIPIENT_nameDef][adjective]地做爱。</OtherSexRP.rulePack.rulesStrings.0>
   <!--EN: adjective->loving-->
   <OtherSexRP.rulePack.rulesStrings.1>adjective->充满爱意的</OtherSexRP.rulePack.rulesStrings.1>
   <!--EN: adjective->rough-->
@@ -119,9 +119,9 @@
   <!--EN: adjective->slow and steamy-->
   <OtherSexRP.rulePack.rulesStrings.6>adjective->缓慢而火热的</OtherSexRP.rulePack.rulesStrings.6>
   <!--EN: sent->[INITIATOR_nameDef] and [RECIPIENT_nameDef] [fucked], [acton].-->
-  <ScissoringRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]和[RECIPIENT_nameDef][股交着]，[动作].</ScissoringRP.rulePack.rulesStrings.0>
+  <ScissoringRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]并[RECIPIENT_nameDef] [fucked]，[acton]。</ScissoringRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] [fucked2] and [reaction].-->
-  <ScissoringRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef][股交2]并[反应].</ScissoringRP.rulePack.rulesStrings.1>
+  <ScissoringRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [fucked2]并[reaction]。</ScissoringRP.rulePack.rulesStrings.1>
   <!--EN: fucked->scissored-->
   <ScissoringRP.rulePack.rulesStrings.10>fucked->股交着</ScissoringRP.rulePack.rulesStrings.10>
   <!--EN: action->rubbing against each other until their slick mingled-->
@@ -143,7 +143,7 @@
   <!--EN: reaction2->moaned and arched against [INITIATOR_nameDef]-->
   <ScissoringRP.rulePack.rulesStrings.19>reaction2->呻吟着弓起身体贴向[INITIATOR_nameDef]</ScissoringRP.rulePack.rulesStrings.19>
   <!--EN: sent->[RECIPIENT_nameDef] [reaction2] [fucked3].-->
-  <ScissoringRP.rulePack.rulesStrings.2>sent->[RECIPIENT_nameDef] [反应2] [股交3].</ScissoringRP.rulePack.rulesStrings.2>
+  <ScissoringRP.rulePack.rulesStrings.2>sent->[RECIPIENT_nameDef] [reaction2] [fucked3]。</ScissoringRP.rulePack.rulesStrings.2>
   <!--EN: reaction2->gasped and pushed against [INITIATOR_nameDef]-->
   <ScissoringRP.rulePack.rulesStrings.20>reaction2->喘息着推向[INITIATOR_nameDef]</ScissoringRP.rulePack.rulesStrings.20>
   <!--EN: fucked3->as the friction between their crisscrossed legs overwhelmed [RECIPIENT_objective] with pleasure-->

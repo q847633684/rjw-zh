@@ -1,0 +1,395 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VaginalSexReverseRP.rulePack.rulesStrings>
+    <!--EN: sent->[INITIATOR_nameDef] [action], [fucked].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [action]，[fucked]。</li>
+    <!--EN: sent->[INITIATOR_nameDef] [fucked2] and [reaction].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [fucked2]并[reaction]。</li>
+    <!--EN: sent->[INITIATOR_nameDef] [action2] as [fucked3].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [action2]，当[fucked3]时。</li>
+    <!--EN: vagina->vagina-->
+    <li>vagina-&gt;阴道</li>
+    <!--EN: vagina->pussy-->
+    <li>vagina-&gt;小穴</li>
+    <!--EN: vagina->slit-->
+    <li>vagina-&gt;肉缝</li>
+    <!--EN: vagina->sheath-->
+    <li>vagina-&gt;肉鞘</li>
+    <!--EN: penis->dick-->
+    <li>penis-&gt;鸡巴</li>
+    <!--EN: penis->cock-->
+    <li>penis-&gt;肉棒</li>
+    <!--EN: penis->length-->
+    <li>penis-&gt;阳物</li>
+    <!--EN: penis->member-->
+    <li>penis-&gt;阳具</li>
+    <!--EN: adjective->thoroughly-->
+    <li>adjective-&gt;彻底地</li>
+    <!--EN: adjective->deeply-->
+    <li>adjective-&gt;深深地</li>
+    <!--EN: adjective->lovingly-->
+    <li>adjective-&gt;充满爱意地</li>
+    <!--EN: adjective->readily-->
+    <li>adjective-&gt;欣然地</li>
+    <!--EN: adjective->heatedly-->
+    <li>adjective-&gt;热烈地</li>
+    <!--EN: adjective->passionately-->
+    <li>adjective-&gt;充满激情地</li>
+    <!--EN: adjective->tenderly-->
+    <li>adjective-&gt;温柔地</li>
+    <!--EN: adjective->fervently-->
+    <li>adjective-&gt;狂热地</li>
+    <!--EN: adjective->steadily-->
+    <li>adjective-&gt;稳定地</li>
+    <!--EN: adjective->slowly and delibrately-->
+    <li>adjective-&gt;缓慢而刻意地</li>
+    <!--EN: action->shuddered around [RECIPIENT_nameDef]-->
+    <li>action-&gt;身体在[RECIPIENT_nameDef]周围颤抖</li>
+    <!--EN: action->spread [INITIATOR_possessive] legs invitingly for [RECIPIENT_nameDef]-->
+    <li>action-&gt;为[RECIPIENT_nameDef]邀请般地张开[INITIATOR_possessive]双腿</li>
+    <!--EN: action->kept begging [RECIPIENT_nameDef] to go faster-->
+    <li>action-&gt;不停地求[RECIPIENT_nameDef]再快点</li>
+    <!--EN: fucked->clutching at [RECIPIENT_objective] as [RECIPIENT_pronoun] [adjective] fucked [INITIATOR_possessive] pussy-->
+    <li>fucked-&gt;紧紧抓住[RECIPIENT_objective]，而[RECIPIENT_pronoun][adjective]地操着[INITIATOR_possessive]的小穴</li>
+    <!--EN: fucked->getting [RECIPIENT_objective] to rut into [INITIATOR_possessive] [vagina] in mindless pleasure-->
+    <li>fucked-&gt;让[RECIPIENT_objective]沉浸在毫无理智的快感中，猛干着[INITIATOR_possessive]的[vagina]</li>
+    <!--EN: fucked->moaning as [RECIPIENT_pronoun] thrust deep into [INITIATOR_possessive] [vagina]-->
+    <li>fucked-&gt;当[RECIPIENT_pronoun]深深插入[INITIATOR_possessive]的[vagina]时呻吟着</li>
+    <!--EN: fucked2->took [RECIPIENT_nameDef]'s [penis] in [INITIATOR_possessive] [vagina]-->
+    <li>fucked2-&gt;用[INITIATOR_possessive]的[vagina]容纳了[RECIPIENT_nameDef]的[penis]</li>
+    <!--EN: fucked2->sank onto [RECIPIENT_nameDef]'s [penis]-->
+    <li>fucked2-&gt;坐到了[RECIPIENT_nameDef]的[penis]上</li>
+    <!--EN: reaction->got deeply and thoroughly fucked-->
+    <li>reaction-&gt;被深深地、彻底地操了</li>
+    <!--EN: reaction->desperately pleaded to be filled-->
+    <li>reaction-&gt;绝望地恳求被填满</li>
+    <!--EN: reaction->had [RECIPIENT_objective] crying out [INITIATOR_possessive] name-->
+    <li>reaction-&gt;让[RECIPIENT_objective]喊出了[INITIATOR_possessive]的名字</li>
+    <!--EN: action2->cried out at [RECIPIENT_nameDef]’s every thrust-->
+    <li>action2-&gt;随着[RECIPIENT_nameDef]的每一次抽插而呼喊</li>
+    <!--EN: action2->couldn’t look away from [RECIPIENT_nameDef]’s face-->
+    <li>action2-&gt;无法将视线从[RECIPIENT_nameDef]的脸上移开</li>
+    <!--EN: action2->felt [RECIPIENT_nameDef]’s loving caresses-->
+    <li>action2-&gt;感受着[RECIPIENT_nameDef]充满爱意的抚摸</li>
+    <!--EN: fucked3->[RECIPIENT_possessive] [penis] filled [INITIATOR_objective] up again and again-->
+    <li>fucked3-&gt;[RECIPIENT_possessive]的[penis]一次又一次地填满[INITIATOR_objective]</li>
+    <!--EN: fucked3->[RECIPIENT_pronoun] buried [RECIPIENT_objective]self in [INITIATOR_possessive] heat-->
+    <li>fucked3-&gt;[RECIPIENT_pronoun]将自己埋入[INITIATOR_possessive]的火热之中</li>
+    <!--EN: fucked3->[RECIPIENT_pronoun] [adjective] fucked [INITIATOR_possessive] [vagina]-->
+    <li>fucked3-&gt;[RECIPIENT_pronoun][adjective]地操着[INITIATOR_possessive]的[vagina]</li>
+  </VaginalSexReverseRP.rulePack.rulesStrings>
+  <AnalSexReverseRP.rulePack.rulesStrings>
+    <!--EN: sent->[INITIATOR_nameDef] [action], [fucked].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [action]，[fucked]。</li>
+    <!--EN: sent->[INITIATOR_nameDef] [fucked2] and [reaction].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [fucked2]并[reaction]。</li>
+    <!--EN: sent->[INITIATOR_nameDef][reaction2] as [fucked3].-->
+    <li>sent-&gt;[INITIATOR_nameDef][reaction2]，当[fucked3]时。</li>
+    <!--EN: anus->ass-->
+    <li>anus-&gt;屁股</li>
+    <!--EN: anus->hole-->
+    <li>anus-&gt;穴</li>
+    <!--EN: penis->dick-->
+    <li>penis-&gt;鸡巴</li>
+    <!--EN: penis->cock-->
+    <li>penis-&gt;肉棒</li>
+    <!--EN: penis->length-->
+    <li>penis-&gt;阳物</li>
+    <!--EN: penis->member-->
+    <li>penis-&gt;阳具</li>
+    <!--EN: adjective->thoroughly-->
+    <li>adjective-&gt;彻底地</li>
+    <!--EN: adjective->deeply-->
+    <li>adjective-&gt;深深地</li>
+    <!--EN: adjective->lovingly-->
+    <li>adjective-&gt;充满爱意地</li>
+    <!--EN: adjective->roughly-->
+    <li>adjective-&gt;粗暴地</li>
+    <!--EN: adjective->heatedly-->
+    <li>adjective-&gt;热烈地</li>
+    <!--EN: adjective->passionately-->
+    <li>adjective-&gt;充满激情地</li>
+    <!--EN: adjective->fervently-->
+    <li>adjective-&gt;狂热地</li>
+    <!--EN: adjective->steadily-->
+    <li>adjective-&gt;稳定地</li>
+    <!--EN: adjective->vigorously-->
+    <li>adjective-&gt;用力地</li>
+    <!--EN: adjective->slowly and delibrately-->
+    <li>adjective-&gt;缓慢而刻意地</li>
+    <!--EN: action->called out [RECIPIENT_nameDef]'s name-->
+    <li>action-&gt;喊出了[RECIPIENT_nameDef]的名字</li>
+    <!--EN: action->begged for [RECIPIENT_nameDef]'s dick-->
+    <li>action-&gt;祈求[RECIPIENT_nameDef]的肉棒</li>
+    <!--EN: action->spread [INITIATOR_objective]self open for [RECIPIENT_nameDef]-->
+    <li>action-&gt;为[RECIPIENT_nameDef]敞开自己</li>
+    <!--EN: fucked->biting back a moan as [RECIPIENT_pronoun] thrust into [INITIATOR_possessive] [anus]-->
+    <li>fucked-&gt;当[RECIPIENT_pronoun]插入[INITIATOR_possessive]的[anus]时，忍住呻吟</li>
+    <!--EN: fucked->taking every inch of [RECIPIENT_objective] in [INITIATOR_possessive] [anus]-->
+    <li>fucked-&gt;用[INITIATOR_possessive]的[anus]吞下[RECIPIENT_objective]的每一寸</li>
+    <!--EN: fucked->getting [RECIPIENT_objective] to [adjective] fuck [INITIATOR_possessive] [anus]-->
+    <li>fucked-&gt;让[RECIPIENT_objective][adjective]操弄[INITIATOR_possessive]的[anus]</li>
+    <!--EN: fucked2->took [RECIPIENT_nameDef]'s [penis] in [INITIATOR_possessive] [anus]-->
+    <li>fucked2-&gt;用[INITIATOR_possessive]的[anus]容纳了[RECIPIENT_nameDef]的[penis]</li>
+    <!--EN: fucked2->sank onto [RECIPIENT_nameDef]'s [penis]-->
+    <li>fucked2-&gt;坐到了[RECIPIENT_nameDef]的[penis]上</li>
+    <!--EN: reaction->gasped out how good it felt-->
+    <li>reaction-&gt;倒吸着气说感觉有多好</li>
+    <!--EN: reaction->got fucked out of [INITIATOR_possessive] mind-->
+    <li>reaction-&gt;被干得意乱情迷</li>
+    <!--EN: reaction->told [RECIPIENT_nameDef] exactly how [INITIATOR_pronoun] likes to be fucked-->
+    <li>reaction-&gt;确切地告诉[RECIPIENT_nameDef][INITIATOR_pronoun]喜欢被怎样操弄</li>
+    <!--EN: reaction2-> felt [INITIATOR_possessive] heart race-->
+    <li>reaction2-&gt;感到[INITIATOR_possessive]心跳加速</li>
+    <!--EN: reaction2-> fumbled to get [INITIATOR_objective]self off-->
+    <li>reaction2-&gt;笨拙地试图让自己释放</li>
+    <!--EN: reaction2->’s mind went blank-->
+    <li>reaction2-&gt;大脑一片空白</li>
+    <!--EN: fucked3->[RECIPIENT_nameDef] whispered dirty promises and [adjective] fucked [INITIATOR_possessive] [anus]-->
+    <li>fucked3-&gt;[RECIPIENT_nameDef]低语着下流的承诺，[adjective]操着[INITIATOR_possessive]的[anus]</li>
+    <!--EN: fucked3->[RECIPIENT_nameDef] lovingly slapped [INITIATOR_possessive] [anus] before [adjective] pounding it-->
+    <li>fucked3-&gt;[RECIPIENT_nameDef]充满爱意地拍打了[INITIATOR_possessive]的[anus]，然后[adjective]猛干起来</li>
+    <!--EN: fucked3->[RECIPIENT_nameDef] thrust into [INITIATOR_possessive] [anus], setting a fast, demanding rhythm-->
+    <li>fucked3-&gt;[RECIPIENT_nameDef]插入[INITIATOR_possessive]的[anus]，建立起快速而霸道的节奏</li>
+  </AnalSexReverseRP.rulePack.rulesStrings>
+  <DoublePenetrationReverseRP.rulePack.rulesStrings>
+    <!--EN: sent->[INITIATOR_nameDef] [action] [fucked].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [action] [fucked]。</li>
+    <!--EN: sent->[INITIATOR_nameDef] [reaction] as [fucked2].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [reaction]，当[fucked2]。</li>
+    <!--EN: sent->[INITIATOR_nameDef] [fucked3], [reaction2].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [fucked3]，[reaction2]。</li>
+    <!--EN: penises->dicks-->
+    <li>penises-&gt;老二们</li>
+    <!--EN: penises->cocks-->
+    <li>penises-&gt;鸡巴们</li>
+    <!--EN: penises->members-->
+    <li>penises-&gt;阳具们</li>
+    <!--EN: adjective->thoroughly-->
+    <li>adjective-&gt;彻底地</li>
+    <!--EN: adjective->deeply-->
+    <li>adjective-&gt;深深地</li>
+    <!--EN: adjective->lovingly-->
+    <li>adjective-&gt;充满爱意地</li>
+    <!--EN: adjective->readily-->
+    <li>adjective-&gt;欣然地</li>
+    <!--EN: adjective->heatedly-->
+    <li>adjective-&gt;热烈地</li>
+    <!--EN: adjective->passionately-->
+    <li>adjective-&gt;充满激情地</li>
+    <!--EN: adjective->tenderly-->
+    <li>adjective-&gt;温柔地</li>
+    <!--EN: adjective->fervently-->
+    <li>adjective-&gt;狂热地</li>
+    <!--EN: adjective->steadily-->
+    <li>adjective-&gt;稳定地</li>
+    <!--EN: adjective->vigorously-->
+    <li>adjective-&gt;用力地</li>
+    <!--EN: adjective->-->
+    <li>adjective-&gt;</li>
+    <!--EN: adjective->-->
+    <li>adjective-&gt;</li>
+    <!--EN: adjective->-->
+    <li>adjective-&gt;</li>
+    <!--EN: action->told [RECIPIENT_nameDef] that [INITIATOR_pronoun] could handle it-->
+    <li>action-&gt;告诉[RECIPIENT_nameDef][INITIATOR_pronoun]能受得住</li>
+    <!--EN: action->gladly surrendered to [RECIPIENT_nameDef]-->
+    <li>action-&gt;欣然向[RECIPIENT_nameDef]投降</li>
+    <!--EN: action->asked [RECIPIENT_nameDef] to be gentle-->
+    <li>action-&gt;请求[RECIPIENT_nameDef]温柔点</li>
+    <!--EN: fucked->and took both of [RECIPIENT_possessive] [penises] to the hilt-->
+    <li>fucked-&gt;并将[RECIPIENT_possessive]的两根[penises]都尽根吞入</li>
+    <!--EN: fucked->and got both of [INITIATOR_possessive] holes [adjective] fucked-->
+    <li>fucked-&gt;让[INITIATOR_possessive]的两个洞都被[adjective]操弄</li>
+    <!--EN: reaction->could barely keep from screaming-->
+    <li>reaction-&gt;差点忍不住尖叫出声</li>
+    <!--EN: reaction->kept gasping [RECIPIENT_possessive] name-->
+    <li>reaction-&gt;不停地喘着气喊着[RECIPIENT_possessive]的名字</li>
+    <!--EN: reaction->lost [INITIATOR_objective]self in the overwhelming pleasure-->
+    <li>reaction-&gt;在压倒性的快感中迷失了自己</li>
+    <!--EN: fucked2->[RECIPIENT_nameDef] [adjective] bred both of [INITIATOR_possessive] holes-->
+    <li>fucked2-&gt;[RECIPIENT_nameDef][adjective]地灌满了[INITIATOR_possessive]的两个洞</li>
+    <!--EN: fucked2->[RECIPIENT_nameDef] [adjective] filled [INITIATOR_objective] with  both of [RECIPIENT_possessive] [penises]-->
+    <li>fucked2-&gt;[RECIPIENT_nameDef]用[RECIPIENT_possessive]的两根[penises][adjective]填满了[INITIATOR_objective]</li>
+    <!--EN: fucked2->[RECIPIENT_nameDef]'s [penises] [adjective] stretched [INITIATOR_possessive] insides-->
+    <li>fucked2-&gt;[RECIPIENT_nameDef]的[penises][adjective]撑开了[INITIATOR_possessive]的内部</li>
+    <!--EN: fucked3->let [RECIPIENT_nameDef] fill [INITIATOR_objective] up with both [penises]-->
+    <li>fucked3-&gt;让[RECIPIENT_nameDef]用两根[penises]填满[INITIATOR_objective]</li>
+    <!--EN: fucked3->got [RECIPIENT_nameDef] to [adjective] fuck both of [INITIATOR_possessive] holes-->
+    <li>fucked3-&gt;让[RECIPIENT_nameDef][adjective]地操弄[INITIATOR_possessive]的两个洞</li>
+    <!--EN: reaction2->moaning at every thrust-->
+    <li>reaction2-&gt;随着每一次抽插呻吟</li>
+    <!--EN: reaction2->shuddering at the overwpowering stretch of it-->
+    <li>reaction2-&gt;因那难以承受的撑开感而颤抖</li>
+    <!--EN: reaction2->losing [INITIATOR_objective]self in the thrilling sensation-->
+    <li>reaction2-&gt;在那刺激的感觉中迷失了自己</li>
+  </DoublePenetrationReverseRP.rulePack.rulesStrings>
+  <VaginalSexReverseRP-CNC.rulePack.rulesStrings>
+    <!--EN: sent->[INITIATOR_nameDef] [action], [fucked].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [action]，[fucked]。</li>
+    <!--EN: sent->[INITIATOR_nameDef] [fucked2] and [reaction].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [fucked2]并[reaction]。</li>
+    <!--EN: sent->[RECIPIENT_nameDef] [action2] as [fucked3].-->
+    <li>sent-&gt;[RECIPIENT_nameDef] [action2]，当[fucked3]时。</li>
+    <!--EN: vagina->vagina-->
+    <li>vagina-&gt;阴道</li>
+    <!--EN: vagina->pussy-->
+    <li>vagina-&gt;小穴</li>
+    <!--EN: vagina->slit-->
+    <li>vagina-&gt;肉缝</li>
+    <!--EN: vagina->sheath-->
+    <li>vagina-&gt;肉鞘</li>
+    <!--EN: penis->dick-->
+    <li>penis-&gt;鸡巴</li>
+    <!--EN: penis->cock-->
+    <li>penis-&gt;肉棒</li>
+    <!--EN: penis->length-->
+    <li>penis-&gt;阳物</li>
+    <!--EN: penis->member-->
+    <li>penis-&gt;阳具</li>
+    <!--EN: adjective->thoroughly-->
+    <li>adjective-&gt;彻底地</li>
+    <!--EN: adjective->readily-->
+    <li>adjective-&gt;欣然地</li>
+    <!--EN: adjective->obediently-->
+    <li>adjective-&gt;顺从地</li>
+    <!--EN: adjective->fervently-->
+    <li>adjective-&gt;狂热地</li>
+    <!--EN: adjective->dutifully-->
+    <li>adjective-&gt;恭顺地</li>
+    <!--EN: action->used [RECIPIENT_nameDef] for [INITIATOR_possessive] pleasure-->
+    <li>action-&gt;拿[RECIPIENT_nameDef]满足[INITIATOR_possessive]的快感</li>
+    <!--EN: action->entertained [INITIATOR_objective]self with [RECIPIENT_nameDef]'s dick-->
+    <li>action-&gt;用[RECIPIENT_nameDef]的肉棒自娱自乐</li>
+    <!--EN: fucked->clutching at [RECIPIENT_objective] as [RECIPIENT_pronoun] [adjective] fucked [INITIATOR_possessive] pussy-->
+    <li>fucked-&gt;紧紧抓住[RECIPIENT_objective]，而[RECIPIENT_pronoun][adjective]地操着[INITIATOR_possessive]的小穴</li>
+    <!--EN: fucked->getting [RECIPIENT_objective] to rut into [INITIATOR_possessive] [vagina] in obedient bliss-->
+    <li>fucked-&gt;让[RECIPIENT_objective]在顺从的极乐中猛顶[INITIATOR_possessive]的[vagina]</li>
+    <!--EN: fucked->praising [RECIPIENT_objective] as [RECIPIENT_pronoun] thrust deep into [INITIATOR_possessive] [vagina]-->
+    <li>fucked-&gt;一边夸赞[RECIPIENT_objective]，一边看[RECIPIENT_pronoun]深深插入[INITIATOR_possessive]的[vagina]</li>
+    <!--EN: fucked2->took [RECIPIENT_nameDef]'s [penis] in [INITIATOR_possessive] [vagina]-->
+    <li>fucked2-&gt;用[INITIATOR_possessive]的[vagina]容纳了[RECIPIENT_nameDef]的[penis]</li>
+    <!--EN: fucked2->sank onto [RECIPIENT_nameDef]'s [penis]-->
+    <li>fucked2-&gt;坐到了[RECIPIENT_nameDef]的[penis]上</li>
+    <!--EN: reaction->used [RECIPIENT_objective] until [RECIPIENT_pronoun] was drained dry-->
+    <li>reaction-&gt;用到[RECIPIENT_pronoun]被榨干为止</li>
+    <!--EN: reaction->rode [RECIPIENT_objective] like a mindless toy-->
+    <li>reaction-&gt;像毫无理智的玩物一样骑着[RECIPIENT_objective]</li>
+    <!--EN: reaction->didn't let [RECIPIENT_objective] cum until [INITIATOR_pronoun] was satisfied-->
+    <li>reaction-&gt;[INITIATOR_pronoun]不满足就不让[RECIPIENT_objective]高潮</li>
+    <!--EN: action2->[adjective] surrendered to [INITIATOR_nameDef]-->
+    <li>action2-&gt;[adjective]地向[INITIATOR_nameDef]臣服</li>
+    <!--EN: action2->worked hard to satisfy [INITIATOR_nameDef]-->
+    <li>action2-&gt;卖力取悦[INITIATOR_nameDef]</li>
+    <!--EN: action2->was teased and degraded by [INITIATOR_nameDef]-->
+    <li>action2-&gt;被[INITIATOR_nameDef]戏弄贬低</li>
+    <!--EN: fucked3->[INITIATOR_pronoun] fucked [INITIATOR_objective]self on [RECIPIENT_possessive] [penis] again and again-->
+    <li>fucked3-&gt;[INITIATOR_pronoun]一遍遍在[RECIPIENT_possessive]的[penis]上自操</li>
+    <!--EN: fucked3->[INITIATOR_pronoun] used [RECIPIENT_possessive] [penis] like a dildo-->
+    <li>fucked3-&gt;[INITIATOR_pronoun]把[RECIPIENT_possessive]的[penis]当假阳具用</li>
+  </VaginalSexReverseRP-CNC.rulePack.rulesStrings>
+  <AnalSexReverseRP-CNC.rulePack.rulesStrings>
+    <!--EN: sent->[INITIATOR_nameDef] [action], [fucked].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [action]，[fucked]。</li>
+    <!--EN: sent->[RECIPIENT_nameDef] [fucked2] and [reaction].-->
+    <li>sent-&gt;[RECIPIENT_nameDef] [fucked2]并[reaction]。</li>
+    <!--EN: sent->[INITIATOR_nameDef] [reaction2] as [fucked3].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [reaction2]，当[fucked3]时。</li>
+    <!--EN: anus->ass-->
+    <li>anus-&gt;屁股</li>
+    <!--EN: anus->hole-->
+    <li>anus-&gt;穴</li>
+    <!--EN: penis->dick-->
+    <li>penis-&gt;鸡巴</li>
+    <!--EN: penis->cock-->
+    <li>penis-&gt;肉棒</li>
+    <!--EN: penis->length-->
+    <li>penis-&gt;阳物</li>
+    <!--EN: penis->member-->
+    <li>penis-&gt;阳具</li>
+    <!--EN: adjective2->readily-->
+    <li>adjective2-&gt;欣然地</li>
+    <!--EN: adjective2->obediently-->
+    <li>adjective2-&gt;顺从地</li>
+    <!--EN: adjective2->submissively-->
+    <li>adjective2-&gt;屈从地</li>
+    <!--EN: adjective2->eagerly-->
+    <li>adjective2-&gt;急切地</li>
+    <!--EN: adjective2->dutifully-->
+    <li>adjective2-&gt;恭顺地</li>
+    <!--EN: action->made good use of [RECIPIENT_nameDef]'s [penis]-->
+    <li>action-&gt;把[RECIPIENT_nameDef]的[penis]用了个够</li>
+    <!--EN: action->used [RECIPIENT_nameDef] as a dildo-->
+    <li>action-&gt;把[RECIPIENT_nameDef]当成假阳具使唤</li>
+    <!--EN: fucked->eagerly taking every inch of it into [INITIATOR_possessive] [anus]-->
+    <li>fucked-&gt;急切地将它一寸寸吞入[INITIATOR_possessive]的[anus]</li>
+    <!--EN: fucked->riding it in shameless pleasure-->
+    <li>fucked-&gt;恬不知耻地骑乘取乐</li>
+    <!--EN: fucked->bouncing [INITIATOR_possessive] ass on it until [INITIATOR_pronoun] finally found relief-->
+    <li>fucked-&gt;用[INITIATOR_possessive]的屁股上下套弄，直到[INITIATOR_pronoun]终于解脱</li>
+    <!--EN: fucked2->fucked [INITIATOR_nameDef]'s [anus] at [INITIATOR_possessive] command-->
+    <li>fucked2-&gt;按[INITIATOR_possessive]的命令操[INITIATOR_nameDef]的[anus]</li>
+    <!--EN: fucked2->[adjective2] thrust into [INITIATOR_nameDef]'s [anus]-->
+    <li>fucked2-&gt;[adjective2]地捅入[INITIATOR_nameDef]的[anus]</li>
+    <!--EN: reaction->got praised for being a good toy-->
+    <li>reaction-&gt;因乖巧听话而受到夸奖</li>
+    <!--EN: reaction->moaned helplessly the entire time-->
+    <li>reaction-&gt;全程无助地呻吟</li>
+    <!--EN: reaction->didn't stop until [INITIATOR_pronoun] was satisfied-->
+    <li>reaction-&gt;直到[INITIATOR_pronoun]心满意足才罢休</li>
+    <!--EN: reaction2->finally got some relief-->
+    <li>reaction2-&gt;终于松了口气</li>
+    <!--EN: reaction2->kept issuing orders-->
+    <li>reaction2-&gt;不停地发号施令</li>
+    <!--EN: reaction2->made good use of a willing toy-->
+    <li>reaction2-&gt;把顺从的玩物用得淋漓尽致</li>
+    <!--EN: fucked3->[RECIPIENT_nameDef] [adjective2] fucked his [anus]-->
+    <li>fucked3-&gt;[RECIPIENT_nameDef][adjective2]地操着他的[anus]</li>
+    <!--EN: fucked3->[RECIPIENT_nameDef] filled [INITIATOR_possessive] [anus] again and again-->
+    <li>fucked3-&gt;[RECIPIENT_nameDef]一次又一次填满[INITIATOR_possessive]的[anus]</li>
+  </AnalSexReverseRP-CNC.rulePack.rulesStrings>
+  <DoublePenetrationReverseRP-CNC.rulePack.rulesStrings>
+    <!--EN: sent->[INITIATOR_nameDef] [action] and [fucked].-->
+    <li>sent-&gt;[INITIATOR_nameDef] [action]并[fucked]。</li>
+    <!--EN: sent->[RECIPIENT_nameDef] [fucked2], [reaction].-->
+    <li>sent-&gt;[RECIPIENT_nameDef] [fucked2]，[reaction]。</li>
+    <!--EN: penises->dicks-->
+    <li>penises-&gt;老二们</li>
+    <!--EN: penises->cocks-->
+    <li>penises-&gt;鸡巴们</li>
+    <!--EN: penises->members-->
+    <li>penises-&gt;阳具们</li>
+    <!--EN: adjective->thoroughly-->
+    <li>adjective-&gt;彻底地</li>
+    <!--EN: adjective->deeply-->
+    <li>adjective-&gt;深深地</li>
+    <!--EN: adjective->readily-->
+    <li>adjective-&gt;欣然地</li>
+    <!--EN: adjective->heatedly-->
+    <li>adjective-&gt;热烈地</li>
+    <!--EN: adjective->passionately-->
+    <li>adjective-&gt;充满激情地</li>
+    <!--EN: adjective->fervently-->
+    <li>adjective-&gt;狂热地</li>
+    <!--EN: action->ordered [RECIPIENT_nameDef] to service [INITIATOR_objective]-->
+    <li>action-&gt;命令[RECIPIENT_nameDef]伺候[INITIATOR_objective]</li>
+    <!--EN: action->got [RECIPIENT_nameDef] to stretch [INITIATOR_objective] to [INITIATOR_possessive] limits-->
+    <li>action-&gt;让[RECIPIENT_nameDef]把[INITIATOR_objective]撑到[INITIATOR_possessive]极限</li>
+    <!--EN: action->asked [RECIPIENT_nameDef] for help with [INITIATOR_possessive] cravings-->
+    <li>action-&gt;请[RECIPIENT_nameDef]帮忙满足[INITIATOR_possessive]的欲望</li>
+    <!--EN: fucked->took both of [RECIPIENT_possessive] [penises] to the hilt-->
+    <li>fucked-&gt;将[RECIPIENT_possessive]的两根[penises]都尽根吞入</li>
+    <!--EN: fucked->got both of [INITIATOR_possessive] holes [adjective] fucked-->
+    <li>fucked-&gt;让[INITIATOR_possessive]的两个洞都被[adjective]操弄</li>
+    <!--EN: fucked2->thrust into both of [INITIATOR_possessive] holes-->
+    <li>fucked2-&gt;同时捅入[INITIATOR_possessive]的两个洞</li>
+    <!--EN: fucked2->filled [INITIATOR_nameDef] with  both [penises]-->
+    <li>fucked2-&gt;用两根[penises]填满了[INITIATOR_nameDef]</li>
+    <!--EN: reaction->gasping as [INITIATOR_pronoun] fucked [INITIATOR_objective]self on [RECIPIENT_objective] again and again-->
+    <li>reaction-&gt;[INITIATOR_pronoun]一遍遍在[RECIPIENT_objective]上自慰，喘个不停</li>
+    <!--EN: reaction->shuddering as [INITIATOR_pronoun] kept goading [RECIPIENT_objective] on-->
+    <li>reaction-&gt;[INITIATOR_pronoun]不断怂恿[RECIPIENT_objective]，令其身颤不已</li>
+    <!--EN: reaction->letting [INITIATOR_objective] enjoy the stretch to the full extent-->
+    <li>reaction-&gt;任[INITIATOR_objective]尽情享受被撑开到极限</li>
+  </DoublePenetrationReverseRP-CNC.rulePack.rulesStrings>
+</LanguageData>

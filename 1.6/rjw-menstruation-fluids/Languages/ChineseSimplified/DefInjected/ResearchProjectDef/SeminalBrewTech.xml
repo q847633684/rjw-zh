@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Refine mixtures of human and animal semen into a drinkable base, then combine it with herbal ingredients to produce specialized brews at a campfire or cooking stove. Their beneficial effects can be strengthened through repeated doses, but excessive concentrations may cause serious drawbacks. Despite refinement, every brew retains a distinct and often overpowering taste of cum.-->
+  <SeminalBrewingTech.description>Refine mixtures of human and animal semen into a drinkable base, then combine it with herbal ingredients to produce specialized brews at a campfire or cooking stove. Their beneficial effects can be strengthened through repeated doses, but excessive concentrations may cause serious drawbacks. Despite refinement, every brew retains a distinct and often overpowering taste of cum.</SeminalBrewingTech.description>
+  <SeminalBrewingTech.generalRules.rulesStrings>
+    <!--EN: subject->seminal brewing-->
+    <li>subject-&gt;seminal brewing</li>
+    <!--EN: subject_story->joined a short-lived semen-drinking commune on a cult world-->
+    <li>subject_story-&gt;joined a short-lived semen-drinking commune on a cult world</li>
+    <!--EN: subject_story->experimented with seminal brews while treating neighboring tribes-->
+    <li>subject_story-&gt;experimented with seminal brews while treating neighboring tribes</li>
+    <!--EN: subject_story->legalized the medicinal consumption of semen across several core worlds when [ANYPAWN_pronoun] had the authority to do so-->
+    <li>subject_story-&gt;legalized the medicinal consumption of semen across several core worlds when [ANYPAWN_pronoun] had the authority to do so</li>
+    <!--EN: subject_story->was caught masturbating into an injured patient's tea, hastily called it an experimental medicine, and was as surprised as everyone else when it actually worked-->
+    <li>subject_story-&gt;was caught masturbating into an injured patient's tea, hastily called it an experimental medicine, and was as surprised as everyone else when it actually worked</li>
+    <!--EN: subject_gerund->brewing seminal mixtures-->
+    <li>subject_gerund-&gt;brewing seminal mixtures</li>
+  </SeminalBrewingTech.generalRules.rulesStrings>
+  <!--EN: seminal brewing-->
+  <SeminalBrewingTech.label>seminal brewing</SeminalBrewingTech.label>
+</LanguageData>

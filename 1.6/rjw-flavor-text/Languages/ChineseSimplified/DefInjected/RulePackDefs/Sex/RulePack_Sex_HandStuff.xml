@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: sent->[INITIATOR_nameDef] [fucked] [reaction].-->
-  <FingeringRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]被[fucked][reaction]。</FingeringRP.rulePack.rulesStrings.0>
+  <FingeringRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef] [fucked] [reaction]。</FingeringRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] [action], [fucked2].-->
-  <FingeringRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef][action]，[fucked2]。</FingeringRP.rulePack.rulesStrings.1>
+  <FingeringRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [action]，[fucked2]。</FingeringRP.rulePack.rulesStrings.1>
   <!--EN: adjective->passionately-->
   <FingeringRP.rulePack.rulesStrings.10>adjective->充满激情地</FingeringRP.rulePack.rulesStrings.10>
   <!--EN: adjective->roughly-->
@@ -50,9 +50,9 @@
   <FingeringRP.rulePack.rulesStrings.9>adjective->欣然地</FingeringRP.rulePack.rulesStrings.9>
 
   <!--EN: sent->[INITIATOR_nameDef] [fucked] [reaction].-->
-  <FistingRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]被[fucked][reaction]。</FistingRP.rulePack.rulesStrings.0>
+  <FistingRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef] [fucked] [reaction]。</FistingRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] [action] [fucked2].-->
-  <FistingRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef][action][fucked2]。</FistingRP.rulePack.rulesStrings.1>
+  <FistingRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [action] [fucked2]。</FistingRP.rulePack.rulesStrings.1>
   <!--EN: adjective->passionately-->
   <FistingRP.rulePack.rulesStrings.10>adjective->充满激情地</FistingRP.rulePack.rulesStrings.10>
   <!--EN: adjective->roughly-->
@@ -99,9 +99,9 @@
   <FistingRP.rulePack.rulesStrings.9>adjective->欣然地</FistingRP.rulePack.rulesStrings.9>
 
   <!--EN: sent->[INITIATOR_nameDef][fucked] [action].-->
-  <HandjobRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef][fucked][action]。</HandjobRP.rulePack.rulesStrings.0>
+  <HandjobRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef][fucked] [action]。</HandjobRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] [reaction] [fucked2].-->
-  <HandjobRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef][reaction][fucked2]。</HandjobRP.rulePack.rulesStrings.1>
+  <HandjobRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef] [reaction] [fucked2]。</HandjobRP.rulePack.rulesStrings.1>
   <!--EN: adjective->roughly-->
   <HandjobRP.rulePack.rulesStrings.10>adjective->粗暴地</HandjobRP.rulePack.rulesStrings.10>
   <!--EN: adjective->eagerly-->
@@ -146,9 +146,9 @@
   <HandjobRP.rulePack.rulesStrings.9>adjective->充满激情地</HandjobRP.rulePack.rulesStrings.9>
 
   <!--EN: sent->[INITIATOR_nameDef] and [RECIPIENT_nameDef] [masturbated] [action].-->
-  <MutualMasturbationRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]和[RECIPIENT_nameDef][masturbated][action]。</MutualMasturbationRP.rulePack.rulesStrings.0>
+  <MutualMasturbationRP.rulePack.rulesStrings.0>sent->[INITIATOR_nameDef]并[RECIPIENT_nameDef] [masturbated] [action]。</MutualMasturbationRP.rulePack.rulesStrings.0>
   <!--EN: sent->[INITIATOR_nameDef] and [RECIPIENT_nameDef] [action2] [masturbated2].-->
-  <MutualMasturbationRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef]和[RECIPIENT_nameDef][action2][masturbated2]。</MutualMasturbationRP.rulePack.rulesStrings.1>
+  <MutualMasturbationRP.rulePack.rulesStrings.1>sent->[INITIATOR_nameDef]并[RECIPIENT_nameDef] [action2] [masturbated2]。</MutualMasturbationRP.rulePack.rulesStrings.1>
   <!--EN: masturbated->played with each other-->
   <MutualMasturbationRP.rulePack.rulesStrings.10>masturbated->互相爱抚</MutualMasturbationRP.rulePack.rulesStrings.10>
   <!--EN: action->while exchanging breathless whispers-->

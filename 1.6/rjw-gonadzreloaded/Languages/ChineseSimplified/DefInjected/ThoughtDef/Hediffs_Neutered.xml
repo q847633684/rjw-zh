@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The pain and humiliation of being neutered is exhilarating!-->
+  <NeuteredMoodBuffMasochist.stages.0.description>The pain and humiliation of being neutered is exhilarating!</NeuteredMoodBuffMasochist.stages.0.description>
+  <!--EN: neutered (enjoying it)-->
+  <NeuteredMoodBuffMasochist.stages.0.label>neutered (enjoying it)</NeuteredMoodBuffMasochist.stages.0.label>
+  <!--EN: I've been neutered... I can't believe this happened to me.-->
+  <NeuteredMoodDebuff.stages.0.description>I've been neutered... I can't believe this happened to me.</NeuteredMoodDebuff.stages.0.description>
+  <!--EN: recently neutered-->
+  <NeuteredMoodDebuff.stages.0.label>recently neutered</NeuteredMoodDebuff.stages.0.label>
+  <!--EN: Still getting used to being neutered. It's... different.-->
+  <NeuteredMoodDebuff.stages.1.description>Still getting used to being neutered. It's... different.</NeuteredMoodDebuff.stages.1.description>
+  <!--EN: neutered (adjusting)-->
+  <NeuteredMoodDebuff.stages.1.label>neutered (adjusting)</NeuteredMoodDebuff.stages.1.label>
+  <!--EN: I'm learning to accept my neutered state.-->
+  <NeuteredMoodDebuff.stages.2.description>I'm learning to accept my neutered state.</NeuteredMoodDebuff.stages.2.description>
+  <!--EN: neutered (accepting)-->
+  <NeuteredMoodDebuff.stages.2.label>neutered (accepting)</NeuteredMoodDebuff.stages.2.label>
+  <!--EN: I've accepted being neutered. It is what it is.-->
+  <NeuteredMoodDebuff.stages.3.description>I've accepted being neutered. It is what it is.</NeuteredMoodDebuff.stages.3.description>
+  <!--EN: neutered-->
+  <NeuteredMoodDebuff.stages.3.label>neutered</NeuteredMoodDebuff.stages.3.label>
+</LanguageData>

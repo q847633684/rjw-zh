@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A peg arm. Simple, crude, and completely non-functional as an actual limb. Better than a sharp stick, but not by much.-->
+  <PegArm.description>木制假臂，粗糙简陋，完全起不到真正肢体的作用。比根尖棍子好点，但也强不了多少。</PegArm.description>
+  <!--EN: peg arm-->
+  <PegArm.label>钉臂</PegArm.label>
+  <!--EN: a peg arm-->
+  <PegArm.labelNoun>钉臂</PegArm.labelNoun>
+</LanguageData>

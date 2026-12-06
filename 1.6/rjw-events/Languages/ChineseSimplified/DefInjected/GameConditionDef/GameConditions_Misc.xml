@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A distant archotech is emitting psychic signals through an orbital amplifier, sexually arousing people.-->
+  <PsychicArouse.description>A distant archotech is emitting psychic signals through an orbital amplifier, sexually arousing people.</PsychicArouse.description>
+  <!--EN: The psychic drone is ending.-->
+  <PsychicArouse.endMessage>The psychic drone is ending.</PsychicArouse.endMessage>
+  <!--EN: psychic arouse-->
+  <PsychicArouse.label>psychic arouse</PsychicArouse.label>
+  <!--EN: Every {0} colonist blushes with arousal.\n\nSome distant engine of lust is stirring. It is projecting a psychic drone onto this site through an orbital amplifier, tuned to only affect {0}s. For a few days, every {0} will experience increased arousal and sex need.-->
+  <PsychicArouse.letterText>Every {0} colonist blushes with arousal.\n\nSome distant engine of lust is stirring. It is projecting a psychic drone onto this site through an orbital amplifier, tuned to only affect {0}s. For a few days, every {0} will experience increased arousal and sex need.</PsychicArouse.letterText>
+</LanguageData>

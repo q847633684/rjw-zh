@@ -118,8 +118,7 @@
   <rjw_genes_orgasmic_mytosis_hediff.stages.3.label>临界</rjw_genes_orgasmic_mytosis_hediff.stages.3.label>
   <!--EN: The vitality of this pawn has been drained. Cannot be drained again until fully
 			recovered.-->
-  <rjw_genes_succubus_drained.description>The vitality of this pawn has been drained. Cannot be drained again until fully
-			recovered.</rjw_genes_succubus_drained.description>
+  <rjw_genes_succubus_drained.description>此角色的生命力已被吸取。在完全恢复之前，无法再次被吸取。</rjw_genes_succubus_drained.description>
   <!--EN: Drained-->
   <rjw_genes_succubus_drained.label>被吸取</rjw_genes_succubus_drained.label>
   <!--EN: minor-->

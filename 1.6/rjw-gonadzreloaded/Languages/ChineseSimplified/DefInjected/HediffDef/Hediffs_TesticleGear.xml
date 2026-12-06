@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A restrictive cage is encasing the testicles.-->
+  <WearingBallCage.description>A restrictive cage is encasing the testicles.</WearingBallCage.description>
+  <!--EN: wearing ball cage-->
+  <WearingBallCage.label>wearing ball cage</WearingBallCage.label>
+  <!--EN: A device is keeping the testicles held apart.-->
+  <WearingBallSeparator.description>A device is keeping the testicles held apart.</WearingBallSeparator.description>
+  <!--EN: wearing ball separator-->
+  <WearingBallSeparator.label>wearing ball separator</WearingBallSeparator.label>
+  <!--EN: A weighted device is stretching the testicles downward.-->
+  <WearingBallStretcher.description>A weighted device is stretching the testicles downward.</WearingBallStretcher.description>
+  <!--EN: wearing ball stretcher-->
+  <WearingBallStretcher.label>wearing ball stretcher</WearingBallStretcher.label>
+  <!--EN: A supportive harness is gently cradling the testicles.-->
+  <WearingComfortHarness.description>A supportive harness is gently cradling the testicles.</WearingComfortHarness.description>
+  <!--EN: wearing comfort harness-->
+  <WearingComfortHarness.label>wearing comfort harness</WearingComfortHarness.label>
+  <!--EN: Tight straps are compressing the testicles.-->
+  <WearingTightBinding.description>Tight straps are compressing the testicles.</WearingTightBinding.description>
+  <!--EN: wearing tight binding-->
+  <WearingTightBinding.label>wearing tight binding</WearingTightBinding.label>
+  <!--EN: Heavy metal rings are pulling on the testicles.-->
+  <WearingWeightedRings.description>Heavy metal rings are pulling on the testicles.</WearingWeightedRings.description>
+  <!--EN: wearing weighted rings-->
+  <WearingWeightedRings.label>wearing weighted rings</WearingWeightedRings.label>
+</LanguageData>

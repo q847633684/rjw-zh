@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: fellatio-->
+  <Sex_Reverse_Blowjob_UAP_2D.label>fellatio</Sex_Reverse_Blowjob_UAP_2D.label>
+  <Sex_Reverse_Blowjob_UAP_2D.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Fellated [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Fellated [RECIPIENT_nameDef].</li>
+  </Sex_Reverse_Blowjob_UAP_2D.logRulesInitiator.rulesStrings>
+  <Sex_Reverse_Blowjob_UAP_2D.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Fellated by [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Fellated by [INITIATOR_nameDef].</li>
+  </Sex_Reverse_Blowjob_UAP_2D.logRulesRecipient.rulesStrings>
+  <!--EN: (U) Blowjob-->
+  <Sex_Reverse_Blowjob_UAP_2D.modExtensions.0.RMBLabel>(U) Blowjob</Sex_Reverse_Blowjob_UAP_2D.modExtensions.0.RMBLabel>
+</LanguageData>

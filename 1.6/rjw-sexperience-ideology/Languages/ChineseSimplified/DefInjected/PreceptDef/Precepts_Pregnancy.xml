@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Being pregnant is considered noble.-->
+  <Pregnancy_Elevated.description>Being pregnant is considered noble.</Pregnancy_Elevated.description>
+  <!--EN: elevated-->
+  <Pregnancy_Elevated.label>elevated</Pregnancy_Elevated.label>
+  <!--EN: To be pregnant is a duty worthy of respect. Women carry our society into the next generation.-->
+  <Pregnancy_Holy.description>To be pregnant is a duty worthy of respect. Women carry our society into the next generation.</Pregnancy_Holy.description>
+  <!--EN: holy-->
+  <Pregnancy_Holy.label>holy</Pregnancy_Holy.label>
+  <!--EN: Being Pregnant is unclean. Take care and stay pure.-->
+  <Pregnancy_Horrible.description>Being Pregnant is unclean. Take care and stay pure.</Pregnancy_Horrible.description>
+  <!--EN: horrible-->
+  <Pregnancy_Horrible.label>horrible</Pregnancy_Horrible.label>
+  <!--EN: Pregnancy is an unremarkable fact of life.-->
+  <Pregnancy_NoRules.description>Pregnancy is an unremarkable fact of life.</Pregnancy_NoRules.description>
+  <!--EN: indifferent-->
+  <Pregnancy_NoRules.label>indifferent</Pregnancy_NoRules.label>
+  <!--EN: Women should be pregnant - those who are not, are seen unworthy.-->
+  <Pregnancy_Required.description>Women should be pregnant - those who are not, are seen unworthy.</Pregnancy_Required.description>
+  <!--EN: breeding-->
+  <Pregnancy_Required.label>breeding</Pregnancy_Required.label>
+</LanguageData>

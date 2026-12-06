@@ -1,0 +1,867 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Replace the patient's ovaries with average bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineOvaries_Average.description>Replace the patient's ovaries with average bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineOvaries_Average.description>
+  <!--EN: Installing average bovine ovaries.-->
+  <InstallBovineOvaries_Average.jobString>Installing average bovine ovaries.</InstallBovineOvaries_Average.jobString>
+  <!--EN: install average bovine ovaries-->
+  <InstallBovineOvaries_Average.label>install average bovine ovaries</InstallBovineOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineOvaries_Ginormous.description>Replace the patient's ovaries with ginormous bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineOvaries_Ginormous.description>
+  <!--EN: Installing ginormous bovine ovaries.-->
+  <InstallBovineOvaries_Ginormous.jobString>Installing ginormous bovine ovaries.</InstallBovineOvaries_Ginormous.jobString>
+  <!--EN: install ginormous bovine ovaries-->
+  <InstallBovineOvaries_Ginormous.label>install ginormous bovine ovaries</InstallBovineOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineOvaries_Huge.description>Replace the patient's ovaries with huge bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineOvaries_Huge.description>
+  <!--EN: Installing huge bovine ovaries.-->
+  <InstallBovineOvaries_Huge.jobString>Installing huge bovine ovaries.</InstallBovineOvaries_Huge.jobString>
+  <!--EN: install huge bovine ovaries-->
+  <InstallBovineOvaries_Huge.label>install huge bovine ovaries</InstallBovineOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineOvaries_Large.description>Replace the patient's ovaries with large bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineOvaries_Large.description>
+  <!--EN: Installing large bovine ovaries.-->
+  <InstallBovineOvaries_Large.jobString>Installing large bovine ovaries.</InstallBovineOvaries_Large.jobString>
+  <!--EN: install large bovine ovaries-->
+  <InstallBovineOvaries_Large.label>install large bovine ovaries</InstallBovineOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineOvaries_Micro.description>Replace the patient's ovaries with micro bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineOvaries_Micro.description>
+  <!--EN: Installing micro bovine ovaries.-->
+  <InstallBovineOvaries_Micro.jobString>Installing micro bovine ovaries.</InstallBovineOvaries_Micro.jobString>
+  <!--EN: install micro bovine ovaries-->
+  <InstallBovineOvaries_Micro.label>install micro bovine ovaries</InstallBovineOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineOvaries_Tiny.description>Replace the patient's ovaries with tiny bovine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineOvaries_Tiny.description>
+  <!--EN: Installing tiny bovine ovaries.-->
+  <InstallBovineOvaries_Tiny.jobString>Installing tiny bovine ovaries.</InstallBovineOvaries_Tiny.jobString>
+  <!--EN: install tiny bovine ovaries-->
+  <InstallBovineOvaries_Tiny.label>install tiny bovine ovaries</InstallBovineOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineTesticles_Average.description>Replace the patient's testicles with average bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineTesticles_Average.description>
+  <!--EN: Installing average bovine testicles.-->
+  <InstallBovineTesticles_Average.jobString>Installing average bovine testicles.</InstallBovineTesticles_Average.jobString>
+  <!--EN: install average bovine testicles-->
+  <InstallBovineTesticles_Average.label>install average bovine testicles</InstallBovineTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineTesticles_Ginormous.description>Replace the patient's testicles with ginormous bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineTesticles_Ginormous.description>
+  <!--EN: Installing ginormous bovine testicles.-->
+  <InstallBovineTesticles_Ginormous.jobString>Installing ginormous bovine testicles.</InstallBovineTesticles_Ginormous.jobString>
+  <!--EN: install ginormous bovine testicles-->
+  <InstallBovineTesticles_Ginormous.label>install ginormous bovine testicles</InstallBovineTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineTesticles_Huge.description>Replace the patient's testicles with huge bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineTesticles_Huge.description>
+  <!--EN: Installing huge bovine testicles.-->
+  <InstallBovineTesticles_Huge.jobString>Installing huge bovine testicles.</InstallBovineTesticles_Huge.jobString>
+  <!--EN: install huge bovine testicles-->
+  <InstallBovineTesticles_Huge.label>install huge bovine testicles</InstallBovineTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineTesticles_Large.description>Replace the patient's testicles with large bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineTesticles_Large.description>
+  <!--EN: Installing large bovine testicles.-->
+  <InstallBovineTesticles_Large.jobString>Installing large bovine testicles.</InstallBovineTesticles_Large.jobString>
+  <!--EN: install large bovine testicles-->
+  <InstallBovineTesticles_Large.label>install large bovine testicles</InstallBovineTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineTesticles_Micro.description>Replace the patient's testicles with micro bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineTesticles_Micro.description>
+  <!--EN: Installing micro bovine testicles.-->
+  <InstallBovineTesticles_Micro.jobString>Installing micro bovine testicles.</InstallBovineTesticles_Micro.jobString>
+  <!--EN: install micro bovine testicles-->
+  <InstallBovineTesticles_Micro.label>install micro bovine testicles</InstallBovineTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallBovineTesticles_Tiny.description>Replace the patient's testicles with tiny bovine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallBovineTesticles_Tiny.description>
+  <!--EN: Installing tiny bovine testicles.-->
+  <InstallBovineTesticles_Tiny.jobString>Installing tiny bovine testicles.</InstallBovineTesticles_Tiny.jobString>
+  <!--EN: install tiny bovine testicles-->
+  <InstallBovineTesticles_Tiny.label>install tiny bovine testicles</InstallBovineTesticles_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineOvaries_Average.description>Replace the patient's ovaries with average canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineOvaries_Average.description>
+  <!--EN: Installing average canine ovaries.-->
+  <InstallCanineOvaries_Average.jobString>Installing average canine ovaries.</InstallCanineOvaries_Average.jobString>
+  <!--EN: install average canine ovaries-->
+  <InstallCanineOvaries_Average.label>install average canine ovaries</InstallCanineOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineOvaries_Ginormous.description>Replace the patient's ovaries with ginormous canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineOvaries_Ginormous.description>
+  <!--EN: Installing ginormous canine ovaries.-->
+  <InstallCanineOvaries_Ginormous.jobString>Installing ginormous canine ovaries.</InstallCanineOvaries_Ginormous.jobString>
+  <!--EN: install ginormous canine ovaries-->
+  <InstallCanineOvaries_Ginormous.label>install ginormous canine ovaries</InstallCanineOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineOvaries_Huge.description>Replace the patient's ovaries with huge canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineOvaries_Huge.description>
+  <!--EN: Installing huge canine ovaries.-->
+  <InstallCanineOvaries_Huge.jobString>Installing huge canine ovaries.</InstallCanineOvaries_Huge.jobString>
+  <!--EN: install huge canine ovaries-->
+  <InstallCanineOvaries_Huge.label>install huge canine ovaries</InstallCanineOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineOvaries_Large.description>Replace the patient's ovaries with large canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineOvaries_Large.description>
+  <!--EN: Installing large canine ovaries.-->
+  <InstallCanineOvaries_Large.jobString>Installing large canine ovaries.</InstallCanineOvaries_Large.jobString>
+  <!--EN: install large canine ovaries-->
+  <InstallCanineOvaries_Large.label>install large canine ovaries</InstallCanineOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineOvaries_Micro.description>Replace the patient's ovaries with micro canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineOvaries_Micro.description>
+  <!--EN: Installing micro canine ovaries.-->
+  <InstallCanineOvaries_Micro.jobString>Installing micro canine ovaries.</InstallCanineOvaries_Micro.jobString>
+  <!--EN: install micro canine ovaries-->
+  <InstallCanineOvaries_Micro.label>install micro canine ovaries</InstallCanineOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineOvaries_Tiny.description>Replace the patient's ovaries with tiny canine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineOvaries_Tiny.description>
+  <!--EN: Installing tiny canine ovaries.-->
+  <InstallCanineOvaries_Tiny.jobString>Installing tiny canine ovaries.</InstallCanineOvaries_Tiny.jobString>
+  <!--EN: install tiny canine ovaries-->
+  <InstallCanineOvaries_Tiny.label>install tiny canine ovaries</InstallCanineOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineTesticles_Average.description>Replace the patient's testicles with average canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineTesticles_Average.description>
+  <!--EN: Installing average canine testicles.-->
+  <InstallCanineTesticles_Average.jobString>Installing average canine testicles.</InstallCanineTesticles_Average.jobString>
+  <!--EN: install average canine testicles-->
+  <InstallCanineTesticles_Average.label>install average canine testicles</InstallCanineTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineTesticles_Ginormous.description>Replace the patient's testicles with ginormous canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineTesticles_Ginormous.description>
+  <!--EN: Installing ginormous canine testicles.-->
+  <InstallCanineTesticles_Ginormous.jobString>Installing ginormous canine testicles.</InstallCanineTesticles_Ginormous.jobString>
+  <!--EN: install ginormous canine testicles-->
+  <InstallCanineTesticles_Ginormous.label>install ginormous canine testicles</InstallCanineTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineTesticles_Huge.description>Replace the patient's testicles with huge canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineTesticles_Huge.description>
+  <!--EN: Installing huge canine testicles.-->
+  <InstallCanineTesticles_Huge.jobString>Installing huge canine testicles.</InstallCanineTesticles_Huge.jobString>
+  <!--EN: install huge canine testicles-->
+  <InstallCanineTesticles_Huge.label>install huge canine testicles</InstallCanineTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineTesticles_Large.description>Replace the patient's testicles with large canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineTesticles_Large.description>
+  <!--EN: Installing large canine testicles.-->
+  <InstallCanineTesticles_Large.jobString>Installing large canine testicles.</InstallCanineTesticles_Large.jobString>
+  <!--EN: install large canine testicles-->
+  <InstallCanineTesticles_Large.label>install large canine testicles</InstallCanineTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineTesticles_Micro.description>Replace the patient's testicles with micro canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineTesticles_Micro.description>
+  <!--EN: Installing micro canine testicles.-->
+  <InstallCanineTesticles_Micro.jobString>Installing micro canine testicles.</InstallCanineTesticles_Micro.jobString>
+  <!--EN: install micro canine testicles-->
+  <InstallCanineTesticles_Micro.label>install micro canine testicles</InstallCanineTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCanineTesticles_Tiny.description>Replace the patient's testicles with tiny canine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCanineTesticles_Tiny.description>
+  <!--EN: Installing tiny canine testicles.-->
+  <InstallCanineTesticles_Tiny.jobString>Installing tiny canine testicles.</InstallCanineTesticles_Tiny.jobString>
+  <!--EN: install tiny canine testicles-->
+  <InstallCanineTesticles_Tiny.label>install tiny canine testicles</InstallCanineTesticles_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusOvaries_Average.description>Replace the patient's ovaries with average crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusOvaries_Average.description>
+  <!--EN: Installing average crocodilian ovaries.-->
+  <InstallCrocadilusOvaries_Average.jobString>Installing average crocodilian ovaries.</InstallCrocadilusOvaries_Average.jobString>
+  <!--EN: install average crocodilian ovaries-->
+  <InstallCrocadilusOvaries_Average.label>install average crocodilian ovaries</InstallCrocadilusOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusOvaries_Ginormous.description>Replace the patient's ovaries with ginormous crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusOvaries_Ginormous.description>
+  <!--EN: Installing ginormous crocodilian ovaries.-->
+  <InstallCrocadilusOvaries_Ginormous.jobString>Installing ginormous crocodilian ovaries.</InstallCrocadilusOvaries_Ginormous.jobString>
+  <!--EN: install ginormous crocodilian ovaries-->
+  <InstallCrocadilusOvaries_Ginormous.label>install ginormous crocodilian ovaries</InstallCrocadilusOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusOvaries_Huge.description>Replace the patient's ovaries with huge crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusOvaries_Huge.description>
+  <!--EN: Installing huge crocodilian ovaries.-->
+  <InstallCrocadilusOvaries_Huge.jobString>Installing huge crocodilian ovaries.</InstallCrocadilusOvaries_Huge.jobString>
+  <!--EN: install huge crocodilian ovaries-->
+  <InstallCrocadilusOvaries_Huge.label>install huge crocodilian ovaries</InstallCrocadilusOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusOvaries_Large.description>Replace the patient's ovaries with large crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusOvaries_Large.description>
+  <!--EN: Installing large crocodilian ovaries.-->
+  <InstallCrocadilusOvaries_Large.jobString>Installing large crocodilian ovaries.</InstallCrocadilusOvaries_Large.jobString>
+  <!--EN: install large crocodilian ovaries-->
+  <InstallCrocadilusOvaries_Large.label>install large crocodilian ovaries</InstallCrocadilusOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusOvaries_Micro.description>Replace the patient's ovaries with micro crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusOvaries_Micro.description>
+  <!--EN: Installing micro crocodilian ovaries.-->
+  <InstallCrocadilusOvaries_Micro.jobString>Installing micro crocodilian ovaries.</InstallCrocadilusOvaries_Micro.jobString>
+  <!--EN: install micro crocodilian ovaries-->
+  <InstallCrocadilusOvaries_Micro.label>install micro crocodilian ovaries</InstallCrocadilusOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusOvaries_Tiny.description>Replace the patient's ovaries with tiny crocodilian ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusOvaries_Tiny.description>
+  <!--EN: Installing tiny crocodilian ovaries.-->
+  <InstallCrocadilusOvaries_Tiny.jobString>Installing tiny crocodilian ovaries.</InstallCrocadilusOvaries_Tiny.jobString>
+  <!--EN: install tiny crocodilian ovaries-->
+  <InstallCrocadilusOvaries_Tiny.label>install tiny crocodilian ovaries</InstallCrocadilusOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusTesticles_Average.description>Replace the patient's testicles with average crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusTesticles_Average.description>
+  <!--EN: Installing average crocodilian testicles.-->
+  <InstallCrocadilusTesticles_Average.jobString>Installing average crocodilian testicles.</InstallCrocadilusTesticles_Average.jobString>
+  <!--EN: install average crocodilian testicles-->
+  <InstallCrocadilusTesticles_Average.label>install average crocodilian testicles</InstallCrocadilusTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusTesticles_Ginormous.description>Replace the patient's testicles with ginormous crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusTesticles_Ginormous.description>
+  <!--EN: Installing ginormous crocodilian testicles.-->
+  <InstallCrocadilusTesticles_Ginormous.jobString>Installing ginormous crocodilian testicles.</InstallCrocadilusTesticles_Ginormous.jobString>
+  <!--EN: install ginormous crocodilian testicles-->
+  <InstallCrocadilusTesticles_Ginormous.label>install ginormous crocodilian testicles</InstallCrocadilusTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusTesticles_Huge.description>Replace the patient's testicles with huge crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusTesticles_Huge.description>
+  <!--EN: Installing huge crocodilian testicles.-->
+  <InstallCrocadilusTesticles_Huge.jobString>Installing huge crocodilian testicles.</InstallCrocadilusTesticles_Huge.jobString>
+  <!--EN: install huge crocodilian testicles-->
+  <InstallCrocadilusTesticles_Huge.label>install huge crocodilian testicles</InstallCrocadilusTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusTesticles_Large.description>Replace the patient's testicles with large crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusTesticles_Large.description>
+  <!--EN: Installing large crocodilian testicles.-->
+  <InstallCrocadilusTesticles_Large.jobString>Installing large crocodilian testicles.</InstallCrocadilusTesticles_Large.jobString>
+  <!--EN: install large crocodilian testicles-->
+  <InstallCrocadilusTesticles_Large.label>install large crocodilian testicles</InstallCrocadilusTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusTesticles_Micro.description>Replace the patient's testicles with micro crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusTesticles_Micro.description>
+  <!--EN: Installing micro crocodilian testicles.-->
+  <InstallCrocadilusTesticles_Micro.jobString>Installing micro crocodilian testicles.</InstallCrocadilusTesticles_Micro.jobString>
+  <!--EN: install micro crocodilian testicles-->
+  <InstallCrocadilusTesticles_Micro.label>install micro crocodilian testicles</InstallCrocadilusTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallCrocadilusTesticles_Tiny.description>Replace the patient's testicles with tiny crocodilian testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallCrocadilusTesticles_Tiny.description>
+  <!--EN: Installing tiny crocodilian testicles.-->
+  <InstallCrocadilusTesticles_Tiny.jobString>Installing tiny crocodilian testicles.</InstallCrocadilusTesticles_Tiny.jobString>
+  <!--EN: install tiny crocodilian testicles-->
+  <InstallCrocadilusTesticles_Tiny.label>install tiny crocodilian testicles</InstallCrocadilusTesticles_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonOvaries_Average.description>Replace the patient's ovaries with average dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonOvaries_Average.description>
+  <!--EN: Installing average dragon ovaries.-->
+  <InstallDragonOvaries_Average.jobString>Installing average dragon ovaries.</InstallDragonOvaries_Average.jobString>
+  <!--EN: install average dragon ovaries-->
+  <InstallDragonOvaries_Average.label>install average dragon ovaries</InstallDragonOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonOvaries_Ginormous.description>Replace the patient's ovaries with ginormous dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonOvaries_Ginormous.description>
+  <!--EN: Installing ginormous dragon ovaries.-->
+  <InstallDragonOvaries_Ginormous.jobString>Installing ginormous dragon ovaries.</InstallDragonOvaries_Ginormous.jobString>
+  <!--EN: install ginormous dragon ovaries-->
+  <InstallDragonOvaries_Ginormous.label>install ginormous dragon ovaries</InstallDragonOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonOvaries_Huge.description>Replace the patient's ovaries with huge dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonOvaries_Huge.description>
+  <!--EN: Installing huge dragon ovaries.-->
+  <InstallDragonOvaries_Huge.jobString>Installing huge dragon ovaries.</InstallDragonOvaries_Huge.jobString>
+  <!--EN: install huge dragon ovaries-->
+  <InstallDragonOvaries_Huge.label>install huge dragon ovaries</InstallDragonOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonOvaries_Large.description>Replace the patient's ovaries with large dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonOvaries_Large.description>
+  <!--EN: Installing large dragon ovaries.-->
+  <InstallDragonOvaries_Large.jobString>Installing large dragon ovaries.</InstallDragonOvaries_Large.jobString>
+  <!--EN: install large dragon ovaries-->
+  <InstallDragonOvaries_Large.label>install large dragon ovaries</InstallDragonOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonOvaries_Micro.description>Replace the patient's ovaries with micro dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonOvaries_Micro.description>
+  <!--EN: Installing micro dragon ovaries.-->
+  <InstallDragonOvaries_Micro.jobString>Installing micro dragon ovaries.</InstallDragonOvaries_Micro.jobString>
+  <!--EN: install micro dragon ovaries-->
+  <InstallDragonOvaries_Micro.label>install micro dragon ovaries</InstallDragonOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonOvaries_Tiny.description>Replace the patient's ovaries with tiny dragon ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonOvaries_Tiny.description>
+  <!--EN: Installing tiny dragon ovaries.-->
+  <InstallDragonOvaries_Tiny.jobString>Installing tiny dragon ovaries.</InstallDragonOvaries_Tiny.jobString>
+  <!--EN: install tiny dragon ovaries-->
+  <InstallDragonOvaries_Tiny.label>install tiny dragon ovaries</InstallDragonOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonTesticles_Average.description>Replace the patient's testicles with average dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonTesticles_Average.description>
+  <!--EN: Installing average dragon testicles.-->
+  <InstallDragonTesticles_Average.jobString>Installing average dragon testicles.</InstallDragonTesticles_Average.jobString>
+  <!--EN: install average dragon testicles-->
+  <InstallDragonTesticles_Average.label>install average dragon testicles</InstallDragonTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonTesticles_Ginormous.description>Replace the patient's testicles with ginormous dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonTesticles_Ginormous.description>
+  <!--EN: Installing ginormous dragon testicles.-->
+  <InstallDragonTesticles_Ginormous.jobString>Installing ginormous dragon testicles.</InstallDragonTesticles_Ginormous.jobString>
+  <!--EN: install ginormous dragon testicles-->
+  <InstallDragonTesticles_Ginormous.label>install ginormous dragon testicles</InstallDragonTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonTesticles_Huge.description>Replace the patient's testicles with huge dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonTesticles_Huge.description>
+  <!--EN: Installing huge dragon testicles.-->
+  <InstallDragonTesticles_Huge.jobString>Installing huge dragon testicles.</InstallDragonTesticles_Huge.jobString>
+  <!--EN: install huge dragon testicles-->
+  <InstallDragonTesticles_Huge.label>install huge dragon testicles</InstallDragonTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonTesticles_Large.description>Replace the patient's testicles with large dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonTesticles_Large.description>
+  <!--EN: Installing large dragon testicles.-->
+  <InstallDragonTesticles_Large.jobString>Installing large dragon testicles.</InstallDragonTesticles_Large.jobString>
+  <!--EN: install large dragon testicles-->
+  <InstallDragonTesticles_Large.label>install large dragon testicles</InstallDragonTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonTesticles_Micro.description>Replace the patient's testicles with micro dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonTesticles_Micro.description>
+  <!--EN: Installing micro dragon testicles.-->
+  <InstallDragonTesticles_Micro.jobString>Installing micro dragon testicles.</InstallDragonTesticles_Micro.jobString>
+  <!--EN: install micro dragon testicles-->
+  <InstallDragonTesticles_Micro.label>install micro dragon testicles</InstallDragonTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallDragonTesticles_Tiny.description>Replace the patient's testicles with tiny dragon testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallDragonTesticles_Tiny.description>
+  <!--EN: Installing tiny dragon testicles.-->
+  <InstallDragonTesticles_Tiny.jobString>Installing tiny dragon testicles.</InstallDragonTesticles_Tiny.jobString>
+  <!--EN: install tiny dragon testicles-->
+  <InstallDragonTesticles_Tiny.label>install tiny dragon testicles</InstallDragonTesticles_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineOvaries_Average.description>Replace the patient's ovaries with average equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineOvaries_Average.description>
+  <!--EN: Installing average equine ovaries.-->
+  <InstallEquineOvaries_Average.jobString>Installing average equine ovaries.</InstallEquineOvaries_Average.jobString>
+  <!--EN: install average equine ovaries-->
+  <InstallEquineOvaries_Average.label>install average equine ovaries</InstallEquineOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineOvaries_Ginormous.description>Replace the patient's ovaries with ginormous equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineOvaries_Ginormous.description>
+  <!--EN: Installing ginormous equine ovaries.-->
+  <InstallEquineOvaries_Ginormous.jobString>Installing ginormous equine ovaries.</InstallEquineOvaries_Ginormous.jobString>
+  <!--EN: install ginormous equine ovaries-->
+  <InstallEquineOvaries_Ginormous.label>install ginormous equine ovaries</InstallEquineOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineOvaries_Huge.description>Replace the patient's ovaries with huge equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineOvaries_Huge.description>
+  <!--EN: Installing huge equine ovaries.-->
+  <InstallEquineOvaries_Huge.jobString>Installing huge equine ovaries.</InstallEquineOvaries_Huge.jobString>
+  <!--EN: install huge equine ovaries-->
+  <InstallEquineOvaries_Huge.label>install huge equine ovaries</InstallEquineOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineOvaries_Large.description>Replace the patient's ovaries with large equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineOvaries_Large.description>
+  <!--EN: Installing large equine ovaries.-->
+  <InstallEquineOvaries_Large.jobString>Installing large equine ovaries.</InstallEquineOvaries_Large.jobString>
+  <!--EN: install large equine ovaries-->
+  <InstallEquineOvaries_Large.label>install large equine ovaries</InstallEquineOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineOvaries_Micro.description>Replace the patient's ovaries with micro equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineOvaries_Micro.description>
+  <!--EN: Installing micro equine ovaries.-->
+  <InstallEquineOvaries_Micro.jobString>Installing micro equine ovaries.</InstallEquineOvaries_Micro.jobString>
+  <!--EN: install micro equine ovaries-->
+  <InstallEquineOvaries_Micro.label>install micro equine ovaries</InstallEquineOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineOvaries_Tiny.description>Replace the patient's ovaries with tiny equine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineOvaries_Tiny.description>
+  <!--EN: Installing tiny equine ovaries.-->
+  <InstallEquineOvaries_Tiny.jobString>Installing tiny equine ovaries.</InstallEquineOvaries_Tiny.jobString>
+  <!--EN: install tiny equine ovaries-->
+  <InstallEquineOvaries_Tiny.label>install tiny equine ovaries</InstallEquineOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineTesticles_Average.description>Replace the patient's testicles with average equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineTesticles_Average.description>
+  <!--EN: Installing average equine testicles.-->
+  <InstallEquineTesticles_Average.jobString>Installing average equine testicles.</InstallEquineTesticles_Average.jobString>
+  <!--EN: install average equine testicles-->
+  <InstallEquineTesticles_Average.label>install average equine testicles</InstallEquineTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineTesticles_Ginormous.description>Replace the patient's testicles with ginormous equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineTesticles_Ginormous.description>
+  <!--EN: Installing ginormous equine testicles.-->
+  <InstallEquineTesticles_Ginormous.jobString>Installing ginormous equine testicles.</InstallEquineTesticles_Ginormous.jobString>
+  <!--EN: install ginormous equine testicles-->
+  <InstallEquineTesticles_Ginormous.label>install ginormous equine testicles</InstallEquineTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineTesticles_Huge.description>Replace the patient's testicles with huge equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineTesticles_Huge.description>
+  <!--EN: Installing huge equine testicles.-->
+  <InstallEquineTesticles_Huge.jobString>Installing huge equine testicles.</InstallEquineTesticles_Huge.jobString>
+  <!--EN: install huge equine testicles-->
+  <InstallEquineTesticles_Huge.label>install huge equine testicles</InstallEquineTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineTesticles_Large.description>Replace the patient's testicles with large equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineTesticles_Large.description>
+  <!--EN: Installing large equine testicles.-->
+  <InstallEquineTesticles_Large.jobString>Installing large equine testicles.</InstallEquineTesticles_Large.jobString>
+  <!--EN: install large equine testicles-->
+  <InstallEquineTesticles_Large.label>install large equine testicles</InstallEquineTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineTesticles_Micro.description>Replace the patient's testicles with micro equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineTesticles_Micro.description>
+  <!--EN: Installing micro equine testicles.-->
+  <InstallEquineTesticles_Micro.jobString>Installing micro equine testicles.</InstallEquineTesticles_Micro.jobString>
+  <!--EN: install micro equine testicles-->
+  <InstallEquineTesticles_Micro.label>install micro equine testicles</InstallEquineTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallEquineTesticles_Tiny.description>Replace the patient's testicles with tiny equine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallEquineTesticles_Tiny.description>
+  <!--EN: Installing tiny equine testicles.-->
+  <InstallEquineTesticles_Tiny.jobString>Installing tiny equine testicles.</InstallEquineTesticles_Tiny.jobString>
+  <!--EN: install tiny equine testicles-->
+  <InstallEquineTesticles_Tiny.label>install tiny equine testicles</InstallEquineTesticles_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineOvaries_Average.description>Replace the patient's ovaries with average feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineOvaries_Average.description>
+  <!--EN: Installing average feline ovaries.-->
+  <InstallFelineOvaries_Average.jobString>Installing average feline ovaries.</InstallFelineOvaries_Average.jobString>
+  <!--EN: install average feline ovaries-->
+  <InstallFelineOvaries_Average.label>install average feline ovaries</InstallFelineOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineOvaries_Ginormous.description>Replace the patient's ovaries with ginormous feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineOvaries_Ginormous.description>
+  <!--EN: Installing ginormous feline ovaries.-->
+  <InstallFelineOvaries_Ginormous.jobString>Installing ginormous feline ovaries.</InstallFelineOvaries_Ginormous.jobString>
+  <!--EN: install ginormous feline ovaries-->
+  <InstallFelineOvaries_Ginormous.label>install ginormous feline ovaries</InstallFelineOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineOvaries_Huge.description>Replace the patient's ovaries with huge feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineOvaries_Huge.description>
+  <!--EN: Installing huge feline ovaries.-->
+  <InstallFelineOvaries_Huge.jobString>Installing huge feline ovaries.</InstallFelineOvaries_Huge.jobString>
+  <!--EN: install huge feline ovaries-->
+  <InstallFelineOvaries_Huge.label>install huge feline ovaries</InstallFelineOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineOvaries_Large.description>Replace the patient's ovaries with large feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineOvaries_Large.description>
+  <!--EN: Installing large feline ovaries.-->
+  <InstallFelineOvaries_Large.jobString>Installing large feline ovaries.</InstallFelineOvaries_Large.jobString>
+  <!--EN: install large feline ovaries-->
+  <InstallFelineOvaries_Large.label>install large feline ovaries</InstallFelineOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineOvaries_Micro.description>Replace the patient's ovaries with micro feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineOvaries_Micro.description>
+  <!--EN: Installing micro feline ovaries.-->
+  <InstallFelineOvaries_Micro.jobString>Installing micro feline ovaries.</InstallFelineOvaries_Micro.jobString>
+  <!--EN: install micro feline ovaries-->
+  <InstallFelineOvaries_Micro.label>install micro feline ovaries</InstallFelineOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineOvaries_Tiny.description>Replace the patient's ovaries with tiny feline ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineOvaries_Tiny.description>
+  <!--EN: Installing tiny feline ovaries.-->
+  <InstallFelineOvaries_Tiny.jobString>Installing tiny feline ovaries.</InstallFelineOvaries_Tiny.jobString>
+  <!--EN: install tiny feline ovaries-->
+  <InstallFelineOvaries_Tiny.label>install tiny feline ovaries</InstallFelineOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineTesticles_Average.description>Replace the patient's testicles with average feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineTesticles_Average.description>
+  <!--EN: Installing average feline testicles.-->
+  <InstallFelineTesticles_Average.jobString>Installing average feline testicles.</InstallFelineTesticles_Average.jobString>
+  <!--EN: install average feline testicles-->
+  <InstallFelineTesticles_Average.label>install average feline testicles</InstallFelineTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineTesticles_Ginormous.description>Replace the patient's testicles with ginormous feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineTesticles_Ginormous.description>
+  <!--EN: Installing ginormous feline testicles.-->
+  <InstallFelineTesticles_Ginormous.jobString>Installing ginormous feline testicles.</InstallFelineTesticles_Ginormous.jobString>
+  <!--EN: install ginormous feline testicles-->
+  <InstallFelineTesticles_Ginormous.label>install ginormous feline testicles</InstallFelineTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineTesticles_Huge.description>Replace the patient's testicles with huge feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineTesticles_Huge.description>
+  <!--EN: Installing huge feline testicles.-->
+  <InstallFelineTesticles_Huge.jobString>Installing huge feline testicles.</InstallFelineTesticles_Huge.jobString>
+  <!--EN: install huge feline testicles-->
+  <InstallFelineTesticles_Huge.label>install huge feline testicles</InstallFelineTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineTesticles_Large.description>Replace the patient's testicles with large feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineTesticles_Large.description>
+  <!--EN: Installing large feline testicles.-->
+  <InstallFelineTesticles_Large.jobString>Installing large feline testicles.</InstallFelineTesticles_Large.jobString>
+  <!--EN: install large feline testicles-->
+  <InstallFelineTesticles_Large.label>install large feline testicles</InstallFelineTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineTesticles_Micro.description>Replace the patient's testicles with micro feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineTesticles_Micro.description>
+  <!--EN: Installing micro feline testicles.-->
+  <InstallFelineTesticles_Micro.jobString>Installing micro feline testicles.</InstallFelineTesticles_Micro.jobString>
+  <!--EN: install micro feline testicles-->
+  <InstallFelineTesticles_Micro.label>install micro feline testicles</InstallFelineTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallFelineTesticles_Tiny.description>Replace the patient's testicles with tiny feline testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallFelineTesticles_Tiny.description>
+  <!--EN: Installing tiny feline testicles.-->
+  <InstallFelineTesticles_Tiny.jobString>Installing tiny feline testicles.</InstallFelineTesticles_Tiny.jobString>
+  <!--EN: install tiny feline testicles-->
+  <InstallFelineTesticles_Tiny.label>install tiny feline testicles</InstallFelineTesticles_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallOvaries_Average.description>Replace the patient's ovaries with average generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallOvaries_Average.description>
+  <!--EN: Installing average generic ovaries.-->
+  <InstallOvaries_Average.jobString>Installing average generic ovaries.</InstallOvaries_Average.jobString>
+  <!--EN: install average generic ovaries-->
+  <InstallOvaries_Average.label>install average generic ovaries</InstallOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallOvaries_Ginormous.description>Replace the patient's ovaries with ginormous generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallOvaries_Ginormous.description>
+  <!--EN: Installing ginormous generic ovaries.-->
+  <InstallOvaries_Ginormous.jobString>Installing ginormous generic ovaries.</InstallOvaries_Ginormous.jobString>
+  <!--EN: install ginormous generic ovaries-->
+  <InstallOvaries_Ginormous.label>install ginormous generic ovaries</InstallOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallOvaries_Huge.description>Replace the patient's ovaries with huge generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallOvaries_Huge.description>
+  <!--EN: Installing huge generic ovaries.-->
+  <InstallOvaries_Huge.jobString>Installing huge generic ovaries.</InstallOvaries_Huge.jobString>
+  <!--EN: install huge generic ovaries-->
+  <InstallOvaries_Huge.label>install huge generic ovaries</InstallOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallOvaries_Large.description>Replace the patient's ovaries with large generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallOvaries_Large.description>
+  <!--EN: Installing large generic ovaries.-->
+  <InstallOvaries_Large.jobString>Installing large generic ovaries.</InstallOvaries_Large.jobString>
+  <!--EN: install large generic ovaries-->
+  <InstallOvaries_Large.label>install large generic ovaries</InstallOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallOvaries_Micro.description>Replace the patient's ovaries with micro generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallOvaries_Micro.description>
+  <!--EN: Installing micro generic ovaries.-->
+  <InstallOvaries_Micro.jobString>Installing micro generic ovaries.</InstallOvaries_Micro.jobString>
+  <!--EN: install micro generic ovaries-->
+  <InstallOvaries_Micro.label>install micro generic ovaries</InstallOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallOvaries_Tiny.description>Replace the patient's ovaries with tiny generic ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallOvaries_Tiny.description>
+  <!--EN: Installing tiny generic ovaries.-->
+  <InstallOvaries_Tiny.jobString>Installing tiny generic ovaries.</InstallOvaries_Tiny.jobString>
+  <!--EN: install tiny generic ovaries-->
+  <InstallOvaries_Tiny.label>install tiny generic ovaries</InstallOvaries_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineOvaries_Average.description>Replace the patient's ovaries with average procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineOvaries_Average.description>
+  <!--EN: Installing average procyonine ovaries.-->
+  <InstallProcyonineOvaries_Average.jobString>Installing average procyonine ovaries.</InstallProcyonineOvaries_Average.jobString>
+  <!--EN: install average procyonine ovaries-->
+  <InstallProcyonineOvaries_Average.label>install average procyonine ovaries</InstallProcyonineOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineOvaries_Ginormous.description>Replace the patient's ovaries with ginormous procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineOvaries_Ginormous.description>
+  <!--EN: Installing ginormous procyonine ovaries.-->
+  <InstallProcyonineOvaries_Ginormous.jobString>Installing ginormous procyonine ovaries.</InstallProcyonineOvaries_Ginormous.jobString>
+  <!--EN: install ginormous procyonine ovaries-->
+  <InstallProcyonineOvaries_Ginormous.label>install ginormous procyonine ovaries</InstallProcyonineOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineOvaries_Huge.description>Replace the patient's ovaries with huge procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineOvaries_Huge.description>
+  <!--EN: Installing huge procyonine ovaries.-->
+  <InstallProcyonineOvaries_Huge.jobString>Installing huge procyonine ovaries.</InstallProcyonineOvaries_Huge.jobString>
+  <!--EN: install huge procyonine ovaries-->
+  <InstallProcyonineOvaries_Huge.label>install huge procyonine ovaries</InstallProcyonineOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineOvaries_Large.description>Replace the patient's ovaries with large procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineOvaries_Large.description>
+  <!--EN: Installing large procyonine ovaries.-->
+  <InstallProcyonineOvaries_Large.jobString>Installing large procyonine ovaries.</InstallProcyonineOvaries_Large.jobString>
+  <!--EN: install large procyonine ovaries-->
+  <InstallProcyonineOvaries_Large.label>install large procyonine ovaries</InstallProcyonineOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineOvaries_Micro.description>Replace the patient's ovaries with micro procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineOvaries_Micro.description>
+  <!--EN: Installing micro procyonine ovaries.-->
+  <InstallProcyonineOvaries_Micro.jobString>Installing micro procyonine ovaries.</InstallProcyonineOvaries_Micro.jobString>
+  <!--EN: install micro procyonine ovaries-->
+  <InstallProcyonineOvaries_Micro.label>install micro procyonine ovaries</InstallProcyonineOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineOvaries_Tiny.description>Replace the patient's ovaries with tiny procyonine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineOvaries_Tiny.description>
+  <!--EN: Installing tiny procyonine ovaries.-->
+  <InstallProcyonineOvaries_Tiny.jobString>Installing tiny procyonine ovaries.</InstallProcyonineOvaries_Tiny.jobString>
+  <!--EN: install tiny procyonine ovaries-->
+  <InstallProcyonineOvaries_Tiny.label>install tiny procyonine ovaries</InstallProcyonineOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineTesticles_Average.description>Replace the patient's testicles with average procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineTesticles_Average.description>
+  <!--EN: Installing average procyonine testicles.-->
+  <InstallProcyonineTesticles_Average.jobString>Installing average procyonine testicles.</InstallProcyonineTesticles_Average.jobString>
+  <!--EN: install average procyonine testicles-->
+  <InstallProcyonineTesticles_Average.label>install average procyonine testicles</InstallProcyonineTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineTesticles_Ginormous.description>Replace the patient's testicles with ginormous procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineTesticles_Ginormous.description>
+  <!--EN: Installing ginormous procyonine testicles.-->
+  <InstallProcyonineTesticles_Ginormous.jobString>Installing ginormous procyonine testicles.</InstallProcyonineTesticles_Ginormous.jobString>
+  <!--EN: install ginormous procyonine testicles-->
+  <InstallProcyonineTesticles_Ginormous.label>install ginormous procyonine testicles</InstallProcyonineTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineTesticles_Huge.description>Replace the patient's testicles with huge procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineTesticles_Huge.description>
+  <!--EN: Installing huge procyonine testicles.-->
+  <InstallProcyonineTesticles_Huge.jobString>Installing huge procyonine testicles.</InstallProcyonineTesticles_Huge.jobString>
+  <!--EN: install huge procyonine testicles-->
+  <InstallProcyonineTesticles_Huge.label>install huge procyonine testicles</InstallProcyonineTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineTesticles_Large.description>Replace the patient's testicles with large procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineTesticles_Large.description>
+  <!--EN: Installing large procyonine testicles.-->
+  <InstallProcyonineTesticles_Large.jobString>Installing large procyonine testicles.</InstallProcyonineTesticles_Large.jobString>
+  <!--EN: install large procyonine testicles-->
+  <InstallProcyonineTesticles_Large.label>install large procyonine testicles</InstallProcyonineTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineTesticles_Micro.description>Replace the patient's testicles with micro procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineTesticles_Micro.description>
+  <!--EN: Installing micro procyonine testicles.-->
+  <InstallProcyonineTesticles_Micro.jobString>Installing micro procyonine testicles.</InstallProcyonineTesticles_Micro.jobString>
+  <!--EN: install micro procyonine testicles-->
+  <InstallProcyonineTesticles_Micro.label>install micro procyonine testicles</InstallProcyonineTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallProcyonineTesticles_Tiny.description>Replace the patient's testicles with tiny procyonine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallProcyonineTesticles_Tiny.description>
+  <!--EN: Installing tiny procyonine testicles.-->
+  <InstallProcyonineTesticles_Tiny.jobString>Installing tiny procyonine testicles.</InstallProcyonineTesticles_Tiny.jobString>
+  <!--EN: install tiny procyonine testicles-->
+  <InstallProcyonineTesticles_Tiny.label>install tiny procyonine testicles</InstallProcyonineTesticles_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentOvaries_Average.description>Replace the patient's ovaries with average rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentOvaries_Average.description>
+  <!--EN: Installing average rodent ovaries.-->
+  <InstallRodentOvaries_Average.jobString>Installing average rodent ovaries.</InstallRodentOvaries_Average.jobString>
+  <!--EN: install average rodent ovaries-->
+  <InstallRodentOvaries_Average.label>install average rodent ovaries</InstallRodentOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentOvaries_Ginormous.description>Replace the patient's ovaries with ginormous rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentOvaries_Ginormous.description>
+  <!--EN: Installing ginormous rodent ovaries.-->
+  <InstallRodentOvaries_Ginormous.jobString>Installing ginormous rodent ovaries.</InstallRodentOvaries_Ginormous.jobString>
+  <!--EN: install ginormous rodent ovaries-->
+  <InstallRodentOvaries_Ginormous.label>install ginormous rodent ovaries</InstallRodentOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentOvaries_Huge.description>Replace the patient's ovaries with huge rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentOvaries_Huge.description>
+  <!--EN: Installing huge rodent ovaries.-->
+  <InstallRodentOvaries_Huge.jobString>Installing huge rodent ovaries.</InstallRodentOvaries_Huge.jobString>
+  <!--EN: install huge rodent ovaries-->
+  <InstallRodentOvaries_Huge.label>install huge rodent ovaries</InstallRodentOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentOvaries_Large.description>Replace the patient's ovaries with large rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentOvaries_Large.description>
+  <!--EN: Installing large rodent ovaries.-->
+  <InstallRodentOvaries_Large.jobString>Installing large rodent ovaries.</InstallRodentOvaries_Large.jobString>
+  <!--EN: install large rodent ovaries-->
+  <InstallRodentOvaries_Large.label>install large rodent ovaries</InstallRodentOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentOvaries_Micro.description>Replace the patient's ovaries with micro rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentOvaries_Micro.description>
+  <!--EN: Installing micro rodent ovaries.-->
+  <InstallRodentOvaries_Micro.jobString>Installing micro rodent ovaries.</InstallRodentOvaries_Micro.jobString>
+  <!--EN: install micro rodent ovaries-->
+  <InstallRodentOvaries_Micro.label>install micro rodent ovaries</InstallRodentOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentOvaries_Tiny.description>Replace the patient's ovaries with tiny rodent ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentOvaries_Tiny.description>
+  <!--EN: Installing tiny rodent ovaries.-->
+  <InstallRodentOvaries_Tiny.jobString>Installing tiny rodent ovaries.</InstallRodentOvaries_Tiny.jobString>
+  <!--EN: install tiny rodent ovaries-->
+  <InstallRodentOvaries_Tiny.label>install tiny rodent ovaries</InstallRodentOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentTesticles_Average.description>Replace the patient's testicles with average rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentTesticles_Average.description>
+  <!--EN: Installing average rodent testicles.-->
+  <InstallRodentTesticles_Average.jobString>Installing average rodent testicles.</InstallRodentTesticles_Average.jobString>
+  <!--EN: install average rodent testicles-->
+  <InstallRodentTesticles_Average.label>install average rodent testicles</InstallRodentTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentTesticles_Ginormous.description>Replace the patient's testicles with ginormous rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentTesticles_Ginormous.description>
+  <!--EN: Installing ginormous rodent testicles.-->
+  <InstallRodentTesticles_Ginormous.jobString>Installing ginormous rodent testicles.</InstallRodentTesticles_Ginormous.jobString>
+  <!--EN: install ginormous rodent testicles-->
+  <InstallRodentTesticles_Ginormous.label>install ginormous rodent testicles</InstallRodentTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentTesticles_Huge.description>Replace the patient's testicles with huge rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentTesticles_Huge.description>
+  <!--EN: Installing huge rodent testicles.-->
+  <InstallRodentTesticles_Huge.jobString>Installing huge rodent testicles.</InstallRodentTesticles_Huge.jobString>
+  <!--EN: install huge rodent testicles-->
+  <InstallRodentTesticles_Huge.label>install huge rodent testicles</InstallRodentTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentTesticles_Large.description>Replace the patient's testicles with large rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentTesticles_Large.description>
+  <!--EN: Installing large rodent testicles.-->
+  <InstallRodentTesticles_Large.jobString>Installing large rodent testicles.</InstallRodentTesticles_Large.jobString>
+  <!--EN: install large rodent testicles-->
+  <InstallRodentTesticles_Large.label>install large rodent testicles</InstallRodentTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentTesticles_Micro.description>Replace the patient's testicles with micro rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentTesticles_Micro.description>
+  <!--EN: Installing micro rodent testicles.-->
+  <InstallRodentTesticles_Micro.jobString>Installing micro rodent testicles.</InstallRodentTesticles_Micro.jobString>
+  <!--EN: install micro rodent testicles-->
+  <InstallRodentTesticles_Micro.label>install micro rodent testicles</InstallRodentTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallRodentTesticles_Tiny.description>Replace the patient's testicles with tiny rodent testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallRodentTesticles_Tiny.description>
+  <!--EN: Installing tiny rodent testicles.-->
+  <InstallRodentTesticles_Tiny.jobString>Installing tiny rodent testicles.</InstallRodentTesticles_Tiny.jobString>
+  <!--EN: install tiny rodent testicles-->
+  <InstallRodentTesticles_Tiny.label>install tiny rodent testicles</InstallRodentTesticles_Tiny.label>
+  <!--EN: Replace the patient's testicles with average generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallTesticles_Average.description>Replace the patient's testicles with average generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallTesticles_Average.description>
+  <!--EN: Installing average generic testicles.-->
+  <InstallTesticles_Average.jobString>Installing average generic testicles.</InstallTesticles_Average.jobString>
+  <!--EN: install average generic testicles-->
+  <InstallTesticles_Average.label>install average generic testicles</InstallTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallTesticles_Ginormous.description>Replace the patient's testicles with ginormous generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallTesticles_Ginormous.description>
+  <!--EN: Installing ginormous generic testicles.-->
+  <InstallTesticles_Ginormous.jobString>Installing ginormous generic testicles.</InstallTesticles_Ginormous.jobString>
+  <!--EN: install ginormous generic testicles-->
+  <InstallTesticles_Ginormous.label>install ginormous generic testicles</InstallTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallTesticles_Huge.description>Replace the patient's testicles with huge generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallTesticles_Huge.description>
+  <!--EN: Installing huge generic testicles.-->
+  <InstallTesticles_Huge.jobString>Installing huge generic testicles.</InstallTesticles_Huge.jobString>
+  <!--EN: install huge generic testicles-->
+  <InstallTesticles_Huge.label>install huge generic testicles</InstallTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallTesticles_Large.description>Replace the patient's testicles with large generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallTesticles_Large.description>
+  <!--EN: Installing large generic testicles.-->
+  <InstallTesticles_Large.jobString>Installing large generic testicles.</InstallTesticles_Large.jobString>
+  <!--EN: install large generic testicles-->
+  <InstallTesticles_Large.label>install large generic testicles</InstallTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallTesticles_Micro.description>Replace the patient's testicles with micro generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallTesticles_Micro.description>
+  <!--EN: Installing micro generic testicles.-->
+  <InstallTesticles_Micro.jobString>Installing micro generic testicles.</InstallTesticles_Micro.jobString>
+  <!--EN: install micro generic testicles-->
+  <InstallTesticles_Micro.label>install micro generic testicles</InstallTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallTesticles_Tiny.description>Replace the patient's testicles with tiny generic testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallTesticles_Tiny.description>
+  <!--EN: Installing tiny generic testicles.-->
+  <InstallTesticles_Tiny.jobString>Installing tiny generic testicles.</InstallTesticles_Tiny.jobString>
+  <!--EN: install tiny generic testicles-->
+  <InstallTesticles_Tiny.label>install tiny generic testicles</InstallTesticles_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboOvaries_Average.description>Replace the patient's ovaries with average thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboOvaries_Average.description>
+  <!--EN: Installing average thrumbo ovaries.-->
+  <InstallThrumboOvaries_Average.jobString>Installing average thrumbo ovaries.</InstallThrumboOvaries_Average.jobString>
+  <!--EN: install average thrumbo ovaries-->
+  <InstallThrumboOvaries_Average.label>install average thrumbo ovaries</InstallThrumboOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboOvaries_Ginormous.description>Replace the patient's ovaries with ginormous thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboOvaries_Ginormous.description>
+  <!--EN: Installing ginormous thrumbo ovaries.-->
+  <InstallThrumboOvaries_Ginormous.jobString>Installing ginormous thrumbo ovaries.</InstallThrumboOvaries_Ginormous.jobString>
+  <!--EN: install ginormous thrumbo ovaries-->
+  <InstallThrumboOvaries_Ginormous.label>install ginormous thrumbo ovaries</InstallThrumboOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboOvaries_Huge.description>Replace the patient's ovaries with huge thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboOvaries_Huge.description>
+  <!--EN: Installing huge thrumbo ovaries.-->
+  <InstallThrumboOvaries_Huge.jobString>Installing huge thrumbo ovaries.</InstallThrumboOvaries_Huge.jobString>
+  <!--EN: install huge thrumbo ovaries-->
+  <InstallThrumboOvaries_Huge.label>install huge thrumbo ovaries</InstallThrumboOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboOvaries_Large.description>Replace the patient's ovaries with large thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboOvaries_Large.description>
+  <!--EN: Installing large thrumbo ovaries.-->
+  <InstallThrumboOvaries_Large.jobString>Installing large thrumbo ovaries.</InstallThrumboOvaries_Large.jobString>
+  <!--EN: install large thrumbo ovaries-->
+  <InstallThrumboOvaries_Large.label>install large thrumbo ovaries</InstallThrumboOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboOvaries_Micro.description>Replace the patient's ovaries with micro thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboOvaries_Micro.description>
+  <!--EN: Installing micro thrumbo ovaries.-->
+  <InstallThrumboOvaries_Micro.jobString>Installing micro thrumbo ovaries.</InstallThrumboOvaries_Micro.jobString>
+  <!--EN: install micro thrumbo ovaries-->
+  <InstallThrumboOvaries_Micro.label>install micro thrumbo ovaries</InstallThrumboOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboOvaries_Tiny.description>Replace the patient's ovaries with tiny thrumbo ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboOvaries_Tiny.description>
+  <!--EN: Installing tiny thrumbo ovaries.-->
+  <InstallThrumboOvaries_Tiny.jobString>Installing tiny thrumbo ovaries.</InstallThrumboOvaries_Tiny.jobString>
+  <!--EN: install tiny thrumbo ovaries-->
+  <InstallThrumboOvaries_Tiny.label>install tiny thrumbo ovaries</InstallThrumboOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboTesticles_Average.description>Replace the patient's testicles with average thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboTesticles_Average.description>
+  <!--EN: Installing average thrumbo testicles.-->
+  <InstallThrumboTesticles_Average.jobString>Installing average thrumbo testicles.</InstallThrumboTesticles_Average.jobString>
+  <!--EN: install average thrumbo testicles-->
+  <InstallThrumboTesticles_Average.label>install average thrumbo testicles</InstallThrumboTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboTesticles_Ginormous.description>Replace the patient's testicles with ginormous thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboTesticles_Ginormous.description>
+  <!--EN: Installing ginormous thrumbo testicles.-->
+  <InstallThrumboTesticles_Ginormous.jobString>Installing ginormous thrumbo testicles.</InstallThrumboTesticles_Ginormous.jobString>
+  <!--EN: install ginormous thrumbo testicles-->
+  <InstallThrumboTesticles_Ginormous.label>install ginormous thrumbo testicles</InstallThrumboTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboTesticles_Huge.description>Replace the patient's testicles with huge thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboTesticles_Huge.description>
+  <!--EN: Installing huge thrumbo testicles.-->
+  <InstallThrumboTesticles_Huge.jobString>Installing huge thrumbo testicles.</InstallThrumboTesticles_Huge.jobString>
+  <!--EN: install huge thrumbo testicles-->
+  <InstallThrumboTesticles_Huge.label>install huge thrumbo testicles</InstallThrumboTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboTesticles_Large.description>Replace the patient's testicles with large thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboTesticles_Large.description>
+  <!--EN: Installing large thrumbo testicles.-->
+  <InstallThrumboTesticles_Large.jobString>Installing large thrumbo testicles.</InstallThrumboTesticles_Large.jobString>
+  <!--EN: install large thrumbo testicles-->
+  <InstallThrumboTesticles_Large.label>install large thrumbo testicles</InstallThrumboTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboTesticles_Micro.description>Replace the patient's testicles with micro thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboTesticles_Micro.description>
+  <!--EN: Installing micro thrumbo testicles.-->
+  <InstallThrumboTesticles_Micro.jobString>Installing micro thrumbo testicles.</InstallThrumboTesticles_Micro.jobString>
+  <!--EN: install micro thrumbo testicles-->
+  <InstallThrumboTesticles_Micro.label>install micro thrumbo testicles</InstallThrumboTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallThrumboTesticles_Tiny.description>Replace the patient's testicles with tiny thrumbo testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallThrumboTesticles_Tiny.description>
+  <!--EN: Installing tiny thrumbo testicles.-->
+  <InstallThrumboTesticles_Tiny.jobString>Installing tiny thrumbo testicles.</InstallThrumboTesticles_Tiny.jobString>
+  <!--EN: install tiny thrumbo testicles-->
+  <InstallThrumboTesticles_Tiny.label>install tiny thrumbo testicles</InstallThrumboTesticles_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineOvaries_Average.description>Replace the patient's ovaries with average ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineOvaries_Average.description>
+  <!--EN: Installing average ursine ovaries.-->
+  <InstallUrsineOvaries_Average.jobString>Installing average ursine ovaries.</InstallUrsineOvaries_Average.jobString>
+  <!--EN: install average ursine ovaries-->
+  <InstallUrsineOvaries_Average.label>install average ursine ovaries</InstallUrsineOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineOvaries_Ginormous.description>Replace the patient's ovaries with ginormous ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineOvaries_Ginormous.description>
+  <!--EN: Installing ginormous ursine ovaries.-->
+  <InstallUrsineOvaries_Ginormous.jobString>Installing ginormous ursine ovaries.</InstallUrsineOvaries_Ginormous.jobString>
+  <!--EN: install ginormous ursine ovaries-->
+  <InstallUrsineOvaries_Ginormous.label>install ginormous ursine ovaries</InstallUrsineOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineOvaries_Huge.description>Replace the patient's ovaries with huge ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineOvaries_Huge.description>
+  <!--EN: Installing huge ursine ovaries.-->
+  <InstallUrsineOvaries_Huge.jobString>Installing huge ursine ovaries.</InstallUrsineOvaries_Huge.jobString>
+  <!--EN: install huge ursine ovaries-->
+  <InstallUrsineOvaries_Huge.label>install huge ursine ovaries</InstallUrsineOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineOvaries_Large.description>Replace the patient's ovaries with large ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineOvaries_Large.description>
+  <!--EN: Installing large ursine ovaries.-->
+  <InstallUrsineOvaries_Large.jobString>Installing large ursine ovaries.</InstallUrsineOvaries_Large.jobString>
+  <!--EN: install large ursine ovaries-->
+  <InstallUrsineOvaries_Large.label>install large ursine ovaries</InstallUrsineOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineOvaries_Micro.description>Replace the patient's ovaries with micro ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineOvaries_Micro.description>
+  <!--EN: Installing micro ursine ovaries.-->
+  <InstallUrsineOvaries_Micro.jobString>Installing micro ursine ovaries.</InstallUrsineOvaries_Micro.jobString>
+  <!--EN: install micro ursine ovaries-->
+  <InstallUrsineOvaries_Micro.label>install micro ursine ovaries</InstallUrsineOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineOvaries_Tiny.description>Replace the patient's ovaries with tiny ursine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineOvaries_Tiny.description>
+  <!--EN: Installing tiny ursine ovaries.-->
+  <InstallUrsineOvaries_Tiny.jobString>Installing tiny ursine ovaries.</InstallUrsineOvaries_Tiny.jobString>
+  <!--EN: install tiny ursine ovaries-->
+  <InstallUrsineOvaries_Tiny.label>install tiny ursine ovaries</InstallUrsineOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineTesticles_Average.description>Replace the patient's testicles with average ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineTesticles_Average.description>
+  <!--EN: Installing average ursine testicles.-->
+  <InstallUrsineTesticles_Average.jobString>Installing average ursine testicles.</InstallUrsineTesticles_Average.jobString>
+  <!--EN: install average ursine testicles-->
+  <InstallUrsineTesticles_Average.label>install average ursine testicles</InstallUrsineTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineTesticles_Ginormous.description>Replace the patient's testicles with ginormous ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineTesticles_Ginormous.description>
+  <!--EN: Installing ginormous ursine testicles.-->
+  <InstallUrsineTesticles_Ginormous.jobString>Installing ginormous ursine testicles.</InstallUrsineTesticles_Ginormous.jobString>
+  <!--EN: install ginormous ursine testicles-->
+  <InstallUrsineTesticles_Ginormous.label>install ginormous ursine testicles</InstallUrsineTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineTesticles_Huge.description>Replace the patient's testicles with huge ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineTesticles_Huge.description>
+  <!--EN: Installing huge ursine testicles.-->
+  <InstallUrsineTesticles_Huge.jobString>Installing huge ursine testicles.</InstallUrsineTesticles_Huge.jobString>
+  <!--EN: install huge ursine testicles-->
+  <InstallUrsineTesticles_Huge.label>install huge ursine testicles</InstallUrsineTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineTesticles_Large.description>Replace the patient's testicles with large ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineTesticles_Large.description>
+  <!--EN: Installing large ursine testicles.-->
+  <InstallUrsineTesticles_Large.jobString>Installing large ursine testicles.</InstallUrsineTesticles_Large.jobString>
+  <!--EN: install large ursine testicles-->
+  <InstallUrsineTesticles_Large.label>install large ursine testicles</InstallUrsineTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineTesticles_Micro.description>Replace the patient's testicles with micro ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineTesticles_Micro.description>
+  <!--EN: Installing micro ursine testicles.-->
+  <InstallUrsineTesticles_Micro.jobString>Installing micro ursine testicles.</InstallUrsineTesticles_Micro.jobString>
+  <!--EN: install micro ursine testicles-->
+  <InstallUrsineTesticles_Micro.label>install micro ursine testicles</InstallUrsineTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallUrsineTesticles_Tiny.description>Replace the patient's testicles with tiny ursine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallUrsineTesticles_Tiny.description>
+  <!--EN: Installing tiny ursine testicles.-->
+  <InstallUrsineTesticles_Tiny.jobString>Installing tiny ursine testicles.</InstallUrsineTesticles_Tiny.jobString>
+  <!--EN: install tiny ursine testicles-->
+  <InstallUrsineTesticles_Tiny.label>install tiny ursine testicles</InstallUrsineTesticles_Tiny.label>
+  <!--EN: Replace the patient's ovaries with average vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesOvaries_Average.description>Replace the patient's ovaries with average vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesOvaries_Average.description>
+  <!--EN: Installing average vulpine ovaries.-->
+  <InstallVulpesOvaries_Average.jobString>Installing average vulpine ovaries.</InstallVulpesOvaries_Average.jobString>
+  <!--EN: install average vulpine ovaries-->
+  <InstallVulpesOvaries_Average.label>install average vulpine ovaries</InstallVulpesOvaries_Average.label>
+  <!--EN: Replace the patient's ovaries with ginormous vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesOvaries_Ginormous.description>Replace the patient's ovaries with ginormous vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesOvaries_Ginormous.description>
+  <!--EN: Installing ginormous vulpine ovaries.-->
+  <InstallVulpesOvaries_Ginormous.jobString>Installing ginormous vulpine ovaries.</InstallVulpesOvaries_Ginormous.jobString>
+  <!--EN: install ginormous vulpine ovaries-->
+  <InstallVulpesOvaries_Ginormous.label>install ginormous vulpine ovaries</InstallVulpesOvaries_Ginormous.label>
+  <!--EN: Replace the patient's ovaries with huge vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesOvaries_Huge.description>Replace the patient's ovaries with huge vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesOvaries_Huge.description>
+  <!--EN: Installing huge vulpine ovaries.-->
+  <InstallVulpesOvaries_Huge.jobString>Installing huge vulpine ovaries.</InstallVulpesOvaries_Huge.jobString>
+  <!--EN: install huge vulpine ovaries-->
+  <InstallVulpesOvaries_Huge.label>install huge vulpine ovaries</InstallVulpesOvaries_Huge.label>
+  <!--EN: Replace the patient's ovaries with large vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesOvaries_Large.description>Replace the patient's ovaries with large vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesOvaries_Large.description>
+  <!--EN: Installing large vulpine ovaries.-->
+  <InstallVulpesOvaries_Large.jobString>Installing large vulpine ovaries.</InstallVulpesOvaries_Large.jobString>
+  <!--EN: install large vulpine ovaries-->
+  <InstallVulpesOvaries_Large.label>install large vulpine ovaries</InstallVulpesOvaries_Large.label>
+  <!--EN: Replace the patient's ovaries with micro vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesOvaries_Micro.description>Replace the patient's ovaries with micro vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesOvaries_Micro.description>
+  <!--EN: Installing micro vulpine ovaries.-->
+  <InstallVulpesOvaries_Micro.jobString>Installing micro vulpine ovaries.</InstallVulpesOvaries_Micro.jobString>
+  <!--EN: install micro vulpine ovaries-->
+  <InstallVulpesOvaries_Micro.label>install micro vulpine ovaries</InstallVulpesOvaries_Micro.label>
+  <!--EN: Replace the patient's ovaries with tiny vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesOvaries_Tiny.description>Replace the patient's ovaries with tiny vulpine ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesOvaries_Tiny.description>
+  <!--EN: Installing tiny vulpine ovaries.-->
+  <InstallVulpesOvaries_Tiny.jobString>Installing tiny vulpine ovaries.</InstallVulpesOvaries_Tiny.jobString>
+  <!--EN: install tiny vulpine ovaries-->
+  <InstallVulpesOvaries_Tiny.label>install tiny vulpine ovaries</InstallVulpesOvaries_Tiny.label>
+  <!--EN: Replace the patient's testicles with average vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesTesticles_Average.description>Replace the patient's testicles with average vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesTesticles_Average.description>
+  <!--EN: Installing average vulpine testicles.-->
+  <InstallVulpesTesticles_Average.jobString>Installing average vulpine testicles.</InstallVulpesTesticles_Average.jobString>
+  <!--EN: install average vulpine testicles-->
+  <InstallVulpesTesticles_Average.label>install average vulpine testicles</InstallVulpesTesticles_Average.label>
+  <!--EN: Replace the patient's testicles with ginormous vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesTesticles_Ginormous.description>Replace the patient's testicles with ginormous vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesTesticles_Ginormous.description>
+  <!--EN: Installing ginormous vulpine testicles.-->
+  <InstallVulpesTesticles_Ginormous.jobString>Installing ginormous vulpine testicles.</InstallVulpesTesticles_Ginormous.jobString>
+  <!--EN: install ginormous vulpine testicles-->
+  <InstallVulpesTesticles_Ginormous.label>install ginormous vulpine testicles</InstallVulpesTesticles_Ginormous.label>
+  <!--EN: Replace the patient's testicles with huge vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesTesticles_Huge.description>Replace the patient's testicles with huge vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesTesticles_Huge.description>
+  <!--EN: Installing huge vulpine testicles.-->
+  <InstallVulpesTesticles_Huge.jobString>Installing huge vulpine testicles.</InstallVulpesTesticles_Huge.jobString>
+  <!--EN: install huge vulpine testicles-->
+  <InstallVulpesTesticles_Huge.label>install huge vulpine testicles</InstallVulpesTesticles_Huge.label>
+  <!--EN: Replace the patient's testicles with large vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesTesticles_Large.description>Replace the patient's testicles with large vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesTesticles_Large.description>
+  <!--EN: Installing large vulpine testicles.-->
+  <InstallVulpesTesticles_Large.jobString>Installing large vulpine testicles.</InstallVulpesTesticles_Large.jobString>
+  <!--EN: install large vulpine testicles-->
+  <InstallVulpesTesticles_Large.label>install large vulpine testicles</InstallVulpesTesticles_Large.label>
+  <!--EN: Replace the patient's testicles with micro vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesTesticles_Micro.description>Replace the patient's testicles with micro vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesTesticles_Micro.description>
+  <!--EN: Installing micro vulpine testicles.-->
+  <InstallVulpesTesticles_Micro.jobString>Installing micro vulpine testicles.</InstallVulpesTesticles_Micro.jobString>
+  <!--EN: install micro vulpine testicles-->
+  <InstallVulpesTesticles_Micro.label>install micro vulpine testicles</InstallVulpesTesticles_Micro.label>
+  <!--EN: Replace the patient's testicles with tiny vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallVulpesTesticles_Tiny.description>Replace the patient's testicles with tiny vulpine testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallVulpesTesticles_Tiny.description>
+  <!--EN: Installing tiny vulpine testicles.-->
+  <InstallVulpesTesticles_Tiny.jobString>Installing tiny vulpine testicles.</InstallVulpesTesticles_Tiny.jobString>
+  <!--EN: install tiny vulpine testicles-->
+  <InstallVulpesTesticles_Tiny.label>install tiny vulpine testicles</InstallVulpesTesticles_Tiny.label>
+</LanguageData>

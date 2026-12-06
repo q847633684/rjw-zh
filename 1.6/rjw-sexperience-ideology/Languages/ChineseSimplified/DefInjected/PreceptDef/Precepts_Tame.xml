@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: We tame and train our animals through acts of physical intimacy.-->
+  <AnimalConnection_Lovin.description>We tame and train our animals through acts of physical intimacy.</AnimalConnection_Lovin.description>
+  <!--EN: carnal Training-->
+  <AnimalConnection_Lovin.label>carnal Training</AnimalConnection_Lovin.label>
+  <!--EN: We bond and teach our animals through shared acts of physical intimacy.-->
+  <AnimalConnection_LovinBond.description>We bond and teach our animals through shared acts of physical intimacy.</AnimalConnection_LovinBond.description>
+  <!--EN: carnal Bonding-->
+  <AnimalConnection_LovinBond.label>carnal Bonding</AnimalConnection_LovinBond.label>
+</LanguageData>

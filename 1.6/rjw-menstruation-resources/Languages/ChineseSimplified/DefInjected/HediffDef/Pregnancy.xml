@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: General after-effects of giving birth. This mother needs some time to physically recover.-->
+  <PostpartumExhaustionAnimalRJWMR.description>General after-effects of giving birth. This mother needs some time to physically recover.</PostpartumExhaustionAnimalRJWMR.description>
+  <!--EN: postpartum exhaustion-->
+  <PostpartumExhaustionAnimalRJWMR.label>postpartum exhaustion</PostpartumExhaustionAnimalRJWMR.label>
+  <!--EN: General after-effects of giving birth. This mother needs some time to physically recover.-->
+  <PostpartumExhaustionRJWMR.description>General after-effects of giving birth. This mother needs some time to physically recover.</PostpartumExhaustionRJWMR.description>
+  <!--EN: postpartum exhaustion-->
+  <PostpartumExhaustionRJWMR.label>postpartum exhaustion</PostpartumExhaustionRJWMR.label>
+  <!--EN: A troubling and taxing shift in the pregnancy, hinting at something distinct from typical gestation.-->
+  <PregnancyRJWMR.description>A troubling and taxing shift in the pregnancy, hinting at something distinct from typical gestation.</PregnancyRJWMR.description>
+  <!--EN: unusually pregnant-->
+  <PregnancyRJWMR.label>unusually pregnant</PregnancyRJWMR.label>
+  <!--EN: unusual pregnancy-->
+  <PregnancyRJWMR.labelNoun>unusual pregnancy</PregnancyRJWMR.labelNoun>
+  <!--EN: Initial strain-->
+  <PregnancyRJWMR.stages.0.label>Initial strain</PregnancyRJWMR.stages.0.label>
+  <!--EN: Increased strain-->
+  <PregnancyRJWMR.stages.1.label>Increased strain</PregnancyRJWMR.stages.1.label>
+  <!--EN: Heightened strain-->
+  <PregnancyRJWMR.stages.2.label>Heightened strain</PregnancyRJWMR.stages.2.label>
+  <!--EN: Severe strain-->
+  <PregnancyRJWMR.stages.3.label>Severe strain</PregnancyRJWMR.stages.3.label>
+</LanguageData>

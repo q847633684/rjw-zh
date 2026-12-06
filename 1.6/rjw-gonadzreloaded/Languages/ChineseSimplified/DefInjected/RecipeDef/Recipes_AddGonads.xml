@@ -1,0 +1,309 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Add archotech ovaries to the patient without taking out their current ovaries.-->
+  <AddArchotechOvaries.description>Add archotech ovaries to the patient without taking out their current ovaries.</AddArchotechOvaries.description>
+  <!--EN: Adding archotech ovaries.-->
+  <AddArchotechOvaries.jobString>Adding archotech ovaries.</AddArchotechOvaries.jobString>
+  <!--EN: add archotech ovaries-->
+  <AddArchotechOvaries.label>add archotech ovaries</AddArchotechOvaries.label>
+  <!--EN: Add archotech testicles to the patient without taking out their current testicles.-->
+  <AddArchotechTesticles.description>Add archotech testicles to the patient without taking out their current testicles.</AddArchotechTesticles.description>
+  <!--EN: Adding archotech testicles.-->
+  <AddArchotechTesticles.jobString>Adding archotech testicles.</AddArchotechTesticles.jobString>
+  <!--EN: add archotech testicles-->
+  <AddArchotechTesticles.label>add archotech testicles</AddArchotechTesticles.label>
+  <!--EN: Add an avian ovary to the patient without taking out any organ they have.-->
+  <AddAvianOvaries.description>Add an avian ovary to the patient without taking out any organ they have.</AddAvianOvaries.description>
+  <!--EN: Adding an avian ovary.-->
+  <AddAvianOvaries.jobString>Adding an avian ovary.</AddAvianOvaries.jobString>
+  <!--EN: add an avian ovary-->
+  <AddAvianOvaries.label>add an avian ovary</AddAvianOvaries.label>
+  <!--EN: Add a bovine ovary to the patient without taking out any organ they have.-->
+  <AddBovineOvaries.description>Add a bovine ovary to the patient without taking out any organ they have.</AddBovineOvaries.description>
+  <!--EN: Adding a bovine ovary.-->
+  <AddBovineOvaries.jobString>Adding a bovine ovary.</AddBovineOvaries.jobString>
+  <!--EN: add a bovine ovary-->
+  <AddBovineOvaries.label>add a bovine ovary</AddBovineOvaries.label>
+  <!--EN: Add a bovine testicle to the patient without taking out any organ they have.-->
+  <AddBovineTesticles.description>Add a bovine testicle to the patient without taking out any organ they have.</AddBovineTesticles.description>
+  <!--EN: Adding a bovine testicle.-->
+  <AddBovineTesticles.jobString>Adding a bovine testicle.</AddBovineTesticles.jobString>
+  <!--EN: add a bovine testicle-->
+  <AddBovineTesticles.label>add a bovine testicle</AddBovineTesticles.label>
+  <!--EN: Add a canine ovary to the patient without taking out any organ they have.-->
+  <AddCanineOvaries.description>Add a canine ovary to the patient without taking out any organ they have.</AddCanineOvaries.description>
+  <!--EN: Adding a canine ovary.-->
+  <AddCanineOvaries.jobString>Adding a canine ovary.</AddCanineOvaries.jobString>
+  <!--EN: add a canine ovary-->
+  <AddCanineOvaries.label>add a canine ovary</AddCanineOvaries.label>
+  <!--EN: Add a canine testicle to the patient without taking out any organ they have.-->
+  <AddCanineTesticles.description>Add a canine testicle to the patient without taking out any organ they have.</AddCanineTesticles.description>
+  <!--EN: Adding a canine testicle.-->
+  <AddCanineTesticles.jobString>Adding a canine testicle.</AddCanineTesticles.jobString>
+  <!--EN: add a canine testicle-->
+  <AddCanineTesticles.label>add a canine testicle</AddCanineTesticles.label>
+  <!--EN: Add a crocodilian ovary to the patient without taking out any organ they have.-->
+  <AddCrocodilusOvaries.description>Add a crocodilian ovary to the patient without taking out any organ they have.</AddCrocodilusOvaries.description>
+  <!--EN: Adding a crocodilian ovary.-->
+  <AddCrocodilusOvaries.jobString>Adding a crocodilian ovary.</AddCrocodilusOvaries.jobString>
+  <!--EN: add a crocodilian ovary-->
+  <AddCrocodilusOvaries.label>add a crocodilian ovary</AddCrocodilusOvaries.label>
+  <!--EN: Add a crocodilian testicle to the patient without taking out any organ they have.-->
+  <AddCrocodilusTesticles.description>Add a crocodilian testicle to the patient without taking out any organ they have.</AddCrocodilusTesticles.description>
+  <!--EN: Adding a crocodilian testicle.-->
+  <AddCrocodilusTesticles.jobString>Adding a crocodilian testicle.</AddCrocodilusTesticles.jobString>
+  <!--EN: add a crocodilian testicle-->
+  <AddCrocodilusTesticles.label>add a crocodilian testicle</AddCrocodilusTesticles.label>
+  <!--EN: Add a dragon ovary to the patient without taking out any organ they have.-->
+  <AddDragonOvaries.description>Add a dragon ovary to the patient without taking out any organ they have.</AddDragonOvaries.description>
+  <!--EN: Adding a dragon ovary.-->
+  <AddDragonOvaries.jobString>Adding a dragon ovary.</AddDragonOvaries.jobString>
+  <!--EN: add a dragon ovary-->
+  <AddDragonOvaries.label>add a dragon ovary</AddDragonOvaries.label>
+  <!--EN: Add a dragon testicle to the patient without taking out any organ they have.-->
+  <AddDragonTesticles.description>Add a dragon testicle to the patient without taking out any organ they have.</AddDragonTesticles.description>
+  <!--EN: Adding a dragon testicle.-->
+  <AddDragonTesticles.jobString>Adding a dragon testicle.</AddDragonTesticles.jobString>
+  <!--EN: add a dragon testicle-->
+  <AddDragonTesticles.label>add a dragon testicle</AddDragonTesticles.label>
+  <!--EN: Add an elephant ovary to the patient without taking out any organ they have.-->
+  <AddElephantOvaries.description>Add an elephant ovary to the patient without taking out any organ they have.</AddElephantOvaries.description>
+  <!--EN: Adding an elephant ovary.-->
+  <AddElephantOvaries.jobString>Adding an elephant ovary.</AddElephantOvaries.jobString>
+  <!--EN: add an elephant ovary-->
+  <AddElephantOvaries.label>add an elephant ovary</AddElephantOvaries.label>
+  <!--EN: Add an equine ovary to the patient without taking out any organ they have.-->
+  <AddEquineOvaries.description>Add an equine ovary to the patient without taking out any organ they have.</AddEquineOvaries.description>
+  <!--EN: Adding an equine ovary.-->
+  <AddEquineOvaries.jobString>Adding an equine ovary.</AddEquineOvaries.jobString>
+  <!--EN: add an equine ovary-->
+  <AddEquineOvaries.label>add an equine ovary</AddEquineOvaries.label>
+  <!--EN: Add an equine testicle to the patient without taking out any organ they have.-->
+  <AddEquineTesticles.description>Add an equine testicle to the patient without taking out any organ they have.</AddEquineTesticles.description>
+  <!--EN: Adding an equine testicle.-->
+  <AddEquineTesticles.jobString>Adding an equine testicle.</AddEquineTesticles.jobString>
+  <!--EN: add an equine testicle-->
+  <AddEquineTesticles.label>add an equine testicle</AddEquineTesticles.label>
+  <!--EN: Add a feline ovary to the patient without taking out any organ they have.-->
+  <AddFelineOvaries.description>Add a feline ovary to the patient without taking out any organ they have.</AddFelineOvaries.description>
+  <!--EN: Adding a feline ovary.-->
+  <AddFelineOvaries.jobString>Adding a feline ovary.</AddFelineOvaries.jobString>
+  <!--EN: add a feline ovary-->
+  <AddFelineOvaries.label>add a feline ovary</AddFelineOvaries.label>
+  <!--EN: Add a feline testicle to the patient without taking out any organ they have.-->
+  <AddFelineTesticles.description>Add a feline testicle to the patient without taking out any organ they have.</AddFelineTesticles.description>
+  <!--EN: Adding a feline testicle.-->
+  <AddFelineTesticles.jobString>Adding a feline testicle.</AddFelineTesticles.jobString>
+  <!--EN: add a feline testicle-->
+  <AddFelineTesticles.label>add a feline testicle</AddFelineTesticles.label>
+  <!--EN: Add an ovary to the patient without taking out any organ they have.-->
+  <AddGenericOvaries.description>Add an ovary to the patient without taking out any organ they have.</AddGenericOvaries.description>
+  <!--EN: Adding an ovary.-->
+  <AddGenericOvaries.jobString>Adding an ovary.</AddGenericOvaries.jobString>
+  <!--EN: add an ovary-->
+  <AddGenericOvaries.label>add an ovary</AddGenericOvaries.label>
+  <!--EN: Add insect ovarioles to the patient without taking out their current ovarioles.-->
+  <AddGenericOvarioles.description>Add insect ovarioles to the patient without taking out their current ovarioles.</AddGenericOvarioles.description>
+  <!--EN: Adding insect ovarioles.-->
+  <AddGenericOvarioles.jobString>Adding insect ovarioles.</AddGenericOvarioles.jobString>
+  <!--EN: add insect ovarioles-->
+  <AddGenericOvarioles.label>add insect ovarioles</AddGenericOvarioles.label>
+  <!--EN: Add a testicle to the patient without taking out any organ they have.-->
+  <AddGenericTesticles.description>Add a testicle to the patient without taking out any organ they have.</AddGenericTesticles.description>
+  <!--EN: Adding a testicle.-->
+  <AddGenericTesticles.jobString>Adding a testicle.</AddGenericTesticles.jobString>
+  <!--EN: add a testicle-->
+  <AddGenericTesticles.label>add a testicle</AddGenericTesticles.label>
+  <!--EN: Add insect testioles to the patient without taking out their current testioles.-->
+  <AddGenericTestioles.description>Add insect testioles to the patient without taking out their current testioles.</AddGenericTestioles.description>
+  <!--EN: Adding insect testioles.-->
+  <AddGenericTestioles.jobString>Adding insect testioles.</AddGenericTestioles.jobString>
+  <!--EN: add insect testioles-->
+  <AddGenericTestioles.label>add insect testioles</AddGenericTestioles.label>
+  <!--EN: Add a gooey ovary to the patient without taking out any organ they have.-->
+  <AddGooeyOvaries.description>Add a gooey ovary to the patient without taking out any organ they have.</AddGooeyOvaries.description>
+  <!--EN: Adding a gooey ovary.-->
+  <AddGooeyOvaries.jobString>Adding a gooey ovary.</AddGooeyOvaries.jobString>
+  <!--EN: add a gooey ovary-->
+  <AddGooeyOvaries.label>add a gooey ovary</AddGooeyOvaries.label>
+  <!--EN: Add a gooey testicle to the patient without taking out any organ they have.-->
+  <AddGooeyTesticles.description>Add a gooey testicle to the patient without taking out any organ they have.</AddGooeyTesticles.description>
+  <!--EN: Adding a gooey testicle.-->
+  <AddGooeyTesticles.jobString>Adding a gooey testicle.</AddGooeyTesticles.jobString>
+  <!--EN: add a gooey testicle-->
+  <AddGooeyTesticles.label>add a gooey testicle</AddGooeyTesticles.label>
+  <!--EN: Add hive queen ovarioles to the patient without taking out their current ovarioles.-->
+  <AddHiveQueenOvarioles.description>Add hive queen ovarioles to the patient without taking out their current ovarioles.</AddHiveQueenOvarioles.description>
+  <!--EN: Adding hive queen ovarioles.-->
+  <AddHiveQueenOvarioles.jobString>Adding hive queen ovarioles.</AddHiveQueenOvarioles.jobString>
+  <!--EN: add hive queen ovarioles-->
+  <AddHiveQueenOvarioles.label>add hive queen ovarioles</AddHiveQueenOvarioles.label>
+  <!--EN: Add a humanoid ovary to the patient without taking out any organ they have.-->
+  <AddHumanoidOvaries.description>Add a humanoid ovary to the patient without taking out any organ they have.</AddHumanoidOvaries.description>
+  <!--EN: Adding a humanoid ovary.-->
+  <AddHumanoidOvaries.jobString>Adding a humanoid ovary.</AddHumanoidOvaries.jobString>
+  <!--EN: add a humanoid ovary-->
+  <AddHumanoidOvaries.label>add a humanoid ovary</AddHumanoidOvaries.label>
+  <!--EN: Add a humanoid testicle to the patient without taking out any organ they have.-->
+  <AddHumanoidTesticles.description>Add a humanoid testicle to the patient without taking out any organ they have.</AddHumanoidTesticles.description>
+  <!--EN: Adding a humanoid testicle.-->
+  <AddHumanoidTesticles.jobString>Adding a humanoid testicle.</AddHumanoidTesticles.jobString>
+  <!--EN: add a humanoid testicle-->
+  <AddHumanoidTesticles.label>add a humanoid testicle</AddHumanoidTesticles.label>
+  <!--EN: Add an insect egg sac to the patient without taking out any organ they have. It does the job of a womb (the eggs of the patient are kept in it).-->
+  <AddInsectEggSac.description>Add an insect egg sac to the patient without taking out any organ they have. It does the job of a womb (the eggs of the patient are kept in it).</AddInsectEggSac.description>
+  <!--EN: Adding an insect egg sac.-->
+  <AddInsectEggSac.jobString>Adding an insect egg sac.</AddInsectEggSac.jobString>
+  <!--EN: add an insect egg sac-->
+  <AddInsectEggSac.label>add an insect egg sac</AddInsectEggSac.label>
+  <!--EN: Add locust ovarioles to the patient without taking out their current ovarioles.-->
+  <AddLocustOvarioles.description>Add locust ovarioles to the patient without taking out their current ovarioles.</AddLocustOvarioles.description>
+  <!--EN: Adding locust ovarioles.-->
+  <AddLocustOvarioles.jobString>Adding locust ovarioles.</AddLocustOvarioles.jobString>
+  <!--EN: add locust ovarioles-->
+  <AddLocustOvarioles.label>add locust ovarioles</AddLocustOvarioles.label>
+  <!--EN: Add locust testioles to the patient without taking out their current testioles.-->
+  <AddLocustTestioles.description>Add locust testioles to the patient without taking out their current testioles.</AddLocustTestioles.description>
+  <!--EN: Adding locust testioles.-->
+  <AddLocustTestioles.jobString>Adding locust testioles.</AddLocustTestioles.jobString>
+  <!--EN: add locust testioles-->
+  <AddLocustTestioles.label>add locust testioles</AddLocustTestioles.label>
+  <!--EN: Add a marine mammal ovary to the patient without taking out any organ they have.-->
+  <AddMarineMammalOvaries.description>Add a marine mammal ovary to the patient without taking out any organ they have.</AddMarineMammalOvaries.description>
+  <!--EN: Adding a marine mammal ovary.-->
+  <AddMarineMammalOvaries.jobString>Adding a marine mammal ovary.</AddMarineMammalOvaries.jobString>
+  <!--EN: add a marine mammal ovary-->
+  <AddMarineMammalOvaries.label>add a marine mammal ovary</AddMarineMammalOvaries.label>
+  <!--EN: Add megascarab ovarioles to the patient without taking out their current ovarioles.-->
+  <AddMegascarabOvarioles.description>Add megascarab ovarioles to the patient without taking out their current ovarioles.</AddMegascarabOvarioles.description>
+  <!--EN: Adding megascarab ovarioles.-->
+  <AddMegascarabOvarioles.jobString>Adding megascarab ovarioles.</AddMegascarabOvarioles.jobString>
+  <!--EN: add megascarab ovarioles-->
+  <AddMegascarabOvarioles.label>add megascarab ovarioles</AddMegascarabOvarioles.label>
+  <!--EN: Add megascarab testioles to the patient without taking out their current testioles.-->
+  <AddMegascarabTestioles.description>Add megascarab testioles to the patient without taking out their current testioles.</AddMegascarabTestioles.description>
+  <!--EN: Adding megascarab testioles.-->
+  <AddMegascarabTestioles.jobString>Adding megascarab testioles.</AddMegascarabTestioles.jobString>
+  <!--EN: add megascarab testioles-->
+  <AddMegascarabTestioles.label>add megascarab testioles</AddMegascarabTestioles.label>
+  <!--EN: Add megaspider ovarioles to the patient without taking out their current ovarioles.-->
+  <AddMegaspiderOvarioles.description>Add megaspider ovarioles to the patient without taking out their current ovarioles.</AddMegaspiderOvarioles.description>
+  <!--EN: Adding megaspider ovarioles.-->
+  <AddMegaspiderOvarioles.jobString>Adding megaspider ovarioles.</AddMegaspiderOvarioles.jobString>
+  <!--EN: add megaspider ovarioles-->
+  <AddMegaspiderOvarioles.label>add megaspider ovarioles</AddMegaspiderOvarioles.label>
+  <!--EN: Add megaspider testioles to the patient without taking out their current testioles.-->
+  <AddMegaspiderTestioles.description>Add megaspider testioles to the patient without taking out their current testioles.</AddMegaspiderTestioles.description>
+  <!--EN: Adding megaspider testioles.-->
+  <AddMegaspiderTestioles.jobString>Adding megaspider testioles.</AddMegaspiderTestioles.jobString>
+  <!--EN: add megaspider testioles-->
+  <AddMegaspiderTestioles.label>add megaspider testioles</AddMegaspiderTestioles.label>
+  <!--EN: Add a plant ovary to the patient without taking out any organ they have.-->
+  <AddPlantOvaries.description>Add a plant ovary to the patient without taking out any organ they have.</AddPlantOvaries.description>
+  <!--EN: Adding a plant ovary.-->
+  <AddPlantOvaries.jobString>Adding a plant ovary.</AddPlantOvaries.jobString>
+  <!--EN: add a plant ovary-->
+  <AddPlantOvaries.label>add a plant ovary</AddPlantOvaries.label>
+  <!--EN: Add a plant testicle to the patient without taking out any organ they have.-->
+  <AddPlantTesticles.description>Add a plant testicle to the patient without taking out any organ they have.</AddPlantTesticles.description>
+  <!--EN: Adding a plant testicle.-->
+  <AddPlantTesticles.jobString>Adding a plant testicle.</AddPlantTesticles.jobString>
+  <!--EN: add a plant testicle-->
+  <AddPlantTesticles.label>add a plant testicle</AddPlantTesticles.label>
+  <!--EN: Add a procyonine ovary to the patient without taking out any organ they have.-->
+  <AddProcyonineOvaries.description>Add a procyonine ovary to the patient without taking out any organ they have.</AddProcyonineOvaries.description>
+  <!--EN: Adding a procyonine ovary.-->
+  <AddProcyonineOvaries.jobString>Adding a procyonine ovary.</AddProcyonineOvaries.jobString>
+  <!--EN: add a procyonine ovary-->
+  <AddProcyonineOvaries.label>add a procyonine ovary</AddProcyonineOvaries.label>
+  <!--EN: Add a procyonine testicle to the patient without taking out any organ they have.-->
+  <AddProcyonineTesticles.description>Add a procyonine testicle to the patient without taking out any organ they have.</AddProcyonineTesticles.description>
+  <!--EN: Adding a procyonine testicle.-->
+  <AddProcyonineTesticles.jobString>Adding a procyonine testicle.</AddProcyonineTesticles.jobString>
+  <!--EN: add a procyonine testicle-->
+  <AddProcyonineTesticles.label>add a procyonine testicle</AddProcyonineTesticles.label>
+  <!--EN: Add a reptile ovary to the patient without taking out any organ they have.-->
+  <AddReptileOvaries.description>Add a reptile ovary to the patient without taking out any organ they have.</AddReptileOvaries.description>
+  <!--EN: Adding a reptile ovary.-->
+  <AddReptileOvaries.jobString>Adding a reptile ovary.</AddReptileOvaries.jobString>
+  <!--EN: add a reptile ovary-->
+  <AddReptileOvaries.label>add a reptile ovary</AddReptileOvaries.label>
+  <!--EN: Add a rodent ovary to the patient without taking out any organ they have.-->
+  <AddRodentOvaries.description>Add a rodent ovary to the patient without taking out any organ they have.</AddRodentOvaries.description>
+  <!--EN: Adding a rodent ovary.-->
+  <AddRodentOvaries.jobString>Adding a rodent ovary.</AddRodentOvaries.jobString>
+  <!--EN: add a rodent ovary-->
+  <AddRodentOvaries.label>add a rodent ovary</AddRodentOvaries.label>
+  <!--EN: Add a rodent testicle to the patient without taking out any organ they have.-->
+  <AddRodentTesticles.description>Add a rodent testicle to the patient without taking out any organ they have.</AddRodentTesticles.description>
+  <!--EN: Adding a rodent testicle.-->
+  <AddRodentTesticles.jobString>Adding a rodent testicle.</AddRodentTesticles.jobString>
+  <!--EN: add a rodent testicle-->
+  <AddRodentTesticles.label>add a rodent testicle</AddRodentTesticles.label>
+  <!--EN: Add spelopede ovarioles to the patient without taking out their current ovarioles.-->
+  <AddSpelopedeOvarioles.description>Add spelopede ovarioles to the patient without taking out their current ovarioles.</AddSpelopedeOvarioles.description>
+  <!--EN: Adding spelopede ovarioles.-->
+  <AddSpelopedeOvarioles.jobString>Adding spelopede ovarioles.</AddSpelopedeOvarioles.jobString>
+  <!--EN: add spelopede ovarioles-->
+  <AddSpelopedeOvarioles.label>add spelopede ovarioles</AddSpelopedeOvarioles.label>
+  <!--EN: Add spelopede testioles to the patient without taking out their current testioles.-->
+  <AddSpelopedeTestioles.description>Add spelopede testioles to the patient without taking out their current testioles.</AddSpelopedeTestioles.description>
+  <!--EN: Adding spelopede testioles.-->
+  <AddSpelopedeTestioles.jobString>Adding spelopede testioles.</AddSpelopedeTestioles.jobString>
+  <!--EN: add spelopede testioles-->
+  <AddSpelopedeTestioles.label>add spelopede testioles</AddSpelopedeTestioles.label>
+  <!--EN: Add steel testicles to the patient without taking out their current testicles.-->
+  <AddSteelTesticles.description>Add steel testicles to the patient without taking out their current testicles.</AddSteelTesticles.description>
+  <!--EN: Adding steel testicles.-->
+  <AddSteelTesticles.jobString>Adding steel testicles.</AddSteelTesticles.jobString>
+  <!--EN: add steel testicles-->
+  <AddSteelTesticles.label>add steel testicles</AddSteelTesticles.label>
+  <!--EN: Add a thrumbo ovary to the patient without taking out any organ they have.-->
+  <AddThrumboOvaries.description>Add a thrumbo ovary to the patient without taking out any organ they have.</AddThrumboOvaries.description>
+  <!--EN: Adding a thrumbo ovary.-->
+  <AddThrumboOvaries.jobString>Adding a thrumbo ovary.</AddThrumboOvaries.jobString>
+  <!--EN: add a thrumbo ovary-->
+  <AddThrumboOvaries.label>add a thrumbo ovary</AddThrumboOvaries.label>
+  <!--EN: Add a thrumbo testicle to the patient without taking out any organ they have.-->
+  <AddThrumboTesticles.description>Add a thrumbo testicle to the patient without taking out any organ they have.</AddThrumboTesticles.description>
+  <!--EN: Adding a thrumbo testicle.-->
+  <AddThrumboTesticles.jobString>Adding a thrumbo testicle.</AddThrumboTesticles.jobString>
+  <!--EN: add a thrumbo testicle-->
+  <AddThrumboTesticles.label>add a thrumbo testicle</AddThrumboTesticles.label>
+  <!--EN: Add an ursine ovary to the patient without taking out any organ they have.-->
+  <AddUrsineOvaries.description>Add an ursine ovary to the patient without taking out any organ they have.</AddUrsineOvaries.description>
+  <!--EN: Adding an ursine ovary.-->
+  <AddUrsineOvaries.jobString>Adding an ursine ovary.</AddUrsineOvaries.jobString>
+  <!--EN: add an ursine ovary-->
+  <AddUrsineOvaries.label>add an ursine ovary</AddUrsineOvaries.label>
+  <!--EN: Add an ursine testicle to the patient without taking out any organ they have.-->
+  <AddUrsineTesticles.description>Add an ursine testicle to the patient without taking out any organ they have.</AddUrsineTesticles.description>
+  <!--EN: Adding an ursine testicle.-->
+  <AddUrsineTesticles.jobString>Adding an ursine testicle.</AddUrsineTesticles.jobString>
+  <!--EN: add an ursine testicle-->
+  <AddUrsineTesticles.label>add an ursine testicle</AddUrsineTesticles.label>
+  <!--EN: Add a vulpine ovary to the patient without taking out any organ they have.-->
+  <AddVulpesOvaries.description>Add a vulpine ovary to the patient without taking out any organ they have.</AddVulpesOvaries.description>
+  <!--EN: Adding a vulpine ovary.-->
+  <AddVulpesOvaries.jobString>Adding a vulpine ovary.</AddVulpesOvaries.jobString>
+  <!--EN: add a vulpine ovary-->
+  <AddVulpesOvaries.label>add a vulpine ovary</AddVulpesOvaries.label>
+  <!--EN: Add a vulpine testicle to the patient without taking out any organ they have.-->
+  <AddVulpesTesticles.description>Add a vulpine testicle to the patient without taking out any organ they have.</AddVulpesTesticles.description>
+  <!--EN: Adding a vulpine testicle.-->
+  <AddVulpesTesticles.jobString>Adding a vulpine testicle.</AddVulpesTesticles.jobString>
+  <!--EN: add a vulpine testicle-->
+  <AddVulpesTesticles.label>add a vulpine testicle</AddVulpesTesticles.label>
+  <!--EN: Add a womb to the patient without taking out any organ they have. A pawn needs at least one to carry a pregnancy.-->
+  <AddWomb.description>Add a womb to the patient without taking out any organ they have. A pawn needs at least one to carry a pregnancy.</AddWomb.description>
+  <!--EN: Adding a womb.-->
+  <AddWomb.jobString>Adding a womb.</AddWomb.jobString>
+  <!--EN: add a womb-->
+  <AddWomb.label>add a womb</AddWomb.label>
+  <!--EN: Add wooden testicles to the patient without taking out their current testicles.-->
+  <AddWoodTesticles.description>Add wooden testicles to the patient without taking out their current testicles.</AddWoodTesticles.description>
+  <!--EN: Adding wooden testicles.-->
+  <AddWoodTesticles.jobString>Adding wooden testicles.</AddWoodTesticles.jobString>
+  <!--EN: add wooden testicles-->
+  <AddWoodTesticles.label>add wooden testicles</AddWoodTesticles.label>
+</LanguageData>

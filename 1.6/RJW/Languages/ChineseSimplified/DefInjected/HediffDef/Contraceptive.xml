@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Contraception suppresses fertility to near-zero levels for one quadrum. Pregnancy is virtually impossible while this lasts.-->
+  <RJW_Contraceptive.description>避孕效果将生育能力压制到接近零的水平，持续一个象限月。在此期间几乎不可能怀孕。</RJW_Contraceptive.description>
+  <!--EN: contraceptive-->
+  <RJW_Contraceptive.label>避孕药</RJW_Contraceptive.label>
+  <!--EN: Under contraceptive effect-->
+  <RJW_Contraceptive.stages.0.label>处于避孕效果下</RJW_Contraceptive.stages.0.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: New born babies are always player's faction and ideology.-->
+  <BabyFaction_AlwaysColony.description>New born babies are always player's faction and ideology.</BabyFaction_AlwaysColony.description>
+  <!--EN: always colony-->
+  <BabyFaction_AlwaysColony.label>always colony</BabyFaction_AlwaysColony.label>
+  <!--EN: New born babies always follow father's faction and ideology(if exists).-->
+  <BabyFaction_AlwaysFather.description>New born babies always follow father's faction and ideology(if exists).</BabyFaction_AlwaysFather.description>
+  <!--EN: always father-->
+  <BabyFaction_AlwaysFather.label>always father</BabyFaction_AlwaysFather.label>
+  <!--EN: New born babies always follow mother's faction and ideology.-->
+  <BabyFaction_AlwaysMother.description>New born babies always follow mother's faction and ideology.</BabyFaction_AlwaysMother.description>
+  <!--EN: always mother(default)-->
+  <BabyFaction_AlwaysMother.label>always mother(default)</BabyFaction_AlwaysMother.label>
+</LanguageData>

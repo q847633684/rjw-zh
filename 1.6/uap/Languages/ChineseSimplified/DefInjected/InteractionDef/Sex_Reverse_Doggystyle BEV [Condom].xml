@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: anal-->
+  <Sex_Reverse_DoggystyleCondom_UAP.label>anal</Sex_Reverse_DoggystyleCondom_UAP.label>
+  <Sex_Reverse_DoggystyleCondom_UAP.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Was fucked anally by [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Was fucked anally by [RECIPIENT_nameDef].</li>
+  </Sex_Reverse_DoggystyleCondom_UAP.logRulesInitiator.rulesStrings>
+  <Sex_Reverse_DoggystyleCondom_UAP.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Fucked anally [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Fucked anally [INITIATOR_nameDef].</li>
+  </Sex_Reverse_DoggystyleCondom_UAP.logRulesRecipient.rulesStrings>
+  <!--EN: (A) Doggystyle BEV [Condom]-->
+  <Sex_Reverse_DoggystyleCondom_UAP.modExtensions.0.RMBLabel>(A) Doggystyle BEV [Condom]</Sex_Reverse_DoggystyleCondom_UAP.modExtensions.0.RMBLabel>
+</LanguageData>

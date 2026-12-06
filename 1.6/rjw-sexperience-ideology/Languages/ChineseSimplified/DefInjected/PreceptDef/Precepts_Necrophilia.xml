@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Necrophilia is a deeply evil act.-->
+  <Necrophilia_Abhorrent.description>Necrophilia is a deeply evil act.</Necrophilia_Abhorrent.description>
+  <!--EN: abhorrent-->
+  <Necrophilia_Abhorrent.label>abhorrent</Necrophilia_Abhorrent.label>
+  <!--EN: Necrophilia is a normal, unremarkable part of life.-->
+  <Necrophilia_Acceptable.description>Necrophilia is a normal, unremarkable part of life.</Necrophilia_Acceptable.description>
+  <!--EN: acceptable-->
+  <Necrophilia_Acceptable.label>acceptable</Necrophilia_Acceptable.label>
+  <!--EN: Fucking a corpse is fine, who is it hurting?.-->
+  <Necrophilia_Approved.description>Fucking a corpse is fine, who is it hurting?.</Necrophilia_Approved.description>
+  <!--EN: approved-->
+  <Necrophilia_Approved.label>approved</Necrophilia_Approved.label>
+  <!--EN: Necrophilia is extremely distasteful.-->
+  <Necrophilia_Disapproved.description>Necrophilia is extremely distasteful.</Necrophilia_Disapproved.description>
+  <!--EN: disapproved-->
+  <Necrophilia_Disapproved.label>disapproved</Necrophilia_Disapproved.label>
+  <!--EN: Necrophilia is a horrible act.-->
+  <Necrophilia_Horrible.description>Necrophilia is a horrible act.</Necrophilia_Horrible.description>
+  <!--EN: horrible-->
+  <Necrophilia_Horrible.label>horrible</Necrophilia_Horrible.label>
+</LanguageData>

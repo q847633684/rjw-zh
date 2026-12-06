@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: I wasn't ready for anyone to see us together. What am I supposed to say the next time I see them?-->
+  <ELT_SexReaction_CaughtIncestMood.stages.0.description>I wasn't ready for anyone to see us together. What am I supposed to say the next time I see them?</ELT_SexReaction_CaughtIncestMood.stages.0.description>
+  <!--EN: caught having sex with a relative-->
+  <ELT_SexReaction_CaughtIncestMood.stages.0.label>caught having sex with a relative</ELT_SexReaction_CaughtIncestMood.stages.0.label>
+  <!--EN: They know we're related. I can't stop wondering what they think of me now.-->
+  <ELT_SexReaction_CaughtIncestMood.stages.1.description>They know we're related. I can't stop wondering what they think of me now.</ELT_SexReaction_CaughtIncestMood.stages.1.description>
+  <!--EN: caught having sex with a relative-->
+  <ELT_SexReaction_CaughtIncestMood.stages.1.label>caught having sex with a relative</ELT_SexReaction_CaughtIncestMood.stages.1.label>
+  <!--EN: I knew how serious this was to people here. Now someone's seen us, and I feel sick at the thought of facing them.-->
+  <ELT_SexReaction_CaughtIncestMood.stages.2.description>I knew how serious this was to people here. Now someone's seen us, and I feel sick at the thought of facing them.</ELT_SexReaction_CaughtIncestMood.stages.2.description>
+  <!--EN: caught having sex with a relative-->
+  <ELT_SexReaction_CaughtIncestMood.stages.2.label>caught having sex with a relative</ELT_SexReaction_CaughtIncestMood.stages.2.label>
+  <!--EN: I knew they were related. I still felt sick when I realized what I was seeing.-->
+  <ELT_SexReaction_IncestMood.stages.0.description>I knew they were related. I still felt sick when I realized what I was seeing.</ELT_SexReaction_IncestMood.stages.0.description>
+  <!--EN: witnessed incest-->
+  <ELT_SexReaction_IncestMood.stages.0.label>witnessed incest</ELT_SexReaction_IncestMood.stages.0.label>
+  <!--EN: I wish they'd chosen someone outside the family. It bothers me that they didn't.-->
+  <ELT_SexReaction_IncestMood.stages.1.description>I wish they'd chosen someone outside the family. It bothers me that they didn't.</ELT_SexReaction_IncestMood.stages.1.description>
+  <!--EN: witnessed incest-->
+  <ELT_SexReaction_IncestMood.stages.1.label>witnessed incest</ELT_SexReaction_IncestMood.stages.1.label>
+  <!--EN: I was glad to see them choose someone from their own family. Keeping the bloodline in the family matters to me.-->
+  <ELT_SexReaction_IncestMood.stages.2.description>I was glad to see them choose someone from their own family. Keeping the bloodline in the family matters to me.</ELT_SexReaction_IncestMood.stages.2.description>
+  <!--EN: witnessed incest-->
+  <ELT_SexReaction_IncestMood.stages.2.label>witnessed incest</ELT_SexReaction_IncestMood.stages.2.label>
+  <!--EN: Well, I suppose they already know each other's families.-->
+  <ELT_SexReaction_IncestMood.stages.3.description>Well, I suppose they already know each other's families.</ELT_SexReaction_IncestMood.stages.3.description>
+  <!--EN: witnessed incest-->
+  <ELT_SexReaction_IncestMood.stages.3.label>witnessed incest</ELT_SexReaction_IncestMood.stages.3.label>
+  <!--EN: seen having sex with a relative-->
+  <ELT_SexReaction_IncestOpinion.stages.0.label>seen having sex with a relative</ELT_SexReaction_IncestOpinion.stages.0.label>
+  <!--EN: seen having sex with a relative-->
+  <ELT_SexReaction_IncestOpinion.stages.1.label>seen having sex with a relative</ELT_SexReaction_IncestOpinion.stages.1.label>
+  <!--EN: seen having sex with a relative-->
+  <ELT_SexReaction_IncestOpinion.stages.2.label>seen having sex with a relative</ELT_SexReaction_IncestOpinion.stages.2.label>
+  <!--EN: It bothered me to see them with someone outside their family. I've always believed we owe it to our families to preserve the bloodline.-->
+  <ELT_SexReaction_NonIncestMood.stages.0.description>It bothered me to see them with someone outside their family. I've always believed we owe it to our families to preserve the bloodline.</ELT_SexReaction_NonIncestMood.stages.0.description>
+  <!--EN: witnessed sex outside the family-->
+  <ELT_SexReaction_NonIncestMood.stages.0.label>witnessed sex outside the family</ELT_SexReaction_NonIncestMood.stages.0.label>
+  <!--EN: seen having sex outside the family-->
+  <ELT_SexReaction_NonIncestOpinion.stages.0.label>seen having sex outside the family</ELT_SexReaction_NonIncestOpinion.stages.0.label>
+  <!--EN: I'm relieved this is staying between us. I'd be mortified if the rest of the family found out.-->
+  <ELT_SexReaction_SecretIncestParticipantMood.stages.0.description>I'm relieved this is staying between us. I'd be mortified if the rest of the family found out.</ELT_SexReaction_SecretIncestParticipantMood.stages.0.description>
+  <!--EN: caught with a relative-->
+  <ELT_SexReaction_SecretIncestParticipantMood.stages.0.label>caught with a relative</ELT_SexReaction_SecretIncestParticipantMood.stages.0.label>
+  <!--EN: Seeing them together bothered me. I couldn't see what telling the family would fix.-->
+  <ELT_SexReaction_SecretIncestWitnessMood.stages.0.description>Seeing them together bothered me. I couldn't see what telling the family would fix.</ELT_SexReaction_SecretIncestWitnessMood.stages.0.description>
+  <!--EN: witnessed incest-->
+  <ELT_SexReaction_SecretIncestWitnessMood.stages.0.label>witnessed incest</ELT_SexReaction_SecretIncestWitnessMood.stages.0.label>
+  <!--EN: I'm relieved they're keeping quiet. I'd hate to have to explain who I was with.-->
+  <ELT_SexReaction_SecretNonIncestParticipantMood.stages.0.description>I'm relieved they're keeping quiet. I'd hate to have to explain who I was with.</ELT_SexReaction_SecretNonIncestParticipantMood.stages.0.description>
+  <!--EN: caught with someone outside the family-->
+  <ELT_SexReaction_SecretNonIncestParticipantMood.stages.0.label>caught with someone outside the family</ELT_SexReaction_SecretNonIncestParticipantMood.stages.0.label>
+  <!--EN: I wish they'd chosen someone from their family. I decided to keep that opinion to myself.-->
+  <ELT_SexReaction_SecretNonIncestWitnessMood.stages.0.description>I wish they'd chosen someone from their family. I decided to keep that opinion to myself.</ELT_SexReaction_SecretNonIncestWitnessMood.stages.0.description>
+  <!--EN: witnessed sex outside the family-->
+  <ELT_SexReaction_SecretNonIncestWitnessMood.stages.0.label>witnessed sex outside the family</ELT_SexReaction_SecretNonIncestWitnessMood.stages.0.label>
+</LanguageData>

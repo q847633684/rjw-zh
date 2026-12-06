@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A simple wooden mat for resting and emergencies. Not very comfortable, but quick and cheap to build.-->
+  <ImprovedSleepingSpot.description>A simple wooden mat for resting and emergencies. Not very comfortable, but quick and cheap to build.</ImprovedSleepingSpot.description>
+  <!--EN: basic mat-->
+  <ImprovedSleepingSpot.label>basic mat</ImprovedSleepingSpot.label>
+  <!--EN: A comfy mattress and sheets on a frame for resting.-->
+  <RJW_Bed.description>A comfy mattress and sheets on a frame for resting.</RJW_Bed.description>
+  <!--EN: posh bed-->
+  <RJW_Bed.label>posh bed</RJW_Bed.label>
+  <!--EN: A comfy double-wide bed for two, this model is sometimes used in brothels.-->
+  <RJW_DoubleBed.description>A comfy double-wide bed for two, this model is sometimes used in brothels.</RJW_DoubleBed.description>
+  <!--EN: posh double bed-->
+  <RJW_DoubleBed.label>posh double bed</RJW_DoubleBed.label>
+  <!--EN: An elegant gold-inlaid double bed, this model is sometimes used in high-end bordellos. Comfy and beautiful.-->
+  <RJW_RoyalBed.description>An elegant gold-inlaid double bed, this model is sometimes used in high-end bordellos. Comfy and beautiful.</RJW_RoyalBed.description>
+  <!--EN: luxurious double bed-->
+  <RJW_RoyalBed.label>luxurious double bed</RJW_RoyalBed.label>
+</LanguageData>

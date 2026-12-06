@@ -3,7 +3,7 @@
   <!--EN: Visitors from {2} have arrived. {0} has been fathered by {1}, one of their a members.\n\nWe tasked ourselves with repopulating this world, and they are now asking to take {0} with them.\n\n-->
   <CB_AskToTakeLetterDescription>来自{2}的访客们已到来。{0}的父亲{1}，其中一位访客。\n\n我们将复兴此世界的人口作为目标，现在他们希望带{0}与他们一起离开。\n\n</CB_AskToTakeLetterDescription>
   <!--EN: \n\nThe mother, {0}, {1}-->
-  <CB_AskToTakeLetterDescriptionMotherWarning>\n\nThe mother, {0}, {1}</CB_AskToTakeLetterDescriptionMotherWarning>
+  <CB_AskToTakeLetterDescriptionMotherWarning>\n\n母亲 {0}，{1}</CB_AskToTakeLetterDescriptionMotherWarning>
   <!--EN: {0} has joined {1} and will leave when they do. Your relations have improved by {2}.-->
   <CB_AskToTakeLetterFavourPaid>{0}已加入{1}且会随他们离开。您与他们的关系提升了{2}。</CB_AskToTakeLetterFavourPaid>
   <!--EN: {0} has joined {1}. Your relations have improved by {2}.-->
@@ -74,7 +74,7 @@
   <!--EN: Select to see all learned genes.-->
   <RepopulationActionDesc>查看所有已获取基因。</RepopulationActionDesc>
   <!--EN: These genes have been learned by {0}.\n \nAdding genes with Gene Tampering requires {1} fervor, plus an additional {2} fervor per level of complexity of the gene.\n \nRemoving a gene requires {3} fervor, plus an additional {4} fervor per level of complexity of the gene \n \nTargeting an unborn halfs the cost.-->
-  <RepopulationActionDiaNode>These genes have been learned by {0}.\n \nAdding genes with Gene Tampering requires {1} fervor, plus an additional {2} fervor per level of complexity of the gene.\n \nRemoving a gene requires {3} fervor, plus an additional {4} fervor per level of complexity of the gene \n \nTargeting an unborn halfs the cost.</RepopulationActionDiaNode>
+  <RepopulationActionDiaNode>{0} 已掌握这些基因。\n \n用基因篡改添加基因需要 {1} 点热情，且基因每提高 1 级复杂度额外需要 {2} 点热情。\n \n移除基因需要 {3} 点热情，且基因每提高 1 级复杂度额外需要 {4} 点热情。\n \n以未出生者为目标时费用减半。</RepopulationActionDiaNode>
   <!--EN: Fervor is required to learn a gene-->
   <RepopulationActionDisabled>需要热忱圣点来获取基因</RepopulationActionDisabled>
   <!--EN: Learned genes-->

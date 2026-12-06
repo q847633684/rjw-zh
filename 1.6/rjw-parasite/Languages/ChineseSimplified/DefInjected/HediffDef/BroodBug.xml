@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A specialized insect that anchors itself inside a womb, slowly hijacking the reproductive system to turn the afflicted individual's womb into an factory for the hive. Once fully integrated it lays insect eggs; each ovary bug the host has makes it lay faster.-->
+  <BroodBug.description>A specialized insect that anchors itself inside a womb, slowly hijacking the reproductive system to turn the afflicted individual's womb into an factory for the hive. Once fully integrated it lays insect eggs; each ovary bug the host has makes it lay faster.</BroodBug.description>
+  <!--EN: brood bug-->
+  <BroodBug.label>brood bug</BroodBug.label>
+  <!--EN: anchoring-->
+  <BroodBug.stages.0.label>anchoring</BroodBug.stages.0.label>
+  <!--EN: entrenched-->
+  <BroodBug.stages.1.label>entrenched</BroodBug.stages.1.label>
+  <!--EN: hijacking-->
+  <BroodBug.stages.2.label>hijacking</BroodBug.stages.2.label>
+  <!--EN: womb hijacked-->
+  <BroodBug.stages.3.label>womb hijacked</BroodBug.stages.3.label>
+  <!--EN: A brood bug that has anchored itself in an ovary and takes it over for the hive. Once fully integrated it shortens the time between two layings of the bugs in the wombs; in a hive queen it adds to the eggs she makes, and it speeds up the growth of the hive queen organ.-->
+  <BroodBugOvary.description>A brood bug that has anchored itself in an ovary and takes it over for the hive. Once fully integrated it shortens the time between two layings of the bugs in the wombs; in a hive queen it adds to the eggs she makes, and it speeds up the growth of the hive queen organ.</BroodBugOvary.description>
+  <!--EN: brood bug-->
+  <BroodBugOvary.label>brood bug</BroodBugOvary.label>
+  <!--EN: anchoring-->
+  <BroodBugOvary.stages.0.label>anchoring</BroodBugOvary.stages.0.label>
+  <!--EN: entrenched-->
+  <BroodBugOvary.stages.1.label>entrenched</BroodBugOvary.stages.1.label>
+  <!--EN: hijacking-->
+  <BroodBugOvary.stages.2.label>hijacking</BroodBugOvary.stages.2.label>
+  <!--EN: ovary hijacked-->
+  <BroodBugOvary.stages.3.label>ovary hijacked</BroodBugOvary.stages.3.label>
+  <!--EN: The brood bugs in the ovaries are building a womb of their own for the hive. When it is done it comes with a fully integrated brood bug.-->
+  <BroodBugWombGrowth.description>The brood bugs in the ovaries are building a womb of their own for the hive. When it is done it comes with a fully integrated brood bug.</BroodBugWombGrowth.description>
+  <!--EN: growing a parasitic womb-->
+  <BroodBugWombGrowth.label>growing a parasitic womb</BroodBugWombGrowth.label>
+</LanguageData>

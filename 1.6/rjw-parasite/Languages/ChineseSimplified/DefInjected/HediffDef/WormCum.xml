@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: a splash of worm-infested cum.-->
+  <Parasite_Hediff_WormCum.description>a splash of worm-infested cum.</Parasite_Hediff_WormCum.description>
+  <!--EN: worm-infested cum-->
+  <Parasite_Hediff_WormCum.label>worm-infested cum</Parasite_Hediff_WormCum.label>
+  <!--EN: worm-infested cum-->
+  <Parasite_Hediff_WormCum.labelNoun>worm-infested cum</Parasite_Hediff_WormCum.labelNoun>
+  <!--EN: worm-infested cum on {1}-->
+  <Parasite_Hediff_WormCum.labelNounPretty>worm-infested cum on {1}</Parasite_Hediff_WormCum.labelNounPretty>
+  <!--EN: Covered in worm-infested cum.-->
+  <Parasite_Hediff_WormCumController.description>Covered in worm-infested cum.</Parasite_Hediff_WormCumController.description>
+  <!--EN: covered in worm-infested cum-->
+  <Parasite_Hediff_WormCumController.label>covered in worm-infested cum</Parasite_Hediff_WormCumController.label>
+  <!--EN: minor-->
+  <Parasite_Hediff_WormCumController.stages.0.label>minor</Parasite_Hediff_WormCumController.stages.0.label>
+  <!--EN: little-->
+  <Parasite_Hediff_WormCumController.stages.1.label>little</Parasite_Hediff_WormCumController.stages.1.label>
+  <!--EN: extensive-->
+  <Parasite_Hediff_WormCumController.stages.2.label>extensive</Parasite_Hediff_WormCumController.stages.2.label>
+  <!--EN: full-->
+  <Parasite_Hediff_WormCumController.stages.3.label>full</Parasite_Hediff_WormCumController.stages.3.label>
+  <!--EN: Full of cum that is full of worms.-->
+  <Parasite_WormCumStuffed.description>Full of cum that is full of worms.</Parasite_WormCumStuffed.description>
+  <!--EN: worm-cum stuffed-->
+  <Parasite_WormCumStuffed.label>worm-cum stuffed</Parasite_WormCumStuffed.label>
+  <!--EN: worm-cum stuffed-->
+  <Parasite_WormCumStuffed.labelNoun>worm-cum stuffed</Parasite_WormCumStuffed.labelNoun>
+  <!--EN: slightly bloated-->
+  <Parasite_WormCumStuffed.stages.0.label>slightly bloated</Parasite_WormCumStuffed.stages.0.label>
+  <!--EN: bloated-->
+  <Parasite_WormCumStuffed.stages.1.label>bloated</Parasite_WormCumStuffed.stages.1.label>
+  <!--EN: full-->
+  <Parasite_WormCumStuffed.stages.2.label>full</Parasite_WormCumStuffed.stages.2.label>
+  <!--EN: over-stuffed-->
+  <Parasite_WormCumStuffed.stages.3.label>over-stuffed</Parasite_WormCumStuffed.stages.3.label>
+</LanguageData>

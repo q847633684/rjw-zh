@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A cold, mechanical orifice with precision aperture control.-->
+  <MechAnus.description>冰冷的机械孔道，孔径可精密控制。</MechAnus.description>
+  <!--EN: mechanoid anus-->
+  <MechAnus.label>机械体肛门</MechAnus.label>
+  <!--EN: a mechanoid anus-->
+  <MechAnus.labelNoun>机械体肛门</MechAnus.labelNoun>
+  <!--EN: Micro-->
+  <MechAnus.stages.0.label>微型</MechAnus.stages.0.label>
+  <!--EN: Tight-->
+  <MechAnus.stages.1.label>紧致</MechAnus.stages.1.label>
+  <!--EN: Average-->
+  <MechAnus.stages.2.label>平均</MechAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <MechAnus.stages.3.label>松弛</MechAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <MechAnus.stages.4.label>敞口</MechAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <MechAnus.stages.5.label>深渊</MechAnus.stages.5.label>
+  <!--EN: A pair of articulated mechanoid chest plates. Form over function, emphasis on the form.-->
+  <MechBreasts.description>一对可活动的机械胸腔板，形胜于用，侧重外形。</MechBreasts.description>
+  <!--EN: mechanoid breasts-->
+  <MechBreasts.label>机械体乳房</MechBreasts.label>
+  <!--EN: a pair of mechanoid breasts-->
+  <MechBreasts.labelNoun>一对机械体乳房</MechBreasts.labelNoun>
+  <!--EN: Nipples-->
+  <MechBreasts.stages.0.label>飞机场</MechBreasts.stages.0.label>
+  <!--EN: Tiny-->
+  <MechBreasts.stages.1.label>很小</MechBreasts.stages.1.label>
+  <!--EN: Titanic-->
+  <MechBreasts.stages.10.label>泰坦尼克</MechBreasts.stages.10.label>
+  <!--EN: Astronomical-->
+  <MechBreasts.stages.11.label>天文级别</MechBreasts.stages.11.label>
+  <!--EN: Small-->
+  <MechBreasts.stages.2.label>小</MechBreasts.stages.2.label>
+  <!--EN: Average-->
+  <MechBreasts.stages.3.label>平均</MechBreasts.stages.3.label>
+  <!--EN: Large-->
+  <MechBreasts.stages.4.label>大</MechBreasts.stages.4.label>
+  <!--EN: Huge-->
+  <MechBreasts.stages.5.label>巨大</MechBreasts.stages.5.label>
+  <!--EN: Enormous-->
+  <MechBreasts.stages.6.label>超大</MechBreasts.stages.6.label>
+  <!--EN: Massive-->
+  <MechBreasts.stages.7.label>超巨大</MechBreasts.stages.7.label>
+  <!--EN: Gargantuan-->
+  <MechBreasts.stages.8.label>巨大建筑</MechBreasts.stages.8.label>
+  <!--EN: Colossal-->
+  <MechBreasts.stages.9.label>超巨大怪兽</MechBreasts.stages.9.label>
+  <!--EN: A mechanoid implanting apparatus. Designed for efficient deployment of nanite payloads into organic hosts.-->
+  <MechImplanter.description>机械体植入装置，用于向有机宿主高效投放纳米载荷。</MechImplanter.description>
+  <!--EN: mechanoid implanter-->
+  <MechImplanter.label>机械体阴茎</MechImplanter.label>
+  <!--EN: a mechanoid implanter-->
+  <MechImplanter.labelNoun>一个机械体阴茎</MechImplanter.labelNoun>
+  <!--EN: Micro-->
+  <MechImplanter.stages.0.label>微型</MechImplanter.stages.0.label>
+  <!--EN: Small-->
+  <MechImplanter.stages.1.label>小</MechImplanter.stages.1.label>
+  <!--EN: Average-->
+  <MechImplanter.stages.2.label>平均</MechImplanter.stages.2.label>
+  <!--EN: Large-->
+  <MechImplanter.stages.3.label>大</MechImplanter.stages.3.label>
+  <!--EN: Huge-->
+  <MechImplanter.stages.4.label>巨大</MechImplanter.stages.4.label>
+  <!--EN: Towering-->
+  <MechImplanter.stages.5.label>超大</MechImplanter.stages.5.label>
+  <!--EN: A cold, mechanical orifice designed to receive mechanoid implants.-->
+  <MechVagina.description>用于接收机械体植入物的冰冷机械孔道。</MechVagina.description>
+  <!--EN: mechanoid vagina-->
+  <MechVagina.label>机械体阴道</MechVagina.label>
+  <!--EN: a mechanoid vagina-->
+  <MechVagina.labelNoun>机械体阴道</MechVagina.labelNoun>
+  <!--EN: Micro-->
+  <MechVagina.stages.0.label>微型</MechVagina.stages.0.label>
+  <!--EN: Tight-->
+  <MechVagina.stages.1.label>紧致</MechVagina.stages.1.label>
+  <!--EN: Average-->
+  <MechVagina.stages.2.label>平均</MechVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <MechVagina.stages.3.label>松弛</MechVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <MechVagina.stages.4.label>敞口</MechVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <MechVagina.stages.5.label>深渊</MechVagina.stages.5.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: vaginal-->
+  <Rape_MissionaryInside_UAP.label>vaginal</Rape_MissionaryInside_UAP.label>
+  <Rape_MissionaryInside_UAP.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Raped vaginally [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Raped vaginally [RECIPIENT_nameDef].</li>
+  </Rape_MissionaryInside_UAP.logRulesInitiator.rulesStrings>
+  <Rape_MissionaryInside_UAP.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Was vaginally raped by [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Was vaginally raped by [INITIATOR_nameDef].</li>
+  </Rape_MissionaryInside_UAP.logRulesRecipient.rulesStrings>
+  <!--EN: (V) Missionary BEV [Cum Inside]-->
+  <Rape_MissionaryInside_UAP.modExtensions.0.RMBLabel>(V) Missionary BEV [Cum Inside]</Rape_MissionaryInside_UAP.modExtensions.0.RMBLabel>
+</LanguageData>

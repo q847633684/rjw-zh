@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Worms that have spread from their nest into the whole core of the body. They make the host feed them and tend them, more and more, until nothing else matters.-->
+  <WormCoreInfestation.description>Worms that have spread from their nest into the whole core of the body. They make the host feed them and tend them, more and more, until nothing else matters.</WormCoreInfestation.description>
+  <!--EN: worms in the core-->
+  <WormCoreInfestation.label>worms in the core</WormCoreInfestation.label>
+  <!--EN: taking hold-->
+  <WormCoreInfestation.stages.0.label>taking hold</WormCoreInfestation.stages.0.label>
+  <!--EN: hungering-->
+  <WormCoreInfestation.stages.1.label>hungering</WormCoreInfestation.stages.1.label>
+  <!--EN: kneading-->
+  <WormCoreInfestation.stages.2.label>kneading</WormCoreInfestation.stages.2.label>
+  <!--EN: worm-minded-->
+  <WormCoreInfestation.stages.3.label>worm-minded</WormCoreInfestation.stages.3.label>
+  <!--EN: possessed-->
+  <WormCoreInfestation.stages.4.label>possessed</WormCoreInfestation.stages.4.label>
+  <!--EN: The worms have the whole body and the whole mind. They keep it alive without its organs and mend it fast, because it is their nest, and the host loves them for it. What was a person is a husk that feeds and tends them. A brain slug that is integrated for good gives the mind back: a symbiosis. Only a resurrection gets the worms out.-->
+  <WormSeedbed.description>The worms have the whole body and the whole mind. They keep it alive without its organs and mend it fast, because it is their nest, and the host loves them for it. What was a person is a husk that feeds and tends them. A brain slug that is integrated for good gives the mind back: a symbiosis. Only a resurrection gets the worms out.</WormSeedbed.description>
+  <!--EN: worm seedbed-->
+  <WormSeedbed.label>worm seedbed</WormSeedbed.label>
+  <!--EN: symbiosis-->
+  <WormSeedbed.stages.1.label>symbiosis</WormSeedbed.stages.1.label>
+</LanguageData>

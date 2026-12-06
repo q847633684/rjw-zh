@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: standard ovary size config-->
+  <DefaultOvarySizes.label>standard ovary size config</DefaultOvarySizes.label>
+  <!--EN: standard testicle size config-->
+  <DefaultTesticleSizes.label>standard testicle size config</DefaultTesticleSizes.label>
+  <!--EN: internal testicle size config-->
+  <InternalTesticleSizes.label>internal testicle size config</InternalTesticleSizes.label>
+</LanguageData>

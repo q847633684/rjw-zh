@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Children must be protected. To be violent with a child is an irredeemable act.-->
+  <Harm_Child_Abhorrent.description>Children must be protected. To be violent with a child is an irredeemable act.</Harm_Child_Abhorrent.description>
+  <!--EN: abhorrent-->
+  <Harm_Child_Abhorrent.label>abhorrent</Harm_Child_Abhorrent.label>
+  <!--EN: A child is just another mouth to feed. Either they are useful or they are not.-->
+  <Harm_Child_Accepted.description>A child is just another mouth to feed. Either they are useful or they are not.</Harm_Child_Accepted.description>
+  <!--EN: accepted-->
+  <Harm_Child_Accepted.label>accepted</Harm_Child_Accepted.label>
+  <!--EN: Only the honorless, the weak, or the desperate resort to harming children.-->
+  <Harm_Child_Disapproved.description>Only the honorless, the weak, or the desperate resort to harming children.</Harm_Child_Disapproved.description>
+  <!--EN: disapproved-->
+  <Harm_Child_Disapproved.label>disapproved</Harm_Child_Disapproved.label>
+  <!--EN: Few are the pleasures deeper than drawing the blood of the innocent.-->
+  <Harm_Child_Honorable.description>Few are the pleasures deeper than drawing the blood of the innocent.</Harm_Child_Honorable.description>
+  <!--EN: honorable-->
+  <Harm_Child_Honorable.label>honorable</Harm_Child_Honorable.label>
+  <!--EN: Regardless of our position on violence between adults, harming a child is despicable.-->
+  <Harm_Child_Prohibited.description>Regardless of our position on violence between adults, harming a child is despicable.</Harm_Child_Prohibited.description>
+  <!--EN: prohibited-->
+  <Harm_Child_Prohibited.label>prohibited</Harm_Child_Prohibited.label>
+</LanguageData>

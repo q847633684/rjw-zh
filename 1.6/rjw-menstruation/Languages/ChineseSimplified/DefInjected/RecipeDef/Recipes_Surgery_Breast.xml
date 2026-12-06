@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Contract the areolae.-->
+  <Surgery_ContractAreola.description>Contract the areolae.</Surgery_ContractAreola.description>
+  <!--EN: contracting areolae-->
+  <Surgery_ContractAreola.jobString>contracting areolae</Surgery_ContractAreola.jobString>
+  <!--EN: contract areolae-->
+  <Surgery_ContractAreola.label>contract areolae</Surgery_ContractAreola.label>
+  <!--EN: Contract the nipples.-->
+  <Surgery_ContractNipple.description>Contract the nipples.</Surgery_ContractNipple.description>
+  <!--EN: contracting nipples-->
+  <Surgery_ContractNipple.jobString>contracting nipples</Surgery_ContractNipple.jobString>
+  <!--EN: Contract nipples-->
+  <Surgery_ContractNipple.label>Contract nipples</Surgery_ContractNipple.label>
+  <!--EN: Darken the nipples.-->
+  <Surgery_DarkenNipple.description>Darken the nipples.</Surgery_DarkenNipple.description>
+  <!--EN: darkening nipples-->
+  <Surgery_DarkenNipple.jobString>darkening nipples</Surgery_DarkenNipple.jobString>
+  <!--EN: Darken nipples-->
+  <Surgery_DarkenNipple.label>Darken nipples</Surgery_DarkenNipple.label>
+  <!--EN: Expand the areolae.-->
+  <Surgery_ExpandAreola.description>Expand the areolae.</Surgery_ExpandAreola.description>
+  <!--EN: expanding areolae-->
+  <Surgery_ExpandAreola.jobString>expanding areolae</Surgery_ExpandAreola.jobString>
+  <!--EN: expand areolae-->
+  <Surgery_ExpandAreola.label>expand areolae</Surgery_ExpandAreola.label>
+  <!--EN: Expand the nipples.-->
+  <Surgery_ExpandNipple.description>Expand the nipples.</Surgery_ExpandNipple.description>
+  <!--EN: expanding nipples-->
+  <Surgery_ExpandNipple.jobString>expanding nipples</Surgery_ExpandNipple.jobString>
+  <!--EN: Expand nipple-->
+  <Surgery_ExpandNipple.label>Expand nipple</Surgery_ExpandNipple.label>
+  <!--EN: Lighten the nipples.-->
+  <Surgery_LightenNipple.description>Lighten the nipples.</Surgery_LightenNipple.description>
+  <!--EN: lightening nipples-->
+  <Surgery_LightenNipple.jobString>lightening nipples</Surgery_LightenNipple.jobString>
+  <!--EN: Lighten nipples-->
+  <Surgery_LightenNipple.label>Lighten nipples</Surgery_LightenNipple.label>
+</LanguageData>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--EN: Debug-->
+  <gonadz_cat_debug>调试</gonadz_cat_debug>
+  <!--EN: General-->
+  <gonadz_cat_main>常规</gonadz_cat_main>
+  <!--EN: Multipliers and tuning-->
+  <gonadz_cat_tuning>倍率与微调</gonadz_cat_tuning>
+  <!--EN: Convert generic gonads to the pawns' species-->
+  <gonadz_convert_generic>将通用性腺转为小人所属种族性腺</gonadz_convert_generic>
+  <!--EN: Converted {0} generic gonads of {1} pawns to the gonads of their species.-->
+  <gonadz_convert_generic_done>已将 {1} 名小人的 {0} 个通用性腺转换为其种族性腺。</gonadz_convert_generic_done>
+  <!--EN: Convert generic gonads to the pawns' species (available in a game)-->
+  <gonadz_convert_generic_ingame>将通用性腺转为小人所属种族性腺（游戏中可用）</gonadz_convert_generic_ingame>
+  <!--EN: EXPERIMENTAL (untested): handle Biotech pregnancies as womb pregnancies-->
+  <gonadz_debug_auto_biotech_pregnancy>实验性（未测试）：将生物科技妊娠当作子宫妊娠处理</gonadz_debug_auto_biotech_pregnancy>
+  <!--EN: EXPERIMENTAL AND NOT TESTED YET. A pregnancy of the base game (Biotech's, on the whole body) is turned into a pregnancy of RJW in a free womb, as far along as it was and by the same father (a male pawn on the map when he is not known or not there), so Multi-Pregnancy applies to it. It is looked for now and then with the upkeep of the pawn's organs, and needs Multi-Pregnancy to be on. The debug action "Biotech pregnancy into a womb pregnancy" does it for one pawn. It is also LOSSY: the Biotech pregnancy is replaced, so its labor, the childbirth ritual, the birth outcome, the pregnancy attitude and what other mods hook on it (Intimacy's post-birth hediff, for one) are gone. It may well go wrong: back up the save.-->
+  <gonadz_debug_auto_biotech_pregnancy_desc>实验性且尚未测试。本体游戏妊娠（生物科技 DLC，作用于全身）会转为 RJW 在空闲子宫中的妊娠，进度与父亲不变（父亲未知或不在场时取地图上男性小人），从而适用多胎妊娠。会在器官维护时偶尔检测，且需开启多胎妊娠。调试操作「生物科技妊娠转入子宫妊娠」可对单名小人执行。亦有损：生物科技妊娠被替换，分娩、生育仪式、出生结果、妊娠态度及其他模组挂钩（如 Intimacy 的产后健康状态）会丢失。极易出错：请备份存档。</gonadz_debug_auto_biotech_pregnancy_desc>
+  <!--EN: Offer the elastration operation-->
+  <gonadz_debug_elastration>提供去势带手术</gonadz_debug_elastration>
+  <!--EN: Elastration (a band that makes the testicles wither) does not work as a mechanic any more, so the operation that puts a band on is not offered. Switch this on to offer it for testing. Taking off a band that is on is always offered.-->
+  <gonadz_debug_elastration_desc>去势带（使睾丸萎缩的环带）机制已失效，故不再提供佩戴手术。开启此项仅供测试。取下已佩戴的环带始终可用。</gonadz_debug_elastration_desc>
+  <!--EN: Debug logging-->
+  <gonadz_debug_logging>调试日志</gonadz_debug_logging>
+  <!--EN: Logs when gonads are given to pawns, when the neutered state is applied and what the migration does, and in fights: organs destroyed, how much armor stopped a hit on the gonads or reproductive organs, and the state of the organs when a pawn dies.-->
+  <gonadz_debug_logging_desc>记录赋予小人性腺、施加绝育状态、迁移操作，以及战斗中性腺被破坏、护甲抵挡性腺/生殖器官伤害的程度、小人死亡时器官状态。</gonadz_debug_logging_desc>
+  <!--EN: EXPERIMENTAL-->
+  <gonadz_experimental>实验性</gonadz_experimental>
+  <!--EN: Re-run gonad migration-->
+  <gonadz_rerun_migration>重新运行性腺迁移</gonadz_rerun_migration>
+  <!--EN: Re-run gonad migration (available in a game)-->
+  <gonadz_rerun_migration_ingame>重新运行性腺迁移（游戏中可用）</gonadz_rerun_migration_ingame>
+  <!--EN: Gonad migration will run again within a moment.-->
+  <gonadz_rerun_migration_started>性腺迁移即将重新运行。</gonadz_rerun_migration_started>
+  <!--EN: Reset all options to default-->
+  <gonadz_reset_defaults>将所有选项恢复默认</gonadz_reset_defaults>
+  <!--EN: Put every option of this mod back to its default value?-->
+  <gonadz_reset_defaults_confirm>将此模组所有选项恢复为默认值？</gonadz_reset_defaults_confirm>
+  <!--EN: Menstrual Cycle-->
+  <gonadz_tab_cycle>月经周期</gonadz_tab_cycle>
+  <!--EN: Debug-->
+  <gonadz_tab_debug>调试</gonadz_tab_debug>
+  <!--EN: General-->
+  <gonadz_tab_general>常规</gonadz_tab_general>
+  <!--EN: Hyper Content-->
+  <gonadz_tab_hyper>超常内容</gonadz_tab_hyper>
+  <!--EN: Impregnation-->
+  <gonadz_tab_impregnation>受孕</gonadz_tab_impregnation>
+  <!--EN: Organs-->
+  <gonadz_tab_organs>器官</gonadz_tab_organs>
+  <!--EN: Pregnancy Rules-->
+  <gonadz_tab_rules>妊娠规则</gonadz_tab_rules>
+  <!--EN: Tuning-->
+  <gonadz_tab_tuning>微调</gonadz_tab_tuning>
+</LanguageData>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Anal-->
   <Anal>肛交</Anal>
@@ -64,8 +64,7 @@
   <RSOption_2_Desc>设置色欲值对性冲动的影响。</RSOption_2_Desc>
   <!--EN: Lust effect power-->
   <RSOption_2_Label>色欲值的影响</RSOption_2_Label>
-  <!--EN: Set maximum deviation of lust.
-The lust value can be negative depending on its average.-->
+  <!--EN: Set maximum deviation of lust. The lust value can be negative depending on its average.-->
   <RSOption_3_Desc>设置色欲的最大偏差。
 根据平均值的不同，色欲值可能为负。</RSOption_3_Desc>
   <!--EN: Maximum lust deviation-->
@@ -90,8 +89,7 @@ The lust value can be negative depending on its average.-->
   <RSOption_8_Desc>设置欲望的限制。\n如果欲望的绝对值接近或大于这个值，欲望将不太可能改变。</RSOption_8_Desc>
   <!--EN: Lust Limit-->
   <RSOption_8_Label>限制欲望</RSOption_8_Label>
-  <!--EN: Set minimum sexable age.
-This value is not related to RJW's minimum sex age. Only used for generating records.-->
+  <!--EN: Set minimum sexable age. This value is not related to RJW's minimum sex age. Only used for generating records.-->
   <RSOption_9_Desc>设置最小的可以做爱的年龄。
 此值与RJW的最低性年龄无关。仅用于生成记录。</RSOption_9_Desc>
   <!--EN: Minimum age can have sex-->

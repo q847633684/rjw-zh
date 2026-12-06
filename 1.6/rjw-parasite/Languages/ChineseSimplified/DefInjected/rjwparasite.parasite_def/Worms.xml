@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Parasitic worms nesting in the gut. They raise hunger and bloat the belly, and keep food poisoning from taking hold.-->
+  <WormsGuts.description>Parasitic worms nesting in the gut. They raise hunger and bloat the belly, and keep food poisoning from taking hold.</WormsGuts.description>
+  <!--EN: worm infestation (guts)-->
+  <WormsGuts.label>worm infestation (guts)</WormsGuts.label>
+  <!--EN: Parasitic worms nesting in the testicles. They feed on cum, heavily raise the host's sex drive, increase cum production and are passed on in sex more easily the more they multiply.-->
+  <WormsTesticles.description>Parasitic worms nesting in the testicles. They feed on cum, heavily raise the host's sex drive, increase cum production and are passed on in sex more easily the more they multiply.</WormsTesticles.description>
+  <!--EN: worm infestation (testicles)-->
+  <WormsTesticles.label>worm infestation (testicles)</WormsTesticles.label>
+  <!--EN: Parasitic worms nesting in the womb. For now they only bloat the belly.-->
+  <WormsWomb.description>Parasitic worms nesting in the womb. For now they only bloat the belly.</WormsWomb.description>
+  <!--EN: worm infestation (womb)-->
+  <WormsWomb.label>worm infestation (womb)</WormsWomb.label>
+</LanguageData>

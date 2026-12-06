@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: I don't think anyone's looking. Lemme just...-->
+  <ItchyCrotch.stages.0.description>I don't think anyone's looking. Lemme just...</ItchyCrotch.stages.0.description>
+  <!--EN: itchy crotch-->
+  <ItchyCrotch.stages.0.label>itchy crotch</ItchyCrotch.stages.0.label>
+  <!--EN: The worst part is: the more I scratch, the more it burns.-->
+  <ItchyCrotch.stages.1.description>The worst part is: the more I scratch, the more it burns.</ItchyCrotch.stages.1.description>
+  <!--EN: itchy, burning crotch-->
+  <ItchyCrotch.stages.1.label>itchy, burning crotch</ItchyCrotch.stages.1.label>
+  <!--EN: saw an ugly rash on {0}'s crotch-->
+  <SawDiseasedPrivates1.stages.0.label>saw an ugly rash on {0}'s crotch</SawDiseasedPrivates1.stages.0.label>
+  <!--EN: saw disgusting warts on {0}'s crotch-->
+  <SawDiseasedPrivates2.stages.0.label>saw disgusting warts on {0}'s crotch</SawDiseasedPrivates2.stages.0.label>
+  <!--EN: nauseated by {0}'s diseased crotch-->
+  <SawDiseasedPrivates3.stages.0.label>nauseated by {0}'s diseased crotch</SawDiseasedPrivates3.stages.0.label>
+</LanguageData>

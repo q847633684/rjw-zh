@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Being pregnant with an animal's offspring feels wrong and unnatural. It's a burden that must be avoided at all costs.-->
+  <PregnancyAnimal_Horrible.description>Being pregnant with an animal's offspring feels wrong and unnatural. It's a burden that must be avoided at all costs.</PregnancyAnimal_Horrible.description>
+  <!--EN: horrible-->
+  <PregnancyAnimal_Horrible.label>horrible</PregnancyAnimal_Horrible.label>
+  <!--EN: Carrying the offspring of an animal is nothing more than a natural, unremarkable part of life.-->
+  <PregnancyAnimal_NoRules.description>Carrying the offspring of an animal is nothing more than a natural, unremarkable part of life.</PregnancyAnimal_NoRules.description>
+  <!--EN: indifferent-->
+  <PregnancyAnimal_NoRules.label>indifferent</PregnancyAnimal_NoRules.label>
+  <!--EN: We must do our part to help increase the animal population, even if it means bearing their offspring. It's a necessary duty for the balance of our society.-->
+  <PregnancyAnimal_Required.description>We must do our part to help increase the animal population, even if it means bearing their offspring. It's a necessary duty for the balance of our society.</PregnancyAnimal_Required.description>
+  <!--EN: breeding-->
+  <PregnancyAnimal_Required.label>breeding</PregnancyAnimal_Required.label>
+</LanguageData>

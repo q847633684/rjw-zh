@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: I've impregnated an animal. It feels wrong, but there was some pleasure in it.-->
+  <BestialBreeding_Disliked.stages.0.description>I've impregnated an animal. It feels wrong, but there was some pleasure in it.</BestialBreeding_Disliked.stages.0.description>
+  <!--EN: impregnated an animal-->
+  <BestialBreeding_Disliked.stages.0.label>impregnated an animal</BestialBreeding_Disliked.stages.0.label>
+  <!--EN: impregnated an animal-->
+  <BestialBreeding_Disliked_Social.stages.0.label>impregnated an animal</BestialBreeding_Disliked_Social.stages.0.label>
+  <!--EN: I've impregnated an animal. This feels disgusting...-->
+  <BestialBreeding_Horrible.stages.0.description>I've impregnated an animal. This feels disgusting...</BestialBreeding_Horrible.stages.0.description>
+  <!--EN: impregnated an animal-->
+  <BestialBreeding_Horrible.stages.0.label>impregnated an animal</BestialBreeding_Horrible.stages.0.label>
+  <!--EN: impregnated an animal-->
+  <BestialBreeding_Horrible_Social.stages.0.label>impregnated an animal</BestialBreeding_Horrible_Social.stages.0.label>
+  <!--EN: I've impregnated an animal. It felt good, and it will help with the animal population.-->
+  <BestialBreeding_Liked.stages.0.description>I've impregnated an animal. It felt good, and it will help with the animal population.</BestialBreeding_Liked.stages.0.description>
+  <!--EN: impregnated an animal-->
+  <BestialBreeding_Liked.stages.0.label>impregnated an animal</BestialBreeding_Liked.stages.0.label>
+  <!--EN: impregnated an animal-->
+  <BestialBreeding_Liked_Social.stages.0.label>impregnated an animal</BestialBreeding_Liked_Social.stages.0.label>
+  <!--EN: I've impregnated an animal. This ensures the colony's survival and strengthens its genetic potential. The pleasure I feel is secondary to our future.-->
+  <BestialBreeding_Respected.stages.0.description>I've impregnated an animal. This ensures the colony's survival and strengthens its genetic potential. The pleasure I feel is secondary to our future.</BestialBreeding_Respected.stages.0.description>
+  <!--EN: impregnated an animal-->
+  <BestialBreeding_Respected.stages.0.label>impregnated an animal</BestialBreeding_Respected.stages.0.label>
+  <!--EN: impregnated an animal-->
+  <BestialBreeding_Respected_Social.stages.0.label>impregnated an animal</BestialBreeding_Respected_Social.stages.0.label>
+</LanguageData>

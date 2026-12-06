@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: talk about worms-->
+  <WormTalk.label>talk about worms</WormTalk.label>
+  <WormTalk.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->[INITIATOR_nameDef] went on and on about how much [INITIATOR_pronoun] loves worms to [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] went on and on about how much [INITIATOR_pronoun] loves worms to [RECIPIENT_nameDef].</li>
+    <!--EN: r_logentry->[INITIATOR_nameDef] talked about nothing but worms with [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] talked about nothing but worms with [RECIPIENT_nameDef].</li>
+    <!--EN: r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] all about the worms again.-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] told [RECIPIENT_nameDef] all about the worms again.</li>
+    <!--EN: r_logentry->[INITIATOR_nameDef] praised the worms to [RECIPIENT_nameDef], at length.-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] praised the worms to [RECIPIENT_nameDef], at length.</li>
+  </WormTalk.logRulesInitiator.rulesStrings>
+</LanguageData>

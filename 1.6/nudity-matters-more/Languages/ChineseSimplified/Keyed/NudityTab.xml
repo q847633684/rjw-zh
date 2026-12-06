@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: All-->
   <NMM_All>全部</NMM_All>
@@ -66,6 +66,20 @@
   <NMM_SeenMyBreasts>见过我的乳房</NMM_SeenMyBreasts>
   <!--EN: Has seen my genitals-->
   <NMM_SeenMyGens>见过我的生殖器</NMM_SeenMyGens>
+  <!--EN: bathing-->
+  <NMM_StatusActivityBathing>沐浴中</NMM_StatusActivityBathing>
+  <!--EN: using a hot tub-->
+  <NMM_StatusActivityHotTub>浸泡热水浴缸</NMM_StatusActivityHotTub>
+  <!--EN: masturbating-->
+  <NMM_StatusActivityMasturbating>自慰中</NMM_StatusActivityMasturbating>
+  <!--EN: using a sauna-->
+  <NMM_StatusActivitySauna>使用桑拿</NMM_StatusActivitySauna>
+  <!--EN: in a sexual activity-->
+  <NMM_StatusActivitySexual>进行性活动</NMM_StatusActivitySexual>
+  <!--EN: showering-->
+  <NMM_StatusActivityShowering>淋浴中</NMM_StatusActivityShowering>
+  <!--EN: swimming-->
+  <NMM_StatusActivitySwimming>游泳中</NMM_StatusActivitySwimming>
   <!--EN: breasts uncovered-->
   <NMM_StatusBreasts>乳房暴露</NMM_StatusBreasts>
   <!--EN: fully clothed-->
@@ -76,10 +90,18 @@
   <NMM_StatusCoverGens>遮挡生殖器</NMM_StatusCoverGens>
   <!--EN: naked (covering)-->
   <NMM_StatusCoverNaked>裸体（遮挡）</NMM_StatusCoverNaked>
+  <!--EN: Cumpilation coverage: {0}-->
+  <NMM_StatusCumpilationCoverage>Cumpilation 覆盖率：{0}</NMM_StatusCumpilationCoverage>
   <!--EN: genitals uncovered-->
   <NMM_StatusGens>生殖器暴露</NMM_StatusGens>
   <!--EN: completely naked-->
   <NMM_StatusNaked>完全裸体</NMM_StatusNaked>
+  <!--EN: naturally covered ({0})-->
+  <NMM_StatusNaturallyCovered>天生遮蔽（{0}）</NMM_StatusNaturallyCovered>
+  <!--EN: {0} — naturally covered ({1})-->
+  <NMM_StatusNaturallyCoveredActivity>{0}——天生遮蔽（{1}）</NMM_StatusNaturallyCoveredActivity>
+  <!--EN: This pawn's body is naturally covered ({0}), so it doesn't count as naked-->
+  <NMM_StatusNaturallyCoveredTooltip>该小人的身体天生就有遮蔽（{0}），因此不算裸体</NMM_StatusNaturallyCoveredTooltip>
   <!--EN: shirtless-->
   <NMM_StatusNoShirt>赤膊</NMM_StatusNoShirt>
   <!--EN: I don't care if {0_pronoun} sees me naked.-->

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Lactation drug not fully absorbed yet; lactation will begin soon.-->
+  <EM_AbsorptionDelay.description>Lactation drug not fully absorbed yet; lactation will begin soon.</EM_AbsorptionDelay.description>
+  <!--EN: absorption delay-->
+  <EM_AbsorptionDelay.label>absorption delay</EM_AbsorptionDelay.label>
+  <!--EN: absorbing-->
+  <EM_AbsorptionDelay.stages.0.label>absorbing</EM_AbsorptionDelay.stages.0.label>
+  <!--EN: Breasts are overfull; movement is slightly hindered. Milking or suckling relieves this.-->
+  <EM_BreastsEngorged.description>Breasts are overfull; movement is slightly hindered. Milking or suckling relieves this.</EM_BreastsEngorged.description>
+  <!--EN: engorged breasts-->
+  <EM_BreastsEngorged.label>engorged breasts</EM_BreastsEngorged.label>
+  <!--EN: engorged-->
+  <EM_BreastsEngorged.stages.0.label>engorged</EM_BreastsEngorged.stages.0.label>
+  <!--EN: Mild physical burden from long-term lactation drugs; movement and manipulation slightly reduced.-->
+  <EM_DrugLactationBurden.description>Mild physical burden from long-term lactation drugs; movement and manipulation slightly reduced.</EM_DrugLactationBurden.description>
+  <!--EN: drug lactation burden-->
+  <EM_DrugLactationBurden.label>drug lactation burden</EM_DrugLactationBurden.label>
+  <!--EN: burden-->
+  <EM_DrugLactationBurden.stages.0.label>burden</EM_DrugLactationBurden.stages.0.label>
+  <!--EN: When drug-induced lactation and the setting are enabled, slight bonuses to consciousness, manipulation, and moving.-->
+  <EM_LactatingGain.description>When drug-induced lactation and the setting are enabled, slight bonuses to consciousness, manipulation, and moving.</EM_LactatingGain.description>
+  <!--EN: lactation gain-->
+  <EM_LactatingGain.label>lactation gain</EM_LactatingGain.label>
+  <!--EN: boost-->
+  <EM_LactatingGain.stages.0.label>boost</EM_LactatingGain.stages.0.label>
+  <!--EN: Clogged ducts or mild inflammation; milk flow is reduced. Prolonged fullness, poor hygiene, or chest injury can trigger this. Milking or keeping pools lower helps.-->
+  <EM_Mastitis.description>Clogged ducts or mild inflammation; milk flow is reduced. Prolonged fullness, poor hygiene, or chest injury can trigger this. Milking or keeping pools lower helps.</EM_Mastitis.description>
+  <!--EN: breast discomfort-->
+  <EM_Mastitis.label>breast discomfort</EM_Mastitis.label>
+  <!--EN: mild clog-->
+  <EM_Mastitis.stages.0.label>mild clog</EM_Mastitis.stages.0.label>
+  <!--EN: breast discomfort-->
+  <EM_Mastitis.stages.1.label>breast discomfort</EM_Mastitis.stages.1.label>
+  <!--EN: mastitis-->
+  <EM_Mastitis.stages.2.label>mastitis</EM_Mastitis.stages.2.label>
+  <!--EN: prolactin addiction-->
+  <EM_Prolactin_Addiction.label>prolactin addiction</EM_Prolactin_Addiction.label>
+  <!--EN: prolactin high-->
+  <EM_Prolactin_High.label>prolactin high</EM_Prolactin_High.label>
+  <!--EN: prolactin tolerance-->
+  <EM_Prolactin_Tolerance.label>prolactin tolerance</EM_Prolactin_Tolerance.label>
+  <!--EN: heavy permanent lactation-->
+  <Heavy_Lactating_Permanent.label>heavy permanent lactation</Heavy_Lactating_Permanent.label>
+  <!--EN: lactating-->
+  <Heavy_Lactating_Permanent.stages.0.label>lactating</Heavy_Lactating_Permanent.stages.0.label>
+  <!--EN: drug lactation-->
+  <Lactating_Drug.label>drug lactation</Lactating_Drug.label>
+  <!--EN: lactating-->
+  <Lactating_Drug.stages.0.label>lactating</Lactating_Drug.stages.0.label>
+  <!--EN: permanent lactation-->
+  <Lactating_Permanent.label>permanent lactation</Lactating_Permanent.label>
+  <!--EN: lactating-->
+  <Lactating_Permanent.stages.0.label>lactating</Lactating_Permanent.stages.0.label>
+</LanguageData>

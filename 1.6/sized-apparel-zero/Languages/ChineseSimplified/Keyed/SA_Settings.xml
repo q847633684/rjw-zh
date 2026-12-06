@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: AlienRace Compatibility (wip)-->
   <SAAlinetRaceCompat>Humanoid Alien Races 相容性 (制作中)</SAAlinetRaceCompat>
@@ -40,14 +40,6 @@
   <SAClearCacheOnCloseText>自动清除缓存数据以应用设定。\n默认: 启用</SAClearCacheOnCloseText>
   <!--EN: Press If you changed Option.-->
   <SAClearCacheTooltip>“如果您更改了选项”需按下</SAClearCacheTooltip>
-  <!--EN: Debug Log-->
-  <SADebugLog>调试日志</SADebugLog>
-  <!--EN: Debug Log (Detail)-->
-  <SADebugLogDetail>调试日志 (详细列举)</SADebugLogDetail>
-  <!--EN: Debug logs for checking missing textures.\nDefault: false-->
-  <SADebugLogDetailText>用于检查缺失纹理的调试日志。\n默认: 不启用</SADebugLogDetailText>
-  <!--EN: Debug logs.\nDefault: false-->
-  <SADebugLogText>调试日志。\n默认: 不启用</SADebugLogText>
   <!--EN: Sized Apparel Def Editor-->
   <SADefEditor>Sized Appared Def 编辑器</SADefEditor>
   <!--EN: Default:-->
@@ -116,12 +108,32 @@
   <SA_AlwaysDrawMultiBreastsTooltip>即使穿着不受SA支援的服装，也能绘制多个胸部。\n默认: 不启用</SA_AlwaysDrawMultiBreastsTooltip>
   <!--EN: Body parts-->
   <SA_Body_Parts>身体部位设定</SA_Body_Parts>
-  <!--EN: Enable lazy texture loading for some SA textures-->
-  <SA_EnableLazyTexturesLoading>启用延迟载入部分 SA 纹理</SA_EnableLazyTexturesLoading>
-  <!--EN: WARNING: Disabling will cause lag as it will force all textures to load.\nLazy loading is for textures in the "SizedApparel" path\nIf you have enough ram/vram you should disable this option-->
-  <SA_EnableLazyTexturesLoadingTooltip>警告：停用后会造成延迟，因为会强制载入所有纹理。\n延迟载入仅适用于 "SizedApparel" 路径下的纹理。\n如果你的 RAM/VRAM 足够，建议停用此选项。\n默认: 启用</SA_EnableLazyTexturesLoadingTooltip>
+  <!--EN: Debug Apparel-->
+  <SA_DebugApparel>调试服装</SA_DebugApparel>
+  <!--EN: Debug Apparel Parts-->
+  <SA_DebugApparelParts>调试服装部件</SA_DebugApparelParts>
+  <!--EN: Log cache keys, log paths checked-->
+  <SA_DebugApparelText>记录缓存键与检查的路径</SA_DebugApparelText>
+  <!--EN: Debug Body Parts-->
+  <SA_DebugBodyParts>调试身体部位</SA_DebugBodyParts>
+  <!--EN: Debug Log-->
+  <SA_DebugLog>调试日志</SA_DebugLog>
+  <!--EN: Debug Log (Detail)-->
+  <SA_DebugLogDetail>调试日志（详细）</SA_DebugLogDetail>
+  <!--EN: Even more logs.\nDefault: false-->
+  <SA_DebugLogDetailText>输出更多日志。\n默认：否</SA_DebugLogDetailText>
+  <!--EN: Debug logs.\nDefault: false-->
+  <SA_DebugLogText>调试日志。\n默认：否</SA_DebugLogText>
+  <!--EN: Debug PreCaching-->
+  <SA_DebugPreCache>调试预缓存</SA_DebugPreCache>
+  <!--EN: Enable SA textures pre cache-->
+  <SA_EnablePreCache>启用 SA 纹理预缓存</SA_EnablePreCache>
+  <!--EN: Runs SA textures discovery on background threads during loading instead of on demand-->
+  <SA_EnablePreCacheTooltip>加载时在后台线程发现 SA 纹理，而非按需加载</SA_EnablePreCacheTooltip>
   <!--EN: General-->
   <SA_General>基本设定</SA_General>
+  <!--EN: Logging-->
+  <SA_Logging_Settings>日志</SA_Logging_Settings>
   <!--EN: Match multi breast size-->
   <SA_MultiBreastsMultiSize>匹配多种胸部尺寸</SA_MultiBreastsMultiSize>
   <!--EN: Sets size for smaller breasts to larger size.\nDefault: true-->
@@ -191,7 +203,7 @@
   <!--EN: to avoid breasts clipping(when breasts are bigger), you need this option.\nDefault: true-->
   <SAmatchBreastToSupportedApparelSizeTooltip>为避免胸部裁切(当胸部变大时)，您需要使用该选项。\n默认: 启用</SAmatchBreastToSupportedApparelSizeTooltip>
   <!--EN: [overdrive]-->
-  <SAoverdrive>[overdrive]</SAoverdrive>
+  <SAoverdrive>[超速模式]</SAoverdrive>
   <!--EN: random Size Max:-->
   <SArandomSizeMax>随机尺寸最大值:</SArandomSizeMax>
   <!--EN: random Size Min:-->

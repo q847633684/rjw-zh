@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: male animal sex chat-->
+  <AnimalSexTameChatMale.label>male animal sex chat</AnimalSexTameChatMale.label>
+  <AnimalSexTameChatMale.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->[INITIATOR_nameDef] [zooact] [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [zooact] [RECIPIENT_nameDef].</li>
+    <!--EN: r_logentry->[INITIATOR_nameDef] tried to make [RECIPIENT_nameDef] sit still while [genplan] [RECIPIENT_nameDef]'s genitals.-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] tried to make [RECIPIENT_nameDef] sit still while [genplan] [RECIPIENT_nameDef]'s genitals.</li>
+    <!--EN: r_logentry->[INITIATOR_nameDef] attempted to hold [RECIPIENT_nameDef] still while [genplan] [RECIPIENT_nameDef]'s genitals.-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] attempted to hold [RECIPIENT_nameDef] still while [genplan] [RECIPIENT_nameDef]'s genitals.</li>
+    <!--EN: r_logentry->[INITIATOR_nameDef] [genact] [RECIPIENT_nameDef]'s genitals.-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [genact] [RECIPIENT_nameDef]'s genitals.</li>
+    <!--EN: r_logentry->[INITIATOR_nameDef] allowed [RECIPIENT_nameDef] [zooplan] [INITIATOR_possessive] genitals.-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] allowed [RECIPIENT_nameDef] [zooplan] [INITIATOR_possessive] genitals.</li>
+    <!--EN: r_logentry->[INITIATOR_nameDef] encouraged [RECIPIENT_nameDef] [zooplan] [INITIATOR_possessive] genitals.-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] encouraged [RECIPIENT_nameDef] [zooplan] [INITIATOR_possessive] genitals.</li>
+    <!--EN: genact->gently touched-->
+    <li>genact-&gt;gently touched</li>
+    <!--EN: genact->gently caressed-->
+    <li>genact-&gt;gently caressed</li>
+    <!--EN: genact->firmly stroked-->
+    <li>genact-&gt;firmly stroked</li>
+    <!--EN: genact->gently stroked-->
+    <li>genact-&gt;gently stroked</li>
+    <!--EN: genact->tried to kiss-->
+    <li>genact-&gt;tried to kiss</li>
+    <!--EN: genact->tried to lick-->
+    <li>genact-&gt;tried to lick</li>
+    <!--EN: genact->tried to taste-->
+    <li>genact-&gt;tried to taste</li>
+    <!--EN: zooplan->to lick-->
+    <li>zooplan-&gt;to lick</li>
+    <!--EN: zooplan->to taste-->
+    <li>zooplan-&gt;to taste</li>
+    <!--EN: zooplan->to sniff-->
+    <li>zooplan-&gt;to sniff</li>
+    <!--EN: genplan->trying to lick-->
+    <li>genplan-&gt;trying to lick</li>
+    <!--EN: genplan->trying to touch-->
+    <li>genplan-&gt;trying to touch</li>
+    <!--EN: genplan->trying to stroke-->
+    <li>genplan-&gt;trying to stroke</li>
+    <!--EN: genplan->trying to taste-->
+    <li>genplan-&gt;trying to taste</li>
+    <!--EN: zooact->showed [INITIATOR_possessive] genitals to-->
+    <li>zooact-&gt;showed [INITIATOR_possessive] genitals to</li>
+    <!--EN: zooact->presented [INITIATOR_possessive] genitals to-->
+    <li>zooact-&gt;presented [INITIATOR_possessive] genitals to</li>
+  </AnimalSexTameChatMale.logRulesInitiator.rulesStrings>
+</LanguageData>

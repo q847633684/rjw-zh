@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Uncon Vaginal-->
+  <Uncon_Vaginal.label>Uncon Vaginal</Uncon_Vaginal.label>
+  <Uncon_Vaginal.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->Raped vaginally [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;Raped vaginally [RECIPIENT_nameDef].</li>
+  </Uncon_Vaginal.logRulesInitiator.rulesStrings>
+  <Uncon_Vaginal.logRulesRecipient.rulesStrings>
+    <!--EN: r_logentry->Was vaginally raped by [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;Was vaginally raped by [INITIATOR_nameDef].</li>
+  </Uncon_Vaginal.logRulesRecipient.rulesStrings>
+  <!--EN: Uncon Vaginal-->
+  <Uncon_Vaginal.modExtensions.0.RMBLabel>Uncon Vaginal</Uncon_Vaginal.modExtensions.0.RMBLabel>
+</LanguageData>

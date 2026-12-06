@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: After a believer dies the faithful gather at the body and eat it, so that nothing is lost: the worms take the rest. Those who were not hosts yet get worms in the core. It takes the place of a funeral.-->
+  <WormFeeding.description>After a believer dies the faithful gather at the body and eat it, so that nothing is lost: the worms take the rest. Those who were not hosts yet get worms in the core. It takes the place of a funeral.</WormFeeding.description>
+  <!--EN: feeding the worms-->
+  <WormFeeding.label>feeding the worms</WormFeeding.label>
+  <!--EN: The believers gather and knead their bellies together, one rhythm, one belly. A leader will give an encouraging speech, then everyone kneads for a while.-->
+  <WormKneading.description>The believers gather and knead their bellies together, one rhythm, one belly. A leader will give an encouraging speech, then everyone kneads for a while.</WormKneading.description>
+  <!--EN: communal kneading-->
+  <WormKneading.label>communal kneading</WormKneading.label>
+  <!--EN: A believer is given to the worms. The speaker praises them, and when it is over the subject hosts them everywhere, to the end: a seedbed.-->
+  <WormSeeding.description>A believer is given to the worms. The speaker praises them, and when it is over the subject hosts them everywhere, to the end: a seedbed.</WormSeeding.description>
+  <!--EN: rite of seeding-->
+  <WormSeeding.label>rite of seeding</WormSeeding.label>
+</LanguageData>

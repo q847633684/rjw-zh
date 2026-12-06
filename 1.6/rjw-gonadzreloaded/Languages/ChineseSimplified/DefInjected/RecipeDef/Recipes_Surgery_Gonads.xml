@@ -1,0 +1,315 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The first operation that took out organs; no longer offered, kept for bills made with it. Take out one of the patient's testicles, ovaries or the organs behind an ovipositor and hand it back as an item. The patient is neutered when no gonad of their own is left.-->
+  <HarvestGonads.description>The first operation that took out organs; no longer offered, kept for bills made with it. Take out one of the patient's testicles, ovaries or the organs behind an ovipositor and hand it back as an item. The patient is neutered when no gonad of their own is left.</HarvestGonads.description>
+  <!--EN: Removing an organ.-->
+  <HarvestGonads.jobString>Removing an organ.</HarvestGonads.jobString>
+  <!--EN: remove an organ (old)-->
+  <HarvestGonads.label>remove an organ (old)</HarvestGonads.label>
+  <!--EN: Take out a ovary of a different kind and put an avian ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallAvianOvaries.description>Take out a ovary of a different kind and put an avian ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallAvianOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallAvianOvaries.jobString>Replacing a ovary.</InstallAvianOvaries.jobString>
+  <!--EN: replace with an avian ovary-->
+  <InstallAvianOvaries.label>replace with an avian ovary</InstallAvianOvaries.label>
+  <!--EN: Take out a ovary of a different kind and put a bovine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallBovineOvaries.description>Take out a ovary of a different kind and put a bovine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallBovineOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallBovineOvaries.jobString>Replacing a ovary.</InstallBovineOvaries.jobString>
+  <!--EN: replace with a bovine ovary-->
+  <InstallBovineOvaries.label>replace with a bovine ovary</InstallBovineOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a bovine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallBovineTesticles.description>Take out a testicle of a different kind and put a bovine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallBovineTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallBovineTesticles.jobString>Replacing a testicle.</InstallBovineTesticles.jobString>
+  <!--EN: replace with a bovine testicle-->
+  <InstallBovineTesticles.label>replace with a bovine testicle</InstallBovineTesticles.label>
+  <!--EN: Take out a ovary of a different kind and put a canine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallCanineOvaries.description>Take out a ovary of a different kind and put a canine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallCanineOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallCanineOvaries.jobString>Replacing a ovary.</InstallCanineOvaries.jobString>
+  <!--EN: replace with a canine ovary-->
+  <InstallCanineOvaries.label>replace with a canine ovary</InstallCanineOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a canine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallCanineTesticles.description>Take out a testicle of a different kind and put a canine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallCanineTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallCanineTesticles.jobString>Replacing a testicle.</InstallCanineTesticles.jobString>
+  <!--EN: replace with a canine testicle-->
+  <InstallCanineTesticles.label>replace with a canine testicle</InstallCanineTesticles.label>
+  <!--EN: Take out a ovary of a different kind and put a crocodilian ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallCrocodilusOvaries.description>Take out a ovary of a different kind and put a crocodilian ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallCrocodilusOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallCrocodilusOvaries.jobString>Replacing a ovary.</InstallCrocodilusOvaries.jobString>
+  <!--EN: replace with a crocodilian ovary-->
+  <InstallCrocodilusOvaries.label>replace with a crocodilian ovary</InstallCrocodilusOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a crocodilian testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallCrocodilusTesticles.description>Take out a testicle of a different kind and put a crocodilian testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallCrocodilusTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallCrocodilusTesticles.jobString>Replacing a testicle.</InstallCrocodilusTesticles.jobString>
+  <!--EN: replace with a crocodilian testicle-->
+  <InstallCrocodilusTesticles.label>replace with a crocodilian testicle</InstallCrocodilusTesticles.label>
+  <!--EN: Take out a ovary of a different kind and put a dragon ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallDragonOvaries.description>Take out a ovary of a different kind and put a dragon ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallDragonOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallDragonOvaries.jobString>Replacing a ovary.</InstallDragonOvaries.jobString>
+  <!--EN: replace with a dragon ovary-->
+  <InstallDragonOvaries.label>replace with a dragon ovary</InstallDragonOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a dragon testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallDragonTesticles.description>Take out a testicle of a different kind and put a dragon testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallDragonTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallDragonTesticles.jobString>Replacing a testicle.</InstallDragonTesticles.jobString>
+  <!--EN: replace with a dragon testicle-->
+  <InstallDragonTesticles.label>replace with a dragon testicle</InstallDragonTesticles.label>
+  <!--EN: Take out a ovary of a different kind and put an elephant ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallElephantOvaries.description>Take out a ovary of a different kind and put an elephant ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallElephantOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallElephantOvaries.jobString>Replacing a ovary.</InstallElephantOvaries.jobString>
+  <!--EN: replace with an elephant ovary-->
+  <InstallElephantOvaries.label>replace with an elephant ovary</InstallElephantOvaries.label>
+  <!--EN: Take out a ovary of a different kind and put an equine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallEquineOvaries.description>Take out a ovary of a different kind and put an equine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallEquineOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallEquineOvaries.jobString>Replacing a ovary.</InstallEquineOvaries.jobString>
+  <!--EN: replace with an equine ovary-->
+  <InstallEquineOvaries.label>replace with an equine ovary</InstallEquineOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put an equine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallEquineTesticles.description>Take out a testicle of a different kind and put an equine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallEquineTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallEquineTesticles.jobString>Replacing a testicle.</InstallEquineTesticles.jobString>
+  <!--EN: replace with an equine testicle-->
+  <InstallEquineTesticles.label>replace with an equine testicle</InstallEquineTesticles.label>
+  <!--EN: Take out a ovary of a different kind and put a feline ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallFelineOvaries.description>Take out a ovary of a different kind and put a feline ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallFelineOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallFelineOvaries.jobString>Replacing a ovary.</InstallFelineOvaries.jobString>
+  <!--EN: replace with a feline ovary-->
+  <InstallFelineOvaries.label>replace with a feline ovary</InstallFelineOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a feline testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallFelineTesticles.description>Take out a testicle of a different kind and put a feline testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallFelineTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallFelineTesticles.jobString>Replacing a testicle.</InstallFelineTesticles.jobString>
+  <!--EN: replace with a feline testicle-->
+  <InstallFelineTesticles.label>replace with a feline testicle</InstallFelineTesticles.label>
+  <!--EN: Take out a ovary of a different kind and put an ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallGenericOvaries.description>Take out a ovary of a different kind and put an ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallGenericOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallGenericOvaries.jobString>Replacing a ovary.</InstallGenericOvaries.jobString>
+  <!--EN: replace with an ovary-->
+  <InstallGenericOvaries.label>replace with an ovary</InstallGenericOvaries.label>
+  <!--EN: Replace the patient's ovarioles with insect ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallGenericOvarioles.description>Replace the patient's ovarioles with insect ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallGenericOvarioles.description>
+  <!--EN: Installing insect ovarioles.-->
+  <InstallGenericOvarioles.jobString>Installing insect ovarioles.</InstallGenericOvarioles.jobString>
+  <!--EN: install insect ovarioles-->
+  <InstallGenericOvarioles.label>install insect ovarioles</InstallGenericOvarioles.label>
+  <!--EN: Take out a testicle of a different kind and put a testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallGenericTesticles.description>Take out a testicle of a different kind and put a testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallGenericTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallGenericTesticles.jobString>Replacing a testicle.</InstallGenericTesticles.jobString>
+  <!--EN: replace with a testicle-->
+  <InstallGenericTesticles.label>replace with a testicle</InstallGenericTesticles.label>
+  <!--EN: Replace the patient's testioles with insect testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallGenericTestioles.description>Replace the patient's testioles with insect testioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallGenericTestioles.description>
+  <!--EN: Installing insect testioles.-->
+  <InstallGenericTestioles.jobString>Installing insect testioles.</InstallGenericTestioles.jobString>
+  <!--EN: install insect testioles-->
+  <InstallGenericTestioles.label>install insect testioles</InstallGenericTestioles.label>
+  <!--EN: Take out a ovary of a different kind and put a gooey ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallGooeyOvaries.description>Take out a ovary of a different kind and put a gooey ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallGooeyOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallGooeyOvaries.jobString>Replacing a ovary.</InstallGooeyOvaries.jobString>
+  <!--EN: replace with a gooey ovary-->
+  <InstallGooeyOvaries.label>replace with a gooey ovary</InstallGooeyOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a gooey testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallGooeyTesticles.description>Take out a testicle of a different kind and put a gooey testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallGooeyTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallGooeyTesticles.jobString>Replacing a testicle.</InstallGooeyTesticles.jobString>
+  <!--EN: replace with a gooey testicle-->
+  <InstallGooeyTesticles.label>replace with a gooey testicle</InstallGooeyTesticles.label>
+  <!--EN: Replace the patient's ovarioles with hive queen ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallHiveQueenOvarioles.description>Replace the patient's ovarioles with hive queen ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallHiveQueenOvarioles.description>
+  <!--EN: Installing hive queen ovarioles.-->
+  <InstallHiveQueenOvarioles.jobString>Installing hive queen ovarioles.</InstallHiveQueenOvarioles.jobString>
+  <!--EN: install hive queen ovarioles-->
+  <InstallHiveQueenOvarioles.label>install hive queen ovarioles</InstallHiveQueenOvarioles.label>
+  <!--EN: Take out a ovary of a different kind and put a humanoid ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallHumanoidOvaries.description>Take out a ovary of a different kind and put a humanoid ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallHumanoidOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallHumanoidOvaries.jobString>Replacing a ovary.</InstallHumanoidOvaries.jobString>
+  <!--EN: replace with a humanoid ovary-->
+  <InstallHumanoidOvaries.label>replace with a humanoid ovary</InstallHumanoidOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a humanoid testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallHumanoidTesticles.description>Take out a testicle of a different kind and put a humanoid testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallHumanoidTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallHumanoidTesticles.jobString>Replacing a testicle.</InstallHumanoidTesticles.jobString>
+  <!--EN: replace with a humanoid testicle-->
+  <InstallHumanoidTesticles.label>replace with a humanoid testicle</InstallHumanoidTesticles.label>
+  <!--EN: Replace the patient's ovarioles with locust ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallLocustOvarioles.description>Replace the patient's ovarioles with locust ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallLocustOvarioles.description>
+  <!--EN: Installing locust ovarioles.-->
+  <InstallLocustOvarioles.jobString>Installing locust ovarioles.</InstallLocustOvarioles.jobString>
+  <!--EN: install locust ovarioles-->
+  <InstallLocustOvarioles.label>install locust ovarioles</InstallLocustOvarioles.label>
+  <!--EN: Replace the patient's testioles with locust testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallLocustTestioles.description>Replace the patient's testioles with locust testioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallLocustTestioles.description>
+  <!--EN: Installing locust testioles.-->
+  <InstallLocustTestioles.jobString>Installing locust testioles.</InstallLocustTestioles.jobString>
+  <!--EN: install locust testioles-->
+  <InstallLocustTestioles.label>install locust testioles</InstallLocustTestioles.label>
+  <!--EN: Take out a ovary of a different kind and put a marine mammal ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallMarineMammalOvaries.description>Take out a ovary of a different kind and put a marine mammal ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallMarineMammalOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallMarineMammalOvaries.jobString>Replacing a ovary.</InstallMarineMammalOvaries.jobString>
+  <!--EN: replace with a marine mammal ovary-->
+  <InstallMarineMammalOvaries.label>replace with a marine mammal ovary</InstallMarineMammalOvaries.label>
+  <!--EN: Replace the patient's ovarioles with megascarab ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallMegascarabOvarioles.description>Replace the patient's ovarioles with megascarab ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallMegascarabOvarioles.description>
+  <!--EN: Installing megascarab ovarioles.-->
+  <InstallMegascarabOvarioles.jobString>Installing megascarab ovarioles.</InstallMegascarabOvarioles.jobString>
+  <!--EN: install megascarab ovarioles-->
+  <InstallMegascarabOvarioles.label>install megascarab ovarioles</InstallMegascarabOvarioles.label>
+  <!--EN: Replace the patient's testioles with megascarab testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallMegascarabTestioles.description>Replace the patient's testioles with megascarab testioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallMegascarabTestioles.description>
+  <!--EN: Installing megascarab testioles.-->
+  <InstallMegascarabTestioles.jobString>Installing megascarab testioles.</InstallMegascarabTestioles.jobString>
+  <!--EN: install megascarab testioles-->
+  <InstallMegascarabTestioles.label>install megascarab testioles</InstallMegascarabTestioles.label>
+  <!--EN: Replace the patient's ovarioles with megaspider ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallMegaspiderOvarioles.description>Replace the patient's ovarioles with megaspider ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallMegaspiderOvarioles.description>
+  <!--EN: Installing megaspider ovarioles.-->
+  <InstallMegaspiderOvarioles.jobString>Installing megaspider ovarioles.</InstallMegaspiderOvarioles.jobString>
+  <!--EN: install megaspider ovarioles-->
+  <InstallMegaspiderOvarioles.label>install megaspider ovarioles</InstallMegaspiderOvarioles.label>
+  <!--EN: Replace the patient's testioles with megaspider testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallMegaspiderTestioles.description>Replace the patient's testioles with megaspider testioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallMegaspiderTestioles.description>
+  <!--EN: Installing megaspider testioles.-->
+  <InstallMegaspiderTestioles.jobString>Installing megaspider testioles.</InstallMegaspiderTestioles.jobString>
+  <!--EN: install megaspider testioles-->
+  <InstallMegaspiderTestioles.label>install megaspider testioles</InstallMegaspiderTestioles.label>
+  <!--EN: Take out a ovary of a different kind and put a plant ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallPlantOvaries.description>Take out a ovary of a different kind and put a plant ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallPlantOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallPlantOvaries.jobString>Replacing a ovary.</InstallPlantOvaries.jobString>
+  <!--EN: replace with a plant ovary-->
+  <InstallPlantOvaries.label>replace with a plant ovary</InstallPlantOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a plant testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallPlantTesticles.description>Take out a testicle of a different kind and put a plant testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallPlantTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallPlantTesticles.jobString>Replacing a testicle.</InstallPlantTesticles.jobString>
+  <!--EN: replace with a plant testicle-->
+  <InstallPlantTesticles.label>replace with a plant testicle</InstallPlantTesticles.label>
+  <!--EN: Take out a ovary of a different kind and put a procyonine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallProcyonineOvaries.description>Take out a ovary of a different kind and put a procyonine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallProcyonineOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallProcyonineOvaries.jobString>Replacing a ovary.</InstallProcyonineOvaries.jobString>
+  <!--EN: replace with a procyonine ovary-->
+  <InstallProcyonineOvaries.label>replace with a procyonine ovary</InstallProcyonineOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a procyonine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallProcyonineTesticles.description>Take out a testicle of a different kind and put a procyonine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallProcyonineTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallProcyonineTesticles.jobString>Replacing a testicle.</InstallProcyonineTesticles.jobString>
+  <!--EN: replace with a procyonine testicle-->
+  <InstallProcyonineTesticles.label>replace with a procyonine testicle</InstallProcyonineTesticles.label>
+  <!--EN: Take out a ovary of a different kind and put a reptile ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallReptileOvaries.description>Take out a ovary of a different kind and put a reptile ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallReptileOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallReptileOvaries.jobString>Replacing a ovary.</InstallReptileOvaries.jobString>
+  <!--EN: replace with a reptile ovary-->
+  <InstallReptileOvaries.label>replace with a reptile ovary</InstallReptileOvaries.label>
+  <!--EN: Take out a ovary of a different kind and put a rodent ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallRodentOvaries.description>Take out a ovary of a different kind and put a rodent ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallRodentOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallRodentOvaries.jobString>Replacing a ovary.</InstallRodentOvaries.jobString>
+  <!--EN: replace with a rodent ovary-->
+  <InstallRodentOvaries.label>replace with a rodent ovary</InstallRodentOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a rodent testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallRodentTesticles.description>Take out a testicle of a different kind and put a rodent testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallRodentTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallRodentTesticles.jobString>Replacing a testicle.</InstallRodentTesticles.jobString>
+  <!--EN: replace with a rodent testicle-->
+  <InstallRodentTesticles.label>replace with a rodent testicle</InstallRodentTesticles.label>
+  <!--EN: Replace the patient's ovarioles with spelopede ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallSpelopedeOvarioles.description>Replace the patient's ovarioles with spelopede ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallSpelopedeOvarioles.description>
+  <!--EN: Installing spelopede ovarioles.-->
+  <InstallSpelopedeOvarioles.jobString>Installing spelopede ovarioles.</InstallSpelopedeOvarioles.jobString>
+  <!--EN: install spelopede ovarioles-->
+  <InstallSpelopedeOvarioles.label>install spelopede ovarioles</InstallSpelopedeOvarioles.label>
+  <!--EN: Replace the patient's testioles with spelopede testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
+  <InstallSpelopedeTestioles.description>Replace the patient's testioles with spelopede testioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallSpelopedeTestioles.description>
+  <!--EN: Installing spelopede testioles.-->
+  <InstallSpelopedeTestioles.jobString>Installing spelopede testioles.</InstallSpelopedeTestioles.jobString>
+  <!--EN: install spelopede testioles-->
+  <InstallSpelopedeTestioles.label>install spelopede testioles</InstallSpelopedeTestioles.label>
+  <!--EN: Take out a ovary of a different kind and put a thrumbo ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallThrumboOvaries.description>Take out a ovary of a different kind and put a thrumbo ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallThrumboOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallThrumboOvaries.jobString>Replacing a ovary.</InstallThrumboOvaries.jobString>
+  <!--EN: replace with a thrumbo ovary-->
+  <InstallThrumboOvaries.label>replace with a thrumbo ovary</InstallThrumboOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a thrumbo testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallThrumboTesticles.description>Take out a testicle of a different kind and put a thrumbo testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallThrumboTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallThrumboTesticles.jobString>Replacing a testicle.</InstallThrumboTesticles.jobString>
+  <!--EN: replace with a thrumbo testicle-->
+  <InstallThrumboTesticles.label>replace with a thrumbo testicle</InstallThrumboTesticles.label>
+  <!--EN: Take out a ovary of a different kind and put an ursine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallUrsineOvaries.description>Take out a ovary of a different kind and put an ursine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallUrsineOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallUrsineOvaries.jobString>Replacing a ovary.</InstallUrsineOvaries.jobString>
+  <!--EN: replace with an ursine ovary-->
+  <InstallUrsineOvaries.label>replace with an ursine ovary</InstallUrsineOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put an ursine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallUrsineTesticles.description>Take out a testicle of a different kind and put an ursine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallUrsineTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallUrsineTesticles.jobString>Replacing a testicle.</InstallUrsineTesticles.jobString>
+  <!--EN: replace with an ursine testicle-->
+  <InstallUrsineTesticles.label>replace with an ursine testicle</InstallUrsineTesticles.label>
+  <!--EN: Take out a ovary of a different kind and put a vulpine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallVulpesOvaries.description>Take out a ovary of a different kind and put a vulpine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallVulpesOvaries.description>
+  <!--EN: Replacing a ovary.-->
+  <InstallVulpesOvaries.jobString>Replacing a ovary.</InstallVulpesOvaries.jobString>
+  <!--EN: replace with a vulpine ovary-->
+  <InstallVulpesOvaries.label>replace with a vulpine ovary</InstallVulpesOvaries.label>
+  <!--EN: Take out a testicle of a different kind and put a vulpine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
+  <InstallVulpesTesticles.description>Take out a testicle of a different kind and put a vulpine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallVulpesTesticles.description>
+  <!--EN: Replacing a testicle.-->
+  <InstallVulpesTesticles.jobString>Replacing a testicle.</InstallVulpesTesticles.jobString>
+  <!--EN: replace with a vulpine testicle-->
+  <InstallVulpesTesticles.label>replace with a vulpine testicle</InstallVulpesTesticles.label>
+  <!--EN: Take out all of the patient's ovaries and hand them back as items. 100 work, plus 100 for each ovary. The patient is neutered when no gonad of their own is left.-->
+  <RemoveAllOvaries.description>Take out all of the patient's ovaries and hand them back as items. 100 work, plus 100 for each ovary. The patient is neutered when no gonad of their own is left.</RemoveAllOvaries.description>
+  <!--EN: Removing all ovaries.-->
+  <RemoveAllOvaries.jobString>Removing all ovaries.</RemoveAllOvaries.jobString>
+  <!--EN: remove all ovaries-->
+  <RemoveAllOvaries.label>remove all ovaries</RemoveAllOvaries.label>
+  <!--EN: Take out all of the patient's testicles and hand them back as items. 100 work, plus 100 for each testicle. The patient is neutered when no gonad of their own is left.-->
+  <RemoveAllTesticles.description>Take out all of the patient's testicles and hand them back as items. 100 work, plus 100 for each testicle. The patient is neutered when no gonad of their own is left.</RemoveAllTesticles.description>
+  <!--EN: Removing all testicles.-->
+  <RemoveAllTesticles.jobString>Removing all testicles.</RemoveAllTesticles.jobString>
+  <!--EN: remove all testicles-->
+  <RemoveAllTesticles.label>remove all testicles</RemoveAllTesticles.label>
+  <!--EN: Take out one of the patient's ovaries and hand it back as an item. The patient is neutered when no gonad of their own is left.-->
+  <RemoveOvary.description>Take out one of the patient's ovaries and hand it back as an item. The patient is neutered when no gonad of their own is left.</RemoveOvary.description>
+  <!--EN: Removing an ovary.-->
+  <RemoveOvary.jobString>Removing an ovary.</RemoveOvary.jobString>
+  <!--EN: remove an ovary-->
+  <RemoveOvary.label>remove an ovary</RemoveOvary.label>
+  <!--EN: Take out one of the organs behind the patient's ovipositor (ovarioles, testioles) and hand it back as an item.-->
+  <RemoveOvipositorOrgan.description>Take out one of the organs behind the patient's ovipositor (ovarioles, testioles) and hand it back as an item.</RemoveOvipositorOrgan.description>
+  <!--EN: Removing an ovipositor organ.-->
+  <RemoveOvipositorOrgan.jobString>Removing an ovipositor organ.</RemoveOvipositorOrgan.jobString>
+  <!--EN: remove an ovipositor organ-->
+  <RemoveOvipositorOrgan.label>remove an ovipositor organ</RemoveOvipositorOrgan.label>
+  <!--EN: Take out one of the patient's testicles and hand it back as an item. The patient is neutered when no gonad of their own is left.-->
+  <RemoveTesticle.description>Take out one of the patient's testicles and hand it back as an item. The patient is neutered when no gonad of their own is left.</RemoveTesticle.description>
+  <!--EN: Removing a testicle.-->
+  <RemoveTesticle.jobString>Removing a testicle.</RemoveTesticle.jobString>
+  <!--EN: remove a testicle-->
+  <RemoveTesticle.label>remove a testicle</RemoveTesticle.label>
+  <!--EN: Take out one of the patient's wombs and hand it back as an item. A pawn needs a womb to carry a pregnancy.-->
+  <RemoveWomb.description>Take out one of the patient's wombs and hand it back as an item. A pawn needs a womb to carry a pregnancy.</RemoveWomb.description>
+  <!--EN: Removing a womb.-->
+  <RemoveWomb.jobString>Removing a womb.</RemoveWomb.jobString>
+  <!--EN: remove a womb-->
+  <RemoveWomb.label>remove a womb</RemoveWomb.label>
+</LanguageData>

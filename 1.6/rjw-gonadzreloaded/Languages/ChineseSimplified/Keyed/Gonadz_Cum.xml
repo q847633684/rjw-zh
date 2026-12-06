@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--EN: No half-life for the cum in the wombs (restart needed)-->
+  <gonadz_cumpilation_no_womb_half_life>子宫内精液无半衰期（需重启）</gonadz_cumpilation_no_womb_half_life>
+  <!--EN: Cum in the womb stays until it is taken out (by the option above, or by something else), instead of going away by itself over the days set by the half-life option; with Cumpilation loaded nothing of Cumpilation empties the wombs on its own, so cum in them stays until then. Needs a restart of the game to take effect (the option is read when the game starts). Does nothing without Cumpilation.-->
+  <gonadz_cumpilation_no_womb_half_life_desc>子宫内精液会保留至被取出（靠上方选项或其他方式），不会按半衰期自行消退；载入 Cumpilation 时其系统不会自行排空子宫，故精液会一直保留。需重启游戏生效（启动时读取）。未载入 Cumpilation 时无效。</gonadz_cumpilation_no_womb_half_life_desc>
+  <!--EN: Take out of the wombs what Cumpilation drains (experimental, restart needed)-->
+  <gonadz_cumpilation_sync_drain>从子宫扣除 Cumpilation 排出的精液（实验性，需重启）</gonadz_cumpilation_sync_drain>
+  <!--EN: EXPERIMENTAL, off by default. Cumpilation keeps its own count of the cum a pawn holds (the cumflation) and drains it when the pawn deflates, leaks, overflows or has her cum extracted; Gonadz keeps the cum of the wombs apart and Cumpilation never touches it. With this on, the cum in the wombs is never more than what Cumpilation holds, so what it drains is taken out of the wombs too. It only takes cum out, and it does so within a few seconds, so cum put in by other means than sex (debug tools, other mods) that Cumpilation does not count disappears again at once. It is a stopgap until the two are joined properly. Needs a restart of the game to take effect (the option is read when the game starts). Does nothing without Cumpilation.-->
+  <gonadz_cumpilation_sync_drain_desc>实验性，默认关闭。Cumpilation 单独统计小人持有的精液（精液膨胀），在泄精、渗漏、溢出或抽取时扣除；Gonadz 的子宫精液与之分开，Cumpilation 不会触碰。开启后子宫内精液不超过 Cumpilation 统计量，其排出时子宫也会同步减少。仅减少精液，数秒内完成，故非性交途径（调试、其他模组）注入且 Cumpilation 不计的精液会立刻消失。为正式整合前的权宜之计。需重启生效。未载入 Cumpilation 时无效。</gonadz_cumpilation_sync_drain_desc>
+  <!--EN: Keep cum from the mouth and the anus-->
+  <gonadz_gut_cum>保留经口与肛门进入的精液</gonadz_gut_cum>
+  <!--EN: Cum that goes in by the mouth or the anus is kept in the gut, where it takes up room (it swells the belly) and fertilizes nothing. It goes away by itself. Not used while Cumpilation is loaded. A pawn with the fertile anus gene (RJW Genes) is impregnated by the anus instead.-->
+  <gonadz_gut_cum_desc>经口或肛门进入的精液留在肠道，占用空间（鼓起腹部）且无法授精，会自行消退。载入 Cumpilation 时不使用。具「可孕肛门」基因（RJW Genes）的小人改由肛门受孕。</gonadz_gut_cum_desc>
+  <!--EN: Days until half the cum in the gut is gone-->
+  <gonadz_gut_half_life>肠道精液减半所需天数</gonadz_gut_half_life>
+  <!--EN: Digested or passed: half of what is in the gut is gone after this long, then half of the rest, and so on.-->
+  <gonadz_gut_half_life_desc>消化或排出：经过此时长后肠道内精液减半，再减半余量，依此类推。</gonadz_gut_half_life_desc>
+  <!--EN: Days until half the cum in the womb is gone-->
+  <gonadz_womb_cum_half_life>子宫精液减半所需天数</gonadz_womb_cum_half_life>
+  <!--EN: Cum that sex leaves in a womb goes away by itself: half of it is gone after this long, then half of the rest. This is the cum (the fluid, which takes up room and shows in the womb picture and the belly; with Cumpilation loaded the belly is its cumflation instead) and does not need the cycle system; the sperm in it has a life of its own (the cycle options). Genes and hediffs can make it last longer or not go away (cumLifeFactor in GonadzEffectExtension).-->
+  <gonadz_womb_cum_half_life_desc>性交留在子宫的精液会自行消退：经过此时长后减半，再对余量减半。指精液液体（占空间，显示于子宫图与腹部；载入 Cumpilation 时腹部改由其精液膨胀显示），不依赖周期系统；其中精子有独立寿命（周期选项）。基因与健康状态可延长或阻止消退（GonadzEffectExtension 的 cumLifeFactor）。</gonadz_womb_cum_half_life_desc>
+</LanguageData>

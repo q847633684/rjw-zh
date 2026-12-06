@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Four times the base effect of Prolactin; one dose causes permanent-grade lactation and direct addiction. Requires regular use to satisfy need.-->
+  <EM_Lucilactin.description>Four times the base effect of Prolactin; one dose causes permanent-grade lactation and direct addiction. Requires regular use to satisfy need.</EM_Lucilactin.description>
+  <!--EN: Electric pump for milking. When powered, it can increase milking speed, and will always yield products. Can be used by non-humans-->
+  <EM_MilkingElectric.description>Electric pump for milking. When powered, it can increase milking speed, and will always yield products. Can be used by non-humans</EM_MilkingElectric.description>
+  <!--EN: Hand pump for milking, can increase milking speed and yield-->
+  <EM_MilkingPump.description>Hand pump for milking, can increase milking speed and yield</EM_MilkingPump.description>
+  <!--EN: Increases lactation; effect and duration scale with severity. High tolerance reduces effect and accelerates daily severity decay.-->
+  <EM_Prolactin.description>Increases lactation; effect and duration scale with severity. High tolerance reduces effect and accelerates daily severity decay.</EM_Prolactin.description>
+</LanguageData>

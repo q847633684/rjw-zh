@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Incest is disapproved socially.-->
+  <Incestuos_Disapproved.description>Incest is disapproved socially.</Incestuos_Disapproved.description>
+  <!--EN: disapproved-->
+  <Incestuos_Disapproved.label>disapproved</Incestuos_Disapproved.label>
+  <!--EN: Incest is disapproved socially, but relations farther than cousin are not recognized as incest.-->
+  <Incestuos_Disapproved_CloseOnly.description>Incest is disapproved socially, but relations farther than cousin are not recognized as incest.</Incestuos_Disapproved_CloseOnly.description>
+  <!--EN: disapproved on close relatives-->
+  <Incestuos_Disapproved_CloseOnly.label>disapproved on close relatives</Incestuos_Disapproved_CloseOnly.label>
+  <!--EN: Incest is forbidden socially.-->
+  <Incestuos_Forbidden.description>Incest is forbidden socially.</Incestuos_Forbidden.description>
+  <!--EN: forbidden-->
+  <Incestuos_Forbidden.label>forbidden</Incestuos_Forbidden.label>
+  <!--EN: Sex is a natural part of life, it matters little with who you have it.-->
+  <Incestuos_Free.description>Sex is a natural part of life, it matters little with who you have it.</Incestuos_Free.description>
+  <!--EN: free-->
+  <Incestuos_Free.label>free</Incestuos_Free.label>
+  <!--EN: For the purpose preserving pure blood, only incest is allowed.-->
+  <Incestuos_IncestOnly.description>For the purpose preserving pure blood, only incest is allowed.</Incestuos_IncestOnly.description>
+  <!--EN: incest only-->
+  <Incestuos_IncestOnly.label>incest only</Incestuos_IncestOnly.label>
+</LanguageData>

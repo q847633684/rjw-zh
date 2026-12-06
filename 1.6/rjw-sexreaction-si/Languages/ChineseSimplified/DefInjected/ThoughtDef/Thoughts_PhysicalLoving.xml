@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: That was supposed to be a moment between us. I still feel awkward about being seen.-->
+  <ELT_SexReaction_CaughtPhysicalLovingMood.stages.0.description>That was supposed to be a moment between us. I still feel awkward about being seen.</ELT_SexReaction_CaughtPhysicalLovingMood.stages.0.description>
+  <!--EN: caught having sex-->
+  <ELT_SexReaction_CaughtPhysicalLovingMood.stages.0.label>caught having sex</ELT_SexReaction_CaughtPhysicalLovingMood.stages.0.label>
+  <!--EN: I knew people here would disapprove. Now someone's seen us, and I feel ashamed.-->
+  <ELT_SexReaction_CaughtPhysicalLovingMood.stages.1.description>I knew people here would disapprove. Now someone's seen us, and I feel ashamed.</ELT_SexReaction_CaughtPhysicalLovingMood.stages.1.description>
+  <!--EN: caught having sex-->
+  <ELT_SexReaction_CaughtPhysicalLovingMood.stages.1.label>caught having sex</ELT_SexReaction_CaughtPhysicalLovingMood.stages.1.label>
+  <!--EN: Someone saw us break a rule people here take seriously. I want to hide every time I think about it.-->
+  <ELT_SexReaction_CaughtPhysicalLovingMood.stages.2.description>Someone saw us break a rule people here take seriously. I want to hide every time I think about it.</ELT_SexReaction_CaughtPhysicalLovingMood.stages.2.description>
+  <!--EN: caught having sex-->
+  <ELT_SexReaction_CaughtPhysicalLovingMood.stages.2.label>caught having sex</ELT_SexReaction_CaughtPhysicalLovingMood.stages.2.label>
+  <!--EN: I felt sick when I realized what they were doing. I wish I'd looked away sooner.-->
+  <ELT_SexReaction_PhysicalLovingMood.stages.0.description>I felt sick when I realized what they were doing. I wish I'd looked away sooner.</ELT_SexReaction_PhysicalLovingMood.stages.0.description>
+  <!--EN: witnessed sex-->
+  <ELT_SexReaction_PhysicalLovingMood.stages.0.label>witnessed sex</ELT_SexReaction_PhysicalLovingMood.stages.0.label>
+  <!--EN: Seeing them made me uncomfortable. I wish they'd shown some restraint.-->
+  <ELT_SexReaction_PhysicalLovingMood.stages.1.description>Seeing them made me uncomfortable. I wish they'd shown some restraint.</ELT_SexReaction_PhysicalLovingMood.stages.1.description>
+  <!--EN: witnessed sex-->
+  <ELT_SexReaction_PhysicalLovingMood.stages.1.label>witnessed sex</ELT_SexReaction_PhysicalLovingMood.stages.1.label>
+  <!--EN: They looked happy together. I smiled, and for a moment I wished it were me.-->
+  <ELT_SexReaction_PhysicalLovingMood.stages.2.description>They looked happy together. I smiled, and for a moment I wished it were me.</ELT_SexReaction_PhysicalLovingMood.stages.2.description>
+  <!--EN: witnessed sex-->
+  <ELT_SexReaction_PhysicalLovingMood.stages.2.label>witnessed sex</ELT_SexReaction_PhysicalLovingMood.stages.2.label>
+  <!--EN: Well, at least somebody's having a good day.-->
+  <ELT_SexReaction_PhysicalLovingMood.stages.3.description>Well, at least somebody's having a good day.</ELT_SexReaction_PhysicalLovingMood.stages.3.description>
+  <!--EN: witnessed sex-->
+  <ELT_SexReaction_PhysicalLovingMood.stages.3.label>witnessed sex</ELT_SexReaction_PhysicalLovingMood.stages.3.label>
+  <!--EN: seen having sex-->
+  <ELT_SexReaction_PhysicalLovingOpinion.stages.0.label>seen having sex</ELT_SexReaction_PhysicalLovingOpinion.stages.0.label>
+  <!--EN: seen having sex-->
+  <ELT_SexReaction_PhysicalLovingOpinion.stages.1.label>seen having sex</ELT_SexReaction_PhysicalLovingOpinion.stages.1.label>
+  <!--EN: seen having sex-->
+  <ELT_SexReaction_PhysicalLovingOpinion.stages.2.label>seen having sex</ELT_SexReaction_PhysicalLovingOpinion.stages.2.label>
+  <!--EN: When I realized they weren't married to each other, my stomach dropped. I wish I hadn't seen it.-->
+  <ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.0.description>When I realized they weren't married to each other, my stomach dropped. I wish I hadn't seen it.</ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.0.description>
+  <!--EN: witnessed sex outside marriage-->
+  <ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.0.label>witnessed sex outside marriage</ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.0.label>
+  <!--EN: I was uncomfortable seeing them together. I wish they'd waited until they were married.-->
+  <ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.1.description>I was uncomfortable seeing them together. I wish they'd waited until they were married.</ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.1.description>
+  <!--EN: witnessed sex outside marriage-->
+  <ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.1.label>witnessed sex outside marriage</ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.1.label>
+  <!--EN: I smiled when I realized they were spouses. I'm glad they still make time for each other.-->
+  <ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.2.description>I smiled when I realized they were spouses. I'm glad they still make time for each other.</ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.2.description>
+  <!--EN: witnessed marital affection-->
+  <ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.2.label>witnessed marital affection</ELT_SexReaction_PhysicalLovingSpouseOnlyMood.stages.2.label>
+  <!--EN: seen having sex outside marriage-->
+  <ELT_SexReaction_PhysicalLovingSpouseOnlyOpinion.stages.0.label>seen having sex outside marriage</ELT_SexReaction_PhysicalLovingSpouseOnlyOpinion.stages.0.label>
+  <!--EN: seen having sex outside marriage-->
+  <ELT_SexReaction_PhysicalLovingSpouseOnlyOpinion.stages.1.label>seen having sex outside marriage</ELT_SexReaction_PhysicalLovingSpouseOnlyOpinion.stages.1.label>
+  <!--EN: seen having sex with their spouse-->
+  <ELT_SexReaction_PhysicalLovingSpouseOnlyOpinion.stages.2.label>seen having sex with their spouse</ELT_SexReaction_PhysicalLovingSpouseOnlyOpinion.stages.2.label>
+  <!--EN: I'm glad they're leaving it between us. I'd hate to hear people talk about it.-->
+  <ELT_SexReaction_SecretPhysicalLovingParticipantMood.stages.0.description>I'm glad they're leaving it between us. I'd hate to hear people talk about it.</ELT_SexReaction_SecretPhysicalLovingParticipantMood.stages.0.description>
+  <!--EN: caught having sex-->
+  <ELT_SexReaction_SecretPhysicalLovingParticipantMood.stages.0.label>caught having sex</ELT_SexReaction_SecretPhysicalLovingParticipantMood.stages.0.label>
+  <!--EN: I felt awkward seeing them together, so I decided to keep it to myself. I'd want them to do the same for me.-->
+  <ELT_SexReaction_SecretPhysicalLovingWitnessMood.stages.0.description>I felt awkward seeing them together, so I decided to keep it to myself. I'd want them to do the same for me.</ELT_SexReaction_SecretPhysicalLovingWitnessMood.stages.0.description>
+  <!--EN: witnessed sex-->
+  <ELT_SexReaction_SecretPhysicalLovingWitnessMood.stages.0.label>witnessed sex</ELT_SexReaction_SecretPhysicalLovingWitnessMood.stages.0.label>
+</LanguageData>

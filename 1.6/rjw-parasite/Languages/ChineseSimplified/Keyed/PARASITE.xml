@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--EN: {0} has {1} {2} grown to {3} cup from {4}.-->
+  <RJW_BreastsHaveGrownFromBoobitis>{0} 因 {4}，{1} {2} 增大至 {3} 罩杯。</RJW_BreastsHaveGrownFromBoobitis>
+  <!--EN: {0}'s womb has been hijacked by a brood bug, which has produced a new egg.-->
+  <RJW_BroodBugEgg>{0} 的子宫被育雏虫劫持，并产下一枚新卵。</RJW_BroodBugEgg>
+  <!--EN: {0}'s brood bug egg has hatched into a {1}!-->
+  <RJW_BroodBugHatched>{0} 的育雏虫卵已孵化成 {1}！</RJW_BroodBugHatched>
+  <!--EN: The brood bugs in {0}'s ovaries have grown a womb of their own, with a brood bug in it.-->
+  <RJW_BroodBugWomb>{0} 卵巢中的育雏虫长出了独立的子宫，里面有一只育雏虫。</RJW_BroodBugWomb>
+  <!--EN: Chrysalis when dying-->
+  <RJW_ChrysalisAuto>濒死时结蛹</RJW_ChrysalisAuto>
+  <!--EN: While this is on, a queen who is about to die (a lethal condition well along, or wounds close to what kills) seals herself into a chrysalis by herself, if she has jelly in her crop and has not come out of one in the last hour. A blow that would destroy a vital part is held back to leave it one hit point. It cannot save a queen whose heart, brain or torso is already gone, except that a broodmother queen can grow lost organs back.-->
+  <RJW_ChrysalisAutoDesc>开启后，濒死的蜂巢女王（致命伤病已很深，或伤口已近致死）若嗉囊中尚有虫胶且一小时内未结过蛹，会自行封入蛹中。本可摧毁要害的打击会被削弱，仅留下 1 点生命值。无法救回心脏、大脑或躯干已失的女王；育母女王除外，她可再生失去的器官。</RJW_ChrysalisAutoDesc>
+  <!--EN: {0} sealed herself into a chrysalis.-->
+  <RJW_ChrysalisEntered>{0} 自行封入了蛹中。</RJW_ChrysalisEntered>
+  <!--EN: Jelly left in the crop: {0} (about {1} days)-->
+  <RJW_ChrysalisJelly>嗉囊剩余虫胶：{0}（约 {1} 天）</RJW_ChrysalisJelly>
+  <!--EN: Needs at least {0} insect jelly in the crop-->
+  <RJW_ChrysalisNoJelly>嗉囊中至少需要 {0} 份虫胶</RJW_ChrysalisNoJelly>
+  <!--EN: Only a hive queen can do this-->
+  <RJW_ChrysalisNotQueen>仅蜂巢女王可以这样做</RJW_ChrysalisNotQueen>
+  <!--EN: Open the chrysalis-->
+  <RJW_ChrysalisOpen>打开蛹</RJW_ChrysalisOpen>
+  <!--EN: Opens the chrysalis now. The queen steps out, healed as far as she got.-->
+  <RJW_ChrysalisOpenDesc>立即打开蛹。女王走出，已获得的部分伤势会愈合。</RJW_ChrysalisOpenDesc>
+  <!--EN: {0} climbed out of the chrysalis ({1}).-->
+  <RJW_ChrysalisOpened>{0} 爬出了蛹（{1}）。</RJW_ChrysalisOpened>
+  <!--EN: she is healed-->
+  <RJW_ChrysalisReasonDone>已痊愈</RJW_ChrysalisReasonDone>
+  <!--EN: the jelly ran out-->
+  <RJW_ChrysalisReasonJelly>虫胶用尽</RJW_ChrysalisReasonJelly>
+  <!--EN: it was opened-->
+  <RJW_ChrysalisReasonOpened>被人打开</RJW_ChrysalisReasonOpened>
+  <!--EN: {0} was pulled out of {1} by the hive mind before it was lost.-->
+  <RJW_ChrysalisRescued>蜂巢意识在 {1} 失去前将 {0} 拉了出来。</RJW_ChrysalisRescued>
+  <!--EN: View contents-->
+  <RJW_ChrysalisView>查看内容</RJW_ChrysalisView>
+  <!--EN: Selects the queen inside, to see her health and needs.-->
+  <RJW_ChrysalisViewDesc>选中蛹内的女王，查看其健康与需求。</RJW_ChrysalisViewDesc>
+  <!--EN: {0} is sealed into a chrysalis of her own jelly while the caravan carries her on.-->
+  <RJW_CocoonEntered>{0} 在远行队携带途中，用自身虫胶封入了蛹中。</RJW_CocoonEntered>
+  <!--EN: {0} was embraced again, and the broodsac grew.-->
+  <RJW_EmbraceAgain>{0} 再次接受了拥合，孵育囊也随之增大。</RJW_EmbraceAgain>
+  <!--EN: Let {0} embrace her again-->
+  <RJW_EmbraceAgainOption>让 {0} 再次拥合她</RJW_EmbraceAgainOption>
+  <!--EN: Cannot be embraced-->
+  <RJW_EmbraceCannot>无法拥合</RJW_EmbraceCannot>
+  <!--EN: can be done again in {0}-->
+  <RJW_EmbraceCooldown>{0} 后可再次进行</RJW_EmbraceCooldown>
+  <!--EN: {0} is hostile-->
+  <RJW_EmbraceHostile>{0} 处于敌对状态</RJW_EmbraceHostile>
+  <!--EN: {0} is a broodmother queen-->
+  <RJW_EmbraceLetterLabel>{0} 已成为育母女王</RJW_EmbraceLetterLabel>
+  <!--EN: The essence of {1} has supercharged {0}. The hive queen body has changed again: a new, thicker ovipositor, a huge broodsac, and far more room for eggs and far more eggs made. {0} can be embraced again after a while, which makes the broodsac bigger.-->
+  <RJW_EmbraceLetterText>{1} 的精华使 {0} 再度增幅。蜂巢女王的躯体再度蜕变：生出更粗的新产卵器、巨大的孵育囊，容纳与制造的卵都远多于以往。过一段时间可再次拥合 {0}，每次都会使孵育囊更大。</RJW_EmbraceLetterText>
+  <!--EN: {0} is not herself-->
+  <RJW_EmbraceNotHerself>{0} 神志失常</RJW_EmbraceNotHerself>
+  <!--EN: Let {0} embrace her-->
+  <RJW_EmbraceOption>让 {0} 拥合她</RJW_EmbraceOption>
+  <!--EN: {0} got new limbs from the embrace: {1}.-->
+  <RJW_EmbraceRestored>{0} 从拥合中获得了新肢体：{1}。</RJW_EmbraceRestored>
+  <!--EN: {0} lets {1} embrace her. The queen's great ovipositor pushes into hers.-->
+  <RJW_Embrace_0>{0} 任由 {1} 拥合自己。女王粗大的产卵器顶入她的体内。</RJW_Embrace_0>
+  <!--EN: {1} begins to pump her essence into {0}.-->
+  <RJW_Embrace_1>{1} 开始向 {0} 灌注精华。</RJW_Embrace_1>
+  <!--EN: {0} is filling with {1}'s essence, and her body is starting to change.-->
+  <RJW_Embrace_2>{0} 体内盈满 {1} 的精华，躯体开始蜕变。</RJW_Embrace_2>
+  <!--EN: {1}'s essence is nearly all in. {0} is becoming something more.-->
+  <RJW_Embrace_3>{1} 的精华几乎尽数灌入。{0} 正在蜕变为更高的存在。</RJW_Embrace_3>
+  <!--EN: The examination of {0} found nothing hidden.-->
+  <RJW_ExamineNothing>对 {0} 的检查未发现隐匿之物。</RJW_ExamineNothing>
+  <!--EN: Needs a person that is not a worm seedbed.-->
+  <RJW_ForceWormsInvalid>需要一名尚未成为蠕虫苗床的人。</RJW_ForceWormsInvalid>
+  <!--EN: Frenzied Larva-->
+  <RJW_FrenziedLarvaName>狂暴幼虫</RJW_FrenziedLarvaName>
+  <!--EN: {0} is a hive queen-->
+  <RJW_HiveQueenAscended_label>{0} 已成为蜂巢女王</RJW_HiveQueenAscended_label>
+  <!--EN: The hive queen organ has finished its work on {0}. The body is changed for good: it makes insect jelly, lays egg sacs, and the wild insects will not attack it. {0} can also call, command and fight alongside insects.-->
+  <RJW_HiveQueenAscended_text>蜂巢女王器官对 {0} 的改造已完成。躯体永久改变：可分泌虫胶、产下卵囊，野生昆虫不再攻击。{0} 还能召唤、指挥昆虫并肩作战。</RJW_HiveQueenAscended_text>
+  <!--EN: Needs at least {0} eggs in the broodmother sack.-->
+  <RJW_HiveQueenBombardNoEggs>育母囊内至少需要 {0} 枚卵。</RJW_HiveQueenBombardNoEggs>
+  <!--EN: The queen needs to stand under the open sky.-->
+  <RJW_HiveQueenBombardRoofed>女王须站在露天下。</RJW_HiveQueenBombardRoofed>
+  <!--EN: The sacs cannot land under a roof.-->
+  <RJW_HiveQueenBombardTargetRoofed>卵囊无法落在屋顶下。</RJW_HiveQueenBombardTargetRoofed>
+  <!--EN: A {0} came out of a pupa.-->
+  <RJW_HiveQueenCasteHatched>一只 {0} 从蛹中钻出。</RJW_HiveQueenCasteHatched>
+  <!--EN: Progress of next egg: {0}%-->
+  <RJW_HiveQueenEggProgress>下一枚卵进度：{0}%</RJW_HiveQueenEggProgress>
+  <!--EN: The sack is full-->
+  <RJW_HiveQueenEggProgressFull>育母囊已满</RJW_HiveQueenEggProgressFull>
+  <!--EN: Eggs made per day: {0}-->
+  <RJW_HiveQueenEggRate>每日产卵：{0}</RJW_HiveQueenEggRate>
+  <!--EN: Lay egg sacs-->
+  <RJW_HiveQueenLayToggle>产下卵囊</RJW_HiveQueenLayToggle>
+  <!--EN: While this is on, the queen lays an egg sac in her bedroom whenever she has time for herself, at the same pace her sack makes eggs, and enjoys it. Each sac uses up an egg. While it is off the eggs pile up in the sack, and a sack that stays full grows bigger.-->
+  <RJW_HiveQueenLayToggleDesc>开启后，女王在卧室有空闲时按育母囊的产卵速度产下卵囊并以此为乐。每个卵囊消耗一枚卵。关闭时卵会在囊内堆积，长期饱满的囊会变大。</RJW_HiveQueenLayToggleDesc>
+  <!--EN: Egg laying is off-->
+  <RJW_HiveQueenLayingOff>产卵已关闭</RJW_HiveQueenLayingOff>
+  <!--EN: Egg laying is on-->
+  <RJW_HiveQueenLayingOn>产卵已开启</RJW_HiveQueenLayingOn>
+  <!--EN: A volatile locust burst out of {0}.-->
+  <RJW_HiveQueenLocustEmerged>一只不稳定蝗虫从 {0} 中爆发而出。</RJW_HiveQueenLocustEmerged>
+  <!--EN: Opens in: {0}-->
+  <RJW_HiveQueenPupaProgress>破蛹倒计时：{0}</RJW_HiveQueenPupaProgress>
+  <!--EN: Hatches in: {0}-->
+  <RJW_HiveQueenSacProgress>孵化倒计时：{0}</RJW_HiveQueenSacProgress>
+  <!--EN: {0}'s broodmother sack has grown bigger and holds more eggs.-->
+  <RJW_HiveQueenSackGrew>{0} 的育母囊变大，可容纳更多卵。</RJW_HiveQueenSackGrew>
+  <!--EN: Needs at least {0} eggs in the broodmother sack.-->
+  <RJW_HiveQueenSpitNoEggs>育母囊内至少需要 {0} 枚卵。</RJW_HiveQueenSpitNoEggs>
+  <!--EN: Eggs in the broodmother sack: {0} of {1}-->
+  <RJW_HiveQueenStock>育母囊内卵：{0}/{1}</RJW_HiveQueenStock>
+  <!--EN: {0} called {1} insects.-->
+  <RJW_HiveQueenSummoned>{0} 召来了 {1} 只昆虫。</RJW_HiveQueenSummoned>
+  <!--EN: {0} burned itself out and dissolved.-->
+  <RJW_HiveQueenSummonedGone>{0} 燃尽自身并消散了。</RJW_HiveQueenSummonedGone>
+  <!--EN: Needs an insect that is not part of the colony.-->
+  <RJW_HiveQueenTameInvalid>需要一只不属于殖民地的昆虫。</RJW_HiveQueenTameInvalid>
+  <!--EN: {0} is too big to be controlled.-->
+  <RJW_HiveQueenTameTooBig>{0} 体型过大，无法控制。</RJW_HiveQueenTameTooBig>
+  <!--EN: {0} took control of {1}.-->
+  <RJW_HiveQueenTamed>{0} 夺取了 {1} 的控制权。</RJW_HiveQueenTamed>
+  <!--EN: Dissolves in: {0} if no enemy comes close-->
+  <RJW_HiveQueenVolatileSacTime>若无敌人靠近，{0} 后消散</RJW_HiveQueenVolatileSacTime>
+  <!--EN: The crop is not emptied by itself-->
+  <RJW_JellyCropEmptiesOff>嗉囊不会自动清空</RJW_JellyCropEmptiesOff>
+  <!--EN: The crop is emptied when it is full-->
+  <RJW_JellyCropEmptiesOn>嗉囊满时自动清空</RJW_JellyCropEmptiesOn>
+  <!--EN: Bring up jelly-->
+  <RJW_JellyCropEmpty>吐出虫胶</RJW_JellyCropEmpty>
+  <!--EN: The queen brings up the jelly in her crop and puts it down next to her.-->
+  <RJW_JellyCropEmptyDesc>女王将嗉囊中的虫胶吐出，放在身旁。</RJW_JellyCropEmptyDesc>
+  <!--EN: jelly {0}/{1}-->
+  <RJW_JellyCropLabel>虫胶 {0}/{1}</RJW_JellyCropLabel>
+  <!--EN: Progress of the next piece of jelly: {0}%-->
+  <RJW_JellyCropProgress>下一份虫胶进度：{0}%</RJW_JellyCropProgress>
+  <!--EN: Insect jelly in the crop: {0} of {1}-->
+  <RJW_JellyCropStock>嗉囊内虫胶：{0}/{1}</RJW_JellyCropStock>
+  <!--EN: Empty the crop when full-->
+  <RJW_JellyCropToggle>满时清空嗉囊</RJW_JellyCropToggle>
+  <!--EN: While this is on, the queen brings up all the jelly in her crop as soon as it is full. While it is off the jelly stays in the crop, and the glands stop when it is full, until she is told to bring it up.-->
+  <RJW_JellyCropToggleDesc>开启后，嗉囊一满女王即吐出全部虫胶。关闭时虫胶留在嗉囊内，满后腺体停止分泌，直至下令吐出。</RJW_JellyCropToggleDesc>
+  <!--EN: A larva has forced its way into {0}'s womb!-->
+  <RJW_LarvaInvaded>一只幼虫强行钻入了 {0} 的子宫！</RJW_LarvaInvaded>
+  <!--EN: Grown back: {0}%. Time left: {1}-->
+  <RJW_MissingOrganTime>再生进度：{0}%。剩余时间：{1}</RJW_MissingOrganTime>
+  <!--EN: No eggs are made or kept until the broodsac has grown back. The eggs it held were lost.-->
+  <RJW_Missing_HiveQueenMissingBroodsac>孵育囊再生完成前不再制造或储存卵，其中原有的卵已遗失。</RJW_Missing_HiveQueenMissingBroodsac>
+  <!--EN: No jelly is made or kept, and the body uses food no better than a normal one, until the crop has grown back. What it held is lost.-->
+  <RJW_Missing_HiveQueenMissingCrop>嗉囊再生完成前不再制造或储存虫胶，进食效率也不优于常人，原有储备已遗失。</RJW_Missing_HiveQueenMissingCrop>
+  <!--EN: No jelly is made until the glands have grown back.-->
+  <RJW_Missing_HiveQueenMissingGlands>虫胶腺再生完成前不再分泌虫胶。</RJW_Missing_HiveQueenMissingGlands>
+  <!--EN: The ovipositor cannot be used until it has grown back. Without Gonadz Reloaded no eggs are made or kept meanwhile either: they are held in the ovipositor.-->
+  <RJW_Missing_HiveQueenMissingOvipositor>产卵器再生完成前无法使用。若未安装 Gonadz Reloaded，期间亦无法制造或储存卵，卵会暂存在产卵器中。</RJW_Missing_HiveQueenMissingOvipositor>
+  <!--EN: Caught from: {0}-->
+  <RJW_ParasiteCaughtFrom>感染来源：{0}</RJW_ParasiteCaughtFrom>
+  <!--EN: Caught from: {0} ({1} ago)-->
+  <RJW_ParasiteCaughtFromAgo>感染来源：{0}（{1} 前）</RJW_ParasiteCaughtFromAgo>
+  <!--EN: off-->
+  <RJW_QueenToggleOff>关</RJW_QueenToggleOff>
+  <!--EN: on-->
+  <RJW_QueenToggleOn>开</RJW_QueenToggleOn>
+  <!--EN: Queen switches-->
+  <RJW_QueenToggles>女王开关</RJW_QueenToggles>
+  <!--EN: Queen's Guard-->
+  <RJW_QueensGuardName>女王卫队</RJW_QueensGuardName>
+  <!--EN: {0} believers ate of the dead and were fed; {1} of them have worms in the core now.-->
+  <RJW_RiteFed>{0} 名信徒分食死者并得到供养；其中 {1} 人体内核心现已寄生蠕虫。</RJW_RiteFed>
+  <!--EN: {0} was given to the worms, everywhere, to the end: a seedbed.-->
+  <RJW_RiteSeeded>{0} 被彻底交给蠕虫，处处俱至，终为苗床。</RJW_RiteSeeded>
+  <!--EN: The {0} must follow the ideoligion.-->
+  <RJW_RitualSubjectIdeo>{0} 必须信奉该意识形态。</RJW_RitualSubjectIdeo>
+  <!--EN: The {0} cannot be a seedbed already.-->
+  <RJW_RitualSubjectSeedbed>{0} 不能已是苗床。</RJW_RitualSubjectSeedbed>
+  <!--EN: Gains tend quality and surgery success for each other seedbed in the ideoligion, and keeps their consciousness (what the worms and the cult take is given back)-->
+  <RJW_RoleEffectTender>意识形态中每多一名其他苗床，照料品质与手术成功率提升，并保留其意识（蠕虫与教团所取会以其他方式回补）</RJW_RoleEffectTender>
+  <!--EN: Must be a worm seedbed-->
+  <RJW_RoleRequirementSeedbed>必须是蠕虫苗床</RJW_RoleRequirementSeedbed>
+  <!--EN: {0}'s eggs spilled out as {1} volatile egg sacs.-->
+  <RJW_SpilledEggs>{0} 的卵倾泻而出，化作 {1} 个不稳定卵囊。</RJW_SpilledEggs>
+  <!--EN: {0}'s crop was destroyed and {1} insect jelly spilled out.-->
+  <RJW_SpilledJelly>{0} 的嗉囊被毁，{1} 份虫胶洒落而出。</RJW_SpilledJelly>
+  <!--EN: {0} calls forth the swarm.-->
+  <RJW_SwarmCalled>{0} 唤来了虫群。</RJW_SwarmCalled>
+  <!--EN: Swarm insect-->
+  <RJW_SwarmInsectName>群聚昆虫</RJW_SwarmInsectName>
+  <!--EN: {0}'s womb cannot be emptied or washed out: the invader tentacle parasite will not let go.-->
+  <RJW_TentacleBlocksEmptying>{0} 的子宫无法排空或冲洗：入侵触手寄生体不肯松开。</RJW_TentacleBlocksEmptying>
+  <!--EN: An invader tentacle has forced itself into {0}!-->
+  <RJW_TentacleInvaded>一条入侵触手强行钻入了 {0}！</RJW_TentacleInvaded>
+  <!--EN: Volatile Locust-->
+  <RJW_VolatileLocustName>不稳定蝗虫</RJW_VolatileLocustName>
+  <!--EN: {0} has given birth to a stack of {1} humpshrooms!-->
+  <RJW_WombHumpshroomBirth>{0} 产下了一堆共 {1} 个 humpshroom！</RJW_WombHumpshroomBirth>
+  <!--EN: {1}'s humpshroom morphed cock has seeded {0}'s womb. Humpshroom spores have taken root there and are growing like a pregnancy, only much faster: in about 15 days it will reach term. {0} will get hungrier and slower as it grows, and cannot become pregnant meanwhile.\n\nAt term {0} will give birth to a stack of 10 to 30 humpshrooms, and the infestation will be gone. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works).-->
+  <RJW_WombHumpshroomDiscovered>{1} 经 humpshroom 畸变的阴茎向 {0} 的子宫授种。humpshroom 孢子在其中扎根，如妊娠般生长，却快得多：约 15 天即可足月。生长期间 {0} 会更饿、更慢，且无法再次受孕。\n\n足月时 {0} 将产下 10 至 30 个 humpshroom 的一堆，侵染随之结束。此前医生可用需草药（更好药品亦可）的手术移除。</RJW_WombHumpshroomDiscovered>
+  <!--EN: Womb humpshroom infestation: {0}-->
+  <RJW_WombHumpshroomDiscoveredLabel>子宫 humpshroom 侵染：{0}</RJW_WombHumpshroomDiscoveredLabel>
+  <!--EN: Humpshroom spores have taken root in {0}'s womb and are growing like a pregnancy, only much faster: in about 15 days it will reach term. {0} will get hungrier and slower as it grows, and cannot become pregnant meanwhile.\n\nAt term {0} will give birth to a stack of 10 to 30 humpshrooms, and the infestation will be gone. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works).-->
+  <RJW_WombHumpshroomDiscovered_NoSource>humpshroom 孢子已在 {0} 的子宫扎根，如妊娠般生长，却快得多：约 15 天即可足月。生长期间 {0} 会更饿、更慢，且无法再次受孕。\n\n足月时 {0} 将产下 10 至 30 个 humpshroom 的一堆，侵染随之结束。此前医生可用需草药（更好药品亦可）的手术移除。</RJW_WombHumpshroomDiscovered_NoSource>
+  <!--EN: Worms in the core: {0}-->
+  <RJW_WormCoreFoundLabel>核心蠕虫：{0}</RJW_WormCoreFoundLabel>
+  <!--EN: The examination found worms in the core of {0}'s body, spreading from their nest. They grow in the end into a worm seedbed, and until then they make {0} eat when it is not hungry, knead its belly, and finally talk and do nothing else. A long operation with medicine can still remove them.-->
+  <RJW_WormCoreFoundText>检查发现 {0} 躯体核心内有蠕虫自巢穴扩散。最终将长成蠕虫苗床；此前会令 {0} 在不饿时进食、揉按腹部，终至只谈论蠕虫而别无他事。仍可用需药品的漫长手术移除。</RJW_WormCoreFoundText>
+  <!--EN: Seedbeds led in the worm cult-->
+  <RJW_WormCultStat>蠕虫教团所率苗床数</RJW_WormCultStat>
+  <!--EN: *the worms go down*-->
+  <RJW_WormForceMote1>*蠕虫向下而去*</RJW_WormForceMote1>
+  <!--EN: *and into every hole*-->
+  <RJW_WormForceMote2>*钻入每一处孔穴*</RJW_WormForceMote2>
+  <!--EN: *deep into the core*-->
+  <RJW_WormForceMote3>*深入核心*</RJW_WormForceMote3>
+  <!--EN: {0} is a worm seedbed-->
+  <RJW_WormSeedbedLabel>{0} 是蠕虫苗床</RJW_WormSeedbedLabel>
+  <!--EN: The worms have taken over {0}'s whole body and mind. They run it now without any organs to help, mend it faster than it can be hurt, and {0} loves them for it. What was a person is a husk that feeds and tends them.-->
+  <RJW_WormSeedbedText>蠕虫已接管 {0} 的躯体与心智。如今无需器官即可运转，愈伤快于受损，{0} 为之欢欣。昔日之人只剩空壳，供养并侍奉它们。</RJW_WormSeedbedText>
+  <!--EN: ...yes, yes...-->
+  <RJW_WormSelfTalkMote>……是，是的……</RJW_WormSelfTalkMote>
+  <!--EN: The worms have taken over one of {0}'s testicles completely. It is ruined: it keeps its size, but it is sterile now.-->
+  <RJW_WormTesticleRuined>蠕虫已完全占据 {0} 的一侧睾丸。该睾丸虽保持大小，却已毁坏不育。</RJW_WormTesticleRuined>
+  <!--EN: Armor protects against attack infections-->
+  <attack_requires_damage>护甲可抵御攻击感染</attack_requires_damage>
+  <!--EN: An attacker (a larva, an invader tentacle, a frenzied larva) only gets a chance to force its way in when the hit did damage. A hit that armor absorbed completely does not count. Turn this off to let them roll on every hit that lands, armor or not.-->
+  <attack_requires_damage_desc>攻击者（幼虫、入侵触手、狂暴幼虫）仅在命中造成伤害时才有机会强行侵入；被护甲完全吸收的命中不算。关闭此项则每次命中都会判定，不论护甲。</attack_requires_damage_desc>
+  <!--EN: Eggs held by each auxiliary broodsac-->
+  <aux_broodsac_capacity>每个辅助孵育囊容纳的卵</aux_broodsac_capacity>
+  <!--EN: The eggs each auxiliary broodsac (a womb a pawn had when it became a hive queen) adds to what the queen can hold. 5 by default. They hold eggs even while her own broodsac is missing.-->
+  <aux_broodsac_capacity_desc>每个辅助孵育囊（成为蜂巢女王时小人原有的子宫）为女王增加的贮卵量。默认 5。即使主孵育囊缺失，辅助囊仍可储卵。</aux_broodsac_capacity_desc>
+  <!--EN: Chance of a brood bug from an insect-->
+  <brood_bug_insect_chance>与昆虫性交获得育雏虫的几率</brood_bug_insect_chance>
+  <!--EN: The chance that sex with an insect gives a brood bug, after the pawn's own catch chance and the sex transmission multiplier. 0.35 by default. Needs "Parasites spread from sex" to be on.-->
+  <brood_bug_insect_chance_desc>与昆虫性交获得育雏虫的几率（已计入小人自身感染几率与性交传播倍率）。默认 0.35。需开启「寄生通过性交传播」。</brood_bug_insect_chance_desc>
+  <!--EN: Brood bugs from sex with insects-->
+  <brood_bug_insect_sex>与昆虫性交感染育雏虫</brood_bug_insect_sex>
+  <!--EN: Sex with an insect (vaginal, for a brood bug) can give a brood bug, whether or not the insect carries one. Needs "Parasites spread from sex" to be on. Turn this off to catch brood bugs only from infected pawns.-->
+  <brood_bug_insect_sex_desc>与昆虫阴道交可感染育雏虫，无论该昆虫是否携带。需开启「寄生通过性交传播」。关闭后仅能从已感染小人处感染育雏虫。</brood_bug_insect_sex_desc>
+  <!--EN: Brood bug integration speed-->
+  <brood_bug_integration_speed>育雏虫整合速度</brood_bug_integration_speed>
+  <!--EN: How fast a brood bug takes hold (from anchoring to a hijacked womb or ovary). 1 is normal, 2 twice as fast, 0.5 half as fast. It only changes how fast the bug integrates, not what it does after.-->
+  <brood_bug_integration_speed_desc>育雏虫定殖并接管子宫/卵巢的速度。1 为正常，2 为两倍，0.5 为一半。仅影响整合速度，不影响整合后的行为。</brood_bug_integration_speed_desc>
+  <!--EN: Shortest time between brood bug layings-->
+  <brood_bug_min_cooldown>育雏虫产卵最短间隔</brood_bug_min_cooldown>
+  <!--EN: The brood bugs in the wombs lay on average once every 1.5 days, and each fully integrated brood bug in an ovary shortens that (a quarter of a day for each of the first two, a tenth of what is left for each after that, a twentieth once it is under half a day). However many there are, the time never goes below this many days. 0.1 by default.-->
+  <brood_bug_min_cooldown_desc>子宫内育雏虫平均约每 1.5 天产卵一次；卵巢中每多一只完全整合的育雏虫会缩短间隔（前两各减 0.25 天，之后每只减剩余时间的十分之一，低于半天后每只减二十分之一）。无论如何缩短，间隔不低于本值天数。默认 0.1。</brood_bug_min_cooldown_desc>
+  <!--EN: Eggs spilled when a broodsac is destroyed-->
+  <egg_spill_share>孵育囊毁时溢出的卵比例</egg_spill_share>
+  <!--EN: About how many of her eggs a hive queen spills, as volatile egg sacs, when her broodsac is destroyed (give or take a fifth). The rest are lost. 0.5 by default.-->
+  <egg_spill_share_desc>蜂巢女王孵育囊被毁时，约有多少卵会作为不稳定卵囊溢出（上下浮动约五分之一）。其余遗失。默认 0.5。</egg_spill_share_desc>
+  <!--EN: Days between embraces-->
+  <embrace_cooldown_days>拥合间隔天数</embrace_cooldown_days>
+  <!--EN: How long a pawn that was embraced by a hive queen has to wait before it can be embraced again (the first time is the second metamorphosis, every time after that grows the broodsac). 15 days by default.-->
+  <embrace_cooldown_days_desc>被蜂巢女王拥合后须等待多久才能再次拥合（首次为第二次变态，之后每次增大孵育囊）。默认 15 天。</embrace_cooldown_days_desc>
+  <!--EN: Hive queen organ for any pawn-->
+  <hive_queen_any_pawn>任意小人均可植入蜂巢女王器官</hive_queen_any_pawn>
+  <!--EN: Normally the hive queen organ can only be implanted into a pawn with a womb. With this on any humanlike pawn can get it; the pawn is given a womb when the organ is implanted.-->
+  <hive_queen_any_pawn_desc>通常蜂巢女王器官只能植入有子宫的小人。开启后任意类人小人可植入，并在植入时获得子宫。</hive_queen_any_pawn_desc>
+  <!--EN: Hive queen egg sac rate-->
+  <hive_queen_egg_mul>蜂巢女王卵囊产卵倍率</hive_queen_egg_mul>
+  <!--EN: Multiplier of how fast the broodmother sack of a hive queen makes eggs (2 a day for an average sack at 1; a bigger sack makes more). Egg sacs are laid at the same pace while laying is switched on, so this sets both. Fully integrated brood bugs add to the eggs a day before this multiplier. 0 stops the sack making eggs.-->
+  <hive_queen_egg_mul_desc>蜂巢女王育母囊制卵速度的倍率（倍率为 1 时普通囊约日产 2 枚；囊越大产越多）。开启产卵时卵囊产出速度与此相同，故同时影响两者。完全整合的育雏虫在日产量上先累加，再乘本倍率。0 则停止制卵。</hive_queen_egg_mul_desc>
+  <!--EN: Hive queen jelly rate-->
+  <hive_queen_jelly_mul>蜂巢女王虫胶产出倍率</hive_queen_jelly_mul>
+  <!--EN: Multiplier of how fast the jelly glands of a hive queen make jelly (about 1.3 a day for average glands at 1; bigger glands make more). 0 turns it off.-->
+  <hive_queen_jelly_mul_desc>蜂巢女王虫胶腺分泌速度的倍率（倍率为 1 时普通腺约日产 1.3；腺越大产越多）。0 为关闭。</hive_queen_jelly_mul_desc>
+  <!--EN: Still breed with insect kin-->
+  <insect_kin_breed>虫亲仍会与之交配</insect_kin_breed>
+  <!--EN: Wild insects that are looking for someone to breed with (RJW's rape of enemies) still choose pawns that carry a brood bug, a hive queen organ, or the body of a queen, even though they are not hostile to them otherwise. They do not attack, and nothing else about being kin changes. Turn this off to have kin left alone entirely.-->
+  <insect_kin_breed_desc>寻找交配对象的野生昆虫（RJW 对敌强奸）仍会选择携带育雏虫、蜂巢女王器官或女王躯体的小人，尽管平时彼此不敌对。不会发动攻击，虫亲的其他规则不变。关闭后虫亲将完全不被选为对象。</insect_kin_breed_desc>
+  <!--EN: Wild insects leave insect kin alone-->
+  <insect_kin_neutral>野生昆虫不攻击虫亲</insect_kin_neutral>
+  <!--EN: Wild insects are not hostile to pawns that carry a brood bug, a hive queen organ, or the body of a hive queen, and those pawns are not hostile to them. Insects that are already attacking drop the target. Turn this off to have them treated like anyone else.-->
+  <insect_kin_neutral_desc>野生昆虫不与携带育雏虫、蜂巢女王器官或蜂巢女王躯体的小人敌对，小人也不敌对他们。正在攻击的昆虫会放弃目标。关闭后与常人无异。</insect_kin_neutral_desc>
+  <!--EN: Nymphs always have a parasite-->
+  <nymph_guaranteed_parasite>宁芙必定带有寄生</nymph_guaranteed_parasite>
+  <!--EN: Newly generated nymphs that would otherwise have no parasitic infection get one anyway (picked by the parasites' spawn chances). Parasites that can't spawn naturally, like humpshroom infections or brain slugs, are never picked.-->
+  <nymph_guaranteed_parasite_desc>新生成的宁芙若本无寄生感染，也会按各寄生的生成几率随机获得一种。无法自然生成的寄生（如 humpshroom 感染、脑蛞蝓）不会被选中。</nymph_guaranteed_parasite_desc>
+  <!--EN: Nymph spawn parasite multiplier-->
+  <nymph_spawn_with_parasite_mul>宁芙生成寄生倍率</nymph_spawn_with_parasite_mul>
+  <!--EN: Multiplier to spawn nymphs with parasites (parasite base chance * this)-->
+  <nymph_spawn_with_parasite_mul_desc>宁芙生成时携带寄生的倍率（寄生基础几率 × 本值）</nymph_spawn_with_parasite_mul_desc>
+  <!--EN: Passive environment exposure-->
+  <parasite_ambient>被动环境暴露</parasite_ambient>
+  <!--EN: Toggles chance for pawns to slowly catch parasites just by living in a dirty environment, without sex. Needs "parasites from environment" to be enabled as well.-->
+  <parasite_ambient_desc>开关小人仅因生活在肮脏环境中（非性交）而缓慢感染寄生的几率。另需开启「环境寄生」。</parasite_ambient_desc>
+  <!--EN: Passive environment exposure-->
+  <parasite_ambient_mul>被动环境暴露倍率</parasite_ambient_mul>
+  <!--EN: Multiplier applied to the catch chance for passive (non-sex) exposure to a dirty environment. 0 disables it.-->
+  <parasite_ambient_mul_desc>被动（非性交）肮脏环境感染的倍率。0 为禁用。</parasite_ambient_mul_desc>
+  <!--EN: Artificial parts can catch organic parasites-->
+  <parasite_artificial_infectable>人造部件可感染有机寄生</parasite_artificial_infectable>
+  <!--EN: Normally a pawn whose relevant body part is artificial (a bionic or archotech organ, for example) cannot catch the parasites that require organic body parts to live in, and pawns with artificial genitals are much less likely to catch the others. Turning this on removes that protection, so artificial parts are infected like natural ones. WARNING: this is a debug option and might cause unintended interactions, such as parasite desciptions that expect natural parts or that RJW's part handling does not account for.-->
+  <parasite_artificial_infectable_desc>通常相关部位为人造（如仿生、超凡器官）的小人无法感染须有机部位存活的寄生，人造生殖器的小人感染其他寄生的几率也大幅降低。开启后取消此保护，人造部位与天然部位同样可被感染。
+
+警告：此为调试选项，可能导致意外交互，例如寄生描述假定天然部位，或 RJW 部位逻辑未涵盖的情况。</parasite_artificial_infectable_desc>
+  <!--EN: Infection from attackers-->
+  <parasite_attack>攻击感染</parasite_attack>
+  <!--EN: Creatures that attack a pawn can infect them (for example, a larva forcing its way into a pawn's womb). When off, no parasite can be caught from attacks.-->
+  <parasite_attack_desc>攻击小人的生物可使其感染（例如幼虫钻入子宫）。关闭后无法通过攻击感染寄生。</parasite_attack_desc>
+  <!--EN: Biotech Expansion - Insectoid-->
+  <parasite_cat_compat_biotechinsect>Biotech Expansion - Insectoid</parasite_cat_compat_biotechinsect>
+  <!--EN: Debug-->
+  <parasite_cat_debug>调试</parasite_cat_debug>
+  <!--EN: Groups of parasites-->
+  <parasite_cat_groups>寄生分组</parasite_cat_groups>
+  <!--EN: Hive-->
+  <parasite_cat_hive>蜂巢</parasite_cat_hive>
+  <!--EN: Multipliers and tuning-->
+  <parasite_cat_multipliers>倍率与调节</parasite_cat_multipliers>
+  <!--EN: Parasite Spreading Toggles-->
+  <parasite_cat_spreading>寄生传播开关</parasite_cat_spreading>
+  <!--EN: Thoughts-->
+  <parasite_cat_thoughts>心情</parasite_cat_thoughts>
+  <!--EN: Without Anomaly the medical examination of this mod finds the worm infestation in the core; with Anomaly the game's own surgical inspection does it, and this mod's examination is not offered.-->
+  <parasite_compat_anomaly_text>未安装 Anomaly 时，本模组体检可发现核心蠕虫侵染；安装 Anomaly 后由游戏自带手术检查负责，本模组不再提供该检查。</parasite_compat_anomaly_text>
+  <!--EN: Anomaly-->
+  <parasite_compat_anomaly_title>Anomaly</parasite_compat_anomaly_title>
+  <!--EN: With Biotech Expansion - Insectoid (and Odyssey) a hive queen gets the look of its splice-queen.-->
+  <parasite_compat_biotechinsect_text>安装 Biotech Expansion - Insectoid（及 Odyssey）后，蜂巢女王可获得嫁接女王的外观。</parasite_compat_biotechinsect_text>
+  <!--EN: Biotech Expansion - Insectoid-->
+  <parasite_compat_biotechinsect_title>Biotech Expansion - Insectoid</parasite_compat_biotechinsect_title>
+  <!--EN: Partially compatible: worm-infested cum and tentacle fluid are fluids of Cumpilation, but the cum that a womb holds (kept by Gonadz Reloaded) is not yet collected by Cumpilation's own extraction; a fuller patch is planned. What works: a pawn with worm-infested balls gives worm-infested cum, a fluid of its own, so the thoughts about cum do not apply to it: there are thoughts of their own for being fed it, stuffed with it, inflated with it (cumflation) and covered in it. Most pawns find it disgusting; pawns with the traits Cumpilation likes enjoy it; followers of the worm cult (Ideology) hold it holy. The option for worm-infested cum is under the worm parasites. A pawn whose genitals are gone cannot be cumflated, and a pawn with the invader tentacle parasite in the vagina cannot empty her womb.-->
+  <parasite_compat_cumpilation_text>部分兼容：蠕虫精液与触手体液为 Cumpilation 的体液，但子宫内精液（由 Gonadz Reloaded 储存）尚未能被 Cumpilation 自带提取；完整补丁计划中。已生效部分：睾丸蠕虫侵染的小人产出蠕虫精液，为独立体液，普通精液心情不适用，而有被喂食、灌满、灌精膨胀（cumflation）、覆盖等专属心情。多数小人觉恶心；符合 Cumpilation 喜好特质的小人享受；蠕虫教团信徒（Ideology）视其为圣物。蠕虫精液选项在蠕虫寄生分组下。生殖器缺失者无法被灌精膨胀，阴道有入侵触手寄生者无法排空子宫。</parasite_compat_cumpilation_text>
+  <!--EN: Cumpilation-->
+  <parasite_compat_cumpilation_title>Cumpilation</parasite_compat_cumpilation_title>
+  <!--EN: Found: the compatibility is on.-->
+  <parasite_compat_found>已检测到：兼容性已启用。</parasite_compat_found>
+  <!--EN: Loaded: it cannot be used together with this mod.-->
+  <parasite_compat_found_incompatible>已加载：无法与本模组同时使用。</parasite_compat_found_incompatible>
+  <!--EN: Found: partial compatibility is on.-->
+  <parasite_compat_found_partial>已检测到：部分兼容已启用。</parasite_compat_found_partial>
+  <!--EN: The parasites of the womb, ovaries and testicles live in the organs themselves, one organ at a time, and go with an organ that is taken out and back to life in whoever gets it. Hive queens have a broodsac and auxiliary broodsacs, and worms ruin testicles one by one. An invader tentacle lodges in a womb of its own (one in each free womb), plugs it, and pumps its eggs and its fluid into that womb; the eggs and the fluid count towards how full the womb is. The options for how the organs work are in the options of Gonadz Reloaded.-->
+  <parasite_compat_gonadz_text>子宫、卵巢、睾丸的寄生生活在器官本体内，一次一个器官，随器官摘除与移植转移。蜂巢女王有孵育囊与辅助孵育囊，蠕虫逐个毁坏睾丸。入侵触手占据独立子宫（每个空闲子宫各一只），封堵并向其中泵入卵与体液；卵与体液计入子宫充盈度。器官运作选项在 Gonadz Reloaded 设置中。</parasite_compat_gonadz_text>
+  <!--EN: Gonadz Reloaded (needed)-->
+  <parasite_compat_gonadz_title>Gonadz Reloaded（必需）</parasite_compat_gonadz_title>
+  <!--EN: The worm cult is a meme with its own precepts, rituals, roles and thoughts about worms, seedbeds, brain slugs and worm-infested cum.-->
+  <parasite_compat_ideology_text>蠕虫教团为独立文化模因，含关于蠕虫、苗床、脑蛞蝓与蠕虫精液的戒律、仪式、角色与心情。</parasite_compat_ideology_text>
+  <!--EN: Ideology-->
+  <parasite_compat_ideology_title>Ideology</parasite_compat_ideology_title>
+  <!--EN: Partially compatible: what works is done from this mod's side only. The womb picture of a pawn shows the parasites in her main womb on top of it: the brood bug, the invader tentacle, the humpshroom and the larvae. Eggs are drawn by Menstruation itself. The cum of a humpshroom-morphed pawn is especially thick. Menstruation's own pregnancy system is not changed by this mod.-->
+  <parasite_compat_menstruation_text>部分兼容：生效部分仅由本模组实现。小人子宫图示上会叠加主子宫内的寄生：育雏虫、入侵触手、humpshroom 与幼虫。卵由 Menstruation 自行绘制。humpshroom 畸变小人的精液格外浓稠。本模组不改变 Menstruation 自带妊娠系统。</parasite_compat_menstruation_text>
+  <!--EN: RJW Menstruation Cycle-->
+  <parasite_compat_menstruation_title>RJW Menstruation Cycle</parasite_compat_menstruation_title>
+  <!--EN: Not loaded: nothing here applies.-->
+  <parasite_compat_not_found>未加载：此处说明不适用。</parasite_compat_not_found>
+  <!--EN: Not loaded: no conflict.-->
+  <parasite_compat_not_found_incompatible>未加载：无冲突。</parasite_compat_not_found_incompatible>
+  <!--EN: {0} is not loaded; this has no effect.-->
+  <parasite_compat_not_loaded>{0} 未加载；此项无效。</parasite_compat_not_loaded>
+  <!--EN: Mods that are only partially compatible with this mod are loaded ({0}). Open the Compatibilities tab and its Partial Compatibility sub tab to see what works and what does not.-->
+  <parasite_compat_notice_partial>已加载仅部分兼容的模组（{0}）。请打开「兼容性」选项卡及其「部分兼容」子页查看可用与不可用项。</parasite_compat_notice_partial>
+  <!--EN: Larva infestations and more habitats for the invader tentacles come with Odyssey.-->
+  <parasite_compat_odyssey_text>Odyssey 提供幼虫侵染与更多入侵触手栖息地。</parasite_compat_odyssey_text>
+  <!--EN: Odyssey-->
+  <parasite_compat_odyssey_title>Odyssey</parasite_compat_odyssey_title>
+  <!--EN: Worm infestations, larvae and womb humpshroom infections swell the belly of the pawn they are in, and the apparel of Sized Apparel follows.-->
+  <parasite_compat_sizedapparel_text>蠕虫侵染、幼虫与子宫 humpshroom 感染会使宿主腹部隆起，Sized Apparel 服装随之适配。</parasite_compat_sizedapparel_text>
+  <!--EN: Sized Apparel-->
+  <parasite_compat_sizedapparel_title>Sized Apparel</parasite_compat_sizedapparel_title>
+  <!--EN: Official DLC-->
+  <parasite_compat_sub_dlc>官方 DLC</parasite_compat_sub_dlc>
+  <!--EN: What this mod does when the official DLC of the game are loaded.-->
+  <parasite_compat_sub_dlc_intro>加载游戏官方 DLC 时本模组的行为说明。</parasite_compat_sub_dlc_intro>
+  <!--EN: Full Compatibility-->
+  <parasite_compat_sub_full>完全兼容</parasite_compat_sub_full>
+  <!--EN: Mods that this mod works with fully: what it does with each of them is described here.-->
+  <parasite_compat_sub_full_intro>与本模组完全兼容的模组及其联动说明。</parasite_compat_sub_full_intro>
+  <!--EN: Incompatible-->
+  <parasite_compat_sub_incompatible>不兼容</parasite_compat_sub_incompatible>
+  <!--EN: Mods that cannot be loaded together with this mod. Remove them (or this mod) before you play.-->
+  <parasite_compat_sub_incompatible_intro>无法与本模组同时加载的模组。游玩前请移除它们（或本模组）。</parasite_compat_sub_incompatible_intro>
+  <!--EN: No incompatible mods are known.-->
+  <parasite_compat_sub_incompatible_none>目前没有已知不兼容模组。</parasite_compat_sub_incompatible_none>
+  <!--EN: Partial Compatibility-->
+  <parasite_compat_sub_partial>部分兼容</parasite_compat_sub_partial>
+  <!--EN: Mods that this mod only works with in part: what works and what does not is described here.-->
+  <parasite_compat_sub_partial_intro>仅部分兼容的模组：可用与不可用项说明见此处。</parasite_compat_sub_partial_intro>
+  <!--EN: Warning: a mod that is incompatible with this mod is loaded ({0}). Open the Compatibilities tab and its Incompatible sub tab to see what to do.-->
+  <parasite_compat_warning_incompatible>警告：已加载与本模组不兼容的模组（{0}）。请打开「兼容性」及其「不兼容」子页查看处理方式。</parasite_compat_warning_incompatible>
+  <!--EN: Log infection statistics-->
+  <parasite_debug_stats>记录感染统计</parasite_debug_stats>
+  <!--EN: Counts every infection roll by route (sex, environment, standing in filth, food...) and parasite, and logs a summary once per in-game day: how many rolls, how many infections, and how many were expected from the chances used. Every infection is also logged with its chances and the cleanliness of the place it happened. For finding out where infections come from.-->
+  <parasite_debug_stats_desc>按途径（性交、环境、立足污秽、食物等）与寄生类型统计每次感染判定，每游戏日汇总一次：判定次数、感染次数、按几率预期次数。每次感染亦记录几率与发生处清洁度，便于追溯感染来源。</parasite_debug_stats_desc>
+  <!--EN: Dirty kitchen: full chance at cleanliness-->
+  <parasite_dirty_food_full>脏厨房：满几率清洁度</parasite_dirty_food_full>
+  <!--EN: From a kitchen this dirty or worse, a meal carries parasites at the full chance. Between the start value and this one the chance rises slowly at first (a quarter of the full chance a third of the way) and then faster. Example with the defaults: at -0.5 or cleaner nothing, at -2 about a quarter of the full chance, at -5 or worse the full chance. Applies to the room the cook is in when the meal is made.-->
+  <parasite_dirty_food_full_desc>厨房脏到此值或更脏时，餐食以满几率携带寄生。介于起始值与本值之间时，几率先缓升（约三分之一路程达满几率的四分之一）后加快。
+
+默认示例：清洁度 -0.5 及以上无感染，-2 约满几率四分之一，-5 及以下为满几率。以烹饪完成时厨师所在房间为准。</parasite_dirty_food_full_desc>
+  <!--EN: Dirty kitchen: starts at cleanliness-->
+  <parasite_dirty_food_start>脏厨房：起始清洁度</parasite_dirty_food_start>
+  <!--EN: A meal cooked in a kitchen at least this clean never carries parasites through dirt. Cleanliness is the room stat: 0 is neutral, below 0 is dirty. A speck of dirt is around -0.1, a messy room -1 to -2, a filthy one -3 or worse. From here the chance rises with the dirt until it reaches the full chance at the value of the next slider. Applies to the room the cook is in when the meal is made.-->
+  <parasite_dirty_food_start_desc>厨房至少达到此清洁度时，餐食不会因污秽携带寄生。清洁度为房间属性：0 中性，低于 0 为脏。一点污渍约 -0.1，凌乱房间 -1 至 -2，污秽房间 -3 或更低。
+
+从此值起随脏乱上升，至下一滑块的满几率值为止。以烹饪完成时厨师所在房间为准。</parasite_dirty_food_start_desc>
+  <!--EN: Environment transmission-->
+  <parasite_env_mul>环境传播倍率</parasite_env_mul>
+  <!--EN: Multiplier of the chance of the chance of catching parasites from dirty rooms, both during sex and from standing in filth. 1 is normal, 0 stops it without switching the option off. Passive environment exposure has its own multiplier on top of this one.-->
+  <parasite_env_mul_desc>肮脏房间感染几率的倍率，含性交时与立足污秽时。1 为正常，0 可停止而不关闭总开关。被动环境暴露另有独立倍率叠加。</parasite_env_mul_desc>
+  <!--EN: Clean rooms spread modifier-->
+  <parasite_env_pitch_cleanliness_exaggeration>洁净房间传播修正</parasite_env_pitch_cleanliness_exaggeration>
+  <!--EN: How strongly a clean room protects pawns from catching parasites from the environment. Only applies to rooms with a cleanliness of 0 or higher. The chance of catching a parasite from the environment is multiplied by: 1 - (this value x the room's cleanliness), never going below 0. A higher value means clean rooms protect more. Example: at the default of 2, a room with cleanliness 0.5 or more blocks environmental spread completely. This is about sex and standing around in a room. It does not affect food: see the dirty kitchen cleanliness options.-->
+  <parasite_env_pitch_cleanliness_exaggeration_desc>洁净房间削弱环境感染的程度。仅适用于清洁度 ≥ 0 的房间。
+
+环境感染几率乘以：1 -（本值 × 房间清洁度），不低于 0。值越高，洁净防护越强。
+
+示例：默认 2 时，清洁度 ≥ 0.5 的房间可完全阻断环境传播。
+
+适用于性交与房间内逗留，不影响食物；见脏厨房清洁度选项。</parasite_env_pitch_cleanliness_exaggeration_desc>
+  <!--EN: Dirty rooms spread modifier-->
+  <parasite_env_pitch_dirtiness_exaggeration>肮脏房间传播修正</parasite_env_pitch_dirtiness_exaggeration>
+  <!--EN: How strongly a dirty room makes it easier to catch parasites from the environment. Only applies to rooms with a cleanliness below 0. The chance of catching a parasite from the environment is multiplied by: 1 + (this value x how dirty the room is, as a positive number). A higher value means filth is more dangerous. Example: at the default of 0.5, a room with cleanliness -2 makes environmental spread twice as likely. This is about sex and standing around in a room. It does not affect food: see the dirty kitchen cleanliness options.-->
+  <parasite_env_pitch_dirtiness_exaggeration_desc>肮脏房间加剧环境感染的程度。仅适用于清洁度 &lt; 0 的房间。
+
+环境感染几率乘以：1 +（本值 × 房间脏乱程度，取正数）。值越高，污秽越危险。
+
+示例：默认 0.5 时，清洁度 -2 的房间环境传播几率翻倍。
+
+适用于性交与房间内逗留，不影响食物；见脏厨房清洁度选项。</parasite_env_pitch_dirtiness_exaggeration_desc>
+  <!--EN: Parasites from environment-->
+  <parasite_floor>环境寄生</parasite_floor>
+  <!--EN: Parasites from dirty rooms, by two routes: during sex (the room the sex happens in) and slowly from simply standing around in filth (the room the pawn is in; needs "Passive environment exposure" as well). Both depend on the cleanliness of the room the pawn is in. Does not cover food: that has its own options, which look at the kitchen a meal was cooked in.-->
+  <parasite_floor_desc>肮脏房间的两条感染途径：性交时（性交所在房间）与缓慢立足污秽（小人所在房间；另需「被动环境暴露」）。均取决于房间清洁度。不含食物；食物有独立选项，看餐食烹饪时的厨房。</parasite_floor_desc>
+  <!--EN: Parasites from food-->
+  <parasite_food>食物寄生</parasite_food>
+  <!--EN: Parasites from food. Covers two separate things: meals contaminated by an infected cook (depends on the cook being infected), and meals cooked in a dirty kitchen (depends on the cleanliness of the room the cook was in when the meal was made, like vanilla food poisoning; see "Parasites from food cooked in dirty kitchens"). Neither depends on the room the meal is eaten in. Turn this off to disable both.-->
+  <parasite_food_desc>经食物感染寄生，含两类：感染厨师污染餐食（取决于厨师是否感染），及脏厨房烹饪（取决于烹饪时厨师房间清洁度，类似原版食物中毒；见「脏厨房烹饪的食物寄生」）。均与进食房间无关。关闭则两者皆禁。</parasite_food_desc>
+  <!--EN: Parasites from food cooked in dirty kitchens-->
+  <parasite_food_dirty>脏厨房烹饪的食物寄生</parasite_food_dirty>
+  <!--EN: Meals cooked in a dirty kitchen can carry parasites, a bit like vanilla food poisoning. This uses the cleanliness of the room the cook is standing in when the meal is finished (a kitchen, or the outdoor cleanliness setting outside), not the room the meal is eaten in. The meal remembers how dirty its kitchen was, and the chance is rolled when it is eaten. How dirty the kitchen has to be is set with the two cleanliness sliders in the box under this option. Needs "Parasites from food" to be on. Meals contaminated by an infected cook are not affected by this option, and food that is not a cooked meal (raw food, nutrient paste) is not either.-->
+  <parasite_food_dirty_desc>脏厨房烹制的餐食可携带寄生，略似原版食物中毒。取烹饪完成时厨师所在房间清洁度（厨房或户外清洁度设置），而非进食房间。餐食记住厨房脏乱程度，进食时掷几率。脏乱阈值由本项下方两个清洁度滑块设定。需开启「食物寄生」。感染厨师污染不受影响；非烹饪餐食（生食、膏糕）亦不适用。</parasite_food_dirty_desc>
+  <!--EN: Food transmission-->
+  <parasite_food_mul>食物传播倍率</parasite_food_mul>
+  <!--EN: Multiplier of the chance of catching parasites from food, both from meals contaminated by an infected cook and from food in dirty places. 1 is normal, 0 stops it without switching the option off.-->
+  <parasite_food_mul_desc>食物感染几率倍率，含感染厨师污染与脏环境食物。1 为正常，0 可停止而不关闭总开关。</parasite_food_mul_desc>
+  <!--EN: Fungus parasites-->
+  <parasite_group_fungus>真菌寄生</parasite_group_fungus>
+  <!--EN: The humpshroom infections, which grow in the womb, the balls and the breasts.-->
+  <parasite_group_fungus_about>生长在子宫、睾丸与乳房的 humpshroom 感染。</parasite_group_fungus_about>
+  <!--EN: The humpshroom infections, in the womb, balls and breasts, can be caught and start on new pawns. Turn this off to stop that; infections that already exist go on.-->
+  <parasite_group_fungus_desc>子宫、睾丸、乳房的 humpshroom 感染可被感染并在新小人身上出现。关闭后不再新增；已有感染继续。</parasite_group_fungus_desc>
+  <!--EN: Fungus-->
+  <parasite_group_fungus_tab>真菌</parasite_group_fungus_tab>
+  <!--EN: Insect parasites-->
+  <parasite_group_insect>昆虫寄生</parasite_group_insect>
+  <!--EN: Brood bugs and larva infestations, and everything around the hive queen: her broodsac and egg production, the jelly, embracing pawns, and how insects and their kin treat each other. Brood bugs and queens have the most options.-->
+  <parasite_group_insect_about>育雏虫与幼虫侵染，及蜂巢女王相关：孵育囊与产卵、虫胶、拥合小人与虫亲互动。育雏虫与女王选项最多。</parasite_group_insect_about>
+  <!--EN: Brood bugs and larva infestations can be caught, start on new pawns and come from attacks. Turn this off to stop all of that; infections that already exist go on. The frenzied larvae of a hive queen are not part of this. The options for brood bugs and hive queens are in the tab of the group.-->
+  <parasite_group_insect_desc>育雏虫与幼虫侵染可感染、出现于新小人或来自攻击。关闭后全部停止；已有感染继续。蜂巢女王的狂暴幼虫不在此列。育雏虫与蜂巢女王选项见本分组页签。</parasite_group_insect_desc>
+  <!--EN: Insect-->
+  <parasite_group_insect_tab>昆虫</parasite_group_insect_tab>
+  <!--EN: Mechanite parasites-->
+  <parasite_group_mechanite>纳米机械寄生</parasite_group_mechanite>
+  <!--EN: Boobitis and the sinew-weave and nerve-lace mechanites (placeholders for a coming rework). They are caught, start on new pawns and come as a disease incident; each kind can be switched off on its own.-->
+  <parasite_group_mechanite_about>波霸症与肌腱编织、神经蕾丝纳米机械（待重做的占位）。可感染、出现于新小人并以疾病事件出现；各类型可单独关闭。</parasite_group_mechanite_about>
+  <!--EN: Boobitis and the sinew-weave and nerve-lace mechanites (placeholders for a coming rework) can be caught, start on new pawns and come as a disease incident. Turn this off to stop all of that; infections that already exist go on until they fade or are treated. Each kind has a switch of its own in the tab of the group.-->
+  <parasite_group_mechanite_desc>波霸症与肌腱编织、神经蕾丝纳米机械（待重做的占位）可感染、出现于新小人并以疾病事件出现。关闭后全部停止；已有感染持续至消退或治愈。各类型在本分组页签有独立开关。</parasite_group_mechanite_desc>
+  <!--EN: Mechanite-->
+  <parasite_group_mechanite_tab>纳米机械</parasite_group_mechanite_tab>
+  <!--EN: This group has no options of its own.-->
+  <parasite_group_no_options>本分组无独立选项。</parasite_group_no_options>
+  <!--EN: This group is switched off in the overview: its parasites are not caught any more. The options below still apply to the infections that exist.-->
+  <parasite_group_off_note>总览中本分组已关闭：其寄生不再被感染。下列选项仍适用于已有感染。</parasite_group_off_note>
+  <!--EN: Tentacle parasites-->
+  <parasite_group_tentacle>触手寄生</parasite_group_tentacle>
+  <!--EN: The invader tentacle creatures and the parasites they leave in a pawn (jaw, vagina, ass): how often an attack infests, and what a tentacle in a womb pumps in (eggs and fluid, ramping up), with the protections against swarms of tentacles.-->
+  <parasite_group_tentacle_about>入侵触手生物及其留在小人体内的寄生（颚、阴道、肛门）：攻击侵染频率，子宫内触手泵入的卵与体液（递增加量），及防触手潮涌的保护。</parasite_group_tentacle_about>
+  <!--EN: The invader tentacle parasites (jaw, vagina, ass) can be caught, which is by the attacks of the invader tentacles. Turn this off to stop that; the tentacle creatures themselves still come, and infections that already exist go on. The options of the tentacles (the chance of an infestation on attack, what they pump into a womb, the protections against swarms) are in the tab of the group.-->
+  <parasite_group_tentacle_desc>入侵触手寄生（颚、阴道、肛门）经触手攻击感染。关闭后不再新增；触手生物仍会出现，已有感染继续。触手选项（攻击侵染几率、子宫泵入量、防潮涌）见本分组页签。</parasite_group_tentacle_desc>
+  <!--EN: Tentacle-->
+  <parasite_group_tentacle_tab>触手</parasite_group_tentacle_tab>
+  <!--EN: Worm parasites-->
+  <parasite_group_worm>蠕虫寄生</parasite_group_worm>
+  <!--EN: The worm infestations (testicles, guts, womb), the worm cult that grows around them, how fast a pawn is taken over, and the worm cum.-->
+  <parasite_group_worm_about>蠕虫侵染（睾丸、肠道、子宫）、蠕虫教团、接管速度及蠕虫精液。</parasite_group_worm_about>
+  <!--EN: The worm infestations (testicles, guts, womb) can be caught and start on new pawns. Turn this off to stop that; infections that already exist go on. The options of the worm cult are in the tab of the group.-->
+  <parasite_group_worm_desc>蠕虫侵染（睾丸、肠道、子宫）可感染并出现于新小人。关闭后不再新增；已有感染继续。蠕虫教团选项见本分组页签。</parasite_group_worm_desc>
+  <!--EN: Worm-->
+  <parasite_group_worm_tab>蠕虫</parasite_group_worm_tab>
+  <!--EN: Each group of parasites has a switch here and a tab of its own (above) with its options. A group that is switched off cannot be caught, does not start on new pawns and does not come as an incident; infections that already exist go on.-->
+  <parasite_groups_note>各寄生分组在此有总开关，并在上方有独立页签与选项。关闭的分组不可感染、不出现于新小人、不触发事件；已有感染继续。</parasite_groups_note>
+  <!--EN: Body part growth speed-->
+  <parasite_growth_mul>部位生长速度</parasite_growth_mul>
+  <!--EN: Multiplier of how fast parasites make body parts grow: the breasts with boobitis, the cock and balls or breasts with humpshroom infections, and any parasite added later that grows a body part. 1 is normal, 0 stops the growth, 2 doubles it. It only changes the growth of the body part, not how fast the infection itself builds up or when a humpshroom infection becomes permanent.-->
+  <parasite_growth_mul_desc>寄生促使部位生长的速度倍率：波霸症的乳房、humpshroom 的阴茎睾丸或乳房，及日后任何促生长的寄生。1 正常，0 停止生长，2 加倍。仅影响部位生长，不影响感染积累速度或 humpshroom 永久化时机。</parasite_growth_mul_desc>
+  <!--EN: Humpshroom infections-->
+  <parasite_humpshroom>humpshroom 感染</parasite_humpshroom>
+  <!--EN: Toggles consuming humpshrooms risking humpshroom infection (penis and breasts). When off, humpshrooms can't start new infections; existing ones are still fed by every dose.-->
+  <parasite_humpshroom_desc>开关食用 humpshroom 引发感染的风险（阴茎与乳房）。关闭后无法新发；已有感染仍会因每次摄入而维持。</parasite_humpshroom_desc>
+  <!--EN: Log infection statistics now-->
+  <parasite_log_stats_now>立即记录感染统计</parasite_log_stats_now>
+  <!--EN: Min parasite severity to spread-->
+  <parasite_min_severity_to_pitch>传播所需最低严重度</parasite_min_severity_to_pitch>
+  <!--EN: Parasite infections must be at least this severe to spread between pawns. Parasites that have their own special min severity set (like Brood Bugs) are not affected by this-->
+  <parasite_min_severity_to_pitch_desc>寄生感染须至少达到此严重度方可在小人间传播。设有独立最低严重度的寄生（如育雏虫）不受此项影响。</parasite_min_severity_to_pitch_desc>
+  <!--EN: Outdoor Cleanliness-->
+  <parasite_outdoor_cleanliness>户外清洁度</parasite_outdoor_cleanliness>
+  <!--EN: The cleanliness value used for pawns who are outdoors, since they are not in a room. It is treated just like a room's cleanliness by the two room modifiers of the environment options (sex and standing in filth) and by the dirty kitchen options (a meal cooked outside). 0 is neutral, below 0 is dirty and above 0 is clean. Applies to sex outdoors, passive exposure, and cooking outside. Example: at the default of -1 (slightly dirty), outdoor spread is 1.5 times as likely as in a neutral room with the default dirty-room modifier.-->
+  <parasite_outdoor_cleanliness_desc>户外小人使用的清洁度（因不在房间内）。环境选项的两项房间修正（性交、立足污秽）与脏厨房选项（户外烹饪）均视其如同房间清洁度。
+
+0 中性，低于 0 为脏，高于 0 为净。适用于户外性交、被动暴露与户外烹饪。
+
+示例：默认 -1（略脏）时，传播几率为默认肮脏房间修正下中性房间的 1.5 倍。</parasite_outdoor_cleanliness_desc>
+  <!--EN: Reset all options to default-->
+  <parasite_reset_defaults>重置全部为默认</parasite_reset_defaults>
+  <!--EN: Put every option of this mod back to its default value?-->
+  <parasite_reset_defaults_confirm>将本模组所有选项恢复默认值？</parasite_reset_defaults_confirm>
+  <!--EN: Parasites spread from sex-->
+  <parasite_sex>寄生通过性交传播</parasite_sex>
+  <!--EN: Toggles chance for pawns to catch parasites from sex with infected pawn.-->
+  <parasite_sex_desc>开关与感染者性交时感染寄生的几率。</parasite_sex_desc>
+  <!--EN: Sex transmission-->
+  <parasite_sex_mul>性交传播倍率</parasite_sex_mul>
+  <!--EN: Multiplier of the chance that sex with an infected partner passes a parasite on (after the parasite's own catch chance). 1 is normal, 0 stops it without switching the option off, 2 doubles it.-->
+  <parasite_sex_mul_desc>与感染伴侣性交传播的几率倍率（在寄生自身感染几率之后）。1 正常，0 可停止而不关闭总开关，2 加倍。</parasite_sex_mul_desc>
+  <!--EN: Show body growth alerts-->
+  <parasite_show_growth_alerts>显示部位生长提醒</parasite_show_growth_alerts>
+  <!--EN: Boobitis sends a letter every time the breasts grow a cup size. Off by default, as at high severity this is a lot of letters. (Humpshroom infections grow the body parts without any alert.)-->
+  <parasite_show_growth_alerts_desc>波霸症每次乳房增大一罩杯时发送信件。默认关闭，高严重度时信件极多。（humpshroom 感染生长部位无提醒。）</parasite_show_growth_alerts_desc>
+  <!--EN: Log every infection roll (very verbose)-->
+  <parasite_show_roll_to_catch>记录每次感染判定（极冗长）</parasite_show_roll_to_catch>
+  <!--EN: Logs each individual infection roll with the dice that came up, and the reasons a pawn was not eligible (no body part, already infected, still immune). Very noisy: it writes a line for every roll, so only use it to follow a single case. For rates over time, use "Log infection statistics" instead.-->
+  <parasite_show_roll_to_catch_desc>记录每次感染判定的骰点及未符合条件的原因（无部位、已感染、仍免疫等）。极吵：每次判定一行，仅宜跟踪单例。长期比率请用「记录感染统计」。</parasite_show_roll_to_catch_desc>
+  <!--EN: Compatibilities-->
+  <parasite_tab_compat>兼容性</parasite_tab_compat>
+  <!--EN: Core-->
+  <parasite_tab_core>核心</parasite_tab_core>
+  <!--EN: Debug-->
+  <parasite_tab_debug>调试</parasite_tab_debug>
+  <!--EN: Parasite Groups-->
+  <parasite_tab_groups>寄生分组</parasite_tab_groups>
+  <!--EN: Overview-->
+  <parasite_tab_groups_overview>总览</parasite_tab_groups_overview>
+  <!--EN: Parasites have thoughts-->
+  <parasite_thoughts>寄生产生心情</parasite_thoughts>
+  <!--EN: The moods and opinions the mod gives: what pawns think of parasites in them or in others, of the hive and its queen, of worms and the worm cult, and of worm-infested cum. Turn this off and none of them is given or shown, and the ones pawns already have stop counting towards their mood. The parasites themselves are not changed.-->
+  <parasite_thoughts_desc>本模组提供的心情与看法：对己身或他人寄生、蜂巢与女王、蠕虫与蠕虫教团、蠕虫精液的态度。关闭后不再给予或显示，已有心情不再影响情绪；寄生本身不变。</parasite_thoughts_desc>
+  <!--EN: Pawn spawn parasite multiplier-->
+  <pawn_spawn_with_parasite_mul>小人生成寄生倍率</pawn_spawn_with_parasite_mul>
+  <!--EN: Multiplier to spawn pawn with parasites (parasite base chance * this).-->
+  <pawn_spawn_with_parasite_mul_desc>生成小人携带寄生的倍率（寄生基础几率 × 本值）。</pawn_spawn_with_parasite_mul_desc>
+  <!--EN: Queens get the splice-queen look-->
+  <queen_gene_look>女王获得嫁接女王外观</queen_gene_look>
+  <!--EN: With Biotech Expansion - Insectoid (and Odyssey), a hive queen gets the head, abdomen, skin and voice of its splice-queen as xenogenes, when the change is done, after an embrace and when she steps out of a chrysalis. Only pawns that can have genes get them. Turn this off if the look clashes with other mods; genes already given stay until removed.-->
+  <queen_gene_look_desc>安装 Biotech Expansion - Insectoid（及 Odyssey）后，蜂巢女王在蜕变完成、拥合后及出蛹时，以异种基因获得嫁接女王的头、腹、皮肤与嗓音。仅可拥有基因的小人获得。若与其他模组外观冲突可关闭；已赋予基因须手动移除。</queen_gene_look_desc>
+  <!--EN: Queens' jaw and stomach become insectoid-->
+  <queen_insect_organs>女王颚与胃虫化</queen_insect_organs>
+  <!--EN: The jaw of a hive queen becomes insectoid mandibles (a small eating bonus, but speech is harder) and her stomach an insectoid one, as soon as the change is done. The mandibles of a broodmother queen also speak well. A jaw or stomach that grows back is always insectoid. Turn this off to keep the natural ones until they are lost.-->
+  <queen_insect_organs_desc>蜂巢女王蜕变完成后颚变为虫颚（略增进食，言语变难），胃变为虫胃。育母女王的虫颚仍可流利说话。再生的颚或胃恒为虫化。关闭则保留天然器官直至失去。</queen_insect_organs_desc>
+  <!--EN: Days for a queen's organ to regrow-->
+  <queen_regrow_days>女王器官再生天数</queen_regrow_days>
+  <!--EN: How long an organ of a hive queen that was destroyed (her ovipositor, broodsac, jelly glands or crop) takes to grow back. 3 days by default, half of that for a broodmother queen; each ovary bug she has makes it faster.-->
+  <queen_regrow_days_desc>蜂巢女王被毁器官（产卵器、孵育囊、虫胶腺、嗉囊）再生所需天数。默认 3 天，育母女王减半；每只卵巢育雏虫可加速。</queen_regrow_days_desc>
+  <!--EN: Tentacle infestation chance on attack-->
+  <tentacle_attack_mul>攻击时触手侵染几率倍率</tentacle_attack_mul>
+  <!--EN: Multiplier of the chance that an invader tentacle forces its way in (jaw, vagina or ass) when it attacks. 1 is normal, 0 stops it, 2 doubles it. Needs "Infection from attackers" to be on, and the tentacle group.-->
+  <tentacle_attack_mul_desc>入侵触手攻击时强行侵入（颚、阴道或肛门）的几率倍率。1 正常，0 停止，2 加倍。需开启「攻击感染」与触手分组。</tentacle_attack_mul_desc>
+  <!--EN: Most live tentacles on a map-->
+  <tentacle_cap>地图触手数量上限</tentacle_cap>
+  <!--EN: How many invader tentacles a map can have. Around 200 had no cost in the tests, 500 and more slow a map down, a lot when they fight.-->
+  <tentacle_cap_desc>一张地图可容纳的活入侵触手数量。测试约 200 只无明显开销，500 以上会拖慢地图，战斗时更甚。</tentacle_cap_desc>
+  <!--EN: Most live tentacles on a map-->
+  <tentacle_cap_on>启用地图触手数量上限</tentacle_cap_on>
+  <!--EN: When a stack of eggs is ready to hatch and the map is full, it is paused (it says so in its inspect pane) and looks again every few hours; it hatches when there is room. Nothing is lost. The tentacles that are spawned by hand with the debug tools are not counted against it.-->
+  <tentacle_cap_on_desc>一堆卵将孵化而地图已满时暂停（检查面板有提示），数小时后再查；有名额即孵化。无损失。调试工具手动生成的触手不计入上限。</tentacle_cap_on_desc>
+  <!--EN: Paused - Mapwide Tentacle Limit Reached-->
+  <tentacle_cap_paused>已暂停——已达全图触手上限</tentacle_cap_paused>
+  <!--EN: Attacks-->
+  <tentacle_cat_attacks>攻击</tentacle_cat_attacks>
+  <!--EN: Holding and laying eggs-->
+  <tentacle_cat_eggs>蓄卵与产卵</tentacle_cat_eggs>
+  <!--EN: What a tentacle pumps into a womb-->
+  <tentacle_cat_pump>触手向子宫泵入之物</tentacle_cat_pump>
+  <!--EN: Protections against swarms-->
+  <tentacle_cat_swarm>防潮涌保护</tentacle_cat_swarm>
+  <!--EN: Deteriorates in: {0}-->
+  <tentacle_deteriorates_in>衰败倒计时：{0}</tentacle_deteriorates_in>
+  <!--EN: Invader tentacle egg cluster-->
+  <tentacle_egg_label_cluster>入侵触手卵簇</tentacle_egg_label_cluster>
+  <!--EN: Invader tentacle egg-->
+  <tentacle_egg_label_one>入侵触手卵</tentacle_egg_label_one>
+  <!--EN: Eggs a day added by each output increase-->
+  <tentacle_growth_eggs>每次增产增加的日产卵数</tentacle_growth_eggs>
+  <!--EN: With no cap: how many more eggs a day a tentacle pumps after each increase (one increase for every "days per output increase" it stays). Starts at 1 egg a day.-->
+  <tentacle_growth_eggs_desc>无上限时，每经历一次「每次增产间隔天数」增产，日产卵增加量（起始 1 枚/天）。</tentacle_growth_eggs_desc>
+  <!--EN: Fluid a day added by each output increase (mL)-->
+  <tentacle_growth_fluid>每次增产增加的日体液量（mL）</tentacle_growth_fluid>
+  <!--EN: With no cap: how many more millilitres of fluid a day a tentacle pumps after each increase (one increase for every "days per output increase" it stays). Starts at 30 mL a day.-->
+  <tentacle_growth_fluid_desc>无上限时，每经历一次「每次增产间隔天数」增产，日体液增加毫升数（起始 30 mL/天）。</tentacle_growth_fluid_desc>
+  <!--EN: Tentacle eggs wait until she lays them-->
+  <tentacle_hold_eggs>触手卵须待命令才产下</tentacle_hold_eggs>
+  <!--EN: With a tentacle in a vagina a pawn of the colony (a colonist or a slave) does not lay the tentacle eggs in her womb by herself: they stay until she is told to with the ability "lay the tentacle eggs" (which the tentacle gives her), or until the tentacle is out. Other pawns lay them within a day as before. Needs Gonadz Reloaded.-->
+  <tentacle_hold_eggs_desc>阴道内有触手的殖民地小人（殖民者或奴隶）不会自行产下子宫内触手卵：须用触手赋予的能力「产下触手卵」下令，或触手离体。其他小人仍如在一天内产下。需要 Gonadz Reloaded。</tentacle_hold_eggs_desc>
+  <!--EN: {0} lays {1} tentacle eggs.-->
+  <tentacle_lay_eggs_done>{0} 产下了 {1} 枚触手卵。</tentacle_lay_eggs_done>
+  <!--EN: {0} has no tentacle eggs to lay.-->
+  <tentacle_lay_eggs_none>{0} 没有可产的触手卵。</tentacle_lay_eggs_none>
+  <!--EN: {0} is not conscious enough to lay the eggs.-->
+  <tentacle_lay_eggs_unconscious>{0} 意识不足，无法产卵。</tentacle_lay_eggs_unconscious>
+  <!--EN: Days a wild tentacle lives-->
+  <tentacle_lifespan_days>野生触手存活天数</tentacle_lifespan_days>
+  <!--EN: How long a tentacle that hatched from an egg stays on a map before it withers away.-->
+  <tentacle_lifespan_days_desc>从卵孵化的触手在地图上存活多久后枯萎。</tentacle_lifespan_days_desc>
+  <!--EN: Wild tentacles wither away after a while-->
+  <tentacle_lifespan_on>野生触手过一段时间枯萎</tentacle_lifespan_on>
+  <!--EN: An invader tentacle that hatched from an egg withers away after the days below on a map, dissolving like a death acidifier and leaving nothing behind; its inspect pane says how long it has left. Tentacles that were on the map from the start, ones spawned with the debug tools, tentacles of the colony and prisoners are not touched, and neither are the tentacle parasites lodged in a pawn. The days count from the moment it hatches.-->
+  <tentacle_lifespan_on_desc>从卵孵化的入侵触手在地图上过下方天数后枯萎，如死亡酸化器般溶解不留残骸；检查面板显示剩余时间。开局即在地图者、调试生成者、殖民地与囚犯触手，以及寄生在小人体内的触手不受影响。天数自孵化起算。</tentacle_lifespan_on_desc>
+  <!--EN: Most eggs a day for each tentacle-->
+  <tentacle_max_eggs_per_day>每只触手日产卵上限</tentacle_max_eggs_per_day>
+  <!--EN: The most eggs one invader tentacle pumps into its womb in a day. Each is a small egg (a fifth of a litre of room); they are pumped in ten pumps a day, a part of an egg each pump adding up to whole eggs. A womb takes eggs up to twice its room (it stretches under them with the strain of Gonadz on), and a pawn of the colony holds them until she lays them (see below).-->
+  <tentacle_max_eggs_per_day_desc>单只入侵触手一日向子宫泵入的最多卵数。每枚为小卵（占容五分之一升）；每日十泵，每泵部分累加为整卵。子宫可容纳至多两倍容积（开启 Gonadz 应变时可延展），殖民地小人蓄卵至产下（见下）。</tentacle_max_eggs_per_day_desc>
+  <!--EN: Most fluid a day for each tentacle (mL)-->
+  <tentacle_max_fluid_per_day>每只触手日体液上限（mL）</tentacle_max_fluid_per_day>
+  <!--EN: The most tentacle fluid one invader tentacle pumps into its womb in a day, in millilitres, split between the ten pumps. It fills the womb as Gonadz keeps cum (room, belly, the picture of the womb), and Menstruation and Cumpilation get it too.-->
+  <tentacle_max_fluid_per_day_desc>单只入侵触手一日泵入子宫的最多体液毫升数，分十泵注入。按 Gonadz 存精规则充盈子宫（容积、腹部、子宫图），Menstruation 与 Cumpilation 亦可获取。</tentacle_max_fluid_per_day_desc>
+  <!--EN: An invader tentacle in a vagina pumps eggs and fluid into its womb in ten pumps a day, more the longer it stays (it starts at 1 egg and 30 mL a day).-->
+  <tentacle_pump_note>阴道内入侵触手每日十泵向子宫泵入卵与体液，停留越久越多（起始 1 枚卵与 30 mL/天）。</tentacle_pump_note>
+  <!--EN: Days for a tentacle to reach its output cap-->
+  <tentacle_ramp_days>触手达产出上限天数</tentacle_ramp_days>
+  <!--EN: How long it takes the output of a tentacle in a vagina to rise from where it starts (1 egg and 30 mL of fluid a day) to the caps set below, along a smooth curve. The shortest is 0.1 days (it pumps the cap almost at once). The time counts from the day it lodged; an older tentacle has been there longer.-->
+  <tentacle_ramp_days_desc>阴道触手产出自起始（1 枚卵与 30 mL/天）沿平滑曲线升至下方上限所需天数。最短 0.1 天（几乎立刻达上限）。自定殖日起算；驻留越久产出越高。</tentacle_ramp_days_desc>
+  <!--EN: Days per output increase-->
+  <tentacle_ramp_days_uncapped>每次增产间隔天数</tentacle_ramp_days_uncapped>
+  <!--EN: With no cap the output of a tentacle keeps rising for as long as it stays. Every this many days it rises by the amounts below (a smaller number grows faster). The shortest is 0.1 days. The time counts from the day it lodged.-->
+  <tentacle_ramp_days_uncapped_desc>无上限时触手驻留期间产出持续上升，每过此天数按下方增量提升（数值越小越快）。最短 0.1 天。自定殖日起算。</tentacle_ramp_days_uncapped_desc>
+  <!--EN: Hours between the waves of hatching-->
+  <tentacle_spread_hours>孵化波次间隔小时</tentacle_spread_hours>
+  <!--EN: About the time between the waves of a stack of eggs.-->
+  <tentacle_spread_hours_desc>一堆卵各孵化波次之间的大致间隔。</tentacle_spread_hours_desc>
+  <!--EN: Hatch tentacles spread out in time-->
+  <tentacle_spread_on>触手孵化分时进行</tentacle_spread_on>
+  <!--EN: A laid stack of eggs starts with a random progress of up to a quarter (so that stacks do not hatch in the same moment), and a stack hatches in waves, not all at once, so that hundreds of tentacles do not appear in the same moment (which is a hitch of the game). The waves follow each other within the hours below.-->
+  <tentacle_spread_on_desc>产下的一堆卵随机获得至多四分之一的初始进度（避免同时孵化），并以波次孵化而非一次全部，防止数百触手同帧出现造成卡顿。波次间隔见下方小时数。</tentacle_spread_on_desc>
+  <!--EN: Protections against swarms: a pawn can lay hundreds of tentacle eggs, and every tentacle that hatches is a pawn that thinks, paths and fights, which slows the game down a lot in the hundreds. Each can be switched off.-->
+  <tentacle_swarm_note>防潮涌：小人可产数百触手卵，每只孵化的触手都会思考寻路战斗，数以百计时严重拖慢游戏。各项保护可单独关闭。</tentacle_swarm_note>
+  <!--EN: No cap on maximum output-->
+  <tentacle_uncap>取消产出上限</tentacle_uncap>
+  <!--EN: A tentacle in a vagina never stops pumping more: its eggs and its fluid a day keep rising for as long as it stays, at the speed of the ramp, to ludicrous amounts (and a womb is not held to twice its room any more). The two sliders for the caps change into the size of each increase. The eggs of a pump are put in as one cluster, so a large number of eggs does not slow the game by itself; the tentacles they hatch into can (see the protections below).-->
+  <tentacle_uncap_desc>阴道触手永不停止增产：驻留期间日产卵与体液按斜坡速度增至荒谬水平（子宫也不再限制为两倍容积）。原上限滑块改为每次增量大小。单泵卵作一簇注入，大量卵本身不拖慢游戏；孵化出的触手可能（见下方保护）。</tentacle_uncap_desc>
+  <!--EN: Vanilla parasite disease incidents-->
+  <vanilla_parasite_incidents>原版寄生疾病事件</vanilla_parasite_incidents>
+  <!--EN: Allow the vanilla gut worms, muscle parasites, fibrous mechanites and sensory mechanites disease incidents to strike on their own. Off by default: this mod adds its own versions of these diseases that spread through the mod's sex, food and environment routes instead. The vanilla diseases themselves are not changed.-->
+  <vanilla_parasite_incidents_desc>允许原版肠道蠕虫、肌肉寄生、纤维/感觉纳米机械疾病事件自行触发。默认关闭：本模组提供经性交、食物、环境传播的自版疾病。原版疾病本身未改。</vanilla_parasite_incidents_desc>
+  <!--EN: Worms spread to the core-->
+  <worm_core>蠕虫扩散至核心</worm_core>
+  <!--EN: A pawn with a worm infestation at full severity may get them in the core of the body, which takes about 30 days to run its course: it eats when it is not hungry, kneads its belly, talks of nothing but worms, and at the end is a worm seedbed (no organs needed to live, heals fast, happy, a husk). It is hidden until a doctor examines the pawn. Turn this off to stop new cases; the ones that exist go on.-->
+  <worm_core_desc>蠕虫侵染满严重度的小人可能波及躯体核心，全程约 30 天：不饿而食、揉腹、只谈蠕虫，终为蠕虫苗床（无需器官存活、快愈、欢愉、空壳）。未被医生检查前隐匿。关闭后不再新发；已有继续。</worm_core_desc>
+  <!--EN: Worm cult colonists start as seedbeds-->
+  <worm_cult_start>蠕虫教团殖民者开局为苗床</worm_cult_start>
+  <!--EN: The colonists a new colony starts with are worm seedbeds when their ideology has the worm cult meme (Ideology). Turn this off to start as ordinary people.-->
+  <worm_cult_start_desc>新殖民地开局殖民者若意识形态含蠕虫教团模因（Ideology）则为蠕虫苗床。关闭则以常人开局。</worm_cult_start_desc>
+  <!--EN: Worm-infested cum-->
+  <worm_cum>蠕虫精液</worm_cum>
+  <!--EN: A pawn whose balls are infested by worms (or ruined by them) gives worm-infested cum instead of cum, and being fed, stuffed or covered in it has its own thoughts (with Cumpilation). Turn this off and it gives cum as any other pawn. Needs the group of worm parasites to be on.-->
+  <worm_cum_desc>睾丸遭蠕虫侵染（或被毁）的小人产出蠕虫精液而非普通精液，被喂食、灌满或覆盖时有专属心情（配合 Cumpilation）。关闭则与常人相同。需开启蠕虫寄生分组。</worm_cum_desc>
+  <!--EN: Ballsack swelling from the infestation-->
+  <worm_sack_bulk>侵染致阴囊胀大</worm_sack_bulk>
+  <!--EN: With Gonadz Reloaded: how much a worm infestation of the balls swells the ballsack, as a part of its resting volume, at full severity (it grows with the severity). 1 doubles it. It goes back to its size when the worms are purged.-->
+  <worm_sack_bulk_desc>配合 Gonadz Reloaded：睾丸蠕虫侵染在满严重度时使阴囊胀大的比例（随严重度增长，相对静息体积）。1 为加倍。清除蠕虫后恢复。</worm_sack_bulk_desc>
+  <!--EN: Ballsack swelling from each takeover-->
+  <worm_takeover_bulk>每次接管致阴囊胀大</worm_takeover_bulk>
+  <!--EN: With Gonadz Reloaded: how much each testicle the worms are taking over adds to the ballsack (as a part of its resting volume, growing with the takeover). A testicle ruined by worms keeps the full amount, since the worms stay in it for good. 0 turns it off.-->
+  <worm_takeover_bulk_desc>配合 Gonadz Reloaded：蠕虫每接管一侧睾丸为阴囊增加的比例（相对静息体积，随接管进度增长）。被毁睾丸保持全额，因蠕虫永久留存。0 为关闭。</worm_takeover_bulk_desc>
+  <!--EN: Days to take a testicle over-->
+  <worm_takeover_days>接管单侧睾丸天数</worm_takeover_days>
+  <!--EN: How long the worms take to ruin one testicle once they have started. 6 days by default. The next testicle starts after that.-->
+  <worm_takeover_days_desc>蠕虫开始接管后毁坏一侧睾丸所需时间。默认 6 天。完成后开始下一侧。</worm_takeover_days_desc>
+  <!--EN: Worms start taking testicles over at-->
+  <worm_takeover_threshold>蠕虫开始接管睾丸的严重度</worm_takeover_threshold>
+  <!--EN: How infested the ballsack has to be before the worms start taking its testicles over, one at a time (a testicle that is taken over completely is ruined). 0.5 by default, so the infestation has to be half way. Lower, and testicles are ruined sooner.-->
+  <worm_takeover_threshold_desc>阴囊侵染须达此严重度蠕虫才开始逐个接管睾丸（完全接管即毁坏）。默认 0.5（过半）。更低则睾丸更早毁坏。</worm_takeover_threshold_desc>
+</LanguageData>

@@ -1,0 +1,335 @@
+[
+  {
+    "packageId": "nugerumon.romancetweaksmoreoptions",
+    "status": "ok",
+    "zh_folder": "1.6/romance-tweaks-more-options",
+    "files": 2,
+    "kept": 0,
+    "filled": 29,
+    "keys": 29
+  },
+  {
+    "packageId": "ed86.rjw.whorebeds",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-whorebeds",
+    "files": 2,
+    "kept": 0,
+    "filled": 10,
+    "keys": 10
+  },
+  {
+    "packageId": "rim.job.world",
+    "status": "ok",
+    "zh_folder": "1.6/RJW",
+    "files": 212,
+    "kept": 511,
+    "filled": 1977,
+    "keys": 2488
+  },
+  {
+    "packageId": "eltoro.stretching",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-elt-stretching",
+    "files": 11,
+    "kept": 42,
+    "filled": 142,
+    "keys": 184
+  },
+  {
+    "packageId": "eltoro.sexreaction",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-sexreaction",
+    "files": 2,
+    "kept": 0,
+    "filled": 16,
+    "keys": 16
+  },
+  {
+    "packageId": "rjw.fb",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-fb",
+    "files": 1,
+    "kept": 0,
+    "filled": 8,
+    "keys": 8
+  },
+  {
+    "packageId": "rjw.fc",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-fc",
+    "files": 2,
+    "kept": 0,
+    "filled": 4,
+    "keys": 4
+  },
+  {
+    "packageId": "ed86.rjwinsects",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-insects",
+    "files": 1,
+    "kept": 0,
+    "filled": 1,
+    "keys": 1
+  },
+  {
+    "packageId": "rjw.std",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-std",
+    "files": 19,
+    "kept": 23,
+    "filled": 89,
+    "keys": 112
+  },
+  {
+    "packageId": "c0ffee.rimworld.animations",
+    "status": "ok",
+    "zh_folder": "1.6/Rimworld-Animations",
+    "files": 2,
+    "kept": 24,
+    "filled": 0,
+    "keys": 24
+  },
+  {
+    "packageId": "euclidean.rjw.patches",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-euclidean-patches",
+    "files": 0,
+    "kept": 0,
+    "filled": 0,
+    "keys": 0
+  },
+  {
+    "packageId": "rjw.quirks",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-quirks",
+    "files": 4,
+    "kept": 17,
+    "filled": 54,
+    "keys": 71
+  },
+  {
+    "packageId": "asmr.rjw.racesupport",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-race-support",
+    "files": 19,
+    "kept": 0,
+    "filled": 736,
+    "keys": 736
+  },
+  {
+    "packageId": "rjw.sexperience",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-sexperience",
+    "files": 11,
+    "kept": 122,
+    "filled": 60,
+    "keys": 182
+  },
+  {
+    "packageId": "rjw.sexperience.ideology",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-sexperience-ideology",
+    "files": 63,
+    "kept": 15,
+    "filled": 487,
+    "keys": 502
+  },
+  {
+    "packageId": "c0ffee.rjw.events",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-events",
+    "files": 9,
+    "kept": 0,
+    "filled": 21,
+    "keys": 21
+  },
+  {
+    "packageId": "otyoty.sizedapparel",
+    "status": "ok",
+    "zh_folder": "1.6/sized-apparel-zero",
+    "files": 3,
+    "kept": 103,
+    "filled": 25,
+    "keys": 128
+  },
+  {
+    "packageId": "eltoro.sexreaction.si",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-sexreaction-si",
+    "files": 14,
+    "kept": 0,
+    "filled": 230,
+    "keys": 230
+  },
+  {
+    "packageId": "abscon.privacy.please",
+    "status": "ok",
+    "zh_folder": "1.6/privacy-please",
+    "files": 18,
+    "kept": 43,
+    "filled": 129,
+    "keys": 172
+  },
+  {
+    "packageId": "rimworld.ekss.rjwex",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-ex",
+    "files": 33,
+    "kept": 0,
+    "filled": 243,
+    "keys": 243
+  },
+  {
+    "packageId": "rjw.lifeanddeath.animations",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-lifeanddeath-animations",
+    "files": 4,
+    "kept": 0,
+    "filled": 12,
+    "keys": 12
+  },
+  {
+    "packageId": "rjw.menstruation",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-menstruation",
+    "files": 19,
+    "kept": 143,
+    "filled": 135,
+    "keys": 278
+  },
+  {
+    "packageId": "otyoty.sizedapparel.extended",
+    "status": "ok",
+    "zh_folder": "1.6/sized-apparel-extended",
+    "files": 2,
+    "kept": 0,
+    "filled": 12,
+    "keys": 12
+  },
+  {
+    "packageId": "hehehew.sizedapparelforslaves",
+    "status": "ok",
+    "zh_folder": "1.6/sized-apparel-for-slaves",
+    "files": 8,
+    "kept": 0,
+    "filled": 48,
+    "keys": 48
+  },
+  {
+    "packageId": "teacher.uap",
+    "status": "ok",
+    "zh_folder": "1.6/uap",
+    "files": 60,
+    "kept": 0,
+    "filled": 220,
+    "keys": 220
+  },
+  {
+    "packageId": "tiantian.milkcum",
+    "status": "ok",
+    "zh_folder": "1.6/milkcum",
+    "files": 11,
+    "kept": 0,
+    "filled": 458,
+    "keys": 458
+  },
+  {
+    "packageId": "dord.nuditymattersmore",
+    "status": "ok",
+    "zh_folder": "1.6/nudity-matters-more",
+    "files": 452,
+    "kept": 47,
+    "filled": 6571,
+    "keys": 6618
+  },
+  {
+    "packageId": "eltoro.rjw.menstruation.resources",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-menstruation-resources",
+    "files": 4,
+    "kept": 10,
+    "filled": 14,
+    "keys": 24
+  },
+  {
+    "packageId": "vegapnk.cumpilation",
+    "status": "ok",
+    "zh_folder": "Cumpilation",
+    "files": 2,
+    "kept": 0,
+    "filled": 2,
+    "keys": 2
+  },
+  {
+    "packageId": "akaster.equalmilking",
+    "status": "ok",
+    "zh_folder": "1.6/equalmilking",
+    "files": 2,
+    "kept": 0,
+    "filled": 2,
+    "keys": 2
+  },
+  {
+    "packageId": "moth.rjw.flavor",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-flavor-text",
+    "files": 9,
+    "kept": 0,
+    "filled": 9,
+    "keys": 9
+  },
+  {
+    "packageId": "eltoro.rjw.menstruation.fluids",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-menstruation-fluids",
+    "files": 16,
+    "kept": 26,
+    "filled": 166,
+    "keys": 192
+  },
+  {
+    "packageId": "vegapnk.rjw.genes",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-genes",
+    "files": 68,
+    "kept": 47,
+    "filled": 444,
+    "keys": 491
+  },
+  {
+    "packageId": "rjw.gonadzreloaded",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-gonadzreloaded",
+    "files": 51,
+    "kept": 0,
+    "filled": 2844,
+    "keys": 2844
+  },
+  {
+    "packageId": "rjw.parasite",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-parasite",
+    "files": 79,
+    "kept": 0,
+    "filled": 1525,
+    "keys": 1525
+  },
+  {
+    "packageId": "rim.job.world.pe",
+    "status": "ok",
+    "zh_folder": "1.6/RJWPE",
+    "files": 19,
+    "kept": 155,
+    "filled": 210,
+    "keys": 365
+  },
+  {
+    "packageId": "archersaiter.rjw.traits",
+    "status": "ok",
+    "zh_folder": "1.6/rjw-traits",
+    "files": 7,
+    "kept": 0,
+    "filled": 106,
+    "keys": 106
+  }
+]

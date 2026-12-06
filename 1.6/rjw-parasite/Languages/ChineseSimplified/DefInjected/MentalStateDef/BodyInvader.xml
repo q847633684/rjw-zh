@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Driven: Body invader-->
+  <BodyInvader.baseInspectLine>Driven: Body invader</BodyInvader.baseInspectLine>
+  <!--EN: {0} is hunting for a body to invade!-->
+  <BodyInvader.beginLetter>{0} is hunting for a body to invade!</BodyInvader.beginLetter>
+  <!--EN: body invader-->
+  <BodyInvader.label>body invader</BodyInvader.label>
+  <!--EN: {0} is no longer trying to invade bodies.-->
+  <BodyInvader.recoveryMessage>{0} is no longer trying to invade bodies.</BodyInvader.recoveryMessage>
+</LanguageData>

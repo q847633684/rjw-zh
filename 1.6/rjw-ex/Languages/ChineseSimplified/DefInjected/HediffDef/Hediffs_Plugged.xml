@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Plugged.-->
+  <Plugged.description>Plugged.</Plugged.description>
+  <!--EN: Plugged-->
+  <Plugged.label>Plugged</Plugged.label>
+  <!--EN: loosely-->
+  <Plugged.stages.0.label>loosely</Plugged.stages.0.label>
+  <!--EN: comfortable-->
+  <Plugged.stages.1.label>comfortable</Plugged.stages.1.label>
+  <!--EN: tightly-->
+  <Plugged.stages.2.label>tightly</Plugged.stages.2.label>
+  <!--EN: very tight-->
+  <Plugged.stages.3.label>very tight</Plugged.stages.3.label>
+  <!--EN: cracking tight-->
+  <Plugged.stages.4.label>cracking tight</Plugged.stages.4.label>
+</LanguageData>
