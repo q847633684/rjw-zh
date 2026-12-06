@@ -1,41 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
 	<name>RJW 汉化整合包 (DD版)</name>
-	<author>q84763384</author>
+	<author>q847633684</author>
 	<url>https://github.com/q847633684/rjw-zh</url>
 	<packageId>RJW.ZH.DD</packageId>
 	<supportedVersions>
-		<li>1.5</li>
 		<li>1.6</li>
 	</supportedVersions>
 	<modDependencies>
-		<li><packageId>rim.job.world</packageId><displayName>RimJob World</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>ed86.rjw.whorebeds</packageId><displayName>RJW Whore Beds</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>nugerumon.romancetweaksmoreoptions</packageId><displayName>Romance Tweaks More Options</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>eltoro.stretching</packageId><displayName>RJW Stretching</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>dord.nuditymattersmore</packageId><displayName>Nudity Matters More</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>shark510.nuditymattersmoreopinions</packageId><displayName>Nudity Matters More Opinions</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>rjw.fb</packageId><displayName>RJW FB</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>rjw.fc</packageId><displayName>RJW FC</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>ed86.rjwinsects</packageId><displayName>RJW Insects</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>rjw.std</packageId><displayName>RJW STD</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>c0ffee.rimworld.animations</packageId><displayName>RJW Animations</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>rjw.quirks</packageId><displayName>RJW Quirks</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>c0ffee.rjw.events</packageId><displayName>RJW Events</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>otyoty.sizedapparel</packageId><displayName>Sized Apparel</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>otyoty.sizedapparel.extended</packageId><displayName>Sized Apparel Extended</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>abscon.privacy.please</packageId><displayName>Privacy Please</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>rimworld.ekss.rjwex</packageId><displayName>RJW Ex</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>vegapnk.rjw.genes</packageId><displayName>RJW Genes</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>rjw.sexperience</packageId><displayName>RJW Sexperience</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>rjw.sexperience.ideology</packageId><displayName>RJW Sexperience Ideology</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>rjw.menstruation</packageId><displayName>RJW Menstruation</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>hehehew.sizedapparelforslaves</packageId><displayName>Sized Apparel for Slaves</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>teacher.uap</packageId><displayName>UAP</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>rim.job.world.pe</packageId><displayName>RJW PE</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>moth.rjw.flavor</packageId><displayName>RJW Flavor</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>archersaiter.rjw.traits</packageId><displayName>RJW Traits</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>asmr.rjw.racesupport</packageId><displayName>RJW Race Support</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li>
+			<packageId>rim.job.world</packageId>
+			<displayName>RimJob World</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl>
+		</li>
 	</modDependencies>
 	<loadAfter>
 		<li>rim.job.world</li>
@@ -44,7 +21,6 @@
 		<li>vegapnk.cumpilation</li>
 		<li>eltoro.stretching</li>
 		<li>dord.nuditymattersmore</li>
-		<li>shark510.nuditymattersmoreopinions</li>
 		<li>rjw.fb</li>
 		<li>rjw.fc</li>
 		<li>ed86.rjwinsects</li>
@@ -68,44 +44,29 @@
 		<li>rim.job.world.pe</li>
 		<li>moth.rjw.flavor</li>
 		<li>archersaiter.rjw.traits</li>
-		<li>nabber.rimvore2</li>
-		<li>rutrix.rimvore2interactions</li>
-		<li>mamahorseteeth.rimvore2extravores</li>
 		<li>asmr.rjw.racesupport</li>
 	</loadAfter>
 	<description>
 【简介】
-RimJob World (RJW) 汉化整合包，包含官方mod及多个相关同人mod的汉化翻译。
+RimJob World (RJW) 及相关同人模组的简体中文汉化整合包。按已启用模组自动加载对应译文，无需装齐全部依赖。
 
-【支持的RJW相关MOD】
-RJW 本体 - RimJob World 核心mod
-RJW-cum - 精液系统（与性交互动相关）
-RJW-STD - 性病系统
-RJW-FC - 流体动力学系统
-RJW-Milkable Colonists - 可挤奶殖民者
-RJW-Menstruation - 月经系统
-RJW-Sexperience - 性经验与技能系统
-RJW-Sexperience-Ideology - 性经验与意识形态整合
-RJW-Genes - 基因扩展
-RJW-Events - 事件系统
-C0ffee RIA - C0ffee意识形态附加组件
-Giddy-Up 2 - 动物骑乘
-StripperPole - 脱衣舞杆
-Privacy Please - 隐私系统
-Brothel Colony - 妓院殖民地
-Cryptid Farmer - 加密农民（涉及特殊生物）
+【硬性依赖】
+- RimJob World（rim.job.world）
 
-【汉化覆盖范围】
-该汉化包支持 RimWorld 1.5 和 1.6 版本。
-包含对主mod及其兼容性补丁的完整汉化。
+【已覆盖（对应模组启用时加载）】
+RJW 本体、Whore Beds、Romance Tweaks More Options、Cumpilation、Stretching、
+Nudity Matters More（含 Combined Edition / opinions 译文）、
+RJW FB / FC / Insects / STD、Animations、Quirks、Events、
+Sized Apparel / Extended、Dirty Talk、Privacy Please、Brothel Colony、
+RJW Ex、Genes、Sexperience / Ideology、Menstruation、
+Sized Apparel for Slaves、UAP、Onahole Extension、RJW PE、
+Flavor Text、Traits、Race Support 等。
 
-【使用须知】
-1. 必须先安装 RimJob World 官方mod
-2. 将本汉化包放在RJW及其相关mod之后加载
-3. 本包兼容 1.5 和 1.6 版本，会自动加载对应版本的汉化文件
+【版本】
+目前提供 RimWorld 1.6 汉化。请将本包放在 RJW 及相关模组之后加载。
 
-【许可证和归属】
-汉化翻译基于原始mod的许可证条款。
-感谢所有RJW相关mod的原作者和贡献者。
+【说明】
+部分 opinions / Race Support 译文仍含机器翻译，持续校对中。
+汉化基于各原模组许可条款；感谢原作者与贡献者。
 	</description>
 </ModMetaData>

@@ -1,0 +1,16 @@
+# IDE / local junk
+.vs/
+.vscode/
+.git-rewrite/
+*.user
+*.suo
+*.DotSettings.user
+
+# Extracted translation work files
+**/extracted_translations*.csv
+**/*_extracted.csv
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
