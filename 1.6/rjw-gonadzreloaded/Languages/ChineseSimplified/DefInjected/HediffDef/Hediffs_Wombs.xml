@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: A womb. A pawn needs at least one to carry a pregnancy.-->
-  <GenericWomb.description>A womb. A pawn needs at least one to carry a pregnancy.</GenericWomb.description>
+  <GenericWomb.description>A 子宫. A pawn needs at least one to carry a pregnancy。</GenericWomb.description>
   <!--EN: womb-->
-  <GenericWomb.label>womb</GenericWomb.label>
+  <GenericWomb.label>子宫</GenericWomb.label>
   <!--EN: a womb-->
-  <GenericWomb.labelNoun>a womb</GenericWomb.labelNoun>
+  <GenericWomb.labelNoun>一个子宫</GenericWomb.labelNoun>
   <!--EN: The sac an insect keeps its eggs in. It does the job of a womb.-->
-  <InsectEggSac.description>The sac an insect keeps its eggs in. It does the job of a womb.</InsectEggSac.description>
+  <InsectEggSac.description>昆虫保存虫卵的囊。相当于子宫。</InsectEggSac.description>
   <!--EN: egg sac-->
-  <InsectEggSac.label>egg sac</InsectEggSac.label>
+  <InsectEggSac.label>卵囊</InsectEggSac.label>
   <!--EN: an egg sac-->
-  <InsectEggSac.labelNoun>an egg sac</InsectEggSac.labelNoun>
+  <InsectEggSac.labelNoun>一个卵囊</InsectEggSac.labelNoun>
 </LanguageData>

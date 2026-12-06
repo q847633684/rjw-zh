@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: breastjob-->
-  <Sex_Reverse_Boobjob_UAP.label>breastjob</Sex_Reverse_Boobjob_UAP.label>
+  <Sex_Reverse_Boobjob_UAP.label>强迫乳交</Sex_Reverse_Boobjob_UAP.label>
   <Sex_Reverse_Boobjob_UAP.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->Gave a breastjob to [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;Gave a breastjob to [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;用乳房给[RECIPIENT_nameDef]撸了一发。</li>
   </Sex_Reverse_Boobjob_UAP.logRulesInitiator.rulesStrings>
   <Sex_Reverse_Boobjob_UAP.logRulesRecipient.rulesStrings>
     <!--EN: r_logentry->Received a breastjob from [INITIATOR_nameDef].-->
-    <li>r_logentry-&gt;Received a breastjob from [INITIATOR_nameDef].</li>
+    <li>r_logentry-&gt;被[INITIATOR_nameDef]用乳房撸了一发。</li>
   </Sex_Reverse_Boobjob_UAP.logRulesRecipient.rulesStrings>
   <!--EN: (U) Boobjob BEV-->
-  <Sex_Reverse_Boobjob_UAP.modExtensions.0.RMBLabel>(U) Boobjob BEV</Sex_Reverse_Boobjob_UAP.modExtensions.0.RMBLabel>
+  <Sex_Reverse_Boobjob_UAP.modExtensions.0.RMBLabel>(U)乳交</Sex_Reverse_Boobjob_UAP.modExtensions.0.RMBLabel>
 </LanguageData>

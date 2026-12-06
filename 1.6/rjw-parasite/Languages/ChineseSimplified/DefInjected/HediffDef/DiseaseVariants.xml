@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Fibrous mechanites: {0}-->
-  <FibrousMechaniteStrain.comps.0.discoverLetterLabel>Fibrous mechanites: {0}</FibrousMechaniteStrain.comps.0.discoverLetterLabel>
+  <FibrousMechaniteStrain.comps.0.discoverLetterLabel>纤维机械液：{0}</FibrousMechaniteStrain.comps.0.discoverLetterLabel>
   <!--EN: Fibrous mechanites have taken hold in {0}'s muscles. They make {0} stronger and faster, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth. They fade on their own after a few weeks, or a doctor can remove them sooner with an operation that needs herbal medicine (better medicine also works).-->
   <FibrousMechaniteStrain.comps.0.discoverLetterText>Fibrous mechanites have taken hold in {0}'s muscles. They make {0} stronger and faster, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth.
 
@@ -9,13 +9,13 @@ They fade on their own after a few weeks, or a doctor can remove them sooner wit
   <!--EN: Semi-coherent mechanites which develop fibrous links in muscle tissue, spread by close contact. They enhance the host's strength, but also cause intense pain.-->
   <FibrousMechaniteStrain.description>Semi-coherent mechanites which develop fibrous links in muscle tissue, spread by close contact. They enhance the host's strength, but also cause intense pain.</FibrousMechaniteStrain.description>
   <!--EN: fibrous mechanite strain-->
-  <FibrousMechaniteStrain.label>fibrous mechanite strain</FibrousMechaniteStrain.label>
+  <FibrousMechaniteStrain.label>纤维机械液负荷</FibrousMechaniteStrain.label>
   <!--EN: mild pain-->
-  <FibrousMechaniteStrain.stages.0.label>mild pain</FibrousMechaniteStrain.stages.0.label>
+  <FibrousMechaniteStrain.stages.0.label>轻度疼痛</FibrousMechaniteStrain.stages.0.label>
   <!--EN: intense pain-->
-  <FibrousMechaniteStrain.stages.1.label>intense pain</FibrousMechaniteStrain.stages.1.label>
+  <FibrousMechaniteStrain.stages.1.label>剧烈疼痛</FibrousMechaniteStrain.stages.1.label>
   <!--EN: Muscle parasites: {0}-->
-  <MuscleParasiteInfestation.comps.0.discoverLetterLabel>Muscle parasites: {0}</MuscleParasiteInfestation.comps.0.discoverLetterLabel>
+  <MuscleParasiteInfestation.comps.0.discoverLetterLabel>肌肉寄生虫：{0}</MuscleParasiteInfestation.comps.0.discoverLetterLabel>
   <!--EN: Parasitic creatures have been found in {0}'s muscles. They cause weakness, clumsiness and a need for more rest, and they spread the longer they are left. They can be passed on through sex and filth. They cannot be tended. Have a doctor perform the operation to remove them from {0}, which needs herbal medicine (better medicine also works).-->
   <MuscleParasiteInfestation.comps.0.discoverLetterText>Parasitic creatures have been found in {0}'s muscles. They cause weakness, clumsiness and a need for more rest, and they spread the longer they are left. They can be passed on through sex and filth.
 
@@ -23,15 +23,15 @@ They cannot be tended. Have a doctor perform the operation to remove them from {
   <!--EN: Parasitic creatures in the muscles, caught from close contact and filth. They cause weakness, a lack of coordination and a need for more rest, and spread through the muscles the longer they are left.-->
   <MuscleParasiteInfestation.description>Parasitic creatures in the muscles, caught from close contact and filth. They cause weakness, a lack of coordination and a need for more rest, and spread through the muscles the longer they are left.</MuscleParasiteInfestation.description>
   <!--EN: muscle parasite infestation-->
-  <MuscleParasiteInfestation.label>muscle parasite infestation</MuscleParasiteInfestation.label>
+  <MuscleParasiteInfestation.label>肌肉寄生虫</MuscleParasiteInfestation.label>
   <!--EN: light-->
-  <MuscleParasiteInfestation.stages.0.label>light</MuscleParasiteInfestation.stages.0.label>
+  <MuscleParasiteInfestation.stages.0.label>轻</MuscleParasiteInfestation.stages.0.label>
   <!--EN: moderate-->
-  <MuscleParasiteInfestation.stages.1.label>moderate</MuscleParasiteInfestation.stages.1.label>
+  <MuscleParasiteInfestation.stages.1.label>中等</MuscleParasiteInfestation.stages.1.label>
   <!--EN: heavy-->
-  <MuscleParasiteInfestation.stages.2.label>heavy</MuscleParasiteInfestation.stages.2.label>
+  <MuscleParasiteInfestation.stages.2.label>重</MuscleParasiteInfestation.stages.2.label>
   <!--EN: Sensory mechanites: {0}-->
-  <SensoryMechaniteStrain.comps.0.discoverLetterLabel>Sensory mechanites: {0}</SensoryMechaniteStrain.comps.0.discoverLetterLabel>
+  <SensoryMechaniteStrain.comps.0.discoverLetterLabel>感官机械液：{0}</SensoryMechaniteStrain.comps.0.discoverLetterLabel>
   <!--EN: Sensory mechanites have taken hold in {0}'s nervous system. They sharpen {0}'s senses and speech, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth. They fade on their own after a few weeks, or a doctor can remove them sooner with an operation that needs herbal medicine (better medicine also works).-->
   <SensoryMechaniteStrain.comps.0.discoverLetterText>Sensory mechanites have taken hold in {0}'s nervous system. They sharpen {0}'s senses and speech, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth.
 
@@ -39,9 +39,9 @@ They fade on their own after a few weeks, or a doctor can remove them sooner wit
   <!--EN: Semi-coherent mechanites which reside in the nervous system, spread by close contact. They enhance the host's senses, but also cause intense pain.-->
   <SensoryMechaniteStrain.description>Semi-coherent mechanites which reside in the nervous system, spread by close contact. They enhance the host's senses, but also cause intense pain.</SensoryMechaniteStrain.description>
   <!--EN: sensory mechanite strain-->
-  <SensoryMechaniteStrain.label>sensory mechanite strain</SensoryMechaniteStrain.label>
+  <SensoryMechaniteStrain.label>感官机械液负荷</SensoryMechaniteStrain.label>
   <!--EN: mild pain-->
-  <SensoryMechaniteStrain.stages.0.label>mild pain</SensoryMechaniteStrain.stages.0.label>
+  <SensoryMechaniteStrain.stages.0.label>轻度疼痛</SensoryMechaniteStrain.stages.0.label>
   <!--EN: intense pain-->
-  <SensoryMechaniteStrain.stages.1.label>intense pain</SensoryMechaniteStrain.stages.1.label>
+  <SensoryMechaniteStrain.stages.1.label>剧烈疼痛</SensoryMechaniteStrain.stages.1.label>
 </LanguageData>

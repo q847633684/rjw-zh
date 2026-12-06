@@ -3,13 +3,13 @@
   <!--EN: Apply an elastic band to the testicles to cut off blood flow. Over several days, the testicles will die and fall off, resulting in neutering. This is a cheap but slow and painful method.-->
   <Elastrate.description>Apply an elastic band to the testicles to cut off blood flow. Over several days, the testicles will die and fall off, resulting in neutering. This is a cheap but slow and painful method.</Elastrate.description>
   <!--EN: Elastrating.-->
-  <Elastrate.jobString>Elastrating.</Elastrate.jobString>
+  <Elastrate.jobString>正在施行去势环。</Elastrate.jobString>
   <!--EN: elastrate-->
-  <Elastrate.label>elastrate</Elastrate.label>
+  <Elastrate.label>去势环</Elastrate.label>
   <!--EN: Remove the elastration band. If done early enough, the testicles may survive. If done too late, they are already dead and will need to be removed anyway.-->
   <RemoveElastrationBand.description>Remove the elastration band. If done early enough, the testicles may survive. If done too late, they are already dead and will need to be removed anyway.</RemoveElastrationBand.description>
   <!--EN: Removing elastration band.-->
-  <RemoveElastrationBand.jobString>Removing elastration band.</RemoveElastrationBand.jobString>
+  <RemoveElastrationBand.jobString>正在移除去势环 band。</RemoveElastrationBand.jobString>
   <!--EN: remove elastration band-->
-  <RemoveElastrationBand.label>remove elastration band</RemoveElastrationBand.label>
+  <RemoveElastrationBand.label>移除去势环</RemoveElastrationBand.label>
 </LanguageData>

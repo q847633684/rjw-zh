@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Worm infestation (guts): {0}-->
-  <WormInfestationGuts.comps.0.discoverLetterLabel>Worm infestation (guts): {0}</WormInfestationGuts.comps.0.discoverLetterLabel>
+  <WormInfestationGuts.comps.0.discoverLetterLabel>蠕虫寄生（肠道）：{0}</WormInfestationGuts.comps.0.discoverLetterLabel>
   <!--EN: Parasitic worms have been found nesting in {0}'s gut. They eat a share of {0}'s food, raising hunger, and bloat the belly more the longer they are left. Oddly, {0} no longer gets food poisoning from badly prepared or stored meals. The worms spread through tainted food and filth, and through sex with someone whose testicles are infested. They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
   <WormInfestationGuts.comps.0.discoverLetterText>Parasitic worms have been found nesting in {0}'s gut. They eat a share of {0}'s food, raising hunger, and bloat the belly more the longer they are left. Oddly, {0} no longer gets food poisoning from badly prepared or stored meals. The worms spread through tainted food and filth, and through sex with someone whose testicles are infested.
 
@@ -9,15 +9,15 @@ They do not clear up by themselves and cannot be tended. Have a doctor perform t
   <!--EN: Parasitic worms nesting in the gut. They eat a share of the host's food, which raises hunger, and bloat the belly as they multiply. Their presence keeps food poisoning from taking hold. They do not clear up by themselves.-->
   <WormInfestationGuts.description>Parasitic worms nesting in the gut. They eat a share of the host's food, which raises hunger, and bloat the belly as they multiply. Their presence keeps food poisoning from taking hold. They do not clear up by themselves.</WormInfestationGuts.description>
   <!--EN: worm infestation (guts)-->
-  <WormInfestationGuts.label>worm infestation (guts)</WormInfestationGuts.label>
+  <WormInfestationGuts.label>蠕虫寄生（肠道）</WormInfestationGuts.label>
   <!--EN: light-->
-  <WormInfestationGuts.stages.0.label>light</WormInfestationGuts.stages.0.label>
+  <WormInfestationGuts.stages.0.label>轻</WormInfestationGuts.stages.0.label>
   <!--EN: moderate-->
-  <WormInfestationGuts.stages.1.label>moderate</WormInfestationGuts.stages.1.label>
+  <WormInfestationGuts.stages.1.label>中等</WormInfestationGuts.stages.1.label>
   <!--EN: heavy-->
-  <WormInfestationGuts.stages.2.label>heavy</WormInfestationGuts.stages.2.label>
+  <WormInfestationGuts.stages.2.label>重</WormInfestationGuts.stages.2.label>
   <!--EN: Worm infestation (testicles): {0}-->
-  <WormInfestationTesticles.comps.0.discoverLetterLabel>Worm infestation (testicles): {0}</WormInfestationTesticles.comps.0.discoverLetterLabel>
+  <WormInfestationTesticles.comps.0.discoverLetterLabel>Worm infestation (睾丸): {0}</WormInfestationTesticles.comps.0.discoverLetterLabel>
   <!--EN: Parasitic worms have been found nesting in {0}'s testicles. They feed on cum, which sharply raises {0}'s sex drive, and the more they multiply the more cum {0} produces and the more likely they are to be passed on in sex: a partner who is fucked in the ass or the mouth, or in the vagina, can catch them. They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
   <WormInfestationTesticles.comps.0.discoverLetterText>Parasitic worms have been found nesting in {0}'s testicles. They feed on cum, which sharply raises {0}'s sex drive, and the more they multiply the more cum {0} produces and the more likely they are to be passed on in sex: a partner who is fucked in the ass or the mouth, or in the vagina, can catch them.
 
@@ -25,17 +25,17 @@ They do not clear up by themselves and cannot be tended. Have a doctor perform t
   <!--EN: Parasitic worms nesting in the testicles. They feed on cum, which sharply raises the host's sex drive, and the more they multiply the more cum is produced and the more likely they are to be passed on in sex. They do not clear up by themselves.-->
   <WormInfestationTesticles.description>Parasitic worms nesting in the testicles. They feed on cum, which sharply raises the host's sex drive, and the more they multiply the more cum is produced and the more likely they are to be passed on in sex. They do not clear up by themselves.</WormInfestationTesticles.description>
   <!--EN: worm infestation (testicles)-->
-  <WormInfestationTesticles.label>worm infestation (testicles)</WormInfestationTesticles.label>
+  <WormInfestationTesticles.label>worm infestation (睾丸)</WormInfestationTesticles.label>
   <!--EN: infested-->
-  <WormInfestationTesticles.stages.0.label>infested</WormInfestationTesticles.stages.0.label>
+  <WormInfestationTesticles.stages.0.label>寄生</WormInfestationTesticles.stages.0.label>
   <!--EN: swarming-->
-  <WormInfestationTesticles.stages.1.label>swarming</WormInfestationTesticles.stages.1.label>
+  <WormInfestationTesticles.stages.1.label>涌动</WormInfestationTesticles.stages.1.label>
   <!--EN: teeming-->
-  <WormInfestationTesticles.stages.2.label>teeming</WormInfestationTesticles.stages.2.label>
+  <WormInfestationTesticles.stages.2.label>挤满</WormInfestationTesticles.stages.2.label>
   <!--EN: overrun-->
-  <WormInfestationTesticles.stages.3.label>overrun</WormInfestationTesticles.stages.3.label>
+  <WormInfestationTesticles.stages.3.label>过载</WormInfestationTesticles.stages.3.label>
   <!--EN: Worm infestation (womb): {0}-->
-  <WormInfestationWomb.comps.0.discoverLetterLabel>Worm infestation (womb): {0}</WormInfestationWomb.comps.0.discoverLetterLabel>
+  <WormInfestationWomb.comps.0.discoverLetterLabel>Worm infestation (子宫): {0}</WormInfestationWomb.comps.0.discoverLetterLabel>
   <!--EN: Parasitic worms have been found nesting in {0}'s womb. They multiply and bloat the belly more the longer they are left. They spread through tainted food and filth, and through vaginal sex with someone whose testicles are infested. They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
   <WormInfestationWomb.comps.0.discoverLetterText>Parasitic worms have been found nesting in {0}'s womb. They multiply and bloat the belly more the longer they are left. They spread through tainted food and filth, and through vaginal sex with someone whose testicles are infested.
 
@@ -43,13 +43,13 @@ They do not clear up by themselves and cannot be tended. Have a doctor perform t
   <!--EN: Parasitic worms nesting in the womb. For now they do nothing but bloat the belly as they multiply. They do not clear up by themselves.-->
   <WormInfestationWomb.description>Parasitic worms nesting in the womb. For now they do nothing but bloat the belly as they multiply. They do not clear up by themselves.</WormInfestationWomb.description>
   <!--EN: worm infestation (womb)-->
-  <WormInfestationWomb.label>worm infestation (womb)</WormInfestationWomb.label>
+  <WormInfestationWomb.label>worm infestation (子宫)</WormInfestationWomb.label>
   <!--EN: infested-->
-  <WormInfestationWomb.stages.0.label>infested</WormInfestationWomb.stages.0.label>
+  <WormInfestationWomb.stages.0.label>寄生</WormInfestationWomb.stages.0.label>
   <!--EN: swarming-->
-  <WormInfestationWomb.stages.1.label>swarming</WormInfestationWomb.stages.1.label>
+  <WormInfestationWomb.stages.1.label>涌动</WormInfestationWomb.stages.1.label>
   <!--EN: bloated-->
-  <WormInfestationWomb.stages.2.label>bloated</WormInfestationWomb.stages.2.label>
+  <WormInfestationWomb.stages.2.label>臃肿的</WormInfestationWomb.stages.2.label>
   <!--EN: grossly bloated-->
-  <WormInfestationWomb.stages.3.label>grossly bloated</WormInfestationWomb.stages.3.label>
+  <WormInfestationWomb.stages.3.label>严重鼓胀</WormInfestationWomb.stages.3.label>
 </LanguageData>

@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: vaginal-->
-  <Sex_Reverse_MP_UAP.label>vaginal</Sex_Reverse_MP_UAP.label>
+  <Sex_Reverse_MP_UAP.label>强迫逆性交</Sex_Reverse_MP_UAP.label>
   <Sex_Reverse_MP_UAP.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->Was fucked vaginally by [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;Was fucked vaginally by [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;与[RECIPIENT_nameDef]做爱被内射了。</li>
   </Sex_Reverse_MP_UAP.logRulesInitiator.rulesStrings>
   <Sex_Reverse_MP_UAP.logRulesRecipient.rulesStrings>
     <!--EN: r_logentry->Fucked vaginally [INITIATOR_nameDef].-->
-    <li>r_logentry-&gt;Fucked vaginally [INITIATOR_nameDef].</li>
+    <li>r_logentry-&gt;与[INITIATOR_nameDef]做爱并内射了。</li>
   </Sex_Reverse_MP_UAP.logRulesRecipient.rulesStrings>
   <!--EN: (V) Mating Press-->
-  <Sex_Reverse_MP_UAP.modExtensions.0.RMBLabel>(V) Mating Press</Sex_Reverse_MP_UAP.modExtensions.0.RMBLabel>
+  <Sex_Reverse_MP_UAP.modExtensions.0.RMBLabel>(V) 交配压制</Sex_Reverse_MP_UAP.modExtensions.0.RMBLabel>
 </LanguageData>

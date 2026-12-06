@@ -1,91 +1,91 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: An ovary.-->
-  <GenericOvaries.description>An ovary.</GenericOvaries.description>
+  <GenericOvaries.description>An 卵巢。</GenericOvaries.description>
   <!--EN: ovary-->
-  <GenericOvaries.label>ovary</GenericOvaries.label>
+  <GenericOvaries.label>卵巢</GenericOvaries.label>
   <!--EN: A set of insect ovarioles.-->
-  <GenericOvarioles.description>A set of insect ovarioles.</GenericOvarioles.description>
+  <GenericOvarioles.description>A set of 虫类 产卵器卵巢管。</GenericOvarioles.description>
   <!--EN: insect ovarioles-->
-  <GenericOvarioles.label>insect ovarioles</GenericOvarioles.label>
+  <GenericOvarioles.label>虫类 产卵器卵巢管</GenericOvarioles.label>
   <!--EN: A testicle.-->
-  <GenericTesticles.description>A testicle.</GenericTesticles.description>
+  <GenericTesticles.description>A 睾丸。</GenericTesticles.description>
   <!--EN: testicle-->
-  <GenericTesticles.label>testicle</GenericTesticles.label>
+  <GenericTesticles.label>睾丸</GenericTesticles.label>
   <!--EN: A set of insect testioles.-->
-  <GenericTestioles.description>A set of insect testioles.</GenericTestioles.description>
+  <GenericTestioles.description>A set of 虫类 产卵器精巢管。</GenericTestioles.description>
   <!--EN: insect testioles-->
-  <GenericTestioles.label>insect testioles</GenericTestioles.label>
+  <GenericTestioles.label>虫类 产卵器精巢管</GenericTestioles.label>
   <!--EN: A gooey ovary.-->
-  <GooeyOvaries.description>A gooey ovary.</GooeyOvaries.description>
+  <GooeyOvaries.description>A 黏液 卵巢。</GooeyOvaries.description>
   <!--EN: gooey ovary-->
-  <GooeyOvaries.label>gooey ovary</GooeyOvaries.label>
+  <GooeyOvaries.label>黏液 卵巢</GooeyOvaries.label>
   <!--EN: A gooey testicle.-->
-  <GooeyTesticles.description>A gooey testicle.</GooeyTesticles.description>
+  <GooeyTesticles.description>A 黏液 睾丸。</GooeyTesticles.description>
   <!--EN: gooey testicle-->
-  <GooeyTesticles.label>gooey testicle</GooeyTesticles.label>
+  <GooeyTesticles.label>黏液 睾丸</GooeyTesticles.label>
   <!--EN: A set of hive queen ovarioles.-->
-  <HiveQueenOvarioles.description>A set of hive queen ovarioles.</HiveQueenOvarioles.description>
+  <HiveQueenOvarioles.description>A set of 虫后 产卵器卵巢管。</HiveQueenOvarioles.description>
   <!--EN: hive queen ovarioles-->
-  <HiveQueenOvarioles.label>hive queen ovarioles</HiveQueenOvarioles.label>
+  <HiveQueenOvarioles.label>虫后 产卵器卵巢管</HiveQueenOvarioles.label>
   <!--EN: A humanoid ovary.-->
-  <HumanoidOvaries.description>A humanoid ovary.</HumanoidOvaries.description>
+  <HumanoidOvaries.description>A 人形 卵巢。</HumanoidOvaries.description>
   <!--EN: humanoid ovary-->
-  <HumanoidOvaries.label>humanoid ovary</HumanoidOvaries.label>
+  <HumanoidOvaries.label>人形 卵巢</HumanoidOvaries.label>
   <!--EN: A humanoid testicle.-->
-  <HumanoidTesticles.description>A humanoid testicle.</HumanoidTesticles.description>
+  <HumanoidTesticles.description>A 人形 睾丸。</HumanoidTesticles.description>
   <!--EN: humanoid testicle-->
-  <HumanoidTesticles.label>humanoid testicle</HumanoidTesticles.label>
+  <HumanoidTesticles.label>人形 睾丸</HumanoidTesticles.label>
   <!--EN: A sac that holds eggs for a hive queen. In a queen it makes her main broodsac hold more eggs.-->
-  <InsectAuxiliaryBroodsacItem.description>A sac that holds eggs for a hive queen. In a queen it makes her main broodsac hold more eggs.</InsectAuxiliaryBroodsacItem.description>
+  <InsectAuxiliaryBroodsacItem.description>为虫后保存虫卵的囊。虫后身上使其主育囊容纳更多卵。</InsectAuxiliaryBroodsacItem.description>
   <!--EN: auxiliary broodsac-->
-  <InsectAuxiliaryBroodsacItem.label>auxiliary broodsac</InsectAuxiliaryBroodsacItem.label>
+  <InsectAuxiliaryBroodsacItem.label>auxiliary 育囊</InsectAuxiliaryBroodsacItem.label>
   <!--EN: The sac an insect keeps its eggs in. It does the job of a womb.-->
-  <InsectEggSacItem.description>The sac an insect keeps its eggs in. It does the job of a womb.</InsectEggSacItem.description>
+  <InsectEggSacItem.description>昆虫保存虫卵的囊。相当于子宫。</InsectEggSacItem.description>
   <!--EN: insect egg sac-->
-  <InsectEggSacItem.label>insect egg sac</InsectEggSacItem.label>
+  <InsectEggSacItem.label>虫卵囊</InsectEggSacItem.label>
   <!--EN: A set of locust ovarioles.-->
-  <LocustOvarioles.description>A set of locust ovarioles.</LocustOvarioles.description>
+  <LocustOvarioles.description>A set of 蝗虫 产卵器卵巢管。</LocustOvarioles.description>
   <!--EN: locust ovarioles-->
-  <LocustOvarioles.label>locust ovarioles</LocustOvarioles.label>
+  <LocustOvarioles.label>蝗虫 产卵器卵巢管</LocustOvarioles.label>
   <!--EN: A set of locust testioles.-->
-  <LocustTestioles.description>A set of locust testioles.</LocustTestioles.description>
+  <LocustTestioles.description>A set of 蝗虫 产卵器精巢管。</LocustTestioles.description>
   <!--EN: locust testioles-->
-  <LocustTestioles.label>locust testioles</LocustTestioles.label>
+  <LocustTestioles.label>蝗虫 产卵器精巢管</LocustTestioles.label>
   <!--EN: A set of megascarab ovarioles.-->
-  <MegascarabOvarioles.description>A set of megascarab ovarioles.</MegascarabOvarioles.description>
+  <MegascarabOvarioles.description>A set of 巨型甲虫 产卵器卵巢管。</MegascarabOvarioles.description>
   <!--EN: megascarab ovarioles-->
-  <MegascarabOvarioles.label>megascarab ovarioles</MegascarabOvarioles.label>
+  <MegascarabOvarioles.label>巨型甲虫 产卵器卵巢管</MegascarabOvarioles.label>
   <!--EN: A set of megascarab testioles.-->
-  <MegascarabTestioles.description>A set of megascarab testioles.</MegascarabTestioles.description>
+  <MegascarabTestioles.description>A set of 巨型甲虫 产卵器精巢管。</MegascarabTestioles.description>
   <!--EN: megascarab testioles-->
-  <MegascarabTestioles.label>megascarab testioles</MegascarabTestioles.label>
+  <MegascarabTestioles.label>巨型甲虫 产卵器精巢管</MegascarabTestioles.label>
   <!--EN: A set of megaspider ovarioles.-->
-  <MegaspiderOvarioles.description>A set of megaspider ovarioles.</MegaspiderOvarioles.description>
+  <MegaspiderOvarioles.description>A set of 巨蛛 产卵器卵巢管。</MegaspiderOvarioles.description>
   <!--EN: megaspider ovarioles-->
-  <MegaspiderOvarioles.label>megaspider ovarioles</MegaspiderOvarioles.label>
+  <MegaspiderOvarioles.label>巨蛛 产卵器卵巢管</MegaspiderOvarioles.label>
   <!--EN: A set of megaspider testioles.-->
-  <MegaspiderTestioles.description>A set of megaspider testioles.</MegaspiderTestioles.description>
+  <MegaspiderTestioles.description>A set of 巨蛛 产卵器精巢管。</MegaspiderTestioles.description>
   <!--EN: megaspider testioles-->
-  <MegaspiderTestioles.label>megaspider testioles</MegaspiderTestioles.label>
+  <MegaspiderTestioles.label>巨蛛 产卵器精巢管</MegaspiderTestioles.label>
   <!--EN: A plant ovary.-->
-  <PlantOvaries.description>A plant ovary.</PlantOvaries.description>
+  <PlantOvaries.description>A 植物 卵巢。</PlantOvaries.description>
   <!--EN: plant ovary-->
-  <PlantOvaries.label>plant ovary</PlantOvaries.label>
+  <PlantOvaries.label>植物 卵巢</PlantOvaries.label>
   <!--EN: A plant testicle.-->
-  <PlantTesticles.description>A plant testicle.</PlantTesticles.description>
+  <PlantTesticles.description>A 植物 睾丸。</PlantTesticles.description>
   <!--EN: plant testicle-->
-  <PlantTesticles.label>plant testicle</PlantTesticles.label>
+  <PlantTesticles.label>植物 睾丸</PlantTesticles.label>
   <!--EN: A set of spelopede ovarioles.-->
-  <SpelopedeOvarioles.description>A set of spelopede ovarioles.</SpelopedeOvarioles.description>
+  <SpelopedeOvarioles.description>A set of 洞穴甲虫 产卵器卵巢管。</SpelopedeOvarioles.description>
   <!--EN: spelopede ovarioles-->
-  <SpelopedeOvarioles.label>spelopede ovarioles</SpelopedeOvarioles.label>
+  <SpelopedeOvarioles.label>洞穴甲虫 产卵器卵巢管</SpelopedeOvarioles.label>
   <!--EN: A set of spelopede testioles.-->
-  <SpelopedeTestioles.description>A set of spelopede testioles.</SpelopedeTestioles.description>
+  <SpelopedeTestioles.description>A set of 洞穴甲虫 产卵器精巢管。</SpelopedeTestioles.description>
   <!--EN: spelopede testioles-->
-  <SpelopedeTestioles.label>spelopede testioles</SpelopedeTestioles.label>
+  <SpelopedeTestioles.label>洞穴甲虫 产卵器精巢管</SpelopedeTestioles.label>
   <!--EN: A womb.-->
-  <WombItem.description>A womb.</WombItem.description>
+  <WombItem.description>一个子宫。</WombItem.description>
   <!--EN: womb-->
-  <WombItem.label>womb</WombItem.label>
+  <WombItem.label>子宫</WombItem.label>
 </LanguageData>

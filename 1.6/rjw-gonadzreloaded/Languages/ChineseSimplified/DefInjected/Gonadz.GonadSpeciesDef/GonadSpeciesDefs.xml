@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: avian-->
-  <Avian.label>avian</Avian.label>
+  <Avian.label>鸟类</Avian.label>
   <!--EN: bovine-->
-  <Bovine.label>bovine</Bovine.label>
+  <Bovine.label>牛类</Bovine.label>
   <!--EN: canine-->
-  <Canine.label>canine</Canine.label>
+  <Canine.label>犬类</Canine.label>
   <!--EN: crocodilian-->
-  <Crocodilus.label>crocodilian</Crocodilus.label>
+  <Crocodilus.label>鳄类</Crocodilus.label>
   <!--EN: dragon-->
-  <Dragon.label>dragon</Dragon.label>
+  <Dragon.label>龙</Dragon.label>
   <!--EN: elephant-->
-  <Elephant.label>elephant</Elephant.label>
+  <Elephant.label>象类</Elephant.label>
   <!--EN: equine-->
-  <Equine.label>equine</Equine.label>
+  <Equine.label>马类</Equine.label>
   <!--EN: feline-->
-  <Feline.label>feline</Feline.label>
+  <Feline.label>猫类</Feline.label>
   <!--EN: generic-->
-  <Generic.label>generic</Generic.label>
+  <Generic.label>通用</Generic.label>
   <!--EN: gooey-->
-  <Gooey.label>gooey</Gooey.label>
+  <Gooey.label>黏稠</Gooey.label>
   <!--EN: hive queen-->
-  <HiveQueen.label>hive queen</HiveQueen.label>
+  <HiveQueen.label>虫后</HiveQueen.label>
   <!--EN: humanoid-->
-  <Humanoid.label>humanoid</Humanoid.label>
+  <Humanoid.label>类人形</Humanoid.label>
   <!--EN: insect-->
-  <Insect.label>insect</Insect.label>
+  <Insect.label>昆虫</Insect.label>
   <!--EN: insect larva-->
-  <InsectLarva.label>insect larva</InsectLarva.label>
+  <InsectLarva.label>虫幼体</InsectLarva.label>
   <!--EN: locust-->
-  <Locust.label>locust</Locust.label>
+  <Locust.label>蝗虫</Locust.label>
   <!--EN: marine mammal-->
-  <MarineMammal.label>marine mammal</MarineMammal.label>
+  <MarineMammal.label>海洋哺乳类</MarineMammal.label>
   <!--EN: mechanoid-->
-  <Mech.label>mechanoid</Mech.label>
+  <Mech.label>机械族</Mech.label>
   <!--EN: megascarab-->
-  <Megascarab.label>megascarab</Megascarab.label>
+  <Megascarab.label>巨型甲虫</Megascarab.label>
   <!--EN: megaspider-->
-  <Megaspider.label>megaspider</Megaspider.label>
+  <Megaspider.label>巨蛛</Megaspider.label>
   <!--EN: plant-->
-  <Plant.label>plant</Plant.label>
+  <Plant.label>植物</Plant.label>
   <!--EN: procyonine-->
-  <Procyonine.label>procyonine</Procyonine.label>
+  <Procyonine.label>浣熊类</Procyonine.label>
   <!--EN: reptile-->
-  <Reptile.label>reptile</Reptile.label>
+  <Reptile.label>爬行类</Reptile.label>
   <!--EN: rodent-->
-  <Rodent.label>rodent</Rodent.label>
+  <Rodent.label>啮齿类</Rodent.label>
   <!--EN: spelopede-->
-  <Spelopede.label>spelopede</Spelopede.label>
+  <Spelopede.label>洞穴甲虫</Spelopede.label>
   <!--EN: thrumbo-->
-  <Thrumbo.label>thrumbo</Thrumbo.label>
+  <Thrumbo.label>敲击兽</Thrumbo.label>
   <!--EN: ursine-->
-  <Ursine.label>ursine</Ursine.label>
+  <Ursine.label>熊类</Ursine.label>
   <!--EN: vulpine-->
-  <Vulpes.label>vulpine</Vulpes.label>
+  <Vulpes.label>狐类</Vulpes.label>
 </LanguageData>

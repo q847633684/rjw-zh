@@ -3,21 +3,21 @@
   <!--EN: The pawn has ingested more fluid than the stomach can comfortably hold. The swollen abdomen slows movement, but the contents provide enough nourishment to reduce hunger for a time.-->
   <MenstruationFluids_Cumstuffed.description>The pawn has ingested more fluid than the stomach can comfortably hold. The swollen abdomen slows movement, but the contents provide enough nourishment to reduce hunger for a time.</MenstruationFluids_Cumstuffed.description>
   <!--EN: cumstuffed-->
-  <MenstruationFluids_Cumstuffed.label>cumstuffed</MenstruationFluids_Cumstuffed.label>
+  <MenstruationFluids_Cumstuffed.label>精液饱腹</MenstruationFluids_Cumstuffed.label>
   <!--EN: cumstuffed-->
-  <MenstruationFluids_Cumstuffed.labelNoun>cumstuffed</MenstruationFluids_Cumstuffed.labelNoun>
+  <MenstruationFluids_Cumstuffed.labelNoun>精液饱腹</MenstruationFluids_Cumstuffed.labelNoun>
   <!--EN: slightly bloated-->
-  <MenstruationFluids_Cumstuffed.stages.0.label>slightly bloated</MenstruationFluids_Cumstuffed.stages.0.label>
+  <MenstruationFluids_Cumstuffed.stages.0.label>稍显臃肿</MenstruationFluids_Cumstuffed.stages.0.label>
   <!--EN: bloated-->
-  <MenstruationFluids_Cumstuffed.stages.1.label>bloated</MenstruationFluids_Cumstuffed.stages.1.label>
+  <MenstruationFluids_Cumstuffed.stages.1.label>臃肿的</MenstruationFluids_Cumstuffed.stages.1.label>
   <!--EN: full-->
-  <MenstruationFluids_Cumstuffed.stages.2.label>full</MenstruationFluids_Cumstuffed.stages.2.label>
+  <MenstruationFluids_Cumstuffed.stages.2.label>满的</MenstruationFluids_Cumstuffed.stages.2.label>
   <!--EN: stuffed-->
-  <MenstruationFluids_Cumstuffed.stages.3.label>stuffed</MenstruationFluids_Cumstuffed.stages.3.label>
+  <MenstruationFluids_Cumstuffed.stages.3.label>填满</MenstruationFluids_Cumstuffed.stages.3.label>
   <!--EN: The pawn has ingested far more fluid than the stomach can safely contain. Abdomen is heavily swollen, making even simple movement difficult. The pressure causes constant discomfort and sharp pain.-->
   <MenstruationFluids_Cumstuffed.stages.3.overrideTooltip>The pawn has ingested far more fluid than the stomach can safely contain. Abdomen is heavily swollen, making even simple movement difficult. The pressure causes constant discomfort and sharp pain.</MenstruationFluids_Cumstuffed.stages.3.overrideTooltip>
   <!--EN: overstuffed-->
-  <MenstruationFluids_Cumstuffed.stages.4.label>overstuffed</MenstruationFluids_Cumstuffed.stages.4.label>
+  <MenstruationFluids_Cumstuffed.stages.4.label>过度填满</MenstruationFluids_Cumstuffed.stages.4.label>
   <!--EN: The pawn has ingested an extreme amount of fluid, far beyond what the stomach can handle. Abdomen is massively swollen and stretched tight, causing intense pain. The distension is so severe that the pawn struggles to stand or walk at all.-->
   <MenstruationFluids_Cumstuffed.stages.4.overrideTooltip>The pawn has ingested an extreme amount of fluid, far beyond what the stomach can handle. Abdomen is massively swollen and stretched tight, causing intense pain. The distension is so severe that the pawn struggles to stand or walk at all.</MenstruationFluids_Cumstuffed.stages.4.overrideTooltip>
 </LanguageData>

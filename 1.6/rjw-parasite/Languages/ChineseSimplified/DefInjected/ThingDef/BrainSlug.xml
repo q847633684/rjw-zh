@@ -3,9 +3,9 @@
   <!--EN: A pale, slick slug bred to find its way into a willing host's ear. Once inside it burrows into the brain and slowly integrates itself, sharpening the mind and the body's demands in equal measure. It can be cut out early, but the longer it is left the harder the surgery, and after it has fully integrated it cannot be removed.-->
   <BrainSlug.description>A pale, slick slug bred to find its way into a willing host's ear. Once inside it burrows into the brain and slowly integrates itself, sharpening the mind and the body's demands in equal measure. It can be cut out early, but the longer it is left the harder the surgery, and after it has fully integrated it cannot be removed.</BrainSlug.description>
   <!--EN: Let {0} crawl in-->
-  <BrainSlug.ingestible.ingestCommandString>Let {0} crawl in</BrainSlug.ingestible.ingestCommandString>
+  <BrainSlug.ingestible.ingestCommandString>让 {0} 爬入</BrainSlug.ingestible.ingestCommandString>
   <!--EN: Letting {0} crawl into their ear.-->
-  <BrainSlug.ingestible.ingestReportString>Letting {0} crawl into their ear.</BrainSlug.ingestible.ingestReportString>
+  <BrainSlug.ingestible.ingestReportString>让 {0} 爬进耳朵。</BrainSlug.ingestible.ingestReportString>
   <!--EN: brain slug-->
-  <BrainSlug.label>brain slug</BrainSlug.label>
+  <BrainSlug.label>脑蛞蝓</BrainSlug.label>
 </LanguageData>

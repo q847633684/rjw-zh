@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This genetic condition is the result of a pure, undiluted lineage.-->
-  <Pureblood.description>This genetic condition is the result of a pure, undiluted lineage.</Pureblood.description>
+  <Pureblood.description>这种遗传状况来自纯粹、未稀释的血统。</Pureblood.description>
   <!--EN: pureblood-->
-  <Pureblood.label>pureblood</Pureblood.label>
+  <Pureblood.label>纯血</Pureblood.label>
 </LanguageData>

@@ -3,313 +3,313 @@
   <!--EN: The first operation that took out organs; no longer offered, kept for bills made with it. Take out one of the patient's testicles, ovaries or the organs behind an ovipositor and hand it back as an item. The patient is neutered when no gonad of their own is left.-->
   <HarvestGonads.description>The first operation that took out organs; no longer offered, kept for bills made with it. Take out one of the patient's testicles, ovaries or the organs behind an ovipositor and hand it back as an item. The patient is neutered when no gonad of their own is left.</HarvestGonads.description>
   <!--EN: Removing an organ.-->
-  <HarvestGonads.jobString>Removing an organ.</HarvestGonads.jobString>
+  <HarvestGonads.jobString>正在移除an organ。</HarvestGonads.jobString>
   <!--EN: remove an organ (old)-->
-  <HarvestGonads.label>remove an organ (old)</HarvestGonads.label>
+  <HarvestGonads.label>移除organ (old)</HarvestGonads.label>
   <!--EN: Take out a ovary of a different kind and put an avian ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallAvianOvaries.description>Take out a ovary of a different kind and put an avian ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallAvianOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallAvianOvaries.jobString>Replacing a ovary.</InstallAvianOvaries.jobString>
+  <InstallAvianOvaries.jobString>正在替换卵巢。</InstallAvianOvaries.jobString>
   <!--EN: replace with an avian ovary-->
-  <InstallAvianOvaries.label>replace with an avian ovary</InstallAvianOvaries.label>
+  <InstallAvianOvaries.label>替换为 an 禽类 卵巢</InstallAvianOvaries.label>
   <!--EN: Take out a ovary of a different kind and put a bovine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallBovineOvaries.description>Take out a ovary of a different kind and put a bovine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallBovineOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallBovineOvaries.jobString>Replacing a ovary.</InstallBovineOvaries.jobString>
+  <InstallBovineOvaries.jobString>正在替换卵巢。</InstallBovineOvaries.jobString>
   <!--EN: replace with a bovine ovary-->
-  <InstallBovineOvaries.label>replace with a bovine ovary</InstallBovineOvaries.label>
+  <InstallBovineOvaries.label>替换为 a 牛类 卵巢</InstallBovineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a bovine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallBovineTesticles.description>Take out a testicle of a different kind and put a bovine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallBovineTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallBovineTesticles.jobString>Replacing a testicle.</InstallBovineTesticles.jobString>
+  <InstallBovineTesticles.jobString>正在替换睾丸。</InstallBovineTesticles.jobString>
   <!--EN: replace with a bovine testicle-->
-  <InstallBovineTesticles.label>replace with a bovine testicle</InstallBovineTesticles.label>
+  <InstallBovineTesticles.label>替换为 a 牛类 睾丸</InstallBovineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a canine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallCanineOvaries.description>Take out a ovary of a different kind and put a canine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallCanineOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallCanineOvaries.jobString>Replacing a ovary.</InstallCanineOvaries.jobString>
+  <InstallCanineOvaries.jobString>正在替换卵巢。</InstallCanineOvaries.jobString>
   <!--EN: replace with a canine ovary-->
-  <InstallCanineOvaries.label>replace with a canine ovary</InstallCanineOvaries.label>
+  <InstallCanineOvaries.label>替换为 a 犬类 卵巢</InstallCanineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a canine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallCanineTesticles.description>Take out a testicle of a different kind and put a canine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallCanineTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallCanineTesticles.jobString>Replacing a testicle.</InstallCanineTesticles.jobString>
+  <InstallCanineTesticles.jobString>正在替换睾丸。</InstallCanineTesticles.jobString>
   <!--EN: replace with a canine testicle-->
-  <InstallCanineTesticles.label>replace with a canine testicle</InstallCanineTesticles.label>
+  <InstallCanineTesticles.label>替换为 a 犬类 睾丸</InstallCanineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a crocodilian ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallCrocodilusOvaries.description>Take out a ovary of a different kind and put a crocodilian ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallCrocodilusOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallCrocodilusOvaries.jobString>Replacing a ovary.</InstallCrocodilusOvaries.jobString>
+  <InstallCrocodilusOvaries.jobString>正在替换卵巢。</InstallCrocodilusOvaries.jobString>
   <!--EN: replace with a crocodilian ovary-->
-  <InstallCrocodilusOvaries.label>replace with a crocodilian ovary</InstallCrocodilusOvaries.label>
+  <InstallCrocodilusOvaries.label>替换为 a 鳄类 卵巢</InstallCrocodilusOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a crocodilian testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallCrocodilusTesticles.description>Take out a testicle of a different kind and put a crocodilian testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallCrocodilusTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallCrocodilusTesticles.jobString>Replacing a testicle.</InstallCrocodilusTesticles.jobString>
+  <InstallCrocodilusTesticles.jobString>正在替换睾丸。</InstallCrocodilusTesticles.jobString>
   <!--EN: replace with a crocodilian testicle-->
-  <InstallCrocodilusTesticles.label>replace with a crocodilian testicle</InstallCrocodilusTesticles.label>
+  <InstallCrocodilusTesticles.label>替换为 a 鳄类 睾丸</InstallCrocodilusTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a dragon ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallDragonOvaries.description>Take out a ovary of a different kind and put a dragon ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallDragonOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallDragonOvaries.jobString>Replacing a ovary.</InstallDragonOvaries.jobString>
+  <InstallDragonOvaries.jobString>正在替换卵巢。</InstallDragonOvaries.jobString>
   <!--EN: replace with a dragon ovary-->
-  <InstallDragonOvaries.label>replace with a dragon ovary</InstallDragonOvaries.label>
+  <InstallDragonOvaries.label>替换为 a 龙类 卵巢</InstallDragonOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a dragon testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallDragonTesticles.description>Take out a testicle of a different kind and put a dragon testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallDragonTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallDragonTesticles.jobString>Replacing a testicle.</InstallDragonTesticles.jobString>
+  <InstallDragonTesticles.jobString>正在替换睾丸。</InstallDragonTesticles.jobString>
   <!--EN: replace with a dragon testicle-->
-  <InstallDragonTesticles.label>replace with a dragon testicle</InstallDragonTesticles.label>
+  <InstallDragonTesticles.label>替换为 a 龙类 睾丸</InstallDragonTesticles.label>
   <!--EN: Take out a ovary of a different kind and put an elephant ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallElephantOvaries.description>Take out a ovary of a different kind and put an elephant ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallElephantOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallElephantOvaries.jobString>Replacing a ovary.</InstallElephantOvaries.jobString>
+  <InstallElephantOvaries.jobString>正在替换卵巢。</InstallElephantOvaries.jobString>
   <!--EN: replace with an elephant ovary-->
-  <InstallElephantOvaries.label>replace with an elephant ovary</InstallElephantOvaries.label>
+  <InstallElephantOvaries.label>替换为 an 象类 卵巢</InstallElephantOvaries.label>
   <!--EN: Take out a ovary of a different kind and put an equine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallEquineOvaries.description>Take out a ovary of a different kind and put an equine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallEquineOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallEquineOvaries.jobString>Replacing a ovary.</InstallEquineOvaries.jobString>
+  <InstallEquineOvaries.jobString>正在替换卵巢。</InstallEquineOvaries.jobString>
   <!--EN: replace with an equine ovary-->
-  <InstallEquineOvaries.label>replace with an equine ovary</InstallEquineOvaries.label>
+  <InstallEquineOvaries.label>替换为 an 马类 卵巢</InstallEquineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put an equine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallEquineTesticles.description>Take out a testicle of a different kind and put an equine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallEquineTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallEquineTesticles.jobString>Replacing a testicle.</InstallEquineTesticles.jobString>
+  <InstallEquineTesticles.jobString>正在替换睾丸。</InstallEquineTesticles.jobString>
   <!--EN: replace with an equine testicle-->
-  <InstallEquineTesticles.label>replace with an equine testicle</InstallEquineTesticles.label>
+  <InstallEquineTesticles.label>替换为 an 马类 睾丸</InstallEquineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a feline ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallFelineOvaries.description>Take out a ovary of a different kind and put a feline ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallFelineOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallFelineOvaries.jobString>Replacing a ovary.</InstallFelineOvaries.jobString>
+  <InstallFelineOvaries.jobString>正在替换卵巢。</InstallFelineOvaries.jobString>
   <!--EN: replace with a feline ovary-->
-  <InstallFelineOvaries.label>replace with a feline ovary</InstallFelineOvaries.label>
+  <InstallFelineOvaries.label>替换为 a 猫类 卵巢</InstallFelineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a feline testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallFelineTesticles.description>Take out a testicle of a different kind and put a feline testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallFelineTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallFelineTesticles.jobString>Replacing a testicle.</InstallFelineTesticles.jobString>
+  <InstallFelineTesticles.jobString>正在替换睾丸。</InstallFelineTesticles.jobString>
   <!--EN: replace with a feline testicle-->
-  <InstallFelineTesticles.label>replace with a feline testicle</InstallFelineTesticles.label>
+  <InstallFelineTesticles.label>替换为 a 猫类 睾丸</InstallFelineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put an ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallGenericOvaries.description>Take out a ovary of a different kind and put an ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallGenericOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallGenericOvaries.jobString>Replacing a ovary.</InstallGenericOvaries.jobString>
+  <InstallGenericOvaries.jobString>正在替换卵巢。</InstallGenericOvaries.jobString>
   <!--EN: replace with an ovary-->
-  <InstallGenericOvaries.label>replace with an ovary</InstallGenericOvaries.label>
+  <InstallGenericOvaries.label>替换为 an 卵巢</InstallGenericOvaries.label>
   <!--EN: Replace the patient's ovarioles with insect ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallGenericOvarioles.description>Replace the patient's ovarioles with insect ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallGenericOvarioles.description>
   <!--EN: Installing insect ovarioles.-->
-  <InstallGenericOvarioles.jobString>Installing insect ovarioles.</InstallGenericOvarioles.jobString>
+  <InstallGenericOvarioles.jobString>Installing 虫类 产卵器卵巢管。</InstallGenericOvarioles.jobString>
   <!--EN: install insect ovarioles-->
-  <InstallGenericOvarioles.label>install insect ovarioles</InstallGenericOvarioles.label>
+  <InstallGenericOvarioles.label>install 虫类 产卵器卵巢管</InstallGenericOvarioles.label>
   <!--EN: Take out a testicle of a different kind and put a testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallGenericTesticles.description>Take out a testicle of a different kind and put a testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallGenericTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallGenericTesticles.jobString>Replacing a testicle.</InstallGenericTesticles.jobString>
+  <InstallGenericTesticles.jobString>正在替换睾丸。</InstallGenericTesticles.jobString>
   <!--EN: replace with a testicle-->
-  <InstallGenericTesticles.label>replace with a testicle</InstallGenericTesticles.label>
+  <InstallGenericTesticles.label>替换为 a 睾丸</InstallGenericTesticles.label>
   <!--EN: Replace the patient's testioles with insect testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallGenericTestioles.description>Replace the patient's testioles with insect testioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallGenericTestioles.description>
   <!--EN: Installing insect testioles.-->
-  <InstallGenericTestioles.jobString>Installing insect testioles.</InstallGenericTestioles.jobString>
+  <InstallGenericTestioles.jobString>Installing 虫类 产卵器精巢管。</InstallGenericTestioles.jobString>
   <!--EN: install insect testioles-->
-  <InstallGenericTestioles.label>install insect testioles</InstallGenericTestioles.label>
+  <InstallGenericTestioles.label>install 虫类 产卵器精巢管</InstallGenericTestioles.label>
   <!--EN: Take out a ovary of a different kind and put a gooey ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallGooeyOvaries.description>Take out a ovary of a different kind and put a gooey ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallGooeyOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallGooeyOvaries.jobString>Replacing a ovary.</InstallGooeyOvaries.jobString>
+  <InstallGooeyOvaries.jobString>正在替换卵巢。</InstallGooeyOvaries.jobString>
   <!--EN: replace with a gooey ovary-->
-  <InstallGooeyOvaries.label>replace with a gooey ovary</InstallGooeyOvaries.label>
+  <InstallGooeyOvaries.label>替换为 a 黏液 卵巢</InstallGooeyOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a gooey testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallGooeyTesticles.description>Take out a testicle of a different kind and put a gooey testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallGooeyTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallGooeyTesticles.jobString>Replacing a testicle.</InstallGooeyTesticles.jobString>
+  <InstallGooeyTesticles.jobString>正在替换睾丸。</InstallGooeyTesticles.jobString>
   <!--EN: replace with a gooey testicle-->
-  <InstallGooeyTesticles.label>replace with a gooey testicle</InstallGooeyTesticles.label>
+  <InstallGooeyTesticles.label>替换为 a 黏液 睾丸</InstallGooeyTesticles.label>
   <!--EN: Replace the patient's ovarioles with hive queen ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallHiveQueenOvarioles.description>Replace the patient's ovarioles with hive queen ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallHiveQueenOvarioles.description>
   <!--EN: Installing hive queen ovarioles.-->
-  <InstallHiveQueenOvarioles.jobString>Installing hive queen ovarioles.</InstallHiveQueenOvarioles.jobString>
+  <InstallHiveQueenOvarioles.jobString>Installing 虫后 产卵器卵巢管。</InstallHiveQueenOvarioles.jobString>
   <!--EN: install hive queen ovarioles-->
-  <InstallHiveQueenOvarioles.label>install hive queen ovarioles</InstallHiveQueenOvarioles.label>
+  <InstallHiveQueenOvarioles.label>install 虫后 产卵器卵巢管</InstallHiveQueenOvarioles.label>
   <!--EN: Take out a ovary of a different kind and put a humanoid ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallHumanoidOvaries.description>Take out a ovary of a different kind and put a humanoid ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallHumanoidOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallHumanoidOvaries.jobString>Replacing a ovary.</InstallHumanoidOvaries.jobString>
+  <InstallHumanoidOvaries.jobString>正在替换卵巢。</InstallHumanoidOvaries.jobString>
   <!--EN: replace with a humanoid ovary-->
-  <InstallHumanoidOvaries.label>replace with a humanoid ovary</InstallHumanoidOvaries.label>
+  <InstallHumanoidOvaries.label>替换为 a 人形 卵巢</InstallHumanoidOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a humanoid testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallHumanoidTesticles.description>Take out a testicle of a different kind and put a humanoid testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallHumanoidTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallHumanoidTesticles.jobString>Replacing a testicle.</InstallHumanoidTesticles.jobString>
+  <InstallHumanoidTesticles.jobString>正在替换睾丸。</InstallHumanoidTesticles.jobString>
   <!--EN: replace with a humanoid testicle-->
-  <InstallHumanoidTesticles.label>replace with a humanoid testicle</InstallHumanoidTesticles.label>
+  <InstallHumanoidTesticles.label>替换为 a 人形 睾丸</InstallHumanoidTesticles.label>
   <!--EN: Replace the patient's ovarioles with locust ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallLocustOvarioles.description>Replace the patient's ovarioles with locust ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallLocustOvarioles.description>
   <!--EN: Installing locust ovarioles.-->
-  <InstallLocustOvarioles.jobString>Installing locust ovarioles.</InstallLocustOvarioles.jobString>
+  <InstallLocustOvarioles.jobString>Installing 蝗虫 产卵器卵巢管。</InstallLocustOvarioles.jobString>
   <!--EN: install locust ovarioles-->
-  <InstallLocustOvarioles.label>install locust ovarioles</InstallLocustOvarioles.label>
+  <InstallLocustOvarioles.label>install 蝗虫 产卵器卵巢管</InstallLocustOvarioles.label>
   <!--EN: Replace the patient's testioles with locust testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallLocustTestioles.description>Replace the patient's testioles with locust testioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallLocustTestioles.description>
   <!--EN: Installing locust testioles.-->
-  <InstallLocustTestioles.jobString>Installing locust testioles.</InstallLocustTestioles.jobString>
+  <InstallLocustTestioles.jobString>Installing 蝗虫 产卵器精巢管。</InstallLocustTestioles.jobString>
   <!--EN: install locust testioles-->
-  <InstallLocustTestioles.label>install locust testioles</InstallLocustTestioles.label>
+  <InstallLocustTestioles.label>install 蝗虫 产卵器精巢管</InstallLocustTestioles.label>
   <!--EN: Take out a ovary of a different kind and put a marine mammal ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallMarineMammalOvaries.description>Take out a ovary of a different kind and put a marine mammal ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallMarineMammalOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallMarineMammalOvaries.jobString>Replacing a ovary.</InstallMarineMammalOvaries.jobString>
+  <InstallMarineMammalOvaries.jobString>正在替换卵巢。</InstallMarineMammalOvaries.jobString>
   <!--EN: replace with a marine mammal ovary-->
-  <InstallMarineMammalOvaries.label>replace with a marine mammal ovary</InstallMarineMammalOvaries.label>
+  <InstallMarineMammalOvaries.label>替换为 a 海洋哺乳类 卵巢</InstallMarineMammalOvaries.label>
   <!--EN: Replace the patient's ovarioles with megascarab ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallMegascarabOvarioles.description>Replace the patient's ovarioles with megascarab ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallMegascarabOvarioles.description>
   <!--EN: Installing megascarab ovarioles.-->
-  <InstallMegascarabOvarioles.jobString>Installing megascarab ovarioles.</InstallMegascarabOvarioles.jobString>
+  <InstallMegascarabOvarioles.jobString>Installing 巨型甲虫 产卵器卵巢管。</InstallMegascarabOvarioles.jobString>
   <!--EN: install megascarab ovarioles-->
-  <InstallMegascarabOvarioles.label>install megascarab ovarioles</InstallMegascarabOvarioles.label>
+  <InstallMegascarabOvarioles.label>install 巨型甲虫 产卵器卵巢管</InstallMegascarabOvarioles.label>
   <!--EN: Replace the patient's testioles with megascarab testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallMegascarabTestioles.description>Replace the patient's testioles with megascarab testioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallMegascarabTestioles.description>
   <!--EN: Installing megascarab testioles.-->
-  <InstallMegascarabTestioles.jobString>Installing megascarab testioles.</InstallMegascarabTestioles.jobString>
+  <InstallMegascarabTestioles.jobString>Installing 巨型甲虫 产卵器精巢管。</InstallMegascarabTestioles.jobString>
   <!--EN: install megascarab testioles-->
-  <InstallMegascarabTestioles.label>install megascarab testioles</InstallMegascarabTestioles.label>
+  <InstallMegascarabTestioles.label>install 巨型甲虫 产卵器精巢管</InstallMegascarabTestioles.label>
   <!--EN: Replace the patient's ovarioles with megaspider ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallMegaspiderOvarioles.description>Replace the patient's ovarioles with megaspider ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallMegaspiderOvarioles.description>
   <!--EN: Installing megaspider ovarioles.-->
-  <InstallMegaspiderOvarioles.jobString>Installing megaspider ovarioles.</InstallMegaspiderOvarioles.jobString>
+  <InstallMegaspiderOvarioles.jobString>Installing 巨蛛 产卵器卵巢管。</InstallMegaspiderOvarioles.jobString>
   <!--EN: install megaspider ovarioles-->
-  <InstallMegaspiderOvarioles.label>install megaspider ovarioles</InstallMegaspiderOvarioles.label>
+  <InstallMegaspiderOvarioles.label>install 巨蛛 产卵器卵巢管</InstallMegaspiderOvarioles.label>
   <!--EN: Replace the patient's testioles with megaspider testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallMegaspiderTestioles.description>Replace the patient's testioles with megaspider testioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallMegaspiderTestioles.description>
   <!--EN: Installing megaspider testioles.-->
-  <InstallMegaspiderTestioles.jobString>Installing megaspider testioles.</InstallMegaspiderTestioles.jobString>
+  <InstallMegaspiderTestioles.jobString>Installing 巨蛛 产卵器精巢管。</InstallMegaspiderTestioles.jobString>
   <!--EN: install megaspider testioles-->
-  <InstallMegaspiderTestioles.label>install megaspider testioles</InstallMegaspiderTestioles.label>
+  <InstallMegaspiderTestioles.label>install 巨蛛 产卵器精巢管</InstallMegaspiderTestioles.label>
   <!--EN: Take out a ovary of a different kind and put a plant ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallPlantOvaries.description>Take out a ovary of a different kind and put a plant ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallPlantOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallPlantOvaries.jobString>Replacing a ovary.</InstallPlantOvaries.jobString>
+  <InstallPlantOvaries.jobString>正在替换卵巢。</InstallPlantOvaries.jobString>
   <!--EN: replace with a plant ovary-->
-  <InstallPlantOvaries.label>replace with a plant ovary</InstallPlantOvaries.label>
+  <InstallPlantOvaries.label>替换为 a 植物 卵巢</InstallPlantOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a plant testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallPlantTesticles.description>Take out a testicle of a different kind and put a plant testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallPlantTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallPlantTesticles.jobString>Replacing a testicle.</InstallPlantTesticles.jobString>
+  <InstallPlantTesticles.jobString>正在替换睾丸。</InstallPlantTesticles.jobString>
   <!--EN: replace with a plant testicle-->
-  <InstallPlantTesticles.label>replace with a plant testicle</InstallPlantTesticles.label>
+  <InstallPlantTesticles.label>替换为 a 植物 睾丸</InstallPlantTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a procyonine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallProcyonineOvaries.description>Take out a ovary of a different kind and put a procyonine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallProcyonineOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallProcyonineOvaries.jobString>Replacing a ovary.</InstallProcyonineOvaries.jobString>
+  <InstallProcyonineOvaries.jobString>正在替换卵巢。</InstallProcyonineOvaries.jobString>
   <!--EN: replace with a procyonine ovary-->
-  <InstallProcyonineOvaries.label>replace with a procyonine ovary</InstallProcyonineOvaries.label>
+  <InstallProcyonineOvaries.label>替换为 a 浣熊类 卵巢</InstallProcyonineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a procyonine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallProcyonineTesticles.description>Take out a testicle of a different kind and put a procyonine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallProcyonineTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallProcyonineTesticles.jobString>Replacing a testicle.</InstallProcyonineTesticles.jobString>
+  <InstallProcyonineTesticles.jobString>正在替换睾丸。</InstallProcyonineTesticles.jobString>
   <!--EN: replace with a procyonine testicle-->
-  <InstallProcyonineTesticles.label>replace with a procyonine testicle</InstallProcyonineTesticles.label>
+  <InstallProcyonineTesticles.label>替换为 a 浣熊类 睾丸</InstallProcyonineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a reptile ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallReptileOvaries.description>Take out a ovary of a different kind and put a reptile ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallReptileOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallReptileOvaries.jobString>Replacing a ovary.</InstallReptileOvaries.jobString>
+  <InstallReptileOvaries.jobString>正在替换卵巢。</InstallReptileOvaries.jobString>
   <!--EN: replace with a reptile ovary-->
-  <InstallReptileOvaries.label>replace with a reptile ovary</InstallReptileOvaries.label>
+  <InstallReptileOvaries.label>替换为 a 爬行类 卵巢</InstallReptileOvaries.label>
   <!--EN: Take out a ovary of a different kind and put a rodent ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallRodentOvaries.description>Take out a ovary of a different kind and put a rodent ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallRodentOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallRodentOvaries.jobString>Replacing a ovary.</InstallRodentOvaries.jobString>
+  <InstallRodentOvaries.jobString>正在替换卵巢。</InstallRodentOvaries.jobString>
   <!--EN: replace with a rodent ovary-->
-  <InstallRodentOvaries.label>replace with a rodent ovary</InstallRodentOvaries.label>
+  <InstallRodentOvaries.label>替换为 a 啮齿类 卵巢</InstallRodentOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a rodent testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallRodentTesticles.description>Take out a testicle of a different kind and put a rodent testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallRodentTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallRodentTesticles.jobString>Replacing a testicle.</InstallRodentTesticles.jobString>
+  <InstallRodentTesticles.jobString>正在替换睾丸。</InstallRodentTesticles.jobString>
   <!--EN: replace with a rodent testicle-->
-  <InstallRodentTesticles.label>replace with a rodent testicle</InstallRodentTesticles.label>
+  <InstallRodentTesticles.label>替换为 a 啮齿类 睾丸</InstallRodentTesticles.label>
   <!--EN: Replace the patient's ovarioles with spelopede ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallSpelopedeOvarioles.description>Replace the patient's ovarioles with spelopede ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallSpelopedeOvarioles.description>
   <!--EN: Installing spelopede ovarioles.-->
-  <InstallSpelopedeOvarioles.jobString>Installing spelopede ovarioles.</InstallSpelopedeOvarioles.jobString>
+  <InstallSpelopedeOvarioles.jobString>Installing 洞穴甲虫 产卵器卵巢管。</InstallSpelopedeOvarioles.jobString>
   <!--EN: install spelopede ovarioles-->
-  <InstallSpelopedeOvarioles.label>install spelopede ovarioles</InstallSpelopedeOvarioles.label>
+  <InstallSpelopedeOvarioles.label>install 洞穴甲虫 产卵器卵巢管</InstallSpelopedeOvarioles.label>
   <!--EN: Replace the patient's testioles with spelopede testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallSpelopedeTestioles.description>Replace the patient's testioles with spelopede testioles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallSpelopedeTestioles.description>
   <!--EN: Installing spelopede testioles.-->
-  <InstallSpelopedeTestioles.jobString>Installing spelopede testioles.</InstallSpelopedeTestioles.jobString>
+  <InstallSpelopedeTestioles.jobString>Installing 洞穴甲虫 产卵器精巢管。</InstallSpelopedeTestioles.jobString>
   <!--EN: install spelopede testioles-->
-  <InstallSpelopedeTestioles.label>install spelopede testioles</InstallSpelopedeTestioles.label>
+  <InstallSpelopedeTestioles.label>install 洞穴甲虫 产卵器精巢管</InstallSpelopedeTestioles.label>
   <!--EN: Take out a ovary of a different kind and put a thrumbo ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallThrumboOvaries.description>Take out a ovary of a different kind and put a thrumbo ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallThrumboOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallThrumboOvaries.jobString>Replacing a ovary.</InstallThrumboOvaries.jobString>
+  <InstallThrumboOvaries.jobString>正在替换卵巢。</InstallThrumboOvaries.jobString>
   <!--EN: replace with a thrumbo ovary-->
-  <InstallThrumboOvaries.label>replace with a thrumbo ovary</InstallThrumboOvaries.label>
+  <InstallThrumboOvaries.label>替换为 a 敲击兽 卵巢</InstallThrumboOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a thrumbo testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallThrumboTesticles.description>Take out a testicle of a different kind and put a thrumbo testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallThrumboTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallThrumboTesticles.jobString>Replacing a testicle.</InstallThrumboTesticles.jobString>
+  <InstallThrumboTesticles.jobString>正在替换睾丸。</InstallThrumboTesticles.jobString>
   <!--EN: replace with a thrumbo testicle-->
-  <InstallThrumboTesticles.label>replace with a thrumbo testicle</InstallThrumboTesticles.label>
+  <InstallThrumboTesticles.label>替换为 a 敲击兽 睾丸</InstallThrumboTesticles.label>
   <!--EN: Take out a ovary of a different kind and put an ursine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallUrsineOvaries.description>Take out a ovary of a different kind and put an ursine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallUrsineOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallUrsineOvaries.jobString>Replacing a ovary.</InstallUrsineOvaries.jobString>
+  <InstallUrsineOvaries.jobString>正在替换卵巢。</InstallUrsineOvaries.jobString>
   <!--EN: replace with an ursine ovary-->
-  <InstallUrsineOvaries.label>replace with an ursine ovary</InstallUrsineOvaries.label>
+  <InstallUrsineOvaries.label>替换为 an 熊类 卵巢</InstallUrsineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put an ursine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallUrsineTesticles.description>Take out a testicle of a different kind and put an ursine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallUrsineTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallUrsineTesticles.jobString>Replacing a testicle.</InstallUrsineTesticles.jobString>
+  <InstallUrsineTesticles.jobString>正在替换睾丸。</InstallUrsineTesticles.jobString>
   <!--EN: replace with an ursine testicle-->
-  <InstallUrsineTesticles.label>replace with an ursine testicle</InstallUrsineTesticles.label>
+  <InstallUrsineTesticles.label>替换为 an 熊类 睾丸</InstallUrsineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a vulpine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallVulpesOvaries.description>Take out a ovary of a different kind and put a vulpine ovary in its place. The old one is handed back. To keep it, use the add operation.</InstallVulpesOvaries.description>
   <!--EN: Replacing a ovary.-->
-  <InstallVulpesOvaries.jobString>Replacing a ovary.</InstallVulpesOvaries.jobString>
+  <InstallVulpesOvaries.jobString>正在替换卵巢。</InstallVulpesOvaries.jobString>
   <!--EN: replace with a vulpine ovary-->
-  <InstallVulpesOvaries.label>replace with a vulpine ovary</InstallVulpesOvaries.label>
+  <InstallVulpesOvaries.label>替换为 a 狐类 卵巢</InstallVulpesOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a vulpine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallVulpesTesticles.description>Take out a testicle of a different kind and put a vulpine testicle in its place. The old one is handed back. To keep it, use the add operation.</InstallVulpesTesticles.description>
   <!--EN: Replacing a testicle.-->
-  <InstallVulpesTesticles.jobString>Replacing a testicle.</InstallVulpesTesticles.jobString>
+  <InstallVulpesTesticles.jobString>正在替换睾丸。</InstallVulpesTesticles.jobString>
   <!--EN: replace with a vulpine testicle-->
-  <InstallVulpesTesticles.label>replace with a vulpine testicle</InstallVulpesTesticles.label>
+  <InstallVulpesTesticles.label>替换为 a 狐类 睾丸</InstallVulpesTesticles.label>
   <!--EN: Take out all of the patient's ovaries and hand them back as items. 100 work, plus 100 for each ovary. The patient is neutered when no gonad of their own is left.-->
   <RemoveAllOvaries.description>Take out all of the patient's ovaries and hand them back as items. 100 work, plus 100 for each ovary. The patient is neutered when no gonad of their own is left.</RemoveAllOvaries.description>
   <!--EN: Removing all ovaries.-->
-  <RemoveAllOvaries.jobString>Removing all ovaries.</RemoveAllOvaries.jobString>
+  <RemoveAllOvaries.jobString>正在移除all 卵巢。</RemoveAllOvaries.jobString>
   <!--EN: remove all ovaries-->
-  <RemoveAllOvaries.label>remove all ovaries</RemoveAllOvaries.label>
+  <RemoveAllOvaries.label>移除全部卵巢</RemoveAllOvaries.label>
   <!--EN: Take out all of the patient's testicles and hand them back as items. 100 work, plus 100 for each testicle. The patient is neutered when no gonad of their own is left.-->
   <RemoveAllTesticles.description>Take out all of the patient's testicles and hand them back as items. 100 work, plus 100 for each testicle. The patient is neutered when no gonad of their own is left.</RemoveAllTesticles.description>
   <!--EN: Removing all testicles.-->
-  <RemoveAllTesticles.jobString>Removing all testicles.</RemoveAllTesticles.jobString>
+  <RemoveAllTesticles.jobString>正在移除all 睾丸。</RemoveAllTesticles.jobString>
   <!--EN: remove all testicles-->
-  <RemoveAllTesticles.label>remove all testicles</RemoveAllTesticles.label>
+  <RemoveAllTesticles.label>remove all 睾丸</RemoveAllTesticles.label>
   <!--EN: Take out one of the patient's ovaries and hand it back as an item. The patient is neutered when no gonad of their own is left.-->
   <RemoveOvary.description>Take out one of the patient's ovaries and hand it back as an item. The patient is neutered when no gonad of their own is left.</RemoveOvary.description>
   <!--EN: Removing an ovary.-->
-  <RemoveOvary.jobString>Removing an ovary.</RemoveOvary.jobString>
+  <RemoveOvary.jobString>正在移除an 卵巢。</RemoveOvary.jobString>
   <!--EN: remove an ovary-->
-  <RemoveOvary.label>remove an ovary</RemoveOvary.label>
+  <RemoveOvary.label>移除卵巢</RemoveOvary.label>
   <!--EN: Take out one of the organs behind the patient's ovipositor (ovarioles, testioles) and hand it back as an item.-->
-  <RemoveOvipositorOrgan.description>Take out one of the organs behind the patient's ovipositor (ovarioles, testioles) and hand it back as an item.</RemoveOvipositorOrgan.description>
+  <RemoveOvipositorOrgan.description>取出患者产卵器后器官之一（卵巢管、精巢管）作为物品交还。</RemoveOvipositorOrgan.description>
   <!--EN: Removing an ovipositor organ.-->
-  <RemoveOvipositorOrgan.jobString>Removing an ovipositor organ.</RemoveOvipositorOrgan.jobString>
+  <RemoveOvipositorOrgan.jobString>正在移除an 产卵器 organ。</RemoveOvipositorOrgan.jobString>
   <!--EN: remove an ovipositor organ-->
-  <RemoveOvipositorOrgan.label>remove an ovipositor organ</RemoveOvipositorOrgan.label>
+  <RemoveOvipositorOrgan.label>移除产卵器 organ</RemoveOvipositorOrgan.label>
   <!--EN: Take out one of the patient's testicles and hand it back as an item. The patient is neutered when no gonad of their own is left.-->
   <RemoveTesticle.description>Take out one of the patient's testicles and hand it back as an item. The patient is neutered when no gonad of their own is left.</RemoveTesticle.description>
   <!--EN: Removing a testicle.-->
-  <RemoveTesticle.jobString>Removing a testicle.</RemoveTesticle.jobString>
+  <RemoveTesticle.jobString>正在移除a 睾丸。</RemoveTesticle.jobString>
   <!--EN: remove a testicle-->
-  <RemoveTesticle.label>remove a testicle</RemoveTesticle.label>
+  <RemoveTesticle.label>移除睾丸</RemoveTesticle.label>
   <!--EN: Take out one of the patient's wombs and hand it back as an item. A pawn needs a womb to carry a pregnancy.-->
-  <RemoveWomb.description>Take out one of the patient's wombs and hand it back as an item. A pawn needs a womb to carry a pregnancy.</RemoveWomb.description>
+  <RemoveWomb.description>取出患者一侧子宫作为物品交还。角色需要子宫才能妊娠。</RemoveWomb.description>
   <!--EN: Removing a womb.-->
-  <RemoveWomb.jobString>Removing a womb.</RemoveWomb.jobString>
+  <RemoveWomb.jobString>正在移除a 子宫。</RemoveWomb.jobString>
   <!--EN: remove a womb-->
-  <RemoveWomb.label>remove a womb</RemoveWomb.label>
+  <RemoveWomb.label>移除子宫</RemoveWomb.label>
 </LanguageData>

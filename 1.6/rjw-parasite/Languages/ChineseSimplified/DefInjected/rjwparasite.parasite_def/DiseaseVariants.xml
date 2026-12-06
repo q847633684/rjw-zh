@@ -3,13 +3,13 @@
   <!--EN: Mechanites that enhance strength but cause intense pain, spread by close contact.-->
   <FibrousMechaniteStrain.description>Mechanites that enhance strength but cause intense pain, spread by close contact.</FibrousMechaniteStrain.description>
   <!--EN: fibrous mechanite strain-->
-  <FibrousMechaniteStrain.label>fibrous mechanite strain</FibrousMechaniteStrain.label>
+  <FibrousMechaniteStrain.label>纤维机械液负荷</FibrousMechaniteStrain.label>
   <!--EN: Parasitic creatures in the muscles, caught from close contact and filth. They cause weakness and clumsiness until treated.-->
   <MuscleParasiteInfestation.description>Parasitic creatures in the muscles, caught from close contact and filth. They cause weakness and clumsiness until treated.</MuscleParasiteInfestation.description>
   <!--EN: muscle parasite infestation-->
-  <MuscleParasiteInfestation.label>muscle parasite infestation</MuscleParasiteInfestation.label>
+  <MuscleParasiteInfestation.label>肌肉寄生虫</MuscleParasiteInfestation.label>
   <!--EN: Mechanites that enhance the senses but cause intense pain, spread by close contact.-->
   <SensoryMechaniteStrain.description>Mechanites that enhance the senses but cause intense pain, spread by close contact.</SensoryMechaniteStrain.description>
   <!--EN: sensory mechanite strain-->
-  <SensoryMechaniteStrain.label>sensory mechanite strain</SensoryMechaniteStrain.label>
+  <SensoryMechaniteStrain.label>感官机械液负荷</SensoryMechaniteStrain.label>
 </LanguageData>

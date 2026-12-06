@@ -4,132 +4,132 @@
   <iSaw_Asleep_Topless_Unisex_Negative.label>iSaw_Asleep_Topless_Unisex_(Negative)</iSaw_Asleep_Topless_Unisex_Negative.label>
   <iSaw_Asleep_Topless_Unisex_Negative.opinionTexts>
     <!--EN: Does {OBSERVED_pronoun} have to sleep like that? Put a shirt on, for goodness sake.-->
-    <li>Does {OBSERVED_pronoun} have to sleep like that? Put a shirt on, for goodness sake.</li>
+    <li>{OBSERVED_pronoun}非得那样睡吗？拜托穿上衣。</li>
     <!--EN: The sight of {OBSERVED_nameShortPossessive} bare chest was rather unpleasant.-->
-    <li>The sight of {OBSERVED_nameShortPossessive} bare chest was rather unpleasant.</li>
+    <li>看见{OBSERVED_nameShortPossessive}裸胸相当不快。</li>
     <!--EN: I was irritated by the lack of decorum. Sleeping topless is just sloppy.-->
-    <li>I was irritated by the lack of decorum. Sleeping topless is just sloppy.</li>
+    <li>睡觉光着上身，太邋遢，惹人烦。</li>
     <!--EN: It was an unwelcome sight. I have no desire to see {OBSERVED_nameShortPossessive} bare torso.-->
-    <li>It was an unwelcome sight. I have no desire to see {OBSERVED_nameShortPossessive} bare torso.</li>
+    <li>不受欢迎的景象。我不想看{OBSERVED_nameShortPossessive}裸露的躯干。</li>
     <!--EN: I found the sight of {OBSERVED_nameShortPossessive} bare chest to be off-putting.-->
-    <li>I found the sight of {OBSERVED_nameShortPossessive} bare chest to be off-putting.</li>
+    <li>我觉得{OBSERVED_nameShortPossessive}裸露胸膛令人反感。</li>
     <!--EN: It's a matter of basic decency. They should cover up.-->
-    <li>It's a matter of basic decency. They should cover up.</li>
+    <li>这是基本体统的问题。他们该穿上衣服。</li>
     <!--EN: The sight was crude and made me uncomfortable.-->
-    <li>The sight was crude and made me uncomfortable.</li>
+    <li>这景象粗俗，令我不适。</li>
     <!--EN: I felt my lip curl in distaste. It was not a pleasant image.-->
-    <li>I felt my lip curl in distaste. It was not a pleasant image.</li>
+    <li>我嫌弃地撇嘴。不是好画面。</li>
     <!--EN: Why would someone sleep so exposed? It's just improper.-->
-    <li>Why would someone sleep so exposed? It's just improper.</li>
+    <li>谁睡觉露那么多？就是不合适。</li>
     <!--EN: I was annoyed by the casual display of flesh. It's just inconsiderate.-->
-    <li>I was annoyed by the casual display of flesh. It's just inconsiderate.</li>
+    <li>裸露皮肉随手乱丢，就是不体贴。</li>
     <!--EN: The sight of {OBSERVED_nameShortPossessive} bare chest was an unwelcome distraction.-->
-    <li>The sight of {OBSERVED_nameShortPossessive} bare chest was an unwelcome distraction.</li>
+    <li>看见{OBSERVED_nameShortPossessive}裸胸是不受欢迎的干扰。</li>
     <!--EN: I wish I hadn't seen that. It was a rather gross sight.-->
-    <li>I wish I hadn't seen that. It was a rather gross sight.</li>
+    <li>但愿没看见那个。那景象相当恶心。</li>
     <!--EN: That's just not right. It's a breach of communal living standards.-->
-    <li>That's just not right. It's a breach of communal living standards.</li>
+    <li>这不对劲。违背了集体生活的规矩。</li>
     <!--EN: I was unimpressed by the lack of modesty. It shows poor character.-->
-    <li>I was unimpressed by the lack of modesty. It shows poor character.</li>
+    <li>对缺德不为所动。足见品行不佳。</li>
     <!--EN: The sight filled me with a sense of unease. It was just... wrong.-->
-    <li>The sight filled me with a sense of unease. It was just... wrong.</li>
+    <li>这景象让我不安，就是……不对。</li>
     <!--EN: I averted my eyes, but the unpleasant image lingered.-->
-    <li>I averted my eyes, but the unpleasant image lingered.</li>
+    <li>我移开视线，可那不快画面挥之不去。</li>
     <!--EN: It was a slovenly and graceless way to sleep. I was not impressed.-->
-    <li>It was a slovenly and graceless way to sleep. I was not impressed.</li>
+    <li>睡觉这么邋遢、毫无体面，我实在谈不上钦佩。</li>
     <!--EN: The sight soured my mood. It was an unnecessary and unpleasant discovery.-->
-    <li>The sight soured my mood. It was an unnecessary and unpleasant discovery.</li>
+    <li>这景象败坏心情，多余而不愉快的发现。</li>
     <!--EN: I felt my personal space was violated by the sight of {OBSERVED_possessive} bare chest.-->
-    <li>I felt my personal space was violated by the sight of {OBSERVED_possessive} bare chest.</li>
+    <li>觉得个人空间被侵犯——看见{OBSERVED_possessive}裸露胸膛。</li>
     <!--EN: It was a pathetic display. A person of {OBSERVED_ageBiologicalYears} should know better.-->
-    <li>It was a pathetic display. A person of {OBSERVED_ageBiologicalYears} should know better.</li>
+    <li>可悲的做派。{OBSERVED_ageBiologicalYears}岁的人该懂事些。</li>
   </iSaw_Asleep_Topless_Unisex_Negative.opinionTexts>
   <!--EN: iSaw_Asleep_Topless_Unisex_(Neutral)-->
   <iSaw_Asleep_Topless_Unisex_Neutral.label>iSaw_Asleep_Topless_Unisex_(Neutral)</iSaw_Asleep_Topless_Unisex_Neutral.label>
   <iSaw_Asleep_Topless_Unisex_Neutral.opinionTexts>
     <!--EN: I noted that {OBSERVED_nameShort} was sleeping without a shirt.-->
-    <li>I noted that {OBSERVED_nameShort} was sleeping without a shirt.</li>
+    <li>我注意到{OBSERVED_nameShort}睡觉没穿上衣。</li>
     <!--EN: {OBSERVED_nameShortPossessive} chest was bare. I made a mental note of it.-->
-    <li>{OBSERVED_nameShortPossessive} chest was bare. I made a mental note of it.</li>
+    <li>{OBSERVED_nameShortPossessive}胸部赤裸。我心里记下了。</li>
     <!--EN: I observed {OBSERVED_nameShort} sleeping in a topless state.-->
-    <li>I observed {OBSERVED_nameShort} sleeping in a topless state.</li>
+    <li>我观察{OBSERVED_nameShort}上身赤裸睡觉。</li>
     <!--EN: My eyes passed over {OBSERVED_nameShortPossessive} bare torso. I had no reaction.-->
-    <li>My eyes passed over {OBSERVED_nameShortPossessive} bare torso. I had no reaction.</li>
+    <li>目光掠过{OBSERVED_nameShortPossessive}裸露躯干。无反应。</li>
     <!--EN: The subject was not wearing upper body garments. This fact was recorded.-->
-    <li>The subject was not wearing upper body garments. This fact was recorded.</li>
+    <li>对象未穿上身衣物，此事实已记录。</li>
     <!--EN: {OBSERVED_nameShort} was bare-chested. It was a simple observation.-->
-    <li>{OBSERVED_nameShort} was bare-chested. It was a simple observation.</li>
+    <li>{OBSERVED_nameShort}袒胸露背。简单观察。</li>
     <!--EN: I am aware that {OBSERVED_nameShortPossessive} chest is currently uncovered.-->
-    <li>I am aware that {OBSERVED_nameShortPossessive} chest is currently uncovered.</li>
+    <li>我知道{OBSERVED_nameShortPossessive}胸膛目前裸露。</li>
     <!--EN: I saw {OBSERVED_nameShortPossessive} chest. It was a part of {OBSERVED_possessive} body.-->
-    <li>I saw {OBSERVED_nameShortPossessive} chest. It was a part of {OBSERVED_possessive} body.</li>
+    <li>我看见{OBSERVED_nameShortPossessive}胸口。只是{OBSERVED_possessive}身体一部分。</li>
     <!--EN: The visual data of a topless, sleeping {OBSERVED_nameShort} was processed.-->
-    <li>The visual data of a topless, sleeping {OBSERVED_nameShort} was processed.</li>
+    <li>已处理裸睡、上身无遮的{OBSERVED_nameShort}的视觉数据。</li>
     <!--EN: It seems {OBSERVED_nameShort} sleeps without a top. That is a choice {OBSERVED_pronoun} has made.-->
-    <li>It seems {OBSERVED_nameShort} sleeps without a top. That is a choice {OBSERVED_pronoun} has made.</li>
+    <li>似乎{OBSERVED_nameShort}睡觉不上衣。那是{OBSERVED_pronoun}自己选的。</li>
     <!--EN: I registered the sight of {OBSERVED_nameShortPossessive} bare chest and continued my tasks.-->
-    <li>I registered the sight of {OBSERVED_nameShortPossessive} bare chest and continued my tasks.</li>
+    <li>我瞥见{OBSERVED_nameShortPossessive}裸胸，继续手头活计。</li>
     <!--EN: A glance confirmed {OBSERVED_nameShort} was topless. Nothing more to report.-->
-    <li>A glance confirmed {OBSERVED_nameShort} was topless. Nothing more to report.</li>
+    <li>一瞥确认{OBSERVED_nameShort}上身赤裸，没有更多可报告的。</li>
     <!--EN: I took note of {OBSERVED_nameShortPossessive} state of undress. It was unremarkable.-->
-    <li>I took note of {OBSERVED_nameShortPossessive} state of undress. It was unremarkable.</li>
+    <li>我记下{OBSERVED_nameShortPossessive}裸露状态：平平无奇。</li>
     <!--EN: My path led me past a sleeping, topless {OBSERVED_nameShort}. I continued on.-->
-    <li>My path led me past a sleeping, topless {OBSERVED_nameShort}. I continued on.</li>
+    <li>我路径经过熟睡上身无衣的{OBSERVED_nameShort}。我继续。</li>
     <!--EN: I have seen {OBSERVED_nameShortPossessive} chest. This knowledge is now stored.-->
-    <li>I have seen {OBSERVED_nameShortPossessive} chest. This knowledge is now stored.</li>
+    <li>我见过{OBSERVED_nameShortPossessive}胸膛，这条知识已储存。</li>
     <!--EN: The lack of a shirt on {OBSERVED_nameShort} was noted.-->
-    <li>The lack of a shirt on {OBSERVED_nameShort} was noted.</li>
+    <li>注意到{OBSERVED_nameShort}没穿上衣。</li>
     <!--EN: It is a fact that {OBSERVED_nameShort} is currently topless.-->
-    <li>It is a fact that {OBSERVED_nameShort} is currently topless.</li>
+    <li>事实是{OBSERVED_nameShort}当下上身赤裸。</li>
     <!--EN: I witnessed {OBSERVED_nameShort} sleeping without a top. It was a neutral event.-->
-    <li>I witnessed {OBSERVED_nameShort} sleeping without a top. It was a neutral event.</li>
+    <li>目睹{OBSERVED_nameShort}不穿上装睡觉。中性事件。</li>
     <!--EN: My attention was briefly on {OBSERVED_nameShortPossessive} bare chest before I moved on.-->
-    <li>My attention was briefly on {OBSERVED_nameShortPossessive} bare chest before I moved on.</li>
+    <li>我的注意力短暂停在{OBSERVED_nameShortPossessive}裸露胸膛上，随即离开。</li>
     <!--EN: The observation of {OBSERVED_nameShortPossessive} toplessness has been logged.-->
-    <li>The observation of {OBSERVED_nameShortPossessive} toplessness has been logged.</li>
+    <li>已记录观察到{OBSERVED_nameShortPossessive}上身赤裸。</li>
   </iSaw_Asleep_Topless_Unisex_Neutral.opinionTexts>
   <!--EN: iSaw_Asleep_Topless_Unisex_(Positive)-->
   <iSaw_Asleep_Topless_Unisex_Positive.label>iSaw_Asleep_Topless_Unisex_(Positive)</iSaw_Asleep_Topless_Unisex_Positive.label>
   <iSaw_Asleep_Topless_Unisex_Positive.opinionTexts>
     <!--EN: I saw {OBSERVED_nameShort} sleeping without a top, and the view of {OBSERVED_possessive} bare chest was quite pleasing.-->
-    <li>I saw {OBSERVED_nameShort} sleeping without a top, and the view of {OBSERVED_possessive} bare chest was quite pleasing.</li>
+    <li>我看见{OBSERVED_nameShort}未穿上衣睡觉，{OBSERVED_possessive}裸胸景象颇悦目。</li>
     <!--EN: The sight of {OBSERVED_nameShortPossessive} bare chest was one of quiet strength and beauty.-->
-    <li>The sight of {OBSERVED_nameShortPossessive} bare chest was one of quiet strength and beauty.</li>
+    <li>看见{OBSERVED_nameShortPossessive}裸胸是安静力量与美的结合。</li>
     <!--EN: It was nice to see {OBSERVED_nameShort} so at ease, {OBSERVED_possessive} chest rising and falling peacefully.-->
-    <li>It was nice to see {OBSERVED_nameShort} so at ease, {OBSERVED_possessive} chest rising and falling peacefully.</li>
+    <li>看见{OBSERVED_nameShort}如此安适挺好，{OBSERVED_possessive}胸膛安详起伏。</li>
     <!--EN: I admired the lines of {OBSERVED_nameShortPossessive} torso as {OBSERVED_pronoun} slept. A fine form indeed.-->
-    <li>I admired the lines of {OBSERVED_nameShortPossessive} torso as {OBSERVED_pronoun} slept. A fine form indeed.</li>
+    <li>我欣赏{OBSERVED_nameShortPossessive}熟睡时躯干的线条。的确是好身材。</li>
     <!--EN: There was an appealing vulnerability to seeing {OBSERVED_nameShortPossessive} bare chest.-->
-    <li>There was an appealing vulnerability to seeing {OBSERVED_nameShortPossessive} bare chest.</li>
+    <li>见{OBSERVED_nameShortPossessive}赤裸胸膛，有种惹人怜的脆弱。</li>
     <!--EN: I caught a glimpse of {OBSERVED_nameShortPossessive} uncovered chest, and I must admit, it was a good sight.-->
-    <li>I caught a glimpse of {OBSERVED_nameShortPossessive} uncovered chest, and I must admit, it was a good sight.</li>
+    <li>我瞥见{OBSERVED_nameShortPossessive}裸露胸口，得承认，景致不错。</li>
     <!--EN: The freedom of {OBSERVED_nameShortPossessive} topless slumber was attractive.-->
-    <li>The freedom of {OBSERVED_nameShortPossessive} topless slumber was attractive.</li>
+    <li>{OBSERVED_nameShortPossessive}上身赤裸安睡的自由令人心动。</li>
     <!--EN: I found myself appreciating the view of {OBSERVED_nameShortPossessive} bare torso.-->
-    <li>I found myself appreciating the view of {OBSERVED_nameShortPossessive} bare torso.</li>
+    <li>我不禁欣赏{OBSERVED_nameShortPossessive}裸露躯干的景色。</li>
     <!--EN: A simple, yet powerful sight. {OBSERVED_nameShortPossessive} bare chest was a testament to natural beauty.-->
-    <li>A simple, yet powerful sight. {OBSERVED_nameShortPossessive} bare chest was a testament to natural beauty.</li>
+    <li>简单却有力的景象，{OBSERVED_nameShortPossessive}裸胸是自然之美的见证。</li>
     <!--EN: My gaze lingered on {OBSERVED_nameShortPossessive} chest. It was a well-defined and pleasant landscape.-->
-    <li>My gaze lingered on {OBSERVED_nameShortPossessive} chest. It was a well-defined and pleasant landscape.</li>
+    <li>我的目光停在{OBSERVED_nameShortPossessive}胸前。起伏分明，赏心悦目。</li>
     <!--EN: The sight brought a small smile to my face. It was a peaceful and attractive scene.-->
-    <li>The sight brought a small smile to my face. It was a peaceful and attractive scene.</li>
+    <li>这景象让我嘴角微扬，平静而诱人。</li>
     <!--EN: I felt a sense of warmth seeing {OBSERVED_nameShort} so comfortable and uncovered.-->
-    <li>I felt a sense of warmth seeing {OBSERVED_nameShort} so comfortable and uncovered.</li>
+    <li>看见{OBSERVED_nameShort}如此自在裸露，心里一暖。</li>
     <!--EN: The bare skin of {OBSERVED_nameShortPossessive} chest looked smooth and inviting.-->
-    <li>The bare skin of {OBSERVED_nameShortPossessive} chest looked smooth and inviting.</li>
+    <li>{OBSERVED_nameShortPossessive}胸膛裸肤看起来光滑诱人。</li>
     <!--EN: It was a captivating sight, the gentle rhythm of {OBSERVED_possessive} breathing visible on {OBSERVED_possessive} bare chest.-->
-    <li>It was a captivating sight, the gentle rhythm of {OBSERVED_possessive} breathing visible on {OBSERVED_possessive} bare chest.</li>
+    <li>动人的一幕：{OBSERVED_possessive}呼吸的轻柔节奏在{OBSERVED_possessive}裸露胸膛上一览无余。</li>
     <!--EN: I was pleasantly surprised by the view of {OBSERVED_nameShortPossessive} topless form.-->
-    <li>I was pleasantly surprised by the view of {OBSERVED_nameShortPossessive} topless form.</li>
+    <li>看见{OBSERVED_nameShortPossessive}赤裸上身，倒是惊喜。</li>
     <!--EN: The sight was one of raw, simple beauty. I appreciated the moment.-->
-    <li>The sight was one of raw, simple beauty. I appreciated the moment.</li>
+    <li>景象是原始朴素之美，我欣赏此刻。</li>
     <!--EN: I couldn't help but admire {OBSERVED_nameShortPossessive} physique, highlighted by {OBSERVED_possessive} lack of a shirt.-->
-    <li>I couldn't help but admire {OBSERVED_nameShortPossessive} physique, highlighted by {OBSERVED_possessive} lack of a shirt.</li>
+    <li>我忍不住欣赏{OBSERVED_nameShortPossessive}体格，没穿上衣更 凸显。</li>
     <!--EN: It was a moment of unguarded charm. {OBSERVED_nameShortPossessive} bare chest was endearing.-->
-    <li>It was a moment of unguarded charm. {OBSERVED_nameShortPossessive} bare chest was endearing.</li>
+    <li>不经意间透出魅力。{OBSERVED_nameShortPossessive}裸露胸膛令人心软。</li>
     <!--EN: The view was excellent. I wouldn't mind seeing that again.-->
-    <li>The view was excellent. I wouldn't mind seeing that again.</li>
+    <li>视野极佳，不介意再看一次。</li>
     <!--EN: There's a certain honesty in sleeping bare-chested, and on {OBSERVED_nameShort}, it looked good.-->
-    <li>There's a certain honesty in sleeping bare-chested, and on {OBSERVED_nameShort}, it looked good.</li>
+    <li>裸胸而眠有种坦诚，在{OBSERVED_nameShort}身上很好看。</li>
   </iSaw_Asleep_Topless_Unisex_Positive.opinionTexts>
 </LanguageData>

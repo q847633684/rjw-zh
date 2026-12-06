@@ -1,63 +1,63 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Remove the infection with a medical operation using regular medicine.-->
-  <RemoveBoobitis.description>Remove the infection with a medical operation using regular medicine.</RemoveBoobitis.description>
+  <RemoveBoobitis.description>用普通药物进行医疗手术移除感染。</RemoveBoobitis.description>
   <!--EN: Treating boobitis.-->
-  <RemoveBoobitis.jobString>Treating boobitis.</RemoveBoobitis.jobString>
+  <RemoveBoobitis.jobString>正在治疗boobitis。</RemoveBoobitis.jobString>
   <!--EN: treat boobitis-->
-  <RemoveBoobitis.label>treat boobitis</RemoveBoobitis.label>
+  <RemoveBoobitis.label>治疗boobitis</RemoveBoobitis.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
-  <RemoveFibrousMechaniteStrain.description>Remove the infection with a medical operation using herbal medicine.</RemoveFibrousMechaniteStrain.description>
+  <RemoveFibrousMechaniteStrain.description>用草药进行医疗手术移除感染。</RemoveFibrousMechaniteStrain.description>
   <!--EN: Treating fibrous mechanites.-->
-  <RemoveFibrousMechaniteStrain.jobString>Treating fibrous mechanites.</RemoveFibrousMechaniteStrain.jobString>
+  <RemoveFibrousMechaniteStrain.jobString>正在治疗fibrous 机械液。</RemoveFibrousMechaniteStrain.jobString>
   <!--EN: treat fibrous mechanites-->
-  <RemoveFibrousMechaniteStrain.label>treat fibrous mechanites</RemoveFibrousMechaniteStrain.label>
+  <RemoveFibrousMechaniteStrain.label>治疗fibrous 机械液</RemoveFibrousMechaniteStrain.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
-  <RemoveHumpshroomBreastInfection.description>Remove the infection with a medical operation using herbal medicine.</RemoveHumpshroomBreastInfection.description>
+  <RemoveHumpshroomBreastInfection.description>用草药进行医疗手术移除感染。</RemoveHumpshroomBreastInfection.description>
   <!--EN: Treating humpshroom infection (breasts).-->
-  <RemoveHumpshroomBreastInfection.jobString>Treating humpshroom infection (breasts).</RemoveHumpshroomBreastInfection.jobString>
+  <RemoveHumpshroomBreastInfection.jobString>正在治疗驼峰菇 infection (breasts)。</RemoveHumpshroomBreastInfection.jobString>
   <!--EN: treat humpshroom infection (breasts)-->
-  <RemoveHumpshroomBreastInfection.label>treat humpshroom infection (breasts)</RemoveHumpshroomBreastInfection.label>
+  <RemoveHumpshroomBreastInfection.label>治疗驼峰菇 infection (breasts)</RemoveHumpshroomBreastInfection.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
-  <RemoveHumpshroomInfection.description>Remove the infection with a medical operation using herbal medicine.</RemoveHumpshroomInfection.description>
+  <RemoveHumpshroomInfection.description>用草药进行医疗手术移除感染。</RemoveHumpshroomInfection.description>
   <!--EN: Treating humpshroom infection (cock and balls).-->
-  <RemoveHumpshroomInfection.jobString>Treating humpshroom infection (cock and balls).</RemoveHumpshroomInfection.jobString>
+  <RemoveHumpshroomInfection.jobString>正在治疗驼峰菇 infection (cock and balls)。</RemoveHumpshroomInfection.jobString>
   <!--EN: treat humpshroom infection (cock and balls)-->
-  <RemoveHumpshroomInfection.label>treat humpshroom infection (cock and balls)</RemoveHumpshroomInfection.label>
+  <RemoveHumpshroomInfection.label>治疗驼峰菇 infection (cock and balls)</RemoveHumpshroomInfection.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
-  <RemoveMuscleParasiteInfestation.description>Remove the infection with a medical operation using herbal medicine.</RemoveMuscleParasiteInfestation.description>
+  <RemoveMuscleParasiteInfestation.description>用草药进行医疗手术移除感染。</RemoveMuscleParasiteInfestation.description>
   <!--EN: Treating muscle parasites.-->
-  <RemoveMuscleParasiteInfestation.jobString>Treating muscle parasites.</RemoveMuscleParasiteInfestation.jobString>
+  <RemoveMuscleParasiteInfestation.jobString>正在治疗muscle 寄生虫。</RemoveMuscleParasiteInfestation.jobString>
   <!--EN: treat muscle parasites-->
-  <RemoveMuscleParasiteInfestation.label>treat muscle parasites</RemoveMuscleParasiteInfestation.label>
+  <RemoveMuscleParasiteInfestation.label>治疗muscle 寄生虫</RemoveMuscleParasiteInfestation.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
-  <RemoveSensoryMechaniteStrain.description>Remove the infection with a medical operation using herbal medicine.</RemoveSensoryMechaniteStrain.description>
+  <RemoveSensoryMechaniteStrain.description>用草药进行医疗手术移除感染。</RemoveSensoryMechaniteStrain.description>
   <!--EN: Treating sensory mechanites.-->
-  <RemoveSensoryMechaniteStrain.jobString>Treating sensory mechanites.</RemoveSensoryMechaniteStrain.jobString>
+  <RemoveSensoryMechaniteStrain.jobString>正在治疗sensory 机械液。</RemoveSensoryMechaniteStrain.jobString>
   <!--EN: treat sensory mechanites-->
-  <RemoveSensoryMechaniteStrain.label>treat sensory mechanites</RemoveSensoryMechaniteStrain.label>
+  <RemoveSensoryMechaniteStrain.label>治疗sensory 机械液</RemoveSensoryMechaniteStrain.label>
   <!--EN: Remove the infestation with a medical operation using herbal medicine.-->
-  <RemoveWombHumpshroomInfestation.description>Remove the infestation with a medical operation using herbal medicine.</RemoveWombHumpshroomInfestation.description>
+  <RemoveWombHumpshroomInfestation.description>用草药医疗手术移除寄生。</RemoveWombHumpshroomInfestation.description>
   <!--EN: Treating womb humpshroom infestation.-->
-  <RemoveWombHumpshroomInfestation.jobString>Treating womb humpshroom infestation.</RemoveWombHumpshroomInfestation.jobString>
+  <RemoveWombHumpshroomInfestation.jobString>正在治疗子宫 驼峰菇 infestation。</RemoveWombHumpshroomInfestation.jobString>
   <!--EN: treat womb humpshroom infestation-->
-  <RemoveWombHumpshroomInfestation.label>treat womb humpshroom infestation</RemoveWombHumpshroomInfestation.label>
+  <RemoveWombHumpshroomInfestation.label>治疗子宫 驼峰菇 infestation</RemoveWombHumpshroomInfestation.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
-  <RemoveWormInfestationGuts.description>Remove the infection with a medical operation using herbal medicine.</RemoveWormInfestationGuts.description>
+  <RemoveWormInfestationGuts.description>用草药进行医疗手术移除感染。</RemoveWormInfestationGuts.description>
   <!--EN: Treating gut worms.-->
-  <RemoveWormInfestationGuts.jobString>Treating gut worms.</RemoveWormInfestationGuts.jobString>
+  <RemoveWormInfestationGuts.jobString>正在治疗gut 蠕虫。</RemoveWormInfestationGuts.jobString>
   <!--EN: treat gut worms-->
-  <RemoveWormInfestationGuts.label>treat gut worms</RemoveWormInfestationGuts.label>
+  <RemoveWormInfestationGuts.label>治疗gut 蠕虫</RemoveWormInfestationGuts.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
-  <RemoveWormInfestationTesticles.description>Remove the infection with a medical operation using herbal medicine.</RemoveWormInfestationTesticles.description>
+  <RemoveWormInfestationTesticles.description>用草药进行医疗手术移除感染。</RemoveWormInfestationTesticles.description>
   <!--EN: Treating testicle worms.-->
-  <RemoveWormInfestationTesticles.jobString>Treating testicle worms.</RemoveWormInfestationTesticles.jobString>
+  <RemoveWormInfestationTesticles.jobString>正在治疗睾丸 蠕虫。</RemoveWormInfestationTesticles.jobString>
   <!--EN: treat testicle worms-->
-  <RemoveWormInfestationTesticles.label>treat testicle worms</RemoveWormInfestationTesticles.label>
+  <RemoveWormInfestationTesticles.label>治疗睾丸 蠕虫</RemoveWormInfestationTesticles.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
-  <RemoveWormInfestationWomb.description>Remove the infection with a medical operation using herbal medicine.</RemoveWormInfestationWomb.description>
+  <RemoveWormInfestationWomb.description>用草药进行医疗手术移除感染。</RemoveWormInfestationWomb.description>
   <!--EN: Treating womb worms.-->
-  <RemoveWormInfestationWomb.jobString>Treating womb worms.</RemoveWormInfestationWomb.jobString>
+  <RemoveWormInfestationWomb.jobString>正在治疗子宫 蠕虫。</RemoveWormInfestationWomb.jobString>
   <!--EN: treat womb worms-->
-  <RemoveWormInfestationWomb.label>treat womb worms</RemoveWormInfestationWomb.label>
+  <RemoveWormInfestationWomb.label>治疗子宫 蠕虫</RemoveWormInfestationWomb.label>
 </LanguageData>

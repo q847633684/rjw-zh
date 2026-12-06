@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: My testicles are being strangled and there's nothing I can do.-->
-  <Elastration.stages.0.description>My testicles are being strangled and there's nothing I can do.</Elastration.stages.0.description>
+  <Elastration.stages.0.description>我的睾丸被勒紧，我无能为力。</Elastration.stages.0.description>
   <!--EN: elastrated (fresh)-->
-  <Elastration.stages.0.label>elastrated (fresh)</Elastration.stages.0.label>
+  <Elastration.stages.0.label>去势环（新发）</Elastration.stages.0.label>
   <!--EN: My balls are swollen and throbbing.-->
-  <Elastration.stages.1.description>My balls are swollen and throbbing.</Elastration.stages.1.description>
+  <Elastration.stages.1.description>我的睾丸又肿又跳。</Elastration.stages.1.description>
   <!--EN: elastrated (swelling)-->
-  <Elastration.stages.1.label>elastrated (swelling)</Elastration.stages.1.label>
+  <Elastration.stages.1.label>去势环（肿胀）</Elastration.stages.1.label>
   <!--EN: I can feel them dying.-->
-  <Elastration.stages.2.description>I can feel them dying.</Elastration.stages.2.description>
+  <Elastration.stages.2.description>我能感觉到它们在死去。</Elastration.stages.2.description>
   <!--EN: elastrated (dying)-->
-  <Elastration.stages.2.label>elastrated (dying)</Elastration.stages.2.label>
+  <Elastration.stages.2.label>去势环（濒死）</Elastration.stages.2.label>
   <!--EN: They're just... dead weight now.-->
-  <Elastration.stages.3.description>They're just... dead weight now.</Elastration.stages.3.description>
+  <Elastration.stages.3.description>它们现在只是……死重量。</Elastration.stages.3.description>
   <!--EN: elastrated (necrotic)-->
-  <Elastration.stages.3.label>elastrated (necrotic)</Elastration.stages.3.label>
+  <Elastration.stages.3.label>去势环（坏死）</Elastration.stages.3.label>
   <!--EN: My testicles are being strangled and there's nothing I can do.-->
-  <Elastration_Masochist.stages.0.description>My testicles are being strangled and there's nothing I can do.</Elastration_Masochist.stages.0.description>
+  <Elastration_Masochist.stages.0.description>我的睾丸被勒紧，我无能为力。</Elastration_Masochist.stages.0.description>
   <!--EN: elastrated (fresh)-->
-  <Elastration_Masochist.stages.0.label>elastrated (fresh)</Elastration_Masochist.stages.0.label>
+  <Elastration_Masochist.stages.0.label>去势环（新发）</Elastration_Masochist.stages.0.label>
   <!--EN: My balls are swollen and throbbing.-->
-  <Elastration_Masochist.stages.1.description>My balls are swollen and throbbing.</Elastration_Masochist.stages.1.description>
+  <Elastration_Masochist.stages.1.description>我的睾丸又肿又跳。</Elastration_Masochist.stages.1.description>
   <!--EN: elastrated (swelling)-->
-  <Elastration_Masochist.stages.1.label>elastrated (swelling)</Elastration_Masochist.stages.1.label>
+  <Elastration_Masochist.stages.1.label>去势环（肿胀）</Elastration_Masochist.stages.1.label>
   <!--EN: I can feel them dying.-->
-  <Elastration_Masochist.stages.2.description>I can feel them dying.</Elastration_Masochist.stages.2.description>
+  <Elastration_Masochist.stages.2.description>我能感觉到它们在死去。</Elastration_Masochist.stages.2.description>
   <!--EN: elastrated (dying)-->
-  <Elastration_Masochist.stages.2.label>elastrated (dying)</Elastration_Masochist.stages.2.label>
+  <Elastration_Masochist.stages.2.label>去势环（濒死）</Elastration_Masochist.stages.2.label>
   <!--EN: They're just... dead weight now.-->
-  <Elastration_Masochist.stages.3.description>They're just... dead weight now.</Elastration_Masochist.stages.3.description>
+  <Elastration_Masochist.stages.3.description>它们现在只是……死重量。</Elastration_Masochist.stages.3.description>
   <!--EN: elastrated (necrotic)-->
-  <Elastration_Masochist.stages.3.label>elastrated (necrotic)</Elastration_Masochist.stages.3.label>
+  <Elastration_Masochist.stages.3.label>去势环（坏死）</Elastration_Masochist.stages.3.label>
   <!--EN: Almost healed now.-->
-  <RecoveringFromElastrationMild.stages.2.description>Almost healed now.</RecoveringFromElastrationMild.stages.2.description>
+  <RecoveringFromElastrationMild.stages.2.description>几乎痊愈。</RecoveringFromElastrationMild.stages.2.description>
   <!--EN: recovering from elastration-->
-  <RecoveringFromElastrationMild.stages.2.label>recovering from elastration</RecoveringFromElastrationMild.stages.2.label>
+  <RecoveringFromElastrationMild.stages.2.label>正在从去势环恢复</RecoveringFromElastrationMild.stages.2.label>
   <!--EN: Still tender, but getting better.-->
-  <RecoveringFromElastrationModerate.stages.1.description>Still tender, but getting better.</RecoveringFromElastrationModerate.stages.1.description>
+  <RecoveringFromElastrationModerate.stages.1.description>仍触痛，但在好转。</RecoveringFromElastrationModerate.stages.1.description>
   <!--EN: recovering from elastration-->
-  <RecoveringFromElastrationModerate.stages.1.label>recovering from elastration</RecoveringFromElastrationModerate.stages.1.label>
+  <RecoveringFromElastrationModerate.stages.1.label>正在从去势环恢复</RecoveringFromElastrationModerate.stages.1.label>
   <!--EN: Sore and swollen down there.-->
-  <RecoveringFromElastrationSevere.stages.0.description>Sore and swollen down there.</RecoveringFromElastrationSevere.stages.0.description>
+  <RecoveringFromElastrationSevere.stages.0.description>下面又痛又肿。</RecoveringFromElastrationSevere.stages.0.description>
   <!--EN: recovering from elastration-->
-  <RecoveringFromElastrationSevere.stages.0.label>recovering from elastration</RecoveringFromElastrationSevere.stages.0.label>
+  <RecoveringFromElastrationSevere.stages.0.label>正在从去势环恢复</RecoveringFromElastrationSevere.stages.0.label>
 </LanguageData>

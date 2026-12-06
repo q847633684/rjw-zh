@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Gonads have been removed.-->
-  <Neutered.description>Gonads have been removed.</Neutered.description>
+  <Neutered.description>性腺已被移除。</Neutered.description>
   <!--EN: Neutered-->
-  <Neutered.label>Neutered</Neutered.label>
+  <Neutered.label>已阉</Neutered.label>
   <!--EN: fresh-->
-  <Neutered.stages.0.label>fresh</Neutered.stages.0.label>
+  <Neutered.stages.0.label>新鲜的</Neutered.stages.0.label>
   <!--EN: adjusting-->
-  <Neutered.stages.1.label>adjusting</Neutered.stages.1.label>
+  <Neutered.stages.1.label>适应中</Neutered.stages.1.label>
   <!--EN: accepting-->
-  <Neutered.stages.2.label>accepting</Neutered.stages.2.label>
+  <Neutered.stages.2.label>接受中</Neutered.stages.2.label>
   <!--EN: accepted-->
-  <Neutered.stages.3.label>accepted</Neutered.stages.3.label>
+  <Neutered.stages.3.label>认同</Neutered.stages.3.label>
 </LanguageData>

@@ -4,132 +4,132 @@
   <iSaw_Asleep_Bottomless_Unisex_Negative.label>iSaw_Asleep_Bottomless_Unisex_(Negative)</iSaw_Asleep_Bottomless_Unisex_Negative.label>
   <iSaw_Asleep_Bottomless_Unisex_Negative.opinionTexts>
     <!--EN: Does {OBSERVED_pronoun} have to sleep like that? Put some pants on, for crying out loud.-->
-    <li>Does {OBSERVED_pronoun} have to sleep like that? Put some pants on, for crying out loud.</li>
+    <li>{OBSERVED_pronoun}非得那样睡吗？拜托穿上裤子。</li>
     <!--EN: The sight of {OBSERVED_nameShortPossessive} bare crotch was rather unpleasant.-->
-    <li>The sight of {OBSERVED_nameShortPossessive} bare crotch was rather unpleasant.</li>
+    <li>看见{OBSERVED_nameShortPossessive}裸露胯部相当不快。</li>
     <!--EN: I was irritated by the lack of decorum. Sleeping bottomless is just improper.-->
-    <li>I was irritated by the lack of decorum. Sleeping bottomless is just improper.</li>
+    <li>睡觉光屁股，太没规矩，惹人心烦。</li>
     <!--EN: It was an unwelcome sight. I have no desire to see {OBSERVED_nameShortPossessive} exposed genitals.-->
-    <li>It was an unwelcome sight. I have no desire to see {OBSERVED_nameShortPossessive} exposed genitals.</li>
+    <li>不受欢迎的景象。我不想看{OBSERVED_nameShortPossessive}暴露的生殖器。</li>
     <!--EN: I found the sight of {OBSERVED_nameShortPossessive} bare lower half to be off-putting.-->
-    <li>I found the sight of {OBSERVED_nameShortPossessive} bare lower half to be off-putting.</li>
+    <li>我觉得{OBSERVED_nameShortPossessive}裸露下半身令人反感。</li>
     <!--EN: It's a matter of basic decency. They should cover themselves.-->
-    <li>It's a matter of basic decency. They should cover themselves.</li>
+    <li>这是基本体统的问题。他们该把身体遮住。</li>
     <!--EN: The sight was crude and made me feel uncomfortable.-->
-    <li>The sight was crude and made me feel uncomfortable.</li>
+    <li>这景象粗俗，让我不适。</li>
     <!--EN: I felt my lip curl in distaste. It was not a pleasant thing to see.-->
-    <li>I felt my lip curl in distaste. It was not a pleasant thing to see.</li>
+    <li>我嫌弃地撇嘴。不是好东西可看。</li>
     <!--EN: Why would someone sleep so exposed? It's just asking for trouble.-->
-    <li>Why would someone sleep so exposed? It's just asking for trouble.</li>
+    <li>谁睡觉露那么多？简直自找麻烦。</li>
     <!--EN: I was annoyed by the casual display of flesh. It's inconsiderate to everyone else.-->
-    <li>I was annoyed by the casual display of flesh. It's inconsiderate to everyone else.</li>
+    <li>裸露皮肉随手乱丢，惹人烦，也太不顾旁人。</li>
     <!--EN: The sight of {OBSERVED_nameShortPossessive} bare genitals was an unwelcome distraction from my work.-->
-    <li>The sight of {OBSERVED_nameShortPossessive} bare genitals was an unwelcome distraction from my work.</li>
+    <li>看见{OBSERVED_nameShortPossessive}裸露生殖器搅扰工作，令人不快。</li>
     <!--EN: I wish I hadn't seen that. It was a rather gross and unnecessary sight.-->
-    <li>I wish I hadn't seen that. It was a rather gross and unnecessary sight.</li>
+    <li>但愿没看见那个。那景象既恶心又多余。</li>
     <!--EN: That's just not right. It's a breach of the social contract we have here.-->
-    <li>That's just not right. It's a breach of the social contract we have here.</li>
+    <li>这不对劲。违背了我们在这儿的默契。</li>
     <!--EN: I was unimpressed by the lack of modesty. It shows a real lack of self-awareness.-->
-    <li>I was unimpressed by the lack of modesty. It shows a real lack of self-awareness.</li>
+    <li>对缺德不为所动。足见自知之缺。</li>
     <!--EN: The sight filled me with a sense of unease. It was just... wrong to see that.-->
-    <li>The sight filled me with a sense of unease. It was just... wrong to see that.</li>
+    <li>这景象让我不安，看见那个……就是不对。</li>
     <!--EN: I averted my eyes, but the unpleasant image of their exposed parts lingered.-->
-    <li>I averted my eyes, but the unpleasant image of their exposed parts lingered.</li>
+    <li>我移开视线，可他们暴露部位的不快画面挥之不去。</li>
     <!--EN: It was a slovenly and graceless way to sleep. I lost a little respect for {OBSERVED_objective}.-->
-    <li>It was a slovenly and graceless way to sleep. I lost a little respect for {OBSERVED_objective}.</li>
+    <li>睡觉这么邋遢、毫无体面，我对{OBSERVED_objective}稍稍失了敬意。</li>
     <!--EN: The sight soured my mood for the rest of the day. It was an unpleasant discovery.-->
-    <li>The sight soured my mood for the rest of the day. It was an unpleasant discovery.</li>
+    <li>这景象败坏我一整天心情，不愉快的发现。</li>
     <!--EN: I felt my personal space was violated by the sight of their bare crotch.-->
-    <li>I felt my personal space was violated by the sight of their bare crotch.</li>
+    <li>觉得个人空间被侵犯——看见他们裸露胯间。</li>
     <!--EN: It was a pathetic display. A person of {OBSERVED_ageBiologicalYears} should have more self-respect.-->
-    <li>It was a pathetic display. A person of {OBSERVED_ageBiologicalYears} should have more self-respect.</li>
+    <li>可悲的做派。{OBSERVED_ageBiologicalYears}岁的人该更自重。</li>
   </iSaw_Asleep_Bottomless_Unisex_Negative.opinionTexts>
   <!--EN: iSaw_Asleep_Bottomless_Unisex_(Neutral)-->
   <iSaw_Asleep_Bottomless_Unisex_Neutral.label>iSaw_Asleep_Bottomless_Unisex_(Neutral)</iSaw_Asleep_Bottomless_Unisex_Neutral.label>
   <iSaw_Asleep_Bottomless_Unisex_Neutral.opinionTexts>
     <!--EN: I noted that {OBSERVED_nameShort} was sleeping without lower garments. Genitals were visible.-->
-    <li>I noted that {OBSERVED_nameShort} was sleeping without lower garments. Genitals were visible.</li>
+    <li>我注意到{OBSERVED_nameShort}睡觉没穿下装，生殖器可见。</li>
     <!--EN: {OBSERVED_nameShort} was bottomless. This is a fact.-->
-    <li>{OBSERVED_nameShort} was bottomless. This is a fact.</li>
+    <li>{OBSERVED_nameShort}下身赤裸。这是事实。</li>
     <!--EN: I observed {OBSERVED_nameShort} sleeping in a bottomless state.-->
-    <li>I observed {OBSERVED_nameShort} sleeping in a bottomless state.</li>
+    <li>我观察{OBSERVED_nameShort}下身赤裸睡觉。</li>
     <!--EN: My eyes passed over {OBSERVED_nameShortPossessive} bare lower body. I had no particular reaction.-->
-    <li>My eyes passed over {OBSERVED_nameShortPossessive} bare lower body. I had no particular reaction.</li>
+    <li>目光掠过{OBSERVED_nameShortPossessive}裸露下半身。无特别反应。</li>
     <!--EN: The subject was not wearing pants or underwear. This was recorded.-->
-    <li>The subject was not wearing pants or underwear. This was recorded.</li>
+    <li>对象未穿裤或内裤，已记录。</li>
     <!--EN: {OBSERVED_nameShort} was bare from the waist down. It was an observation.-->
-    <li>{OBSERVED_nameShort} was bare from the waist down. It was an observation.</li>
+    <li>{OBSERVED_nameShort}腰部以下赤裸。只是观察。</li>
     <!--EN: I am aware that {OBSERVED_nameShortPossessive} genitals are currently exposed.-->
-    <li>I am aware that {OBSERVED_nameShortPossessive} genitals are currently exposed.</li>
+    <li>我知道{OBSERVED_nameShortPossessive}性器目前暴露。</li>
     <!--EN: I saw {OBSERVED_nameShortPossessive} crotch. It is a part of their body.-->
-    <li>I saw {OBSERVED_nameShortPossessive} crotch. It is a part of their body.</li>
+    <li>我看见{OBSERVED_nameShortPossessive}裆部。是他们身体的一部分。</li>
     <!--EN: The visual data of a bottomless, sleeping {OBSERVED_nameShort} was processed.-->
-    <li>The visual data of a bottomless, sleeping {OBSERVED_nameShort} was processed.</li>
+    <li>已处理裸睡、下身无遮的{OBSERVED_nameShort}的视觉数据。</li>
     <!--EN: It appears {OBSERVED_nameShort} sleeps without pants. That is their choice.-->
-    <li>It appears {OBSERVED_nameShort} sleeps without pants. That is their choice.</li>
+    <li>看来{OBSERVED_nameShort}睡觉不穿裤子。那是{OBSERVED_pronoun}的选择。</li>
     <!--EN: I registered the sight of {OBSERVED_nameShortPossessive} bare genitals and continued my duties.-->
-    <li>I registered the sight of {OBSERVED_nameShortPossessive} bare genitals and continued my duties.</li>
+    <li>我瞥见{OBSERVED_nameShortPossessive}裸露私处，继续职责。</li>
     <!--EN: A glance confirmed {OBSERVED_nameShort} was bottomless. No further action required.-->
-    <li>A glance confirmed {OBSERVED_nameShort} was bottomless. No further action required.</li>
+    <li>一瞥确认{OBSERVED_nameShort}下身赤裸，无需进一步行动。</li>
     <!--EN: I took note of {OBSERVED_nameShortPossessive} state of partial undress. It was unremarkable.-->
-    <li>I took note of {OBSERVED_nameShortPossessive} state of partial undress. It was unremarkable.</li>
+    <li>我记下{OBSERVED_nameShortPossessive}半裸状态：平平无奇。</li>
     <!--EN: My route took me past a sleeping, bottomless {OBSERVED_nameShort}. I did not alter my course.-->
-    <li>My route took me past a sleeping, bottomless {OBSERVED_nameShort}. I did not alter my course.</li>
+    <li>我路线经过熟睡下身无遮的{OBSERVED_nameShort}。未改道。</li>
     <!--EN: I have seen {OBSERVED_nameShortPossessive} genitals. This information is now part of my knowledge base.-->
-    <li>I have seen {OBSERVED_nameShortPossessive} genitals. This information is now part of my knowledge base.</li>
+    <li>我见过{OBSERVED_nameShortPossessive}生殖器，这条信息已写入知识库。</li>
     <!--EN: The lack of lower clothing on {OBSERVED_nameShort} was noted.-->
-    <li>The lack of lower clothing on {OBSERVED_nameShort} was noted.</li>
+    <li>注意到{OBSERVED_nameShort}下身没穿衣。</li>
     <!--EN: It is a fact that {OBSERVED_nameShort} is currently bottomless.-->
-    <li>It is a fact that {OBSERVED_nameShort} is currently bottomless.</li>
+    <li>事实是{OBSERVED_nameShort}当下下身赤裸。</li>
     <!--EN: I witnessed {OBSERVED_nameShort} sleeping without pants. It was a neutral event.-->
-    <li>I witnessed {OBSERVED_nameShort} sleeping without pants. It was a neutral event.</li>
+    <li>目睹{OBSERVED_nameShort}不穿裤子睡觉。中性事件。</li>
     <!--EN: My attention was briefly on {OBSERVED_nameShortPossessive} bare crotch before I moved on.-->
-    <li>My attention was briefly on {OBSERVED_nameShortPossessive} bare crotch before I moved on.</li>
+    <li>我的注意力短暂停在{OBSERVED_nameShortPossessive}裸露胯间上，随即离开。</li>
     <!--EN: The observation of {OBSERVED_nameShortPossessive} bottomlessness has been logged.-->
-    <li>The observation of {OBSERVED_nameShortPossessive} bottomlessness has been logged.</li>
+    <li>已记录观察到{OBSERVED_nameShortPossessive}下身赤裸。</li>
   </iSaw_Asleep_Bottomless_Unisex_Neutral.opinionTexts>
   <!--EN: iSaw_Asleep_Bottomless_Unisex_(Positive)-->
   <iSaw_Asleep_Bottomless_Unisex_Positive.label>iSaw_Asleep_Bottomless_Unisex_(Positive)</iSaw_Asleep_Bottomless_Unisex_Positive.label>
   <iSaw_Asleep_Bottomless_Unisex_Positive.opinionTexts>
     <!--EN: I saw {OBSERVED_nameShort} sleeping bottomless. The sight of {OBSERVED_possessive} exposed genitals was a pleasant surprise.-->
-    <li>I saw {OBSERVED_nameShort} sleeping bottomless. The sight of {OBSERVED_possessive} exposed genitals was a pleasant surprise.</li>
+    <li>我看见{OBSERVED_nameShort}下身赤裸睡觉。{OBSERVED_possessive}外露私处是宜人惊喜。</li>
     <!--EN: The view of {OBSERVED_nameShortPossessive} bare lower body was quite appealing.-->
-    <li>The view of {OBSERVED_nameShortPossessive} bare lower body was quite appealing.</li>
+    <li>望见{OBSERVED_nameShortPossessive}裸露下半身，颇为养眼。</li>
     <!--EN: There was a certain charm to seeing {OBSERVED_nameShort} so unguarded and exposed.-->
-    <li>There was a certain charm to seeing {OBSERVED_nameShort} so unguarded and exposed.</li>
+    <li>见{OBSERVED_nameShort}如此无防备、暴露，有种别样魅力。</li>
     <!--EN: I found myself admiring the view. {OBSERVED_nameShortPossessive} bottomless slumber was a beautiful thing.-->
-    <li>I found myself admiring the view. {OBSERVED_nameShortPossessive} bottomless slumber was a beautiful thing.</li>
+    <li>我不禁欣赏这景色。{OBSERVED_nameShortPossessive}下身精光的睡眠很美。</li>
     <!--EN: A thrill of excitement went through me at the sight of {OBSERVED_possessive} bare crotch.-->
-    <li>A thrill of excitement went through me at the sight of {OBSERVED_possessive} bare crotch.</li>
+    <li>看见{OBSERVED_possessive}裸露裆部，兴奋战栗穿过我。</li>
     <!--EN: The sight was intimate and captivating. I appreciated the moment.-->
-    <li>The sight was intimate and captivating. I appreciated the moment.</li>
+    <li>这景象亲密迷人，我欣赏此刻。</li>
     <!--EN: {OBSERVED_nameShortPossessive} exposed genitals were a testament to natural beauty.-->
-    <li>{OBSERVED_nameShortPossessive} exposed genitals were a testament to natural beauty.</li>
+    <li>{OBSERVED_nameShortPossessive}暴露的性器是自然之美的证明。</li>
     <!--EN: I felt a warm feeling seeing {OBSERVED_nameShort} so comfortable and free.-->
-    <li>I felt a warm feeling seeing {OBSERVED_nameShort} so comfortable and free.</li>
+    <li>看见{OBSERVED_nameShort}如此自在舒展，心里一暖。</li>
     <!--EN: The sight sparked my imagination. {OBSERVED_possessive} bareness was very alluring.-->
-    <li>The sight sparked my imagination. {OBSERVED_possessive} bareness was very alluring.</li>
+    <li>这景象撩动想象，{OBSERVED_possessive}赤裸非常诱人。</li>
     <!--EN: It was a privilege to witness such a private and beautiful moment.-->
-    <li>It was a privilege to witness such a private and beautiful moment.</li>
+    <li>能目睹如此私密又美好的时刻，是种荣幸。</li>
     <!--EN: I was mesmerized by the sight of {OBSERVED_possessive} bare buttocks and genitals.-->
-    <li>I was mesmerized by the sight of {OBSERVED_possessive} bare buttocks and genitals.</li>
+    <li>我为{OBSERVED_possessive}光臀与私处迷住。</li>
     <!--EN: The curve of {OBSERVED_nameShortPossessive} hips and the promise of what lay between {OBSERVED_possessive} legs was a fantastic view.-->
-    <li>The curve of {OBSERVED_nameShortPossessive} hips and the promise of what lay between {OBSERVED_possessive} legs was a fantastic view.</li>
+    <li>{OBSERVED_nameShortPossessive}髋部曲线与两腿之间的期待，视野绝妙。</li>
     <!--EN: I couldn't help but enjoy the sight of {OBSERVED_possessive} exposed lower half.-->
-    <li>I couldn't help but enjoy the sight of {OBSERVED_possessive} exposed lower half.</li>
+    <li>我忍不住享受{OBSERVED_possessive}暴露下半身景致。</li>
     <!--EN: A powerful and raw display of vulnerability. It was strangely attractive.-->
-    <li>A powerful and raw display of vulnerability. It was strangely attractive.</li>
+    <li>原始而强烈的脆弱展示，奇怪的是颇有吸引力。</li>
     <!--EN: The image of {OBSERVED_nameShortPossessive} bare crotch is one I will happily remember.-->
-    <li>The image of {OBSERVED_nameShortPossessive} bare crotch is one I will happily remember.</li>
+    <li>{OBSERVED_nameShortPossessive}裸露胯部的画面我会乐意记住。</li>
     <!--EN: It was a beautiful composition of flesh and shadow.-->
-    <li>It was a beautiful composition of flesh and shadow.</li>
+    <li>那是肉与影交织的优美构图。</li>
     <!--EN: The sight was a delightful discovery that made my day better.-->
-    <li>The sight was a delightful discovery that made my day better.</li>
+    <li>这景象是令人愉快的发现，让这一天更好。</li>
     <!--EN: I lingered for a moment, appreciating the fine view {OBSERVED_pronoun} presented.-->
-    <li>I lingered for a moment, appreciating the fine view {OBSERVED_pronoun} presented.</li>
+    <li>我驻足片刻，欣赏{OBSERVED_pronoun}呈现的景致。</li>
     <!--EN: There's an honesty to sleeping bottomless that I find very attractive.-->
-    <li>There's an honesty to sleeping bottomless that I find very attractive.</li>
+    <li>下身无遮而眠的坦诚很吸引我。</li>
     <!--EN: A perfect moment of quiet sensuality. I felt lucky to see it.-->
-    <li>A perfect moment of quiet sensuality. I felt lucky to see it.</li>
+    <li>安静感性的完美一刻，能看见真是幸运。</li>
   </iSaw_Asleep_Bottomless_Unisex_Positive.opinionTexts>
 </LanguageData>

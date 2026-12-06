@@ -3,41 +3,41 @@
   <!--EN: A testicle that has been ruined. It is as big as it was, but it adds nothing to fertility and is left out of the roll for the species of a child. It cannot be taken out as an organ.-->
   <RuinedTesticles.description>A testicle that has been ruined. It is as big as it was, but it adds nothing to fertility and is left out of the roll for the species of a child. It cannot be taken out as an organ.</RuinedTesticles.description>
   <!--EN: ruined testicle-->
-  <RuinedTesticles.label>ruined testicle</RuinedTesticles.label>
+  <RuinedTesticles.label>ruined 睾丸</RuinedTesticles.label>
   <!--EN: a ruined testicle-->
-  <RuinedTesticles.labelNoun>a ruined testicle</RuinedTesticles.labelNoun>
+  <RuinedTesticles.labelNoun>a ruined 睾丸</RuinedTesticles.labelNoun>
   <!--EN: Micro-->
-  <RuinedTesticles.stages.0.label>Micro</RuinedTesticles.stages.0.label>
+  <RuinedTesticles.stages.0.label>微型</RuinedTesticles.stages.0.label>
   <!--EN: Small-->
-  <RuinedTesticles.stages.1.label>Small</RuinedTesticles.stages.1.label>
+  <RuinedTesticles.stages.1.label>偏小</RuinedTesticles.stages.1.label>
   <!--EN: Cataclysmic-->
-  <RuinedTesticles.stages.10.label>Cataclysmic</RuinedTesticles.stages.10.label>
+  <RuinedTesticles.stages.10.label>灾变</RuinedTesticles.stages.10.label>
   <!--EN: Apocalyptic-->
-  <RuinedTesticles.stages.11.label>Apocalyptic</RuinedTesticles.stages.11.label>
+  <RuinedTesticles.stages.11.label>末世</RuinedTesticles.stages.11.label>
   <!--EN: Leviathan-->
-  <RuinedTesticles.stages.12.label>Leviathan</RuinedTesticles.stages.12.label>
+  <RuinedTesticles.stages.12.label>利维坦</RuinedTesticles.stages.12.label>
   <!--EN: Kaiju-->
-  <RuinedTesticles.stages.13.label>Kaiju</RuinedTesticles.stages.13.label>
+  <RuinedTesticles.stages.13.label>怪兽</RuinedTesticles.stages.13.label>
   <!--EN: Mythic-->
-  <RuinedTesticles.stages.14.label>Mythic</RuinedTesticles.stages.14.label>
+  <RuinedTesticles.stages.14.label>神话</RuinedTesticles.stages.14.label>
   <!--EN: Celestial-->
-  <RuinedTesticles.stages.15.label>Celestial</RuinedTesticles.stages.15.label>
+  <RuinedTesticles.stages.15.label>天界</RuinedTesticles.stages.15.label>
   <!--EN: Cosmic-->
-  <RuinedTesticles.stages.16.label>Cosmic</RuinedTesticles.stages.16.label>
+  <RuinedTesticles.stages.16.label>宇宙</RuinedTesticles.stages.16.label>
   <!--EN: Average-->
-  <RuinedTesticles.stages.2.label>Average</RuinedTesticles.stages.2.label>
+  <RuinedTesticles.stages.2.label>中等</RuinedTesticles.stages.2.label>
   <!--EN: Large-->
-  <RuinedTesticles.stages.3.label>Large</RuinedTesticles.stages.3.label>
+  <RuinedTesticles.stages.3.label>偏大</RuinedTesticles.stages.3.label>
   <!--EN: Huge-->
-  <RuinedTesticles.stages.4.label>Huge</RuinedTesticles.stages.4.label>
+  <RuinedTesticles.stages.4.label>巨大</RuinedTesticles.stages.4.label>
   <!--EN: Titanic-->
-  <RuinedTesticles.stages.5.label>Titanic</RuinedTesticles.stages.5.label>
+  <RuinedTesticles.stages.5.label>泰坦尼克</RuinedTesticles.stages.5.label>
   <!--EN: Colossal-->
-  <RuinedTesticles.stages.6.label>Colossal</RuinedTesticles.stages.6.label>
+  <RuinedTesticles.stages.6.label>超巨大怪兽</RuinedTesticles.stages.6.label>
   <!--EN: Gargantuan-->
-  <RuinedTesticles.stages.7.label>Gargantuan</RuinedTesticles.stages.7.label>
+  <RuinedTesticles.stages.7.label>巨大建筑</RuinedTesticles.stages.7.label>
   <!--EN: Behemoth-->
-  <RuinedTesticles.stages.8.label>Behemoth</RuinedTesticles.stages.8.label>
+  <RuinedTesticles.stages.8.label>巨兽</RuinedTesticles.stages.8.label>
   <!--EN: Monolithic-->
-  <RuinedTesticles.stages.9.label>Monolithic</RuinedTesticles.stages.9.label>
+  <RuinedTesticles.stages.9.label>单体</RuinedTesticles.stages.9.label>
 </LanguageData>

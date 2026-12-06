@@ -4,17 +4,17 @@
   <AreolaSlip_Observed_Interaction.label>看见乳晕</AreolaSlip_Observed_Interaction.label>
   <AreolaSlip_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I was [AreolaSlip], when I [saw] [RECIPIENT_nameDef] was [staring] at my [breasts]. With an [emotion] face, I glanced back at [RECIPIENT_possessive] [emotion] look.-->
-    <li>r_logentry-&gt;我曾是[AreolaSlip],当我[saw][RECIPIENT_nameDef]曾经[staring]在我的[乳房]没有。和一个[emotion]脸，我回头看了一眼[RECIPIENT_possessive][emotion]快看。</li>
+    <li>r_logentry-&gt;我曾是[AreolaSlip],当我[saw][RECIPIENT_nameDef]曾经[staring]在我的[breasts]没有。和一个[emotion]脸，我回头看了一眼[RECIPIENT_possessive][emotion]快看。</li>
     <!--EN: r_logentry->While [AreolaSlip], I [saw] [RECIPIENT_nameDef] [staring] my exposed [breasts].-->
-    <li>r_logentry-&gt;期间[AreolaSlip],我[saw][RECIPIENT_nameDef][staring]我的暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;期间[AreolaSlip],我[saw][RECIPIENT_nameDef][staring]我的暴露[breasts]没有。</li>
     <!--EN: r_logentry->I was [AreolaSlip] only because I [saw] the [emotion] look from [RECIPIENT_nameDef].-->
     <li>r_logentry-&gt;我曾是[AreolaSlip]只因为我[saw]该[emotion]从[RECIPIENT_nameDef]没有。</li>
     <!--EN: r_logentry->I was [AreolaSlip], I [saw] the [staring] from [RECIPIENT_nameDef] on my [breasts].-->
-    <li>r_logentry-&gt;我曾是[AreolaSlip],我[saw]该[staring]来自[RECIPIENT_nameDef]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我曾是[AreolaSlip],我[saw]该[staring]来自[RECIPIENT_nameDef]在我的[breasts]没有。</li>
     <!--EN: r_logentry->I [saw] the [staring] from [RECIPIENT_nameDef] when I was [AreolaSlip].-->
     <li>r_logentry-&gt;我[saw]该[staring]来自[RECIPIENT_nameDef]当我[AreolaSlip]没有。</li>
     <!--EN: r_logentry->It was just an accidental flash, but I [saw] [RECIPIENT_nameDef] [staring] my exposed [breasts].-->
-    <li>r_logentry-&gt;只是偶然的闪光，但我[saw][RECIPIENT_nameDef][staring]我的暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;只是偶然的闪光，但我[saw][RECIPIENT_nameDef][staring]我的暴露[breasts]没有。</li>
     <!--EN: r_logentry->I quickly tried to fix my top [AreolaSlip], but I [saw] [RECIPIENT_nameDef] had already been [staring].-->
     <li>r_logentry-&gt;我迅速尝试修理我的上衣[AreolaSlip],但我[saw][RECIPIENT_nameDef]已经[staring]没有。</li>
     <!--EN: r_logentry->A quick glance told me everything; I was [AreolaSlip] and I [saw] [RECIPIENT_nameDef] was [staring].-->
@@ -22,7 +22,7 @@
     <!--EN: r_logentry->I felt a rush of [emotion] when I [saw] the [staring] from [RECIPIENT_nameDef] was because I was [AreolaSlip].-->
     <li>r_logentry-&gt;我感到一阵[emotion]当我[saw]该[staring]来自[RECIPIENT_nameDef]因为我是[AreolaSlip]没有。</li>
     <!--EN: r_logentry->My top shifted... I was [AreolaSlip]. I immediately [saw] [RECIPIENT_nameDef] [staring] at my [breasts].-->
-    <li>r_logentry-&gt;我的上衣位置发生了变化.我曾是[AreolaSlip]没有。我立即[saw][RECIPIENT_nameDef][staring]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我的上衣位置发生了变化.我曾是[AreolaSlip]没有。我立即[saw][RECIPIENT_nameDef][staring]在我的[breasts]没有。</li>
     <!--EN: saw->saw, that-->
     <li>saw-&gt;看见了，那个</li>
     <!--EN: saw->noticed that-->
@@ -208,15 +208,15 @@
   <AreolaSlip_wasObserved_Interaction.label>看见乳晕</AreolaSlip_wasObserved_Interaction.label>
   <AreolaSlip_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [AreolaSlip], I glanced at [RECIPIENT_possessive] [breasts] with [emotion] eyes.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][AreolaSlip],我看了一眼[RECIPIENT_possessive][乳房]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][AreolaSlip],我看了一眼[RECIPIENT_possessive][breasts]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with brief [AreolaSlip], a flash of [RECIPIENT_possessive] [breasts] that sparked an [emotion] reaction in me.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]带短剑[AreolaSlip],一闪而过[RECIPIENT_possessive][乳房]引发了[emotion]我的内心有反应。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]带短剑[AreolaSlip],一闪而过[RECIPIENT_possessive][breasts]引发了[emotion]我的内心有反应。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] the accidental reveal of [RECIPIENT_nameDef] with [breasts] on display during the [AreolaSlip].-->
-    <li>r_logentry-&gt;我的[emotion]凝视[seen]偶然发现[RECIPIENT_nameDef]伴[乳房]展示期间[AreolaSlip]没有。</li>
+    <li>r_logentry-&gt;我的[emotion]凝视[seen]偶然发现[RECIPIENT_nameDef]伴[breasts]展示期间[AreolaSlip]没有。</li>
     <!--EN: r_logentry->With an [emotion] surprise, I [seen] [RECIPIENT_nameDef] was having a [AreolaSlip].-->
     <li>r_logentry-&gt;和一个[emotion]惊喜的是，我[seen][RECIPIENT_nameDef]正在进行一个[AreolaSlip]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display for a second due to a [AreolaSlip], and I couldn't hide my [emotion] look.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]因一个[AreolaSlip],我无法隐藏我的[emotion]快看。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]因一个[AreolaSlip],我无法隐藏我的[emotion]快看。</li>
     <!--EN: r_logentry->The sight of [RECIPIENT_nameDef] while [AreolaSlip] was something I [seen] with [emotion] curiosity.-->
     <li>r_logentry-&gt;看见[RECIPIENT_nameDef]期间[AreolaSlip]曾经的我[seen]伴[emotion]好奇心。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] adjust [RECIPIENT_possessive] clothing after a [AreolaSlip], my face showing my [emotion] emotion.-->
@@ -224,7 +224,7 @@
     <!--EN: r_logentry->An [emotion] moment of awkwardness passed after I [seen] [RECIPIENT_nameDef] while [AreolaSlip].-->
     <li>r_logentry-&gt;一个[emotion]瞬间尴尬的心情在我死后消失[seen][RECIPIENT_nameDef]期间[AreolaSlip]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display during the [AreolaSlip], and the image was burned into my mind with [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]展示期间[AreolaSlip],那影像在我的脑海中被烧掉了[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]展示期间[AreolaSlip],那影像在我的脑海中被烧掉了[emotion]情感。</li>
     <!--EN: r_logentry->I tried not to stare, but I [seen] [RECIPIENT_nameDef] while [AreolaSlip] and felt a rush of [emotion] emotion.-->
     <li>r_logentry-&gt;我试着不盯着看，但是我[seen][RECIPIENT_nameDef]期间[AreolaSlip]感到一阵[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
@@ -716,25 +716,25 @@
   <Biopod_Observed_Interaction.label>看见生物体</Biopod_Observed_Interaction.label>
   <Biopod_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I was [Biopod], when i [saw] [RECIPIENT_nameDef] was [staring] and my [submerged] state. With [emotion] face, glanced back at [RECIPIENT_possessive] [emotion] look.-->
-    <li>r_logentry-&gt;我曾是[Biopod],当我[saw][RECIPIENT_nameDef]曾经[staring]和我的[被淹没的]状态。伴[emotion]脸，回头看了一眼[RECIPIENT_possessive][emotion]快看。</li>
+    <li>r_logentry-&gt;我曾是[Biopod],当我[saw][RECIPIENT_nameDef]曾经[staring]和我的[submerged]状态。伴[emotion]脸，回头看了一眼[RECIPIENT_possessive][emotion]快看。</li>
     <!--EN: r_logentry->Even in a semi-conscious state, [Biopod], I [saw] [RECIPIENT_nameDef] [staring] at how my [submerged] state.-->
-    <li>r_logentry-&gt;即使在半清醒状态下,[Biopod],我[saw][RECIPIENT_nameDef][staring]在我的[被淹没的]状态。</li>
+    <li>r_logentry-&gt;即使在半清醒状态下,[Biopod],我[saw][RECIPIENT_nameDef][staring]在我的[submerged]状态。</li>
     <!--EN: r_logentry->The transparent gel hid nothing. I [saw] [RECIPIENT_nameDef], and [RECIPIENT_possessive] [emotion] gaze studied my [submerged] state.-->
-    <li>r_logentry-&gt;一个一个一个一个透明人参与了性行为。人参与了性行为。人参与了性行为。人参与了性行为。凝胶什么也没藏。我[saw][RECIPIENT_nameDef],和[RECIPIENT_possessive][emotion]凝视着我的[被淹没的]状态。</li>
+    <li>r_logentry-&gt;一个一个一个一个透明人参与了性行为。人参与了性行为。人参与了性行为。人参与了性行为。凝胶什么也没藏。我[saw][RECIPIENT_nameDef],和[RECIPIENT_possessive][emotion]凝视着我的[submerged]状态。</li>
     <!--EN: r_logentry->I was completely vulnerable, [Biopod], and [saw] [RECIPIENT_nameDef] watching me with [emotion] interest.-->
     <li>r_logentry-&gt;我曾十分脆弱,[Biopod],和[saw][RECIPIENT_nameDef]看着我[emotion]兴趣。</li>
     <!--EN: r_logentry->I [saw] the silhouette of [RECIPIENT_nameDef] through the glass of the capsule. [RECIPIENT_possessive] [staring] at my [submerged] state.-->
-    <li>r_logentry-&gt;我[saw]的轮廓[RECIPIENT_nameDef]通过玻璃胶囊的一部分。[RECIPIENT_possessive][staring]在我的[被淹没的]状态。</li>
+    <li>r_logentry-&gt;我[saw]的轮廓[RECIPIENT_nameDef]通过玻璃胶囊的一部分。[RECIPIENT_possessive][staring]在我的[submerged]状态。</li>
     <!--EN: r_logentry->My [submerged] state, was on display. I [saw] [RECIPIENT_nameDef], and [RECIPIENT_possessive] face expressed [emotion] emotion.-->
-    <li>r_logentry-&gt;我的[被淹没的]状态，已显示。我[saw][RECIPIENT_nameDef],和[RECIPIENT_possessive]表白[emotion]情感。</li>
+    <li>r_logentry-&gt;我的[submerged]状态，已显示。我[saw][RECIPIENT_nameDef],和[RECIPIENT_possessive]表白[emotion]情感。</li>
     <!--EN: r_logentry->The tubes and sensors didn't distract from the main view. I [saw] [RECIPIENT_nameDef], [staring] at my [submerged] state.-->
-    <li>r_logentry-&gt;显像管和传感器不会分散主视图的注意力。我[saw][RECIPIENT_nameDef],[staring]在我的[被淹没的]状态。</li>
+    <li>r_logentry-&gt;显像管和传感器不会分散主视图的注意力。我[saw][RECIPIENT_nameDef],[staring]在我的[submerged]状态。</li>
     <!--EN: r_logentry->I was [Biopod] when I [saw] [RECIPIENT_nameDef]. [RECIPIENT_possessive] [emotion] gaze made me feel even more defenseless.-->
     <li>r_logentry-&gt;我曾是[Biopod]当我[saw][RECIPIENT_nameDef]没有。[RECIPIENT_possessive][emotion]凝视让我更加感到毫无防备。</li>
     <!--EN: r_logentry->Through the murky fluid, I [saw] [RECIPIENT_nameDef]. [RECIPIENT_possessive] [staring] gaze was fixed on my [submerged] state.-->
-    <li>r_logentry-&gt;透过浑浊的液体，我[saw][RECIPIENT_nameDef]没有。[RECIPIENT_possessive][staring]凝视着我的眼睛[被淹没的]状态。</li>
+    <li>r_logentry-&gt;透过浑浊的液体，我[saw][RECIPIENT_nameDef]没有。[RECIPIENT_possessive][staring]凝视着我的眼睛[submerged]状态。</li>
     <!--EN: r_logentry->I couldn't move, [Biopod], and could only watch as I [saw] [RECIPIENT_nameDef] examined my [submerged] state with [emotion] curiosity.-->
-    <li>r_logentry-&gt;我无法移动,[Biopod],只能看着我[saw][RECIPIENT_nameDef]检查了我的[被淹没的]状态与[emotion]好奇心。</li>
+    <li>r_logentry-&gt;我无法移动,[Biopod],只能看着我[saw][RECIPIENT_nameDef]检查了我的[submerged]状态与[emotion]好奇心。</li>
     <!--EN: r_logentry->When I woke up, the first thing I [saw] was [RECIPIENT_nameDef], [staring] at me with an [emotion] expression while I was [Biopod].-->
     <li>r_logentry-&gt;当我醒来时，我的第一件事[saw]曾经[RECIPIENT_nameDef],[staring]用[emotion]表情[Biopod]没有。</li>
     <!--EN: saw->saw, that-->
@@ -918,23 +918,23 @@
   <Biopod_wasObserved_Interaction.label>被看见有生物体。</Biopod_wasObserved_Interaction.label>
   <Biopod_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [Biopod], I glanced at [RECIPIENT_possessive] [submerged] with [emotion] eyes.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][Biopod],我看了一眼[RECIPIENT_possessive][被淹没的]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][Biopod],我看了一眼[RECIPIENT_possessive][submerged]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] while [submerged], [Biopod], a sight that was both clinical and [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]期间[被淹没的],[Biopod],一种兼具临床和[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]期间[submerged],[Biopod],一种兼具临床和[emotion]情感。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] [RECIPIENT_nameDef] [Biopod], [RECIPIENT_possessive] [submerged].-->
-    <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef][Biopod],[RECIPIENT_possessive][被淹没的]没有。</li>
+    <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef][Biopod],[RECIPIENT_possessive][submerged]没有。</li>
     <!--EN: r_logentry->With an [emotion] fascination, I [seen] [RECIPIENT_nameDef] [Biopod] with [submerged].-->
-    <li>r_logentry-&gt;和一个[emotion]迷恋，我[seen][RECIPIENT_nameDef][Biopod]伴[被淹没的]没有。</li>
+    <li>r_logentry-&gt;和一个[emotion]迷恋，我[seen][RECIPIENT_nameDef][Biopod]伴[submerged]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [submerged] through the glass, and my reaction was one of [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][被淹没的]通过玻璃,我的反应是[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][submerged]通过玻璃,我的反应是[emotion]情感。</li>
     <!--EN: r_logentry->The sight of [RECIPIENT_nameDef] [Biopod] was something I [seen] with an [emotion] mix of [emotion] and [emotion] emotion.-->
     <li>r_logentry-&gt;看见[RECIPIENT_nameDef][Biopod]曾经的我[seen]和一个[emotion]混合[emotion]和[emotion]情感。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [submerged], and the helplessness of it made me feel [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][被淹没的],让我感觉非常的无助[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][submerged],让我感觉非常的无助[emotion]情感。</li>
     <!--EN: r_logentry->An [emotion] stillness was in the room as I [seen] [RECIPIENT_nameDef] [Biopod].-->
     <li>r_logentry-&gt;一个[emotion]寂静在房间里，我[seen][RECIPIENT_nameDef][Biopod]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [submerged], every detail visible, and felt a strong sense of [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][被淹没的],每个细节都清晰可见，感[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][submerged],每个细节都清晰可见，感[emotion]情感。</li>
     <!--EN: r_logentry->I stood there for a while and [seen] [RECIPIENT_nameDef] [Biopod], my thoughts full of [emotion] emotion.-->
     <li>r_logentry-&gt;我在那里站了一会儿[seen][RECIPIENT_nameDef][Biopod],满脑子都是[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
@@ -1254,25 +1254,25 @@
   <Bottomless_wasObserved_Interaction.label>被看见下着较少</Bottomless_wasObserved_Interaction.label>
   <Bottomless_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I, with [emotion] emotion on my face, [seen] [RECIPIENT_nameDef] [bottomless], and [RECIPIENT_possessive] [genitals] in clear sight.-->
-    <li>r_logentry-&gt;我，与[emotion]脸上的表情,[seen][RECIPIENT_nameDef][下着较少],和[RECIPIENT_possessive][genitals]清晰可见。</li>
+    <li>r_logentry-&gt;我，与[emotion]脸上的表情,[seen][RECIPIENT_nameDef][bottomless],和[RECIPIENT_possessive][genitals]清晰可见。</li>
     <!--EN: r_logentry->I [seen] that [RECIPIENT_nameDef] was [bottomless], and my [emotion] gaze was fixed on [RECIPIENT_possessive] [genitals].-->
-    <li>r_logentry-&gt;我[seen]那个[RECIPIENT_nameDef]曾经[下着较少],和我的[emotion]凝视[RECIPIENT_possessive][genitals]没有。</li>
+    <li>r_logentry-&gt;我[seen]那个[RECIPIENT_nameDef]曾经[bottomless],和我的[emotion]凝视[RECIPIENT_possessive][genitals]没有。</li>
     <!--EN: r_logentry->My eyes [seen] that [RECIPIENT_nameDef] was [bottomless], a sight that brought an [emotion] look to my face.-->
-    <li>r_logentry-&gt;我的眼睛[seen]那个[RECIPIENT_nameDef]曾经[下着较少],一个带来[emotion]看我的脸。</li>
+    <li>r_logentry-&gt;我的眼睛[seen]那个[RECIPIENT_nameDef]曾经[bottomless],一个带来[emotion]看我的脸。</li>
     <!--EN: r_logentry->With an [emotion] stare, I [seen] [RECIPIENT_nameDef] with exposed [genitals] as they stood there [bottomless].-->
-    <li>r_logentry-&gt;和一个[emotion]凝视，我[seen][RECIPIENT_nameDef]伴暴露[genitals]当他们站在那里时[下着较少]没有。</li>
+    <li>r_logentry-&gt;和一个[emotion]凝视，我[seen][RECIPIENT_nameDef]伴暴露[genitals]当他们站在那里时[bottomless]没有。</li>
     <!--EN: r_logentry->It was an [emotion] discovery to [seen] [RECIPIENT_nameDef] completely [bottomless].-->
-    <li>r_logentry-&gt;那是一个[emotion]发现到[seen][RECIPIENT_nameDef]完全[下着较少]没有。</li>
+    <li>r_logentry-&gt;那是一个[emotion]发现到[seen][RECIPIENT_nameDef]完全[bottomless]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [genitals] on display clearly, as they were [bottomless], and I felt a rush of [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[genitals]清晰地展示[下着较少],我感到一阵[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[genitals]清晰地展示[bottomless],我感到一阵[emotion]情感。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] was [bottomless], and I [seen] [RECIPIENT_possessive] [genitals] with [emotion] intrigue.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]曾经[下着较少],和我[seen][RECIPIENT_possessive][genitals]伴[emotion]阴谋。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]曾经[bottomless],和我[seen][RECIPIENT_possessive][genitals]伴[emotion]阴谋。</li>
     <!--EN: r_logentry->I [seen] that [RECIPIENT_nameDef] was [bottomless] and couldn't hide my [emotion] reaction to seeing [RECIPIENT_possessive] [genitals].-->
-    <li>r_logentry-&gt;我[seen]那个[RECIPIENT_nameDef]曾经[下着较少]无法隐藏我的[emotion]看见反应[RECIPIENT_possessive][genitals]没有。</li>
+    <li>r_logentry-&gt;我[seen]那个[RECIPIENT_nameDef]曾经[bottomless]无法隐藏我的[emotion]看见反应[RECIPIENT_possessive][genitals]没有。</li>
     <!--EN: r_logentry->An [emotion] moment passed as I [seen] [RECIPIENT_nameDef] standing there, [bottomless].-->
-    <li>r_logentry-&gt;一个[emotion]瞬间以我的身份通过[seen][RECIPIENT_nameDef]站在那里,[下着较少]没有。</li>
+    <li>r_logentry-&gt;一个[emotion]瞬间以我的身份通过[seen][RECIPIENT_nameDef]站在那里,[bottomless]没有。</li>
     <!--EN: r_logentry->I [seen] that [RECIPIENT_nameDef] was [bottomless], and my [emotion] curiosity got the better of me as I looked at [RECIPIENT_possessive] [genitals].-->
-    <li>r_logentry-&gt;我[seen]那个[RECIPIENT_nameDef]曾经[下着较少],和我的[emotion]当我看着[RECIPIENT_possessive][genitals]没有。</li>
+    <li>r_logentry-&gt;我[seen]那个[RECIPIENT_nameDef]曾经[bottomless],和我的[emotion]当我看着[RECIPIENT_possessive][genitals]没有。</li>
     <!--EN: seen->took a glance at-->
     <li>seen-&gt;看了一眼</li>
     <!--EN: seen->couldn't help noticing-->
@@ -1424,9 +1424,9 @@
   <BreastSlip_Observed_Interaction.label>看见胸差</BreastSlip_Observed_Interaction.label>
   <BreastSlip_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I was [BreastSlip], when I [saw] [RECIPIENT_nameDef] was [staring] at my [breasts]. With an [emotion] face, I glanced back at [RECIPIENT_possessive] [emotion] look.-->
-    <li>r_logentry-&gt;我曾是[BreastSlip],当我[saw][RECIPIENT_nameDef]曾经[staring]在我的[乳房]没有。和一个[emotion]脸，我回头看了一眼[RECIPIENT_possessive][emotion]快看。</li>
+    <li>r_logentry-&gt;我曾是[BreastSlip],当我[saw][RECIPIENT_nameDef]曾经[staring]在我的[breasts]没有。和一个[emotion]脸，我回头看了一眼[RECIPIENT_possessive][emotion]快看。</li>
     <!--EN: r_logentry->While [BreastSlip], I [saw] [RECIPIENT_nameDef] with a wide-eyed, [emotion] stare fixed on my [breasts].-->
-    <li>r_logentry-&gt;期间[BreastSlip],我[saw][RECIPIENT_nameDef]睁大眼睛,[emotion]盯着我的[乳房]没有。</li>
+    <li>r_logentry-&gt;期间[BreastSlip],我[saw][RECIPIENT_nameDef]睁大眼睛,[emotion]盯着我的[breasts]没有。</li>
     <!--EN: r_logentry->I [saw] I was [BreastSlip] only when I [saw] the look of pure [emotion] on the face of [RECIPIENT_nameDef].-->
     <li>r_logentry-&gt;我[saw]我曾是[BreastSlip]只有当我[saw]纯洁的外表[emotion]在[RECIPIENT_nameDef]没有。</li>
     <!--EN: r_logentry->The moment I was [BreastSlip], I [saw] the [staring] from [RECIPIENT_nameDef] burn into me.-->
@@ -1434,7 +1434,7 @@
     <!--EN: r_logentry->I couldn't ignore the blatant [staring] from [RECIPIENT_nameDef] when I was [BreastSlip].-->
     <li>r_logentry-&gt;我无法忽视这场露骨的聚会[staring]来自[RECIPIENT_nameDef]当我[BreastSlip]没有。</li>
     <!--EN: r_logentry->I [saw] [RECIPIENT_nameDef] [staring] my completely exposed [breasts].-->
-    <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef][staring]我的彻底暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef][staring]我的彻底暴露[breasts]没有。</li>
     <!--EN: r_logentry->I scrambled [BreastSlip], but I [saw] [RECIPIENT_nameDef] had already been [staring] for an [emotion] moment.-->
     <li>r_logentry-&gt;我爬了[BreastSlip],但我[saw][RECIPIENT_nameDef]已经[staring]为一个[emotion]瞬间没有。</li>
     <!--EN: r_logentry->A gasp from [RECIPIENT_nameDef] told me everything; I was [BreastSlip] and I [saw] they were [staring].-->
@@ -1442,7 +1442,7 @@
     <!--EN: r_logentry->I [saw] a wave of [emotion] when I [saw] the [staring] from [RECIPIENT_nameDef] was because I was [BreastSlip].-->
     <li>r_logentry-&gt;我[saw]一波[emotion]当我[saw]该[staring]来自[RECIPIENT_nameDef]因为我是[BreastSlip]没有。</li>
     <!--EN: r_logentry->My shirt failed me... I was [BreastSlip]. I immediately [saw] [RECIPIENT_nameDef] [staring] at my [breasts].-->
-    <li>r_logentry-&gt;我的衬衫让我不满意...我曾是[BreastSlip]没有。我立即[saw][RECIPIENT_nameDef][staring]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我的衬衫让我不满意...我曾是[BreastSlip]没有。我立即[saw][RECIPIENT_nameDef][staring]在我的[breasts]没有。</li>
     <!--EN: saw->have seen-->
     <li>saw-&gt;已看见</li>
     <!--EN: saw->noticed-->
@@ -1604,15 +1604,15 @@
   <BreastSlip_wasObserved_Interaction.label>有人看见胸差</BreastSlip_wasObserved_Interaction.label>
   <BreastSlip_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [BreastSlip], I glanced at [RECIPIENT_possessive] [breasts] with [emotion] eyes.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][BreastSlip],我看了一眼[RECIPIENT_possessive][乳房]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][BreastSlip],我看了一眼[RECIPIENT_possessive][breasts]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with brief [BreastSlip], a flash of [RECIPIENT_possessive] [breasts] that sparked an [emotion] reaction in me.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]带短剑[BreastSlip],一闪而过[RECIPIENT_possessive][乳房]引发了[emotion]我的内心有反应。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]带短剑[BreastSlip],一闪而过[RECIPIENT_possessive][breasts]引发了[emotion]我的内心有反应。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] the accidental reveal of [RECIPIENT_nameDef] with [breasts] on display during the [BreastSlip].-->
-    <li>r_logentry-&gt;我的[emotion]凝视[seen]偶然发现[RECIPIENT_nameDef]伴[乳房]展示期间[BreastSlip]没有。</li>
+    <li>r_logentry-&gt;我的[emotion]凝视[seen]偶然发现[RECIPIENT_nameDef]伴[breasts]展示期间[BreastSlip]没有。</li>
     <!--EN: r_logentry->With an [emotion] surprise, I [seen] [RECIPIENT_nameDef] was having a [BreastSlip].-->
     <li>r_logentry-&gt;和一个[emotion]惊喜的是，我[seen][RECIPIENT_nameDef]正在进行一个[BreastSlip]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display for a second due to a [BreastSlip], and I couldn't hide my [emotion] look.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]因一个[BreastSlip],我无法隐藏我的[emotion]快看。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]因一个[BreastSlip],我无法隐藏我的[emotion]快看。</li>
     <!--EN: r_logentry->The sight of [RECIPIENT_nameDef] while [BreastSlip] was something I [seen] with [emotion] curiosity.-->
     <li>r_logentry-&gt;看见[RECIPIENT_nameDef]期间[BreastSlip]曾经的我[seen]伴[emotion]好奇心。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] adjust [RECIPIENT_possessive] clothing after a [BreastSlip], my face showing my [emotion] emotion.-->
@@ -1620,7 +1620,7 @@
     <!--EN: r_logentry->An [emotion] moment of awkwardness passed after I [seen] [RECIPIENT_nameDef] while [BreastSlip].-->
     <li>r_logentry-&gt;一个[emotion]瞬间尴尬的心情在我死后消失[seen][RECIPIENT_nameDef]期间[BreastSlip]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display during the [BreastSlip], and the image was burned into my mind with [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]展示期间[BreastSlip],那影像在我的脑海中被烧掉了[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]展示期间[BreastSlip],那影像在我的脑海中被烧掉了[emotion]情感。</li>
     <!--EN: r_logentry->I tried not to stare, but I [seen] [RECIPIENT_nameDef] while [BreastSlip] and felt a rush of [emotion] emotion.-->
     <li>r_logentry-&gt;我试着不盯着看，但是我[seen][RECIPIENT_nameDef]期间[BreastSlip]感到一阵[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
@@ -1768,7 +1768,7 @@
     <!--EN: r_logentry->I was in a quiet moment of [Breastfeed] when I looked up and [saw] [RECIPIENT_nameDef] [staring] with an [emotion] look.-->
     <li>r_logentry-&gt;我曾在一个安静的地方瞬间来自[Breastfeed]当我抬起头来[saw][RECIPIENT_nameDef][staring]和一个[emotion]快看。</li>
     <!--EN: r_logentry->While I was [Breastfeed], I [saw] [RECIPIENT_nameDef] with gaze linger on my exposed [breasts] with an [emotion] curiosity.-->
-    <li>r_logentry-&gt;当我还是[Breastfeed],我[saw][RECIPIENT_nameDef]凝视着我暴露[乳房]和一个[emotion]好奇心。</li>
+    <li>r_logentry-&gt;当我还是[Breastfeed],我[saw][RECIPIENT_nameDef]凝视着我暴露[breasts]和一个[emotion]好奇心。</li>
     <!--EN: r_logentry->The intimacy of [Breastfeed] was broken when I [saw] [RECIPIENT_nameDef] watching, [RECIPIENT_possessive] face a mask of [emotion] emotion.-->
     <li>r_logentry-&gt;该亲密来自[Breastfeed]曾经破碎的当我[saw][RECIPIENT_nameDef]看着,[RECIPIENT_possessive]面具[emotion]情感。</li>
     <!--EN: r_logentry->I tried to be discreet while [Breastfeed], but I [saw] [RECIPIENT_nameDef] couldn't tear [RECIPIENT_possessive] [staring] eyes away.-->
@@ -1776,7 +1776,7 @@
     <!--EN: r_logentry->I [saw] [RECIPIENT_nameDef] watching the gentle act of me [Breastfeed], and I saw an [emotion] in [RECIPIENT_possessive] eyes.-->
     <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]看着我温柔的行为[Breastfeed],我看到了一个[emotion]于[RECIPIENT_possessive]眼睛。</li>
     <!--EN: r_logentry->A flush of [emotion] went through me when I [saw] [RECIPIENT_nameDef] had been [staring] at my [breasts] during the [Breastfeed].-->
-    <li>r_logentry-&gt;同花[emotion]穿过了我，当我[saw][RECIPIENT_nameDef]被[staring]在我的[乳房]在[Breastfeed]没有。</li>
+    <li>r_logentry-&gt;同花[emotion]穿过了我，当我[saw][RECIPIENT_nameDef]被[staring]在我的[breasts]在[Breastfeed]没有。</li>
     <!--EN: r_logentry->The room was silent except for the sounds of [Breastfeed], until I [saw] [RECIPIENT_nameDef] standing in the doorway, [staring].-->
     <li>r_logentry-&gt;屋子里一片寂静，除了枪声。[Breastfeed],直到我[saw][RECIPIENT_nameDef]站在门口,[staring]没有。</li>
     <!--EN: r_logentry->I shifted to offer more privacy, but I [saw] [RECIPIENT_nameDef] was still [staring] with an [emotion] intensity.-->
@@ -1968,21 +1968,21 @@
   <Breastfeed_wasObserved_Interaction.label>被观察到乳房喷出液体（通常是乳汁）。是挤奶的前置标签。喂养</Breastfeed_wasObserved_Interaction.label>
   <Breastfeed_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [Breastfeed], I glanced at [RECIPIENT_possessive] [breasts] with [emotion] eyes.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef][Breastfeed],我看了一眼[RECIPIENT_possessive][乳房]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef][Breastfeed],我看了一眼[RECIPIENT_possessive][breasts]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] in the intimate act of [Breastfeed], and it filled me with a sense of [emotion] emotion.-->
     <li>r_logentry-&gt;[RECIPIENT_nameDef]在亲密的行动[Breastfeed],让我觉得[emotion]情感。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] the connection as [RECIPIENT_nameDef] was [Breastfeed].-->
     <li>r_logentry-&gt;我的[emotion]凝视[seen]连接方式[RECIPIENT_nameDef]曾经[Breastfeed]没有。</li>
     <!--EN: r_logentry->With an [emotion] reverence, [RECIPIENT_nameDef] [breasts].-->
-    <li>r_logentry-&gt;和一个[emotion]崇敬[RECIPIENT_nameDef][乳房]没有。</li>
+    <li>r_logentry-&gt;和一个[emotion]崇敬[RECIPIENT_nameDef][breasts]没有。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] with [breasts] on display [Breastfeed], and the sight was profoundly [emotion] emotion.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]伴[乳房]展示中[Breastfeed],而且视线深刻[emotion]情感。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]伴[breasts]展示中[Breastfeed],而且视线深刻[emotion]情感。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [Breastfeed], and the tenderness of the moment was very [emotion] emotion.-->
     <li>r_logentry-&gt;[RECIPIENT_nameDef][Breastfeed],以及瞬间非常[emotion]情感。</li>
     <!--EN: r_logentry->An [emotion] peace settled in the room as [RECIPIENT_nameDef] [Breastfeed].-->
     <li>r_logentry-&gt;一个[emotion]和平在房间里定居[RECIPIENT_nameDef][Breastfeed]没有。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] with [breasts] on display [Breastfeed], a sight that was both natural and [emotion] emotion.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]伴[乳房]展示中[Breastfeed],一种自然而又[emotion]情感。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]伴[breasts]展示中[Breastfeed],一种自然而又[emotion]情感。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [Breastfeed], and I was overcome with [emotion] emotion.-->
     <li>r_logentry-&gt;[RECIPIENT_nameDef][Breastfeed],我被[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
@@ -3934,25 +3934,25 @@
   <HumanArtTop_Observed_Interaction.label>看见阿托普</HumanArtTop_Observed_Interaction.label>
   <HumanArtTop_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I was [HumanArtTop], when i [saw] [RECIPIENT_nameDef] was [staring] and my [breasts]. With [emotion] face, glanced back at [RECIPIENT_possessive] [emotion] look.-->
-    <li>r_logentry-&gt;我曾是[HumanArtTop],当我[saw][RECIPIENT_nameDef]曾经[staring]和我的[乳房]没有。伴[emotion]脸，回头看了一眼[RECIPIENT_possessive][emotion]快看。</li>
+    <li>r_logentry-&gt;我曾是[HumanArtTop],当我[saw][RECIPIENT_nameDef]曾经[staring]和我的[breasts]没有。伴[emotion]脸，回头看了一眼[RECIPIENT_possessive][emotion]快看。</li>
     <!--EN: r_logentry->Me [HumanArtTop],[saw] [RECIPIENT_nameDef] [staring] at my [breasts].-->
-    <li>r_logentry-&gt;我[HumanArtTop],[saw][RECIPIENT_nameDef][staring]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我[HumanArtTop],[saw][RECIPIENT_nameDef][staring]在我的[breasts]没有。</li>
     <!--EN: r_logentry->As a topless model, [HumanArtTop], I [saw] [RECIPIENT_nameDef] with [emotion] gaze on my [breasts].-->
-    <li>r_logentry-&gt;作为一个上着较少模特[HumanArtTop],我[saw][RECIPIENT_nameDef]伴[emotion]凝视我的[乳房]没有。</li>
+    <li>r_logentry-&gt;作为一个上着较少模特[HumanArtTop],我[saw][RECIPIENT_nameDef]伴[emotion]凝视我的[breasts]没有。</li>
     <!--EN: r_logentry->I maintained my pose, but I [saw] [RECIPIENT_nameDef] was [staring] with an [emotion] that felt out of place to my [breasts].-->
-    <li>r_logentry-&gt;我保持了我的姿势，但是我[saw][RECIPIENT_nameDef]曾经[staring]和一个[emotion]我感觉不合适[乳房]没有。</li>
+    <li>r_logentry-&gt;我保持了我的姿势，但是我[saw][RECIPIENT_nameDef]曾经[staring]和一个[emotion]我感觉不合适[breasts]没有。</li>
     <!--EN: r_logentry->My exposed [breasts] were the focus, me [HumanArtTop], [saw] [RECIPIENT_nameDef] watching.-->
-    <li>r_logentry-&gt;我的暴露[乳房]曾是焦点，我[HumanArtTop],[saw][RECIPIENT_nameDef]正在观察。</li>
+    <li>r_logentry-&gt;我的暴露[breasts]曾是焦点，我[HumanArtTop],[saw][RECIPIENT_nameDef]正在观察。</li>
     <!--EN: r_logentry->I felt a complex [emotion] when I [saw] [RECIPIENT_nameDef] was [staring] during me [HumanArtTop] session.-->
     <li>r_logentry-&gt;我感到很复杂[emotion]当我[saw][RECIPIENT_nameDef]曾经[staring]在我期间[HumanArtTop]会话。</li>
     <!--EN: r_logentry->I was a subject of art, and I [saw] [RECIPIENT_nameDef] view my [breasts] with an [emotion] expression.-->
-    <li>r_logentry-&gt;我是艺术学者，我[saw][RECIPIENT_nameDef]查看我的[乳房]和一个[emotion]表情。</li>
+    <li>r_logentry-&gt;我是艺术学者，我[saw][RECIPIENT_nameDef]查看我的[breasts]和一个[emotion]表情。</li>
     <!--EN: r_logentry->Me being [HumanArtTop], [saw] [RECIPIENT_nameDef] with eyes fixed on my [breasts].-->
-    <li>r_logentry-&gt;我是[HumanArtTop],[saw][RECIPIENT_nameDef]眼睛盯着我的孩子[乳房]没有。</li>
+    <li>r_logentry-&gt;我是[HumanArtTop],[saw][RECIPIENT_nameDef]眼睛盯着我的孩子[breasts]没有。</li>
     <!--EN: r_logentry->I tried to stay in character, with [HumanArtTop], but I [saw] [RECIPIENT_nameDef] [staring].-->
     <li>r_logentry-&gt;我试着维持性格，和[HumanArtTop],但我[saw][RECIPIENT_nameDef][staring]没有。</li>
     <!--EN: r_logentry->With an [emotion] emotion, I met [RECIPIENT_possessive] gaze, knowing they [saw] my exposed [breasts].-->
-    <li>r_logentry-&gt;和一个[emotion]情感，我遇到[RECIPIENT_possessive]凝视，知晓[saw]我的暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;和一个[emotion]情感，我遇到[RECIPIENT_possessive]凝视，知晓[saw]我的暴露[breasts]没有。</li>
     <!--EN: r_logentry->The audience was respectful, except for the [emotion] stare I [saw] from [RECIPIENT_nameDef].-->
     <li>r_logentry-&gt;观众很尊重，除了[emotion]凝视我[saw]来自[RECIPIENT_nameDef]没有。</li>
     <!--EN: saw->saw, that-->
@@ -4140,25 +4140,25 @@
   <HumanArtTop_wasObserved_Interaction.label>有人看见阿玛图</HumanArtTop_wasObserved_Interaction.label>
   <HumanArtTop_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [HumanArtTop], I glanced at [RECIPIENT_possessive] [breasts] with [emotion] eyes.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][HumanArtTop],我看了一眼[RECIPIENT_possessive][乳房]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][HumanArtTop],我看了一眼[RECIPIENT_possessive][breasts]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [HumanArtTop],  part of the [emotion] composition.-->
     <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][HumanArtTop],部分[emotion]构成。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] [RECIPIENT_nameDef] [HumanArtTop].-->
     <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef][HumanArtTop]没有。</li>
     <!--EN: r_logentry->With an [emotion] focus, I [seen] the play of light on [RECIPIENT_nameDef] with [breasts] on display.-->
-    <li>r_logentry-&gt;和一个[emotion]专注，我[seen]点亮的游戏[RECIPIENT_nameDef]伴[乳房]展示中。</li>
+    <li>r_logentry-&gt;和一个[emotion]专注，我[seen]点亮的游戏[RECIPIENT_nameDef]伴[breasts]展示中。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display as a study in form and shadow, which was an [emotion] exercise.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]以调查研究的形式和阴影形式展示，这是一个[emotion]锻炼身体。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]以调查研究的形式和阴影形式展示，这是一个[emotion]锻炼身体。</li>
     <!--EN: r_logentry->The sight of [RECIPIENT_nameDef] [HumanArtTop] was something I [seen] with a critical and [emotion] eye.-->
     <li>r_logentry-&gt;看见[RECIPIENT_nameDef][HumanArtTop]曾经的我[seen]带关键和[emotion]眼睛。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display, held in a pose of [emotion] vulnerability.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]展示中，持有[emotion]弱点。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]展示中，持有[emotion]弱点。</li>
     <!--EN: r_logentry->An [emotion] stillness was required to appreciate the sight I [seen]: [RECIPIENT_nameDef] with [breasts] on display as art.-->
-    <li>r_logentry-&gt;一个[emotion]寂静是必要的，我需要它来欣赏[seen]:[RECIPIENT_nameDef]伴[乳房]作为艺术品展示。</li>
+    <li>r_logentry-&gt;一个[emotion]寂静是必要的，我需要它来欣赏[seen]:[RECIPIENT_nameDef]伴[breasts]作为艺术品展示。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display not as anatomy, but as sculpture, an [emotion] shift in perspective.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]不是作为解剖体，而是作为雕塑展示[emotion]视角切换。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]不是作为解剖体，而是作为雕塑展示[emotion]视角切换。</li>
     <!--EN: r_logentry->I analyzed the composition and [seen] how [RECIPIENT_nameDef] with [breasts] on display conveyed the intended [emotion] emotion.-->
-    <li>r_logentry-&gt;我分析了作文和[seen]如何[RECIPIENT_nameDef]伴[乳房]展示传达了意图[emotion]情感。</li>
+    <li>r_logentry-&gt;我分析了作文和[seen]如何[RECIPIENT_nameDef]伴[breasts]展示传达了意图[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
     <li>seen-&gt;看了一眼</li>
     <!--EN: seen->couldn't help noticing-->
@@ -4306,23 +4306,23 @@
   <Masturbation_Observed_Interaction.label>观察到自慰</Masturbation_Observed_Interaction.label>
   <Masturbation_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I was in the middle of [masturbation], when I [saw] that [RECIPIENT_nameDef] was [staring] with an [emotion] stare.-->
-    <li>r_logentry-&gt;我正处于[自慰],当我[saw]那个[RECIPIENT_nameDef]曾经[staring]和一个[emotion]凝视。</li>
+    <li>r_logentry-&gt;我正处于[masturbation],当我[saw]那个[RECIPIENT_nameDef]曾经[staring]和一个[emotion]凝视。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [saw] me right in the middle of my [masturbation]. [RECIPIENT_possessive] stare was [emotion] emotion.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef][saw]我正在我的身体当中[自慰]没有。[RECIPIENT_possessive]凝视是[emotion]情感。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef][saw]我正在我的身体当中[masturbation]没有。[RECIPIENT_possessive]凝视是[emotion]情感。</li>
     <!--EN: r_logentry->I froze. [RECIPIENT_nameDef] was just [staring], having [saw] me during my [masturbation].-->
-    <li>r_logentry-&gt;我僵了。[RECIPIENT_nameDef]刚刚[staring],有[saw]我在[自慰]没有。</li>
+    <li>r_logentry-&gt;我僵了。[RECIPIENT_nameDef]刚刚[staring],有[saw]我在[masturbation]没有。</li>
     <!--EN: r_logentry->I [saw] [RECIPIENT_nameDef]. The [emotion] look on [RECIPIENT_possessive] face confirmed they knew exactly what they'd walked in on.-->
     <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]没有。该[emotion]看[RECIPIENT_possessive]一张脸证实他们很清楚自己遇到了什么。</li>
     <!--EN: r_logentry->I never felt so [emotion] emotion. [RECIPIENT_nameDef] saw me red-handed during a moment of [masturbation].-->
-    <li>r_logentry-&gt;我从未有过这样的感觉[emotion]情感。[RECIPIENT_nameDef]在一个瞬间来自[自慰]没有。</li>
+    <li>r_logentry-&gt;我从未有过这样的感觉[emotion]情感。[RECIPIENT_nameDef]在一个瞬间来自[masturbation]没有。</li>
     <!--EN: r_logentry->Just my luck. Of course [RECIPIENT_nameDef] would walk in while I was busy with some [masturbation]. [RECIPIENT_possessive] [stare] was piercing.-->
-    <li>r_logentry-&gt;只是我的运气。当然[RECIPIENT_nameDef]会在我忙得不可开交时走进来[自慰]没有。[RECIPIENT_possessive][stare]曾经穿孔没有。</li>
+    <li>r_logentry-&gt;只是我的运气。当然[RECIPIENT_nameDef]会在我忙得不可开交时走进来[masturbation]没有。[RECIPIENT_possessive][stare]曾经穿孔没有。</li>
     <!--EN: r_logentry->I tried to stop, but it was too late. I [saw] the [emotion] realization dawn on familiar face, it was [RECIPIENT_nameDef].-->
     <li>r_logentry-&gt;我试着停止,但为时已晚。我[saw]该[emotion]领悟黎明在熟悉的脸上，它是[RECIPIENT_nameDef]没有。</li>
     <!--EN: r_logentry->My private moment of [masturbation] was interrupted by [RECIPIENT_nameDef] [emotion] stare.-->
-    <li>r_logentry-&gt;我的列兵瞬间来自[自慰]被打断[RECIPIENT_nameDef][emotion]凝视。</li>
+    <li>r_logentry-&gt;我的列兵瞬间来自[masturbation]被打断[RECIPIENT_nameDef][emotion]凝视。</li>
     <!--EN: r_logentry->We just stared at each other for an [emotion] moment. Me, in the middle of [masturbation], and [RECIPIENT_nameDef], who just [saw] me.-->
-    <li>r_logentry-&gt;我们只是盯着对方看了整整一个星期[emotion]瞬间没有。我，在[自慰],和[RECIPIENT_nameDef],谁刚[saw]是我。</li>
+    <li>r_logentry-&gt;我们只是盯着对方看了整整一个星期[emotion]瞬间没有。我，在[masturbation],和[RECIPIENT_nameDef],谁刚[saw]是我。</li>
     <!--EN: r_logentry->I wish the ground would swallow me whole. [RECIPIENT_nameDef] [saw] me. [RECIPIENT_possessive] [stare] was just... [emotion] emotion.-->
     <li>r_logentry-&gt;我希望大地将我整个吞噬。[RECIPIENT_nameDef][saw]是我。[RECIPIENT_possessive][stare]刚刚.[emotion]情感。</li>
     <!--EN: saw->have seen-->
@@ -4472,25 +4472,25 @@
   <Masturbation_wasObserved_Interaction.label>被看见自慰</Masturbation_wasObserved_Interaction.label>
   <Masturbation_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] in the middle of [masturbation], [RECIPIENT_possessive] glance at me was [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]在[自慰],[RECIPIENT_possessive]看了我一眼[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]在[masturbation],[RECIPIENT_possessive]看了我一眼[emotion]情感。</li>
     <!--EN: r_logentry->I walked in and [seen] [RECIPIENT_nameDef] mid-[masturbation]; the look they gave me was pure [emotion] emotion.-->
-    <li>r_logentry-&gt;我走进[seen][RECIPIENT_nameDef]中-[自慰]; 他们给我的眼神是纯洁的[emotion]情感。</li>
+    <li>r_logentry-&gt;我走进[seen][RECIPIENT_nameDef]中-[masturbation]; 他们给我的眼神是纯洁的[emotion]情感。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] [RECIPIENT_nameDef] engaged in [masturbation].-->
-    <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef]正在从事[自慰]没有。</li>
+    <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef]正在从事[masturbation]没有。</li>
     <!--EN: r_logentry->It was an [emotion] scene to stumble upon: I [seen] [RECIPIENT_nameDef] during a moment of [masturbation].-->
-    <li>r_logentry-&gt;那是一个[emotion]偶然发现的场景: 我[seen][RECIPIENT_nameDef]在瞬间来自[自慰]没有。</li>
+    <li>r_logentry-&gt;那是一个[emotion]偶然发现的场景: 我[seen][RECIPIENT_nameDef]在瞬间来自[masturbation]没有。</li>
     <!--EN: r_logentry->With [emotion] on my face, I [seen] what [RECIPIENT_nameDef] was doing; it was clearly [masturbation].-->
-    <li>r_logentry-&gt;伴[emotion]在我的脸上，我[seen]什么[RECIPIENT_nameDef]正在做; 很明显[自慰]没有。</li>
+    <li>r_logentry-&gt;伴[emotion]在我的脸上，我[seen]什么[RECIPIENT_nameDef]正在做; 很明显[masturbation]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with a private act of [masturbation], and the air became thick with [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]以私人行为[自慰],而且空气变得茂密[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]以私人行为[masturbation],而且空气变得茂密[emotion]情感。</li>
     <!--EN: r_logentry->The sight of [RECIPIENT_nameDef] mid-[masturbation] was unexpected; I [seen] them and felt a jolt of [emotion] emotion.-->
-    <li>r_logentry-&gt;看见[RECIPIENT_nameDef]中-[自慰]意料之外; 我[seen]和他们一起摇晃[emotion]情感。</li>
+    <li>r_logentry-&gt;看见[RECIPIENT_nameDef]中-[masturbation]意料之外; 我[seen]和他们一起摇晃[emotion]情感。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with hands moving, realizing it was [masturbation], and my own reaction was [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]双手移动，意识到[自慰],我的反应是[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]双手移动，意识到[masturbation],我的反应是[emotion]情感。</li>
     <!--EN: r_logentry->An [emotion] silence stretched between us after I [seen] [RECIPIENT_nameDef] during [RECIPIENT_possessive] [masturbation].-->
-    <li>r_logentry-&gt;一个[emotion]在我之后，我们之间陷入了沉默[seen][RECIPIENT_nameDef]在[RECIPIENT_possessive][自慰]没有。</li>
+    <li>r_logentry-&gt;一个[emotion]在我之后，我们之间陷入了沉默[seen][RECIPIENT_nameDef]在[RECIPIENT_possessive][masturbation]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] lost in [masturbation], and [RECIPIENT_possessive] returning glance was full of [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]失踪[自慰],和[RECIPIENT_possessive]回视后充满了[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]失踪[masturbation],和[RECIPIENT_possessive]回视后充满了[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
     <li>seen-&gt;看了一眼</li>
     <!--EN: seen->couldn't help noticing-->
@@ -6134,23 +6134,23 @@
   <MedicalTopSelf_Observed_Interaction.label>观察到自己</MedicalTopSelf_Observed_Interaction.label>
   <MedicalTopSelf_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->While [MedicalTopSelf], I [saw] [RECIPIENT_nameDef] [staring] at my [breasts].-->
-    <li>r_logentry-&gt;期间[MedicalTopSelf],我[saw][RECIPIENT_nameDef][staring]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;期间[MedicalTopSelf],我[saw][RECIPIENT_nameDef][staring]在我的[breasts]没有。</li>
     <!--EN: r_logentry->I was tending to my chest, [breasts] exposed, when I [saw] [RECIPIENT_nameDef] with [emotion] gaze.-->
-    <li>r_logentry-&gt;我正在护理我的胸口,[乳房]暴露,当我[saw][RECIPIENT_nameDef]伴[emotion]凝视。</li>
+    <li>r_logentry-&gt;我正在护理我的胸口,[breasts]暴露,当我[saw][RECIPIENT_nameDef]伴[emotion]凝视。</li>
     <!--EN: r_logentry->I [saw] [RECIPIENT_nameDef] watching with [emotion] interest as I was [MedicalTopSelf].-->
     <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]陪同观看[emotion]和我一样感兴趣[MedicalTopSelf]没有。</li>
     <!--EN: r_logentry->I felt a wave of [emotion] when I [saw] [RECIPIENT_nameDef] [staring] at my [breasts].-->
-    <li>r_logentry-&gt;我感到一波[emotion]当我[saw][RECIPIENT_nameDef][staring]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我感到一波[emotion]当我[saw][RECIPIENT_nameDef][staring]在我的[breasts]没有。</li>
     <!--EN: r_logentry->My concentration on [MedicalTopSelf] was shattered when I [saw] [RECIPIENT_nameDef] with [emotion] stare.-->
     <li>r_logentry-&gt;注意力集中在[MedicalTopSelf]被击碎，当我[saw][RECIPIENT_nameDef]伴[emotion]凝视。</li>
     <!--EN: r_logentry->I was [MedicalTopSelf], but I [saw] [RECIPIENT_nameDef] with [emotion] look, that was not medical.-->
     <li>r_logentry-&gt;我曾是[MedicalTopSelf],但我[saw][RECIPIENT_nameDef]伴[emotion]听着，那不是医疗问题。</li>
     <!--EN: r_logentry->I tried to block them out, but I [saw] [RECIPIENT_nameDef] with [emotion] stare on my [breasts].-->
-    <li>r_logentry-&gt;我试图阻止他们，但是我[saw][RECIPIENT_nameDef]伴[emotion]盯着我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我试图阻止他们，但是我[saw][RECIPIENT_nameDef]伴[emotion]盯着我的[breasts]没有。</li>
     <!--EN: r_logentry->I was [MedicalTopSelf] until I [saw] [RECIPIENT_nameDef] observing me.-->
     <li>r_logentry-&gt;我曾是[MedicalTopSelf]直到我[saw][RECIPIENT_nameDef]观察我。</li>
     <!--EN: r_logentry->I met [RECIPIENT_nameDef] with [emotion] gaze, knowing they [saw] my exposed [breasts].-->
-    <li>r_logentry-&gt;我遇到了[RECIPIENT_nameDef]伴[emotion]凝视，知晓[saw]我的暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;我遇到了[RECIPIENT_nameDef]伴[emotion]凝视，知晓[saw]我的暴露[breasts]没有。</li>
     <!--EN: r_logentry->The antiseptic sting was nothing compared to the [emotion] stare I [saw] from [RECIPIENT_nameDef].-->
     <li>r_logentry-&gt;被消毒的伤口与[emotion]凝视我[saw]来自[RECIPIENT_nameDef]没有。</li>
     <!--EN: saw->saw, that-->
@@ -6338,23 +6338,23 @@
   <MedicalTopSelf_wasObserved_Interaction.label>被人观察到</MedicalTopSelf_wasObserved_Interaction.label>
   <MedicalTopSelf_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [MedicalTopSelf], I glanced at [RECIPIENT_possessive] [breasts] with [emotion] eyes.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][MedicalTopSelf],我看了一眼[RECIPIENT_possessive][乳房]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][MedicalTopSelf],我看了一眼[RECIPIENT_possessive][breasts]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [MedicalTopSelf], [RECIPIENT_possessive] [breasts] exposed, which was an [emotion] display of strength.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][MedicalTopSelf],[RECIPIENT_possessive][乳房]暴露,这是一个[emotion]力量显示。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][MedicalTopSelf],[RECIPIENT_possessive][breasts]暴露,这是一个[emotion]力量显示。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] [RECIPIENT_nameDef] with [breasts] on display as they treated [RECIPIENT_possessive] upper body.-->
-    <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef]伴[乳房]接受治疗的展示[RECIPIENT_possessive]上半身。</li>
+    <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef]伴[breasts]接受治疗的展示[RECIPIENT_possessive]上半身。</li>
     <!--EN: r_logentry->With an [emotion] respect, I [seen] [RECIPIENT_nameDef] [MedicalTopSelf].-->
     <li>r_logentry-&gt;和一个[emotion]敬重，我[seen][RECIPIENT_nameDef][MedicalTopSelf]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display while they were wrapping a wound, and the scene was unexpectedly [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]在他们包扎伤口时展示，场景出乎意料[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]在他们包扎伤口时展示，场景出乎意料[emotion]情感。</li>
     <!--EN: r_logentry->The sight of [RECIPIENT_nameDef] [MedicalTopSelf] was something I [seen] with a quiet and [emotion] awe.-->
     <li>r_logentry-&gt;看见[RECIPIENT_nameDef][MedicalTopSelf]曾经的我[seen]和一个安静的[emotion]敬畏。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display, an intimate and [emotion] moment.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]展示中，一个亲密的和[emotion]瞬间没有。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]展示中，一个亲密的和[emotion]瞬间没有。</li>
     <!--EN: r_logentry->An [emotion] focus was clear as I [seen] [RECIPIENT_nameDef] with [breasts] on display during [RECIPIENT_possessive] self-treatment.-->
-    <li>r_logentry-&gt;一个[emotion]专注度和我一样清晰[seen][RECIPIENT_nameDef]伴[乳房]展示于[RECIPIENT_possessive]自我治疗。</li>
+    <li>r_logentry-&gt;一个[emotion]专注度和我一样清晰[seen][RECIPIENT_nameDef]伴[breasts]展示于[RECIPIENT_possessive]自我治疗。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display in a moment of autonomy, and it was a profoundly [emotion] sight.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]显示在瞬间自治，这是一个深刻的[emotion]视线内。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]显示在瞬间自治，这是一个深刻的[emotion]视线内。</li>
     <!--EN: r_logentry->I observed and [seen] [RECIPIENT_nameDef] [MedicalTopSelf], feeling a sense of [emotion] admiration.-->
     <li>r_logentry-&gt;我观察和[seen][RECIPIENT_nameDef][MedicalTopSelf],感[emotion]钦佩。</li>
     <!--EN: seen->took a glance at-->
@@ -6502,23 +6502,23 @@
   <MedicalTop_Observed_Interaction.label>观察到医药首</MedicalTop_Observed_Interaction.label>
   <MedicalTop_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I was [MedicalTop], I [saw] [RECIPIENT_nameDef] [staring] at my exposed [breasts].-->
-    <li>r_logentry-&gt;我曾是[MedicalTop],我[saw][RECIPIENT_nameDef][staring]在我的暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;我曾是[MedicalTop],我[saw][RECIPIENT_nameDef][staring]在我的暴露[breasts]没有。</li>
     <!--EN: r_logentry->Me [MedicalTop] procedure, [saw] [RECIPIENT_nameDef] with [emotion] gaze.-->
     <li>r_logentry-&gt;我[MedicalTop]操作程序[saw][RECIPIENT_nameDef]伴[emotion]凝视。</li>
     <!--EN: r_logentry->I [saw] [RECIPIENT_nameDef] watching with [emotion] interest with my [breasts] was examined.-->
-    <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]陪同观看[emotion]对我的兴趣[乳房]已接受检查。</li>
+    <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]陪同观看[emotion]对我的兴趣[breasts]已接受检查。</li>
     <!--EN: r_logentry->I felt a wave of [emotion] when I [saw] [RECIPIENT_nameDef] [staring] while my [breasts] were uncovered.-->
-    <li>r_logentry-&gt;我感到一波[emotion]当我[saw][RECIPIENT_nameDef][staring]虽然我的[乳房]暴露在外。</li>
+    <li>r_logentry-&gt;我感到一波[emotion]当我[saw][RECIPIENT_nameDef][staring]虽然我的[breasts]暴露在外。</li>
     <!--EN: r_logentry->The doctor was professional, but I [saw] [RECIPIENT_nameDef] [staring] and it was personal and [emotion] emotion.-->
     <li>r_logentry-&gt;医生很专业，但我[saw][RECIPIENT_nameDef][staring]这是私人的[emotion]情感。</li>
     <!--EN: r_logentry->Me [MedicalTop],[saw] [RECIPIENT_nameDef] taking in the view.-->
     <li>r_logentry-&gt;我[MedicalTop],[saw][RECIPIENT_nameDef]直视视野。</li>
     <!--EN: r_logentry->I tried to ignore it, but I [saw] [RECIPIENT_nameDef] with [emotion] stare fixed on my bare [breasts].-->
-    <li>r_logentry-&gt;我试图忽略它，但是我[saw][RECIPIENT_nameDef]伴[emotion]盯着我的裸露[乳房]没有。</li>
+    <li>r_logentry-&gt;我试图忽略它，但是我[saw][RECIPIENT_nameDef]伴[emotion]盯着我的裸露[breasts]没有。</li>
     <!--EN: r_logentry->I was vulnerable [MedicalTop], and I [saw] [RECIPIENT_nameDef] watching my every breath.-->
     <li>r_logentry-&gt;我曾脆弱[MedicalTop],和我[saw][RECIPIENT_nameDef]观察我的每一次呼吸。</li>
     <!--EN: r_logentry->I met [RECIPIENT_nameDef] with [emotion] gaze, knowing they [saw] my exposed [breasts].-->
-    <li>r_logentry-&gt;我遇到了[RECIPIENT_nameDef]伴[emotion]凝视，知晓[saw]我的暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;我遇到了[RECIPIENT_nameDef]伴[emotion]凝视，知晓[saw]我的暴露[breasts]没有。</li>
     <!--EN: r_logentry->The cold stethoscope was less jarring than the [emotion] stare I [saw] from [RECIPIENT_nameDef].-->
     <li>r_logentry-&gt;这个冰冷的听诊器比[emotion]凝视我[saw]来自[RECIPIENT_nameDef]没有。</li>
     <!--EN: saw->saw, that-->
@@ -6700,7 +6700,7 @@
   <MedicalTop_wasObserved_Interaction.label>被发现为医疗帽</MedicalTop_wasObserved_Interaction.label>
   <MedicalTop_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [MedicalTop], I glanced at [RECIPIENT_possessive] [breasts] with [emotion] eyes.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][MedicalTop],我看了一眼[RECIPIENT_possessive][乳房]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][MedicalTop],我看了一眼[RECIPIENT_possessive][breasts]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [MedicalTop], which was a clinically [emotion] moment.-->
     <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][MedicalTop],这是一个临床[emotion]瞬间没有。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] [RECIPIENT_nameDef] [MedicalTop].-->
@@ -6708,15 +6708,15 @@
     <!--EN: r_logentry->With an [emotion] sympathy, I [seen] [RECIPIENT_nameDef] [MedicalTop].-->
     <li>r_logentry-&gt;和一个[emotion]同情，我[seen][RECIPIENT_nameDef][MedicalTop]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display on the examination table, and the medical necessity of it was still [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]在检查台上展示，并且它的医疗必要性仍然[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]在检查台上展示，并且它的医疗必要性仍然[emotion]情感。</li>
     <!--EN: r_logentry->The sight of [RECIPIENT_nameDef] [MedicalTop] was something I [seen] with a detached but [emotion] interest.-->
     <li>r_logentry-&gt;看见[RECIPIENT_nameDef][MedicalTop]曾经的我[seen]和一个分离但[emotion]兴趣。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display as they were tended to, and it was an [emotion] experience.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]在照顾他们的时候展出，这是一个[emotion]经验丰富。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]在照顾他们的时候展出，这是一个[emotion]经验丰富。</li>
     <!--EN: r_logentry->An [emotion] quiet filled the room as I [seen] [RECIPIENT_nameDef] with [breasts] on display being examined.-->
-    <li>r_logentry-&gt;一个[emotion]安静的环境充满了整个房间[seen][RECIPIENT_nameDef]伴[乳房]显示正在接受检查。</li>
+    <li>r_logentry-&gt;一个[emotion]安静的环境充满了整个房间[seen][RECIPIENT_nameDef]伴[breasts]显示正在接受检查。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display in a non-sexual context, yet it was still [emotion] moment.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]在一个非-性的上下文，然而它仍然是[emotion]瞬间没有。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]在一个非-性的上下文，然而它仍然是[emotion]瞬间没有。</li>
     <!--EN: r_logentry->As a medical observer, I [seen] [RECIPIENT_nameDef] [MedicalTop], feeling professionally [emotion] emotion.-->
     <li>r_logentry-&gt;作为一名医学观察员，我[seen][RECIPIENT_nameDef][MedicalTop],感觉很专业[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
@@ -6860,17 +6860,17 @@
     <!--EN: r_logentry->While I was [Milk], I [saw] [RECIPIENT_nameDef] watching the process with an [emotion] fascination.-->
     <li>r_logentry-&gt;当我还是[Milk],我[saw][RECIPIENT_nameDef]观看进程与[emotion]迷恋。</li>
     <!--EN: r_logentry->I was in a vulnerable position, [Milk], and I [saw] [RECIPIENT_nameDef] [staring] at my exposed [breasts].-->
-    <li>r_logentry-&gt;我正处于脆弱的位置,[Milk],和我[saw][RECIPIENT_nameDef][staring]在我的暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;我正处于脆弱的位置,[Milk],和我[saw][RECIPIENT_nameDef][staring]在我的暴露[breasts]没有。</li>
     <!--EN: r_logentry->The rhythmic process of [Milk] was interrupted when I [saw] [RECIPIENT_nameDef]'s [emotion] gaze.-->
     <li>r_logentry-&gt;的有节奏过程[Milk]被打断，当我[saw][RECIPIENT_nameDef]的[emotion]凝视。</li>
     <!--EN: r_logentry->I couldn't move, I could only watch as I [saw] [RECIPIENT_nameDef] [staring] while I was [Milk].-->
     <li>r_logentry-&gt;我无法移动，我只能看着我[saw][RECIPIENT_nameDef][staring]当我还是[Milk]没有。</li>
     <!--EN: r_logentry->I [saw] the look of [emotion] on [RECIPIENT_nameDef] with [emotion] face as they [saw] the milk being drawn from my [breasts].-->
-    <li>r_logentry-&gt;我[saw]外观[emotion]开[RECIPIENT_nameDef]伴[emotion]面容[saw]从我体内抽取的产物[乳房]没有。</li>
+    <li>r_logentry-&gt;我[saw]外观[emotion]开[RECIPIENT_nameDef]伴[emotion]面容[saw]从我体内抽取的产物[breasts]没有。</li>
     <!--EN: r_logentry->I felt helpless as I [saw] [RECIPIENT_nameDef] [staring], unable to stop the process of [Milk].-->
     <li>r_logentry-&gt;我感到无助，因为我[saw][RECIPIENT_nameDef][staring],无法停止的过程[Milk]没有。</li>
     <!--EN: r_logentry->My [breasts] were the center of attention, and I [saw] [RECIPIENT_nameDef] was [staring] with an [emotion] intensity.-->
-    <li>r_logentry-&gt;我的[乳房]是人们关注的焦点，而我[saw][RECIPIENT_nameDef]曾经[staring]和一个[emotion]强度。</li>
+    <li>r_logentry-&gt;我的[breasts]是人们关注的焦点，而我[saw][RECIPIENT_nameDef]曾经[staring]和一个[emotion]强度。</li>
     <!--EN: r_logentry->In that moment of [Milk], I [saw] [RECIPIENT_nameDef] and felt a new wave of [emotion] emotion.-->
     <li>r_logentry-&gt;在瞬间来自[Milk],我[saw][RECIPIENT_nameDef]感受到新的一波[emotion]情感。</li>
     <!--EN: r_logentry->The clinical nature of [Milk] was shattered by the [emotion] look I [saw] from [RECIPIENT_nameDef].-->
@@ -7062,7 +7062,7 @@
   <Milk_wasObserved_Interaction.label>观察到乳汁</Milk_wasObserved_Interaction.label>
   <Milk_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [Milk], I glanced at [RECIPIENT_possessive] [breasts] with [emotion] eyes.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef][Milk],我看了一眼[RECIPIENT_possessive][乳房]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef][Milk],我看了一眼[RECIPIENT_possessive][breasts]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [Milk], and the vulnerability of the scene was very [emotion] emotion.-->
     <li>r_logentry-&gt;[RECIPIENT_nameDef][Milk],并且该场景非常脆弱[emotion]情感。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] with [emotion] expression while [Milk], which was deeply [emotion] emotion.-->
@@ -7074,7 +7074,7 @@
     <!--EN: r_logentry->An [emotion] atmosphere filled the room as [RECIPIENT_nameDef] [Milk].-->
     <li>r_logentry-&gt;一个[emotion]整个房间充满了气氛[RECIPIENT_nameDef][Milk]没有。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] with [breasts] on display [Milk], a sight that was both functional and [emotion] emotion.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]伴[乳房]展示中[Milk],一种功能强大且[emotion]情感。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]伴[breasts]展示中[Milk],一种功能强大且[emotion]情感。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [Milk], and I felt a strong sense of [emotion] emotion.-->
     <li>r_logentry-&gt;[RECIPIENT_nameDef][Milk],且强烈的感觉[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
@@ -8422,17 +8422,17 @@
   <NipSlip_Observed_Interaction.label>看见小白鼠打滑</NipSlip_Observed_Interaction.label>
   <NipSlip_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I was [NipSlip], when I [saw] [RECIPIENT_nameDef] was [staring] at my [breasts]. With an [emotion] face, I glanced back at [RECIPIENT_possessive] [emotion] look.-->
-    <li>r_logentry-&gt;我曾是[NipSlip],当我[saw][RECIPIENT_nameDef]曾经[staring]在我的[乳房]没有。和一个[emotion]脸，我回头看了一眼[RECIPIENT_possessive][emotion]快看。</li>
+    <li>r_logentry-&gt;我曾是[NipSlip],当我[saw][RECIPIENT_nameDef]曾经[staring]在我的[breasts]没有。和一个[emotion]脸，我回头看了一眼[RECIPIENT_possessive][emotion]快看。</li>
     <!--EN: r_logentry->While [NipSlip], I [saw] [RECIPIENT_nameDef] [staring] my exposed [breasts].-->
-    <li>r_logentry-&gt;期间[NipSlip],我[saw][RECIPIENT_nameDef][staring]我的暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;期间[NipSlip],我[saw][RECIPIENT_nameDef][staring]我的暴露[breasts]没有。</li>
     <!--EN: r_logentry->I was [NipSlip] only because I [saw] the [emotion] look from [RECIPIENT_nameDef].-->
     <li>r_logentry-&gt;我曾是[NipSlip]只因为我[saw]该[emotion]从[RECIPIENT_nameDef]没有。</li>
     <!--EN: r_logentry->I was [NipSlip], I [saw] the [staring] from [RECIPIENT_nameDef] on my [breasts].-->
-    <li>r_logentry-&gt;我曾是[NipSlip],我[saw]该[staring]来自[RECIPIENT_nameDef]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我曾是[NipSlip],我[saw]该[staring]来自[RECIPIENT_nameDef]在我的[breasts]没有。</li>
     <!--EN: r_logentry->I [saw] the [staring] from [RECIPIENT_nameDef] when I was [NipSlip].-->
     <li>r_logentry-&gt;我[saw]该[staring]来自[RECIPIENT_nameDef]当我[NipSlip]没有。</li>
     <!--EN: r_logentry->It was just an accidental flash, but I [saw] [RECIPIENT_nameDef] [staring] my exposed [breasts].-->
-    <li>r_logentry-&gt;只是偶然的闪光，但我[saw][RECIPIENT_nameDef][staring]我的暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;只是偶然的闪光，但我[saw][RECIPIENT_nameDef][staring]我的暴露[breasts]没有。</li>
     <!--EN: r_logentry->I quickly tried to fix my top [NipSlip], but I [saw] [RECIPIENT_nameDef] had already been [staring].-->
     <li>r_logentry-&gt;我迅速尝试修理我的上衣[NipSlip],但我[saw][RECIPIENT_nameDef]已经[staring]没有。</li>
     <!--EN: r_logentry->A quick glance told me everything; I was [NipSlip] and I [saw] [RECIPIENT_nameDef] was [staring].-->
@@ -8440,7 +8440,7 @@
     <!--EN: r_logentry->I felt a rush of [emotion] when I [saw] the [staring] from [RECIPIENT_nameDef] was because I was [NipSlip].-->
     <li>r_logentry-&gt;我感到一阵[emotion]当我[saw]该[staring]来自[RECIPIENT_nameDef]因为我是[NipSlip]没有。</li>
     <!--EN: r_logentry->My top shifted... I was [NipSlip]. I immediately [saw] [RECIPIENT_nameDef] [staring] at my [breasts].-->
-    <li>r_logentry-&gt;我的上衣位置发生了变化.我曾是[NipSlip]没有。我立即[saw][RECIPIENT_nameDef][staring]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我的上衣位置发生了变化.我曾是[NipSlip]没有。我立即[saw][RECIPIENT_nameDef][staring]在我的[breasts]没有。</li>
     <!--EN: saw->have seen-->
     <li>saw-&gt;已看见</li>
     <!--EN: saw->noticed-->
@@ -8608,15 +8608,15 @@
   <NipSlip_wasObserved_Interaction.label>有人看见孩子打滑</NipSlip_wasObserved_Interaction.label>
   <NipSlip_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [NipSlip], I glanced at [RECIPIENT_possessive] [breasts] with [emotion] eyes.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][NipSlip],我看了一眼[RECIPIENT_possessive][乳房]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][NipSlip],我看了一眼[RECIPIENT_possessive][breasts]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with brief [NipSlip], a flash of [RECIPIENT_possessive] [breasts] that sparked an [emotion] reaction in me.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]带短剑[NipSlip],一闪而过[RECIPIENT_possessive][乳房]引发了[emotion]我的内心有反应。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]带短剑[NipSlip],一闪而过[RECIPIENT_possessive][breasts]引发了[emotion]我的内心有反应。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] the accidental reveal of [RECIPIENT_nameDef] with [breasts] on display during the [NipSlip].-->
-    <li>r_logentry-&gt;我的[emotion]凝视[seen]偶然发现[RECIPIENT_nameDef]伴[乳房]展示期间[NipSlip]没有。</li>
+    <li>r_logentry-&gt;我的[emotion]凝视[seen]偶然发现[RECIPIENT_nameDef]伴[breasts]展示期间[NipSlip]没有。</li>
     <!--EN: r_logentry->With an [emotion] surprise, I [seen] [RECIPIENT_nameDef] was having a [NipSlip].-->
     <li>r_logentry-&gt;和一个[emotion]惊喜的是，我[seen][RECIPIENT_nameDef]正在进行一个[NipSlip]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display for a second due to a [NipSlip], and I couldn't hide my [emotion] look.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]因一个[NipSlip],我无法隐藏我的[emotion]快看。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]因一个[NipSlip],我无法隐藏我的[emotion]快看。</li>
     <!--EN: r_logentry->The sight of [RECIPIENT_nameDef] while [NipSlip] was something I [seen] with [emotion] curiosity.-->
     <li>r_logentry-&gt;看见[RECIPIENT_nameDef]期间[NipSlip]曾经的我[seen]伴[emotion]好奇心。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] adjust [RECIPIENT_possessive] clothing after a [NipSlip], my face showing my [emotion] emotion.-->
@@ -8624,7 +8624,7 @@
     <!--EN: r_logentry->An [emotion] moment of awkwardness passed after I [seen] [RECIPIENT_nameDef] while [NipSlip].-->
     <li>r_logentry-&gt;一个[emotion]瞬间尴尬的心情在我死后消失[seen][RECIPIENT_nameDef]期间[NipSlip]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display during the [NipSlip], and the image was burned into my mind with [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]展示期间[NipSlip],那影像在我的脑海中被烧掉了[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]展示期间[NipSlip],那影像在我的脑海中被烧掉了[emotion]情感。</li>
     <!--EN: r_logentry->I tried not to stare, but I [seen] [RECIPIENT_nameDef] while [NipSlip] and felt a rush of [emotion] emotion.-->
     <li>r_logentry-&gt;我试着不盯着看，但是我[seen][RECIPIENT_nameDef]期间[NipSlip]感到一阵[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
@@ -8774,17 +8774,17 @@
   <Rape_Observed_Interaction.label>观察到强迫或非自愿性行为。</Rape_Observed_Interaction.label>
   <Rape_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->In the middle of [rape], there was a look of [emotion].-->
-    <li>r_logentry-&gt;在[强迫或非自愿性行为。],有神色[emotion]没有。</li>
+    <li>r_logentry-&gt;在[rape],有神色[emotion]没有。</li>
     <!--EN: r_logentry->The act of [rape] and a shared glance of [emotion].-->
-    <li>r_logentry-&gt;以下行为[强迫或非自愿性行为。]分享一瞥[emotion]没有。</li>
+    <li>r_logentry-&gt;以下行为[rape]分享一瞥[emotion]没有。</li>
     <!--EN: r_logentry->Just [rape]... and a face filled with [emotion].-->
-    <li>r_logentry-&gt;正义[强迫或非自愿性行为。]...一张充满[emotion]没有。</li>
+    <li>r_logentry-&gt;正义[rape]...一张充满[emotion]没有。</li>
     <!--EN: r_logentry->Focused on [rape], the atmosphere thick with [emotion].-->
-    <li>r_logentry-&gt;专注于[强迫或非自愿性行为。],大气厚实[emotion]没有。</li>
+    <li>r_logentry-&gt;专注于[rape],大气厚实[emotion]没有。</li>
     <!--EN: r_logentry->A moment of [rape], an [emotion] expression.-->
-    <li>r_logentry-&gt;Amoment来自[强迫或非自愿性行为。]、一个[emotion]表情。</li>
+    <li>r_logentry-&gt;Amoment来自[rape]、一个[emotion]表情。</li>
     <!--EN: r_logentry->The rhythm of [rape] was accompanied by an [emotion] stare.-->
-    <li>r_logentry-&gt;的节奏[强迫或非自愿性行为。]陪同有一个[emotion]凝视。</li>
+    <li>r_logentry-&gt;的节奏[rape]陪同有一个[emotion]凝视。</li>
     <!--EN: saw->saw, that-->
     <li>saw-&gt;看见了，那个</li>
     <!--EN: saw->noticed that-->
@@ -8924,33 +8924,33 @@
   <Rape_wasObserved_Interaction.label>被看见强迫或非自愿性行为。</Rape_wasObserved_Interaction.label>
   <Rape_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->[RECIPIENT_nameDef] in the middle of [rape], [RECIPIENT_possessive] glance at me was [emotion] emotion.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]在[强迫或非自愿性行为。],[RECIPIENT_possessive]看了我一眼[emotion]情感。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]在[rape],[RECIPIENT_possessive]看了我一眼[emotion]情感。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [rape], with face full of [emotion] emotion.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef][强迫或非自愿性行为。],满脸[emotion]情感。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef][rape],满脸[emotion]情感。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] with [emotion] expression, was [rape].-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]伴[emotion]表情[强迫或非自愿性行为。]没有。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]伴[emotion]表情[rape]没有。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [rape], [RECIPIENT_possessive] glance shows [emotion] emotion.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef][强迫或非自愿性行为。],[RECIPIENT_possessive]扫视[emotion]情感。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef][rape],[RECIPIENT_possessive]扫视[emotion]情感。</li>
     <!--EN: r_logentry->Moment of [rape], [RECIPIENT_nameDef] with [emotion] on face.-->
-    <li>r_logentry-&gt;瞬间来自[强迫或非自愿性行为。],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
+    <li>r_logentry-&gt;瞬间来自[rape],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
     <!--EN: r_logentry->Moment of [rape], [RECIPIENT_nameDef] with [emotion] on face.-->
-    <li>r_logentry-&gt;瞬间来自[强迫或非自愿性行为。],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
+    <li>r_logentry-&gt;瞬间来自[rape],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
     <!--EN: r_logentry->In the middle of [rape], there was a look of [emotion].-->
-    <li>r_logentry-&gt;在[强迫或非自愿性行为。],有神色[emotion]没有。</li>
+    <li>r_logentry-&gt;在[rape],有神色[emotion]没有。</li>
     <!--EN: r_logentry->The act of [rape] and a shared glance of [emotion].-->
-    <li>r_logentry-&gt;以下行为[强迫或非自愿性行为。]分享一瞥[emotion]没有。</li>
+    <li>r_logentry-&gt;以下行为[rape]分享一瞥[emotion]没有。</li>
     <!--EN: r_logentry->Just [rape]... and a face filled with [emotion].-->
-    <li>r_logentry-&gt;正义[强迫或非自愿性行为。]...一张充满[emotion]没有。</li>
+    <li>r_logentry-&gt;正义[rape]...一张充满[emotion]没有。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] was focused on [rape], the atmosphere thick with [emotion].-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]专注于[强迫或非自愿性行为。],大气厚实[emotion]没有。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]专注于[rape],大气厚实[emotion]没有。</li>
     <!--EN: r_logentry->A shared moment of [rape], an unreadable [emotion] expression.-->
-    <li>r_logentry-&gt;一份瞬间来自[强迫或非自愿性行为。],不可阅读[emotion]表情。</li>
+    <li>r_logentry-&gt;一份瞬间来自[rape],不可阅读[emotion]表情。</li>
     <!--EN: r_logentry->While they were having [rape], a look of [emotion] was exchanged.-->
-    <li>r_logentry-&gt;当他们有[强迫或非自愿性行为。],一看[emotion]被交换。</li>
+    <li>r_logentry-&gt;当他们有[rape],一看[emotion]被交换。</li>
     <!--EN: r_logentry->The rhythm of [rape] was accompanied by an [emotion] stare.-->
-    <li>r_logentry-&gt;的节奏[强迫或非自愿性行为。]陪同有一个[emotion]凝视。</li>
+    <li>r_logentry-&gt;的节奏[rape]陪同有一个[emotion]凝视。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] and [rape], nothing but [emotion] in the air.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]和[强迫或非自愿性行为。],仅此而已[emotion]在空气中。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]和[rape],仅此而已[emotion]在空气中。</li>
     <!--EN: seen->took a glance at-->
     <li>seen-&gt;看了一眼</li>
     <!--EN: seen->couldn't help noticing-->
@@ -9074,17 +9074,17 @@
   <Raped_Observed_Interaction.label>观察到被强迫或非自愿性行为。</Raped_Observed_Interaction.label>
   <Raped_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->In the middle of [raped], there was a look of [emotion].-->
-    <li>r_logentry-&gt;在[被强迫或非自愿性行为。],有神色[emotion]没有。</li>
+    <li>r_logentry-&gt;在[raped],有神色[emotion]没有。</li>
     <!--EN: r_logentry->The act of [raped] and a shared glance of [emotion].-->
-    <li>r_logentry-&gt;以下行为[被强迫或非自愿性行为。]分享一瞥[emotion]没有。</li>
+    <li>r_logentry-&gt;以下行为[raped]分享一瞥[emotion]没有。</li>
     <!--EN: r_logentry->Just [raped]... and a face filled with [emotion].-->
-    <li>r_logentry-&gt;正义[被强迫或非自愿性行为。]...一张充满[emotion]没有。</li>
+    <li>r_logentry-&gt;正义[raped]...一张充满[emotion]没有。</li>
     <!--EN: r_logentry->Focused on [raped], the atmosphere thick with [emotion].-->
-    <li>r_logentry-&gt;专注于[被强迫或非自愿性行为。],大气厚实[emotion]没有。</li>
+    <li>r_logentry-&gt;专注于[raped],大气厚实[emotion]没有。</li>
     <!--EN: r_logentry->A moment of [raped], an [emotion] expression.-->
-    <li>r_logentry-&gt;Amoment来自[被强迫或非自愿性行为。]、一个[emotion]表情。</li>
+    <li>r_logentry-&gt;Amoment来自[raped]、一个[emotion]表情。</li>
     <!--EN: r_logentry->The rhythm of [raped] was accompanied by an [emotion] stare.-->
-    <li>r_logentry-&gt;的节奏[被强迫或非自愿性行为。]陪同有一个[emotion]凝视。</li>
+    <li>r_logentry-&gt;的节奏[raped]陪同有一个[emotion]凝视。</li>
     <!--EN: saw->saw-->
     <li>saw-&gt;锯子</li>
     <!--EN: saw->noticed-->
@@ -9230,33 +9230,33 @@
   <Raped_wasObserved_Interaction.label>被看见被强迫或非自愿性行为。</Raped_wasObserved_Interaction.label>
   <Raped_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [raped] on cold floor, I glanced at [RECIPIENT_possessive] state with [emotion] eyes.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef][被强迫或非自愿性行为。]在冰冷的地板上，我看了一眼[RECIPIENT_possessive]状态与[emotion]眼睛。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef][raped]在冰冷的地板上，我看了一眼[RECIPIENT_possessive]状态与[emotion]眼睛。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [raped], my eyes shows [emotion] emotion.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef][被强迫或非自愿性行为。],我的眼睛显示[emotion]情感。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef][raped],我的眼睛显示[emotion]情感。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] with face full of [emotion] from [raped], exposes [emotion] on my face.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]满脸[emotion]来自[被强迫或非自愿性行为。],暴露[emotion]在我脸上。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]满脸[emotion]来自[raped],暴露[emotion]在我脸上。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [rape], [RECIPIENT_possessive] glance shows [emotion] emotion.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef][强迫或非自愿性行为。],[RECIPIENT_possessive]扫视[emotion]情感。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef][rape],[RECIPIENT_possessive]扫视[emotion]情感。</li>
     <!--EN: r_logentry->Moment of [raped], [RECIPIENT_nameDef] with [emotion] on face.-->
-    <li>r_logentry-&gt;瞬间来自[被强迫或非自愿性行为。],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
+    <li>r_logentry-&gt;瞬间来自[raped],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
     <!--EN: r_logentry->Moment of [raped], [RECIPIENT_nameDef] with [emotion] on face.-->
-    <li>r_logentry-&gt;瞬间来自[被强迫或非自愿性行为。],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
+    <li>r_logentry-&gt;瞬间来自[raped],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
     <!--EN: r_logentry->In the middle of [raped], there was a look of [emotion].-->
-    <li>r_logentry-&gt;在[被强迫或非自愿性行为。],有神色[emotion]没有。</li>
+    <li>r_logentry-&gt;在[raped],有神色[emotion]没有。</li>
     <!--EN: r_logentry->The act of [raped] and a shared glance of [emotion].-->
-    <li>r_logentry-&gt;以下行为[被强迫或非自愿性行为。]分享一瞥[emotion]没有。</li>
+    <li>r_logentry-&gt;以下行为[raped]分享一瞥[emotion]没有。</li>
     <!--EN: r_logentry->Just [raped]... and a face filled with [emotion].-->
-    <li>r_logentry-&gt;正义[被强迫或非自愿性行为。]...一张充满[emotion]没有。</li>
+    <li>r_logentry-&gt;正义[raped]...一张充满[emotion]没有。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] was focused on [raped], the atmosphere thick with [emotion].-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]专注于[被强迫或非自愿性行为。],大气厚实[emotion]没有。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]专注于[raped],大气厚实[emotion]没有。</li>
     <!--EN: r_logentry->A shared moment of [raped], an unreadable [emotion] expression.-->
-    <li>r_logentry-&gt;一份瞬间来自[被强迫或非自愿性行为。],不可阅读[emotion]表情。</li>
+    <li>r_logentry-&gt;一份瞬间来自[raped],不可阅读[emotion]表情。</li>
     <!--EN: r_logentry->While they were having [raped], a look of [emotion] was exchanged.-->
-    <li>r_logentry-&gt;当他们有[被强迫或非自愿性行为。],一看[emotion]被交换。</li>
+    <li>r_logentry-&gt;当他们有[raped],一看[emotion]被交换。</li>
     <!--EN: r_logentry->The rhythm of [raped] was accompanied by an [emotion] stare.-->
-    <li>r_logentry-&gt;的节奏[被强迫或非自愿性行为。]陪同有一个[emotion]凝视。</li>
+    <li>r_logentry-&gt;的节奏[raped]陪同有一个[emotion]凝视。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] and [raped], nothing but [emotion] in the air.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]和[被强迫或非自愿性行为。],仅此而已[emotion]在空气中。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]和[raped],仅此而已[emotion]在空气中。</li>
     <!--EN: seen->took a glance at-->
     <li>seen-&gt;看了一眼</li>
     <!--EN: seen->couldn't help noticing-->
@@ -9732,19 +9732,19 @@
     <!--EN: r_logentry->My hands were busy with [SelfMilk] when I [saw] [RECIPIENT_nameDef], [RECIPIENT_possessive] eyes wide with [emotion] emotion.-->
     <li>r_logentry-&gt;我的手在忙[SelfMilk]当我[saw][RECIPIENT_nameDef],[RECIPIENT_possessive]睁大眼睛[emotion]情感。</li>
     <!--EN: r_logentry->The private act of [SelfMilk] became a public spectacle when I [saw] [RECIPIENT_nameDef] was [staring] at my [breasts].-->
-    <li>r_logentry-&gt;的私人行为[SelfMilk]成为公共场所景象时我[saw][RECIPIENT_nameDef]曾经[staring]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;的私人行为[SelfMilk]成为公共场所景象时我[saw][RECIPIENT_nameDef]曾经[staring]在我的[breasts]没有。</li>
     <!--EN: r_logentry->I froze mid-motion, having [saw] [RECIPIENT_nameDef] with [emotion] expression as they watched me [SelfMilk].-->
     <li>r_logentry-&gt;我的身体停止了运动[saw][RECIPIENT_nameDef]伴[emotion]当他们看着我时的表情[SelfMilk]没有。</li>
     <!--EN: r_logentry->I couldn't hide what I was doing; I [saw] [RECIPIENT_nameDef] was [staring] right at my hands on my [breasts].-->
-    <li>r_logentry-&gt;我无法隐瞒我在做什么; 我[saw][RECIPIENT_nameDef]曾经[staring]就在我手上[乳房]没有。</li>
+    <li>r_logentry-&gt;我无法隐瞒我在做什么; 我[saw][RECIPIENT_nameDef]曾经[staring]就在我手上[breasts]没有。</li>
     <!--EN: r_logentry->A wave of [emotion] washed over me when I [saw] [RECIPIENT_nameDef]. I was caught in the act of [SelfMilk].-->
     <li>r_logentry-&gt;一波[emotion]洗过我的时候[saw][RECIPIENT_nameDef]没有。我曾是被发现在[SelfMilk]没有。</li>
     <!--EN: r_logentry->I tried to cover myself, but I [saw] [RECIPIENT_nameDef] had already seen my [breasts], [RECIPIENT_possessive] [staring] was intense and [emotion] emotion.-->
-    <li>r_logentry-&gt;我试图保护自己，但我[saw][RECIPIENT_nameDef]已经见过我的[乳房],[RECIPIENT_possessive][staring]非常强烈[emotion]情感。</li>
+    <li>r_logentry-&gt;我试图保护自己，但我[saw][RECIPIENT_nameDef]已经见过我的[breasts],[RECIPIENT_possessive][staring]非常强烈[emotion]情感。</li>
     <!--EN: r_logentry->There was a long, awkward silence after I [saw] [RECIPIENT_nameDef] watching me [SelfMilk].-->
     <li>r_logentry-&gt;在我之后出现了长时间尴尬的沉默[saw][RECIPIENT_nameDef]观察我[SelfMilk]没有。</li>
     <!--EN: r_logentry->I [saw] [RECIPIENT_nameDef] with [emotion] gaze drop to my [breasts], and I knew they [saw] me [SelfMilk].-->
-    <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]伴[emotion]低空凝视我的[乳房],我就知道他们[saw]我[SelfMilk]没有。</li>
+    <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]伴[emotion]低空凝视我的[breasts],我就知道他们[saw]我[SelfMilk]没有。</li>
     <!--EN: r_logentry->With an [emotion] face, I stopped what I was doing, knowing [RECIPIENT_nameDef] [saw] me [SelfMilk].-->
     <li>r_logentry-&gt;和一个[emotion]脸，我停止了我在做什么，知道[RECIPIENT_nameDef][saw]我[SelfMilk]没有。</li>
     <!--EN: saw->saw, that-->
@@ -9932,11 +9932,11 @@
   <SelfMilk_wasObserved_Interaction.label>有人看见自己收取</SelfMilk_wasObserved_Interaction.label>
   <SelfMilk_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [SelfMilk], I glanced at [RECIPIENT_possessive] [breasts] with [emotion] eyes.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][SelfMilk],我看了一眼[RECIPIENT_possessive][乳房]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][SelfMilk],我看了一眼[RECIPIENT_possessive][breasts]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] in the private act of [SelfMilk], and it was an [emotion] discovery.-->
     <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]在私人行为中:[SelfMilk],而且它是一个[emotion]发现。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] [RECIPIENT_nameDef] with hands on [RECIPIENT_possessive] own [breasts] as they [SelfMilk].-->
-    <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef]双手[RECIPIENT_possessive]拥有[乳房]正如他们[SelfMilk]没有。</li>
+    <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef]双手[RECIPIENT_possessive]拥有[breasts]正如他们[SelfMilk]没有。</li>
     <!--EN: r_logentry->With an [emotion] fascination, I [seen] [RECIPIENT_nameDef] [SelfMilk].-->
     <li>r_logentry-&gt;和一个[emotion]迷恋，我[seen][RECIPIENT_nameDef][SelfMilk]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with focused expression [SelfMilk], and it was strangely [emotion] emotion.-->
@@ -9948,7 +9948,7 @@
     <!--EN: r_logentry->An [emotion] quiet surrounded the scene as I [seen] [RECIPIENT_nameDef] [SelfMilk].-->
     <li>r_logentry-&gt;一个[emotion]周围一片寂静，我[seen][RECIPIENT_nameDef][SelfMilk]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display [SelfMilk], a sight that was very [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]展示中[SelfMilk],非常漂亮[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]展示中[SelfMilk],非常漂亮[emotion]情感。</li>
     <!--EN: r_logentry->I stumbled upon [RECIPIENT_nameDef] [SelfMilk], and I couldn't look away, my mind filled with [emotion] emotion.-->
     <li>r_logentry-&gt;我偶然发现[RECIPIENT_nameDef][SelfMilk],我无法转移视线，满脑子都是[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
@@ -10098,17 +10098,17 @@
   <Sex_Observed_Interaction.label>观察到性交</Sex_Observed_Interaction.label>
   <Sex_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->In the middle of [sex], there was a look of [emotion].-->
-    <li>r_logentry-&gt;在[性交],有神色[emotion]没有。</li>
+    <li>r_logentry-&gt;在[sex],有神色[emotion]没有。</li>
     <!--EN: r_logentry->The act of [sex] and a shared glance of [emotion].-->
-    <li>r_logentry-&gt;以下行为[性交]分享一瞥[emotion]没有。</li>
+    <li>r_logentry-&gt;以下行为[sex]分享一瞥[emotion]没有。</li>
     <!--EN: r_logentry->Just [sex]... and a face filled with [emotion].-->
-    <li>r_logentry-&gt;正义[性交]...一张充满[emotion]没有。</li>
+    <li>r_logentry-&gt;正义[sex]...一张充满[emotion]没有。</li>
     <!--EN: r_logentry->Focused on [sex], the atmosphere thick with [emotion].-->
-    <li>r_logentry-&gt;专注于[性交],大气厚实[emotion]没有。</li>
+    <li>r_logentry-&gt;专注于[sex],大气厚实[emotion]没有。</li>
     <!--EN: r_logentry->A moment of [sex], an [emotion] expression.-->
-    <li>r_logentry-&gt;Amoment来自[性交]、一个[emotion]表情。</li>
+    <li>r_logentry-&gt;Amoment来自[sex]、一个[emotion]表情。</li>
     <!--EN: r_logentry->The rhythm of [sex] was accompanied by an [emotion] stare.-->
-    <li>r_logentry-&gt;的节奏[性交]陪同有一个[emotion]凝视。</li>
+    <li>r_logentry-&gt;的节奏[sex]陪同有一个[emotion]凝视。</li>
     <!--EN: saw->saw, that-->
     <li>saw-&gt;看见了，那个</li>
     <!--EN: saw->noticed that-->
@@ -10256,27 +10256,27 @@
   <Sex_wasObserved_Interaction.label>被看见性交</Sex_wasObserved_Interaction.label>
   <Sex_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->[RECIPIENT_nameDef] [sex], [RECIPIENT_possessive] glance shows [emotion] emotion.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef][性交],[RECIPIENT_possessive]扫视[emotion]情感。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef][sex],[RECIPIENT_possessive]扫视[emotion]情感。</li>
     <!--EN: r_logentry->Moment of [sex], [RECIPIENT_nameDef] with [emotion] on face.-->
-    <li>r_logentry-&gt;瞬间来自[性交],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
+    <li>r_logentry-&gt;瞬间来自[sex],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
     <!--EN: r_logentry->Moment of [sex], [RECIPIENT_nameDef] with [emotion] on face.-->
-    <li>r_logentry-&gt;瞬间来自[性交],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
+    <li>r_logentry-&gt;瞬间来自[sex],[RECIPIENT_nameDef]伴[emotion]面带微笑。</li>
     <!--EN: r_logentry->In the middle of [sex], there was a look of [emotion].-->
-    <li>r_logentry-&gt;在[性交],有神色[emotion]没有。</li>
+    <li>r_logentry-&gt;在[sex],有神色[emotion]没有。</li>
     <!--EN: r_logentry->The act of [sex] and a shared glance of [emotion].-->
-    <li>r_logentry-&gt;以下行为[性交]分享一瞥[emotion]没有。</li>
+    <li>r_logentry-&gt;以下行为[sex]分享一瞥[emotion]没有。</li>
     <!--EN: r_logentry->Just [sex]... and a face filled with [emotion].-->
-    <li>r_logentry-&gt;正义[性交]...一张充满[emotion]没有。</li>
+    <li>r_logentry-&gt;正义[sex]...一张充满[emotion]没有。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] was focused on [sex], the atmosphere thick with [emotion].-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]专注于[性交],大气厚实[emotion]没有。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]专注于[sex],大气厚实[emotion]没有。</li>
     <!--EN: r_logentry->A shared moment of [sex], an unreadable [emotion] expression.-->
-    <li>r_logentry-&gt;一份瞬间来自[性交],不可阅读[emotion]表情。</li>
+    <li>r_logentry-&gt;一份瞬间来自[sex],不可阅读[emotion]表情。</li>
     <!--EN: r_logentry->While they were having [sex], a look of [emotion] was exchanged.-->
-    <li>r_logentry-&gt;当他们有[性交],一看[emotion]被交换。</li>
+    <li>r_logentry-&gt;当他们有[sex],一看[emotion]被交换。</li>
     <!--EN: r_logentry->The rhythm of [sex] was accompanied by an [emotion] stare.-->
-    <li>r_logentry-&gt;的节奏[性交]陪同有一个[emotion]凝视。</li>
+    <li>r_logentry-&gt;的节奏[sex]陪同有一个[emotion]凝视。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] and [sex], nothing but [emotion] in the air.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]和[性交],仅此而已[emotion]在空气中。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]和[sex],仅此而已[emotion]在空气中。</li>
     <!--EN: seen->took a glance at-->
     <li>seen-&gt;看了一眼</li>
     <!--EN: seen->couldn't help noticing-->
@@ -11464,23 +11464,23 @@
   <Topless_Observed_Interaction.label>观察到上着较少</Topless_Observed_Interaction.label>
   <Topless_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [saw] [RECIPIENT_nameDef] was [staring] with an [emotion] look at me walking with my [breasts] exposed.-->
-    <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]曾经[staring]和一个[emotion]看着我和我的孩子一起走[乳房]暴露没有。</li>
+    <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]曾经[staring]和一个[emotion]看着我和我的孩子一起走[breasts]暴露没有。</li>
     <!--EN: r_logentry->My [breasts] were out and I [saw] [RECIPIENT_nameDef] taking a long, [emotion] look.-->
-    <li>r_logentry-&gt;我的[乳房]出去了，我[saw][RECIPIENT_nameDef]耗时长,[emotion]快看。</li>
+    <li>r_logentry-&gt;我的[breasts]出去了，我[saw][RECIPIENT_nameDef]耗时长,[emotion]快看。</li>
     <!--EN: r_logentry->I felt [RECIPIENT_nameDef]'s [staring] gaze fixed directly on my exposed [breasts].-->
-    <li>r_logentry-&gt;我感到[RECIPIENT_nameDef]的[staring]凝视着我的眼睛暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;我感到[RECIPIENT_nameDef]的[staring]凝视着我的眼睛暴露[breasts]没有。</li>
     <!--EN: r_logentry->The [emotion] expression on [RECIPIENT_nameDef]'s face made it obvious they [saw] my exposed [breasts].-->
-    <li>r_logentry-&gt;该[emotion]表情[RECIPIENT_nameDef]他的脸很明显[saw]我的暴露[乳房]没有。</li>
+    <li>r_logentry-&gt;该[emotion]表情[RECIPIENT_nameDef]他的脸很明显[saw]我的暴露[breasts]没有。</li>
     <!--EN: r_logentry->It was a bit awkward; I [saw] [RECIPIENT_nameDef] was [staring] because my [breasts] were showing.-->
-    <li>r_logentry-&gt;感觉有点尴尬; 我[saw][RECIPIENT_nameDef]曾经[staring]因为我的[乳房]正在现身。</li>
+    <li>r_logentry-&gt;感觉有点尴尬; 我[saw][RECIPIENT_nameDef]曾经[staring]因为我的[breasts]正在现身。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] didn't even try to hide it, [RECIPIENT_possessive] [staring] was focused right on my [breasts].-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]甚至没有试图隐藏它,[RECIPIENT_possessive][staring]专注于我的[乳房]没有。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]甚至没有试图隐藏它,[RECIPIENT_possessive][staring]专注于我的[breasts]没有。</li>
     <!--EN: r_logentry->I wasn't wearing a top, and [RECIPIENT_nameDef]'s [emotion] glance at my [breasts] didn't go unnoticed.-->
-    <li>r_logentry-&gt;我没穿上衣[RECIPIENT_nameDef]的[emotion]扫视我的[乳房]没有被忽视。</li>
+    <li>r_logentry-&gt;我没穿上衣[RECIPIENT_nameDef]的[emotion]扫视我的[breasts]没有被忽视。</li>
     <!--EN: r_logentry->There was a moment of [emotion] silence when [RECIPIENT_nameDef] [saw] that I was topless.-->
     <li>r_logentry-&gt;有一个瞬间来自[emotion]寂静之时[RECIPIENT_nameDef][saw]曾经的我上着较少没有。</li>
     <!--EN: r_logentry->I tried to act casual, even though I [saw] [RECIPIENT_nameDef] [staring] at my [breasts].-->
-    <li>r_logentry-&gt;我试着表现得很随意，尽管我[saw][RECIPIENT_nameDef][staring]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我试着表现得很随意，尽管我[saw][RECIPIENT_nameDef][staring]在我的[breasts]没有。</li>
     <!--EN: r_logentry->I [saw] [RECIPIENT_nameDef] was looking at my chest; [RECIPIENT_possessive] [emotion] gaze was unmistakable.-->
     <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]看着我的胸口;[RECIPIENT_possessive][emotion]凝视是显而易见的。</li>
     <!--EN: saw->have seen-->
@@ -11628,25 +11628,25 @@
   <Topless_wasObserved_Interaction.label>被看见上着较少</Topless_wasObserved_Interaction.label>
   <Topless_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->With [emotion] emotion, I [seen] [RECIPIENT_nameDef] walking with [breasts] fully exposed.-->
-    <li>r_logentry-&gt;伴[emotion]情感，我[seen][RECIPIENT_nameDef]随身携带[乳房]完全暴露没有。</li>
+    <li>r_logentry-&gt;伴[emotion]情感，我[seen][RECIPIENT_nameDef]随身携带[breasts]完全暴露没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with bare [breasts] and my face flushed with [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴裸露[乳房]我满脸通红[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴裸露[breasts]我满脸通红[emotion]情感。</li>
     <!--EN: r_logentry->My eyes were drawn to [RECIPIENT_nameDef] with exposed [breasts]; I [seen] them with an [emotion] stare.-->
-    <li>r_logentry-&gt;我的眼睛被[RECIPIENT_nameDef]伴暴露[乳房]; 我[seen]他们和一个[emotion]凝视。</li>
+    <li>r_logentry-&gt;我的眼睛被[RECIPIENT_nameDef]伴暴露[breasts]; 我[seen]他们和一个[emotion]凝视。</li>
     <!--EN: r_logentry->With an [emotion] expression, I [seen] that [RECIPIENT_nameDef] was topless, [RECIPIENT_possessive] [breasts] on display.-->
-    <li>r_logentry-&gt;和一个[emotion]表情，我[seen]那个[RECIPIENT_nameDef]曾经上着较少,[RECIPIENT_possessive][乳房]展示中。</li>
+    <li>r_logentry-&gt;和一个[emotion]表情，我[seen]那个[RECIPIENT_nameDef]曾经上着较少,[RECIPIENT_possessive][breasts]展示中。</li>
     <!--EN: r_logentry->It was an [emotion] moment when I [seen] [RECIPIENT_nameDef] with uncovered [breasts].-->
-    <li>r_logentry-&gt;那是一个[emotion]瞬间当我[seen][RECIPIENT_nameDef]暴露在外[乳房]没有。</li>
+    <li>r_logentry-&gt;那是一个[emotion]瞬间当我[seen][RECIPIENT_nameDef]暴露在外[breasts]没有。</li>
     <!--EN: r_logentry->I [seen] the sight of [RECIPIENT_nameDef] with [breasts] on display and felt a surge of [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen]看见[RECIPIENT_nameDef]伴[乳房]在展示中，我感到一阵[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen]看见[RECIPIENT_nameDef]伴[breasts]在展示中，我感到一阵[emotion]情感。</li>
     <!--EN: r_logentry->[RECIPIENT_nameDef] was topless, and I [seen] [RECIPIENT_possessive] [breasts] with [emotion] fascination.-->
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]曾经上着较少,和我[seen][RECIPIENT_possessive][乳房]伴[emotion]迷恋。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]曾经上着较少,和我[seen][RECIPIENT_possessive][breasts]伴[emotion]迷恋。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] with [breasts] on display before they could cover up, my reaction was pure [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[乳房]他们还没来得及掩饰就开始展示了，我的反应很纯粹[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]伴[breasts]他们还没来得及掩饰就开始展示了，我的反应很纯粹[emotion]情感。</li>
     <!--EN: r_logentry->An [emotion] quiet settled as my eyes [seen] [RECIPIENT_nameDef] with bare [breasts].-->
-    <li>r_logentry-&gt;一个[emotion]安静的定居，我的眼睛[seen][RECIPIENT_nameDef]伴裸露[乳房]没有。</li>
+    <li>r_logentry-&gt;一个[emotion]安静的定居，我的眼睛[seen][RECIPIENT_nameDef]伴裸露[breasts]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] and [RECIPIENT_possessive] exposed [breasts], and I couldn't mask my [emotion] emotion.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]和[RECIPIENT_possessive]暴露[乳房],我也无法掩饰[emotion]情感。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]和[RECIPIENT_possessive]暴露[breasts],我也无法掩饰[emotion]情感。</li>
     <!--EN: seen->took a glance at-->
     <li>seen-&gt;看了一眼</li>
     <!--EN: seen->couldn't help noticing-->
@@ -11760,21 +11760,21 @@
   <WetShirt_Observed_Interaction.label>看见潜水衣</WetShirt_Observed_Interaction.label>
   <WetShirt_Observed_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->While I was [WetShirt], I [saw] [RECIPIENT_nameDef] was [staring] at my [breasts] with an [emotion] look.-->
-    <li>r_logentry-&gt;当我还是[WetShirt],我[saw][RECIPIENT_nameDef]曾经[staring]在我的[乳房]和一个[emotion]快看。</li>
+    <li>r_logentry-&gt;当我还是[WetShirt],我[saw][RECIPIENT_nameDef]曾经[staring]在我的[breasts]和一个[emotion]快看。</li>
     <!--EN: r_logentry->The thin fabric did nothing to hide my [breasts]; I [saw] [RECIPIENT_nameDef] [staring] with an [emotion] expression.-->
-    <li>r_logentry-&gt;轻薄的布料没起到什么作用[乳房]; 我[saw][RECIPIENT_nameDef][staring]和一个[emotion]表情。</li>
+    <li>r_logentry-&gt;轻薄的布料没起到什么作用[breasts]; 我[saw][RECIPIENT_nameDef][staring]和一个[emotion]表情。</li>
     <!--EN: r_logentry->I was [WetShirt] and I [saw] [RECIPIENT_nameDef] with eyes fixed on the outline of my [breasts].-->
-    <li>r_logentry-&gt;我曾是[WetShirt]而我[saw][RECIPIENT_nameDef]眼睛盯着我的轮廓[乳房]没有。</li>
+    <li>r_logentry-&gt;我曾是[WetShirt]而我[saw][RECIPIENT_nameDef]眼睛盯着我的轮廓[breasts]没有。</li>
     <!--EN: r_logentry->The [WetShirt] was nothing compared to the heat I [saw] in [RECIPIENT_nameDef]'s [emotion] gaze.-->
     <li>r_logentry-&gt;该[WetShirt]与炎热相比什么都没有我[saw]于[RECIPIENT_nameDef]的[emotion]凝视。</li>
     <!--EN: r_logentry->I tried to cover myself [WetShirt], but I [saw] it was too late; [RECIPIENT_nameDef] was already [staring] at my [breasts].-->
-    <li>r_logentry-&gt;我试图掩体[WetShirt],但我[saw]为时已晚;[RECIPIENT_nameDef]已经[staring]在我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我试图掩体[WetShirt],但我[saw]为时已晚;[RECIPIENT_nameDef]已经[staring]在我的[breasts]没有。</li>
     <!--EN: r_logentry->I [saw] [RECIPIENT_nameDef] look away quickly, but not before I [saw] [RECIPIENT_possessive] [emotion] glance at my [breasts] while I was [WetShirt].-->
-    <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]赶快转移视线，但不能在我[saw][RECIPIENT_possessive][emotion]扫视我的[乳房]当我还是[WetShirt]没有。</li>
+    <li>r_logentry-&gt;我[saw][RECIPIENT_nameDef]赶快转移视线，但不能在我[saw][RECIPIENT_possessive][emotion]扫视我的[breasts]当我还是[WetShirt]没有。</li>
     <!--EN: r_logentry->It was an accident, being [WetShirt], but I [saw] the [emotion] interest in [RECIPIENT_nameDef]'s [staring].-->
     <li>r_logentry-&gt;这是一场意外，被[WetShirt],但我[saw]该[emotion]爱好[RECIPIENT_nameDef]的[staring]没有。</li>
     <!--EN: r_logentry->I [saw] a flicker of [emotion] on [RECIPIENT_nameDef]'s face as they [saw] how the fabric clung to my [breasts].-->
-    <li>r_logentry-&gt;我[saw]一闪而过[emotion]开[RECIPIENT_nameDef]和他们一样的脸[saw]织物与我的[乳房]没有。</li>
+    <li>r_logentry-&gt;我[saw]一闪而过[emotion]开[RECIPIENT_nameDef]和他们一样的脸[saw]织物与我的[breasts]没有。</li>
     <!--EN: r_logentry->I was completely exposed by being [WetShirt], and I [saw] [RECIPIENT_nameDef] couldn't help but [staring].-->
     <li>r_logentry-&gt;我完全暴露被[WetShirt],和我[saw][RECIPIENT_nameDef]忍不住[staring]没有。</li>
     <!--EN: r_logentry->With an [emotion] face, I met [RECIPIENT_possessive] gaze, knowing they [saw] everything because I was [WetShirt].-->
@@ -11964,11 +11964,11 @@
   <WetShirt_wasObserved_Interaction.label>有人看见潜水衣</WetShirt_wasObserved_Interaction.label>
   <WetShirt_wasObserved_Interaction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [WetShirt], I glanced at [RECIPIENT_possessive] [breasts] with [emotion] eyes.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][WetShirt],我看了一眼[RECIPIENT_possessive][乳房]伴[emotion]眼睛。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][WetShirt],我看了一眼[RECIPIENT_possessive][breasts]伴[emotion]眼睛。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [WetShirt], the fabric clinging to [RECIPIENT_possessive] [breasts] in an [emotion] way.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][WetShirt],该织物附着在[RECIPIENT_possessive][乳房]在[emotion]好的。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef][WetShirt],该织物附着在[RECIPIENT_possessive][breasts]在[emotion]好的。</li>
     <!--EN: r_logentry->My [emotion] gaze [seen] [RECIPIENT_nameDef] [WetShirt] revealed the shape of [RECIPIENT_possessive] [breasts].-->
-    <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef][WetShirt]揭示的形状[RECIPIENT_possessive][乳房]没有。</li>
+    <li>r_logentry-&gt;我的[emotion]凝视[seen][RECIPIENT_nameDef][WetShirt]揭示的形状[RECIPIENT_possessive][breasts]没有。</li>
     <!--EN: r_logentry->With an [emotion] stare, I [seen] [RECIPIENT_nameDef] [WetShirt].-->
     <li>r_logentry-&gt;和一个[emotion]凝视，我[seen][RECIPIENT_nameDef][WetShirt]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [WetShirt], and my reaction was [emotion] emotion.-->
@@ -11976,7 +11976,7 @@
     <!--EN: r_logentry->The sight of [RECIPIENT_nameDef] [WetShirt] was something I [seen] with an [emotion] intensity.-->
     <li>r_logentry-&gt;看见[RECIPIENT_nameDef][WetShirt]曾经的我[seen]和一个[emotion]强度。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] trying to hide [RECIPIENT_possessive] [breasts] [WetShirt], which was an [emotion] struggle.-->
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]试图躲藏[RECIPIENT_possessive][乳房][WetShirt],这是一个[emotion]挣扎中。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]试图躲藏[RECIPIENT_possessive][breasts][WetShirt],这是一个[emotion]挣扎中。</li>
     <!--EN: r_logentry->An [emotion] tension was created by the sight of [RECIPIENT_nameDef] [WetShirt], which I [seen].-->
     <li>r_logentry-&gt;一个[emotion]紧张感是由于看到[RECIPIENT_nameDef][WetShirt],我[seen]没有。</li>
     <!--EN: r_logentry->I [seen] [RECIPIENT_nameDef] [WetShirt], an [emotion] vision.-->

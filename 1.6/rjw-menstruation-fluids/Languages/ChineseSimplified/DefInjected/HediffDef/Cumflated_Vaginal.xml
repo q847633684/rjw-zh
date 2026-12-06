@@ -3,21 +3,21 @@
   <!--EN: The pawn’s uterus contains more fluid than it can comfortably hold. The resulting distension causes a heavy pressure deep in the lower abdomen, making movement slower and more awkward.-->
   <MenstruationFluids_Cumflation_Vaginal.description>The pawn’s uterus contains more fluid than it can comfortably hold. The resulting distension causes a heavy pressure deep in the lower abdomen, making movement slower and more awkward.</MenstruationFluids_Cumflation_Vaginal.description>
   <!--EN: cumflation-->
-  <MenstruationFluids_Cumflation_Vaginal.label>cumflation</MenstruationFluids_Cumflation_Vaginal.label>
+  <MenstruationFluids_Cumflation_Vaginal.label>精液膨胀</MenstruationFluids_Cumflation_Vaginal.label>
   <!--EN: cumflation-->
-  <MenstruationFluids_Cumflation_Vaginal.labelNoun>cumflation</MenstruationFluids_Cumflation_Vaginal.labelNoun>
+  <MenstruationFluids_Cumflation_Vaginal.labelNoun>精液膨胀</MenstruationFluids_Cumflation_Vaginal.labelNoun>
   <!--EN: lightly inflated-->
-  <MenstruationFluids_Cumflation_Vaginal.stages.0.label>lightly inflated</MenstruationFluids_Cumflation_Vaginal.stages.0.label>
+  <MenstruationFluids_Cumflation_Vaginal.stages.0.label>轻度胀满</MenstruationFluids_Cumflation_Vaginal.stages.0.label>
   <!--EN: inflated-->
-  <MenstruationFluids_Cumflation_Vaginal.stages.1.label>inflated</MenstruationFluids_Cumflation_Vaginal.stages.1.label>
+  <MenstruationFluids_Cumflation_Vaginal.stages.1.label>胀满</MenstruationFluids_Cumflation_Vaginal.stages.1.label>
   <!--EN: fully inflated-->
-  <MenstruationFluids_Cumflation_Vaginal.stages.2.label>fully inflated</MenstruationFluids_Cumflation_Vaginal.stages.2.label>
+  <MenstruationFluids_Cumflation_Vaginal.stages.2.label>完全胀满</MenstruationFluids_Cumflation_Vaginal.stages.2.label>
   <!--EN: overinflated-->
-  <MenstruationFluids_Cumflation_Vaginal.stages.3.label>overinflated</MenstruationFluids_Cumflation_Vaginal.stages.3.label>
+  <MenstruationFluids_Cumflation_Vaginal.stages.3.label>过度胀满</MenstruationFluids_Cumflation_Vaginal.stages.3.label>
   <!--EN: The pawn’s uterus is heavily overfilled with fluid. The stretched womb presses painfully against the cervix and surrounding pelvic tissues, and pressure begins forcing liquid into the narrow fallopian tubes.-->
   <MenstruationFluids_Cumflation_Vaginal.stages.3.overrideTooltip>The pawn’s uterus is heavily overfilled with fluid. The stretched womb presses painfully against the cervix and surrounding pelvic tissues, and pressure begins forcing liquid into the narrow fallopian tubes.</MenstruationFluids_Cumflation_Vaginal.stages.3.overrideTooltip>
   <!--EN: severely overinflated-->
-  <MenstruationFluids_Cumflation_Vaginal.stages.4.label>severely overinflated</MenstruationFluids_Cumflation_Vaginal.stages.4.label>
+  <MenstruationFluids_Cumflation_Vaginal.stages.4.label>严重过度胀满</MenstruationFluids_Cumflation_Vaginal.stages.4.label>
   <!--EN: The uterus is massively distended with fluid. Pressure spreads through the pelvis as liquid is forced into the fallopian tubes, leaving the lower abdomen swollen and painfully stretched. Movement becomes extremely difficult.-->
   <MenstruationFluids_Cumflation_Vaginal.stages.4.overrideTooltip>The uterus is massively distended with fluid. Pressure spreads through the pelvis as liquid is forced into the fallopian tubes, leaving the lower abdomen swollen and painfully stretched. Movement becomes extremely difficult.</MenstruationFluids_Cumflation_Vaginal.stages.4.overrideTooltip>
 </LanguageData>

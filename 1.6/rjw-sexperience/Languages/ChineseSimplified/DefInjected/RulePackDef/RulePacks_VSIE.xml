@@ -8,27 +8,27 @@
     <!--EN: r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] [commentedabout] [SexTopic] to [RECIPIENT_nameDef].-->
     <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] [commentedabout] [SexTopic] to [RECIPIENT_nameDef].</li>
     <!--EN: talkedabout(p=4)-&gt;chatted about-->
-    <li>talkedabout(p=4)-&gt;chatted about</li>
+    <li>talkedabout(p=4)->闲聊了</li>
     <!--EN: talkedabout-&gt;shared a word about-->
-    <li>talkedabout-&gt;shared a word about</li>
+    <li>talkedabout->谈论了</li>
     <!--EN: talkedabout-&gt;spoke about-->
-    <li>talkedabout-&gt;spoke about</li>
+    <li>talkedabout->谈到了</li>
     <!--EN: talkedabout-&gt;gabbed about-->
-    <li>talkedabout-&gt;gabbed about</li>
+    <li>talkedabout->喋喋不休地谈论</li>
     <!--EN: talkedabout-&gt;talked about-->
-    <li>talkedabout-&gt;talked about</li>
+    <li>talkedabout->谈论了</li>
     <!--EN: talkedabout-&gt;joked about-->
-    <li>talkedabout-&gt;joked about</li>
+    <li>talkedabout->开玩笑说</li>
     <!--EN: talkedabout-&gt;quipped about-->
-    <li>talkedabout-&gt;quipped about</li>
+    <li>talkedabout->俏皮地说</li>
     <!--EN: commentedabout-&gt;said something about-->
-    <li>commentedabout-&gt;said something about</li>
+    <li>commentedabout->说了些关于</li>
     <!--EN: commentedabout-&gt;said a word about-->
-    <li>commentedabout-&gt;said a word about</li>
+    <li>commentedabout->提了一句关于</li>
     <!--EN: commentedabout-&gt;made a comment about-->
-    <li>commentedabout-&gt;made a comment about</li>
+    <li>commentedabout->评论了</li>
     <!--EN: commentedabout-&gt;commented about-->
-    <li>commentedabout-&gt;commented about</li>
+    <li>commentedabout->评论了</li>
     <!--EN: commentedabout-&gt;told a joke about-->
     <li>commentedabout-&gt;讲了个笑话关于</li>
   </VSIE_Teaching_Sex.rulePack.rulesStrings>

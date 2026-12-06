@@ -1,579 +1,579 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: A average pair of bovine ovaries.-->
-  <BovineOvaries_Average.description>A average pair of bovine ovaries.</BovineOvaries_Average.description>
+  <BovineOvaries_Average.description>一对平均牛类 卵巢。</BovineOvaries_Average.description>
   <!--EN: average bovine ovaries-->
-  <BovineOvaries_Average.label>average bovine ovaries</BovineOvaries_Average.label>
+  <BovineOvaries_Average.label>平均牛类 卵巢</BovineOvaries_Average.label>
   <!--EN: A ginormous pair of bovine ovaries.-->
-  <BovineOvaries_Ginormous.description>A ginormous pair of bovine ovaries.</BovineOvaries_Ginormous.description>
+  <BovineOvaries_Ginormous.description>一对超巨牛类 卵巢。</BovineOvaries_Ginormous.description>
   <!--EN: ginormous bovine ovaries-->
-  <BovineOvaries_Ginormous.label>ginormous bovine ovaries</BovineOvaries_Ginormous.label>
+  <BovineOvaries_Ginormous.label>超巨牛类 卵巢</BovineOvaries_Ginormous.label>
   <!--EN: A huge pair of bovine ovaries.-->
-  <BovineOvaries_Huge.description>A huge pair of bovine ovaries.</BovineOvaries_Huge.description>
+  <BovineOvaries_Huge.description>一对巨大牛类 卵巢。</BovineOvaries_Huge.description>
   <!--EN: huge bovine ovaries-->
-  <BovineOvaries_Huge.label>huge bovine ovaries</BovineOvaries_Huge.label>
+  <BovineOvaries_Huge.label>巨大牛类 卵巢</BovineOvaries_Huge.label>
   <!--EN: A large pair of bovine ovaries.-->
-  <BovineOvaries_Large.description>A large pair of bovine ovaries.</BovineOvaries_Large.description>
+  <BovineOvaries_Large.description>一对大型牛类 卵巢。</BovineOvaries_Large.description>
   <!--EN: large bovine ovaries-->
-  <BovineOvaries_Large.label>large bovine ovaries</BovineOvaries_Large.label>
+  <BovineOvaries_Large.label>大型牛类 卵巢</BovineOvaries_Large.label>
   <!--EN: A micro pair of bovine ovaries.-->
-  <BovineOvaries_Micro.description>A micro pair of bovine ovaries.</BovineOvaries_Micro.description>
+  <BovineOvaries_Micro.description>一对显微牛类 卵巢。</BovineOvaries_Micro.description>
   <!--EN: micro bovine ovaries-->
-  <BovineOvaries_Micro.label>micro bovine ovaries</BovineOvaries_Micro.label>
+  <BovineOvaries_Micro.label>显微牛类 卵巢</BovineOvaries_Micro.label>
   <!--EN: A tiny pair of bovine ovaries.-->
-  <BovineOvaries_Tiny.description>A tiny pair of bovine ovaries.</BovineOvaries_Tiny.description>
+  <BovineOvaries_Tiny.description>一对微型牛类 卵巢。</BovineOvaries_Tiny.description>
   <!--EN: tiny bovine ovaries-->
-  <BovineOvaries_Tiny.label>tiny bovine ovaries</BovineOvaries_Tiny.label>
+  <BovineOvaries_Tiny.label>微型牛类 卵巢</BovineOvaries_Tiny.label>
   <!--EN: A average pair of bovine testicles.-->
-  <BovineTesticles_Average.description>A average pair of bovine testicles.</BovineTesticles_Average.description>
+  <BovineTesticles_Average.description>一对平均牛类 睾丸。</BovineTesticles_Average.description>
   <!--EN: average bovine testicles-->
-  <BovineTesticles_Average.label>average bovine testicles</BovineTesticles_Average.label>
+  <BovineTesticles_Average.label>平均牛类 睾丸</BovineTesticles_Average.label>
   <!--EN: A ginormous pair of bovine testicles.-->
-  <BovineTesticles_Ginormous.description>A ginormous pair of bovine testicles.</BovineTesticles_Ginormous.description>
+  <BovineTesticles_Ginormous.description>一对超巨牛类 睾丸。</BovineTesticles_Ginormous.description>
   <!--EN: ginormous bovine testicles-->
-  <BovineTesticles_Ginormous.label>ginormous bovine testicles</BovineTesticles_Ginormous.label>
+  <BovineTesticles_Ginormous.label>超巨牛类 睾丸</BovineTesticles_Ginormous.label>
   <!--EN: A huge pair of bovine testicles.-->
-  <BovineTesticles_Huge.description>A huge pair of bovine testicles.</BovineTesticles_Huge.description>
+  <BovineTesticles_Huge.description>一对巨大牛类 睾丸。</BovineTesticles_Huge.description>
   <!--EN: huge bovine testicles-->
-  <BovineTesticles_Huge.label>huge bovine testicles</BovineTesticles_Huge.label>
+  <BovineTesticles_Huge.label>巨大牛类 睾丸</BovineTesticles_Huge.label>
   <!--EN: A large pair of bovine testicles.-->
-  <BovineTesticles_Large.description>A large pair of bovine testicles.</BovineTesticles_Large.description>
+  <BovineTesticles_Large.description>一对大型牛类 睾丸。</BovineTesticles_Large.description>
   <!--EN: large bovine testicles-->
-  <BovineTesticles_Large.label>large bovine testicles</BovineTesticles_Large.label>
+  <BovineTesticles_Large.label>大型牛类 睾丸</BovineTesticles_Large.label>
   <!--EN: A micro pair of bovine testicles.-->
-  <BovineTesticles_Micro.description>A micro pair of bovine testicles.</BovineTesticles_Micro.description>
+  <BovineTesticles_Micro.description>一对显微牛类 睾丸。</BovineTesticles_Micro.description>
   <!--EN: micro bovine testicles-->
-  <BovineTesticles_Micro.label>micro bovine testicles</BovineTesticles_Micro.label>
+  <BovineTesticles_Micro.label>显微牛类 睾丸</BovineTesticles_Micro.label>
   <!--EN: A tiny pair of bovine testicles.-->
-  <BovineTesticles_Tiny.description>A tiny pair of bovine testicles.</BovineTesticles_Tiny.description>
+  <BovineTesticles_Tiny.description>一对微型牛类 睾丸。</BovineTesticles_Tiny.description>
   <!--EN: tiny bovine testicles-->
-  <BovineTesticles_Tiny.label>tiny bovine testicles</BovineTesticles_Tiny.label>
+  <BovineTesticles_Tiny.label>微型牛类 睾丸</BovineTesticles_Tiny.label>
   <!--EN: A average pair of canine ovaries.-->
-  <CanineOvaries_Average.description>A average pair of canine ovaries.</CanineOvaries_Average.description>
+  <CanineOvaries_Average.description>一对平均犬类 卵巢。</CanineOvaries_Average.description>
   <!--EN: average canine ovaries-->
-  <CanineOvaries_Average.label>average canine ovaries</CanineOvaries_Average.label>
+  <CanineOvaries_Average.label>平均犬类 卵巢</CanineOvaries_Average.label>
   <!--EN: A ginormous pair of canine ovaries.-->
-  <CanineOvaries_Ginormous.description>A ginormous pair of canine ovaries.</CanineOvaries_Ginormous.description>
+  <CanineOvaries_Ginormous.description>一对超巨犬类 卵巢。</CanineOvaries_Ginormous.description>
   <!--EN: ginormous canine ovaries-->
-  <CanineOvaries_Ginormous.label>ginormous canine ovaries</CanineOvaries_Ginormous.label>
+  <CanineOvaries_Ginormous.label>超巨犬类 卵巢</CanineOvaries_Ginormous.label>
   <!--EN: A huge pair of canine ovaries.-->
-  <CanineOvaries_Huge.description>A huge pair of canine ovaries.</CanineOvaries_Huge.description>
+  <CanineOvaries_Huge.description>一对巨大犬类 卵巢。</CanineOvaries_Huge.description>
   <!--EN: huge canine ovaries-->
-  <CanineOvaries_Huge.label>huge canine ovaries</CanineOvaries_Huge.label>
+  <CanineOvaries_Huge.label>巨大犬类 卵巢</CanineOvaries_Huge.label>
   <!--EN: A large pair of canine ovaries.-->
-  <CanineOvaries_Large.description>A large pair of canine ovaries.</CanineOvaries_Large.description>
+  <CanineOvaries_Large.description>一对大型犬类 卵巢。</CanineOvaries_Large.description>
   <!--EN: large canine ovaries-->
-  <CanineOvaries_Large.label>large canine ovaries</CanineOvaries_Large.label>
+  <CanineOvaries_Large.label>大型犬类 卵巢</CanineOvaries_Large.label>
   <!--EN: A micro pair of canine ovaries.-->
-  <CanineOvaries_Micro.description>A micro pair of canine ovaries.</CanineOvaries_Micro.description>
+  <CanineOvaries_Micro.description>一对显微犬类 卵巢。</CanineOvaries_Micro.description>
   <!--EN: micro canine ovaries-->
-  <CanineOvaries_Micro.label>micro canine ovaries</CanineOvaries_Micro.label>
+  <CanineOvaries_Micro.label>显微犬类 卵巢</CanineOvaries_Micro.label>
   <!--EN: A tiny pair of canine ovaries.-->
-  <CanineOvaries_Tiny.description>A tiny pair of canine ovaries.</CanineOvaries_Tiny.description>
+  <CanineOvaries_Tiny.description>一对微型犬类 卵巢。</CanineOvaries_Tiny.description>
   <!--EN: tiny canine ovaries-->
-  <CanineOvaries_Tiny.label>tiny canine ovaries</CanineOvaries_Tiny.label>
+  <CanineOvaries_Tiny.label>微型犬类 卵巢</CanineOvaries_Tiny.label>
   <!--EN: A average pair of canine testicles.-->
-  <CanineTesticles_Average.description>A average pair of canine testicles.</CanineTesticles_Average.description>
+  <CanineTesticles_Average.description>一对平均犬类 睾丸。</CanineTesticles_Average.description>
   <!--EN: average canine testicles-->
-  <CanineTesticles_Average.label>average canine testicles</CanineTesticles_Average.label>
+  <CanineTesticles_Average.label>平均犬类 睾丸</CanineTesticles_Average.label>
   <!--EN: A ginormous pair of canine testicles.-->
-  <CanineTesticles_Ginormous.description>A ginormous pair of canine testicles.</CanineTesticles_Ginormous.description>
+  <CanineTesticles_Ginormous.description>一对超巨犬类 睾丸。</CanineTesticles_Ginormous.description>
   <!--EN: ginormous canine testicles-->
-  <CanineTesticles_Ginormous.label>ginormous canine testicles</CanineTesticles_Ginormous.label>
+  <CanineTesticles_Ginormous.label>超巨犬类 睾丸</CanineTesticles_Ginormous.label>
   <!--EN: A huge pair of canine testicles.-->
-  <CanineTesticles_Huge.description>A huge pair of canine testicles.</CanineTesticles_Huge.description>
+  <CanineTesticles_Huge.description>一对巨大犬类 睾丸。</CanineTesticles_Huge.description>
   <!--EN: huge canine testicles-->
-  <CanineTesticles_Huge.label>huge canine testicles</CanineTesticles_Huge.label>
+  <CanineTesticles_Huge.label>巨大犬类 睾丸</CanineTesticles_Huge.label>
   <!--EN: A large pair of canine testicles.-->
-  <CanineTesticles_Large.description>A large pair of canine testicles.</CanineTesticles_Large.description>
+  <CanineTesticles_Large.description>一对大型犬类 睾丸。</CanineTesticles_Large.description>
   <!--EN: large canine testicles-->
-  <CanineTesticles_Large.label>large canine testicles</CanineTesticles_Large.label>
+  <CanineTesticles_Large.label>大型犬类 睾丸</CanineTesticles_Large.label>
   <!--EN: A micro pair of canine testicles.-->
-  <CanineTesticles_Micro.description>A micro pair of canine testicles.</CanineTesticles_Micro.description>
+  <CanineTesticles_Micro.description>一对显微犬类 睾丸。</CanineTesticles_Micro.description>
   <!--EN: micro canine testicles-->
-  <CanineTesticles_Micro.label>micro canine testicles</CanineTesticles_Micro.label>
+  <CanineTesticles_Micro.label>显微犬类 睾丸</CanineTesticles_Micro.label>
   <!--EN: A tiny pair of canine testicles.-->
-  <CanineTesticles_Tiny.description>A tiny pair of canine testicles.</CanineTesticles_Tiny.description>
+  <CanineTesticles_Tiny.description>一对微型犬类 睾丸。</CanineTesticles_Tiny.description>
   <!--EN: tiny canine testicles-->
-  <CanineTesticles_Tiny.label>tiny canine testicles</CanineTesticles_Tiny.label>
+  <CanineTesticles_Tiny.label>微型犬类 睾丸</CanineTesticles_Tiny.label>
   <!--EN: A average pair of crocodilian ovaries.-->
-  <CrocadilusOvaries_Average.description>A average pair of crocodilian ovaries.</CrocadilusOvaries_Average.description>
+  <CrocadilusOvaries_Average.description>一对平均鳄类 卵巢。</CrocadilusOvaries_Average.description>
   <!--EN: average crocodilian ovaries-->
-  <CrocadilusOvaries_Average.label>average crocodilian ovaries</CrocadilusOvaries_Average.label>
+  <CrocadilusOvaries_Average.label>平均鳄类 卵巢</CrocadilusOvaries_Average.label>
   <!--EN: A ginormous pair of crocodilian ovaries.-->
-  <CrocadilusOvaries_Ginormous.description>A ginormous pair of crocodilian ovaries.</CrocadilusOvaries_Ginormous.description>
+  <CrocadilusOvaries_Ginormous.description>一对超巨鳄类 卵巢。</CrocadilusOvaries_Ginormous.description>
   <!--EN: ginormous crocodilian ovaries-->
-  <CrocadilusOvaries_Ginormous.label>ginormous crocodilian ovaries</CrocadilusOvaries_Ginormous.label>
+  <CrocadilusOvaries_Ginormous.label>超巨鳄类 卵巢</CrocadilusOvaries_Ginormous.label>
   <!--EN: A huge pair of crocodilian ovaries.-->
-  <CrocadilusOvaries_Huge.description>A huge pair of crocodilian ovaries.</CrocadilusOvaries_Huge.description>
+  <CrocadilusOvaries_Huge.description>一对巨大鳄类 卵巢。</CrocadilusOvaries_Huge.description>
   <!--EN: huge crocodilian ovaries-->
-  <CrocadilusOvaries_Huge.label>huge crocodilian ovaries</CrocadilusOvaries_Huge.label>
+  <CrocadilusOvaries_Huge.label>巨大鳄类 卵巢</CrocadilusOvaries_Huge.label>
   <!--EN: A large pair of crocodilian ovaries.-->
-  <CrocadilusOvaries_Large.description>A large pair of crocodilian ovaries.</CrocadilusOvaries_Large.description>
+  <CrocadilusOvaries_Large.description>一对大型鳄类 卵巢。</CrocadilusOvaries_Large.description>
   <!--EN: large crocodilian ovaries-->
-  <CrocadilusOvaries_Large.label>large crocodilian ovaries</CrocadilusOvaries_Large.label>
+  <CrocadilusOvaries_Large.label>大型鳄类 卵巢</CrocadilusOvaries_Large.label>
   <!--EN: A micro pair of crocodilian ovaries.-->
-  <CrocadilusOvaries_Micro.description>A micro pair of crocodilian ovaries.</CrocadilusOvaries_Micro.description>
+  <CrocadilusOvaries_Micro.description>一对显微鳄类 卵巢。</CrocadilusOvaries_Micro.description>
   <!--EN: micro crocodilian ovaries-->
-  <CrocadilusOvaries_Micro.label>micro crocodilian ovaries</CrocadilusOvaries_Micro.label>
+  <CrocadilusOvaries_Micro.label>显微鳄类 卵巢</CrocadilusOvaries_Micro.label>
   <!--EN: A tiny pair of crocodilian ovaries.-->
-  <CrocadilusOvaries_Tiny.description>A tiny pair of crocodilian ovaries.</CrocadilusOvaries_Tiny.description>
+  <CrocadilusOvaries_Tiny.description>一对微型鳄类 卵巢。</CrocadilusOvaries_Tiny.description>
   <!--EN: tiny crocodilian ovaries-->
-  <CrocadilusOvaries_Tiny.label>tiny crocodilian ovaries</CrocadilusOvaries_Tiny.label>
+  <CrocadilusOvaries_Tiny.label>微型鳄类 卵巢</CrocadilusOvaries_Tiny.label>
   <!--EN: A average pair of crocodilian testicles.-->
-  <CrocadilusTesticles_Average.description>A average pair of crocodilian testicles.</CrocadilusTesticles_Average.description>
+  <CrocadilusTesticles_Average.description>一对平均鳄类 睾丸。</CrocadilusTesticles_Average.description>
   <!--EN: average crocodilian testicles-->
-  <CrocadilusTesticles_Average.label>average crocodilian testicles</CrocadilusTesticles_Average.label>
+  <CrocadilusTesticles_Average.label>平均鳄类 睾丸</CrocadilusTesticles_Average.label>
   <!--EN: A ginormous pair of crocodilian testicles.-->
-  <CrocadilusTesticles_Ginormous.description>A ginormous pair of crocodilian testicles.</CrocadilusTesticles_Ginormous.description>
+  <CrocadilusTesticles_Ginormous.description>一对超巨鳄类 睾丸。</CrocadilusTesticles_Ginormous.description>
   <!--EN: ginormous crocodilian testicles-->
-  <CrocadilusTesticles_Ginormous.label>ginormous crocodilian testicles</CrocadilusTesticles_Ginormous.label>
+  <CrocadilusTesticles_Ginormous.label>超巨鳄类 睾丸</CrocadilusTesticles_Ginormous.label>
   <!--EN: A huge pair of crocodilian testicles.-->
-  <CrocadilusTesticles_Huge.description>A huge pair of crocodilian testicles.</CrocadilusTesticles_Huge.description>
+  <CrocadilusTesticles_Huge.description>一对巨大鳄类 睾丸。</CrocadilusTesticles_Huge.description>
   <!--EN: huge crocodilian testicles-->
-  <CrocadilusTesticles_Huge.label>huge crocodilian testicles</CrocadilusTesticles_Huge.label>
+  <CrocadilusTesticles_Huge.label>巨大鳄类 睾丸</CrocadilusTesticles_Huge.label>
   <!--EN: A large pair of crocodilian testicles.-->
-  <CrocadilusTesticles_Large.description>A large pair of crocodilian testicles.</CrocadilusTesticles_Large.description>
+  <CrocadilusTesticles_Large.description>一对大型鳄类 睾丸。</CrocadilusTesticles_Large.description>
   <!--EN: large crocodilian testicles-->
-  <CrocadilusTesticles_Large.label>large crocodilian testicles</CrocadilusTesticles_Large.label>
+  <CrocadilusTesticles_Large.label>大型鳄类 睾丸</CrocadilusTesticles_Large.label>
   <!--EN: A micro pair of crocodilian testicles.-->
-  <CrocadilusTesticles_Micro.description>A micro pair of crocodilian testicles.</CrocadilusTesticles_Micro.description>
+  <CrocadilusTesticles_Micro.description>一对显微鳄类 睾丸。</CrocadilusTesticles_Micro.description>
   <!--EN: micro crocodilian testicles-->
-  <CrocadilusTesticles_Micro.label>micro crocodilian testicles</CrocadilusTesticles_Micro.label>
+  <CrocadilusTesticles_Micro.label>显微鳄类 睾丸</CrocadilusTesticles_Micro.label>
   <!--EN: A tiny pair of crocodilian testicles.-->
-  <CrocadilusTesticles_Tiny.description>A tiny pair of crocodilian testicles.</CrocadilusTesticles_Tiny.description>
+  <CrocadilusTesticles_Tiny.description>一对微型鳄类 睾丸。</CrocadilusTesticles_Tiny.description>
   <!--EN: tiny crocodilian testicles-->
-  <CrocadilusTesticles_Tiny.label>tiny crocodilian testicles</CrocadilusTesticles_Tiny.label>
+  <CrocadilusTesticles_Tiny.label>微型鳄类 睾丸</CrocadilusTesticles_Tiny.label>
   <!--EN: A average pair of dragon ovaries.-->
-  <DragonOvaries_Average.description>A average pair of dragon ovaries.</DragonOvaries_Average.description>
+  <DragonOvaries_Average.description>一对平均龙类 卵巢。</DragonOvaries_Average.description>
   <!--EN: average dragon ovaries-->
-  <DragonOvaries_Average.label>average dragon ovaries</DragonOvaries_Average.label>
+  <DragonOvaries_Average.label>平均龙类 卵巢</DragonOvaries_Average.label>
   <!--EN: A ginormous pair of dragon ovaries.-->
-  <DragonOvaries_Ginormous.description>A ginormous pair of dragon ovaries.</DragonOvaries_Ginormous.description>
+  <DragonOvaries_Ginormous.description>一对超巨龙类 卵巢。</DragonOvaries_Ginormous.description>
   <!--EN: ginormous dragon ovaries-->
-  <DragonOvaries_Ginormous.label>ginormous dragon ovaries</DragonOvaries_Ginormous.label>
+  <DragonOvaries_Ginormous.label>超巨龙类 卵巢</DragonOvaries_Ginormous.label>
   <!--EN: A huge pair of dragon ovaries.-->
-  <DragonOvaries_Huge.description>A huge pair of dragon ovaries.</DragonOvaries_Huge.description>
+  <DragonOvaries_Huge.description>一对巨大龙类 卵巢。</DragonOvaries_Huge.description>
   <!--EN: huge dragon ovaries-->
-  <DragonOvaries_Huge.label>huge dragon ovaries</DragonOvaries_Huge.label>
+  <DragonOvaries_Huge.label>巨大龙类 卵巢</DragonOvaries_Huge.label>
   <!--EN: A large pair of dragon ovaries.-->
-  <DragonOvaries_Large.description>A large pair of dragon ovaries.</DragonOvaries_Large.description>
+  <DragonOvaries_Large.description>一对大型龙类 卵巢。</DragonOvaries_Large.description>
   <!--EN: large dragon ovaries-->
-  <DragonOvaries_Large.label>large dragon ovaries</DragonOvaries_Large.label>
+  <DragonOvaries_Large.label>大型龙类 卵巢</DragonOvaries_Large.label>
   <!--EN: A micro pair of dragon ovaries.-->
-  <DragonOvaries_Micro.description>A micro pair of dragon ovaries.</DragonOvaries_Micro.description>
+  <DragonOvaries_Micro.description>一对显微龙类 卵巢。</DragonOvaries_Micro.description>
   <!--EN: micro dragon ovaries-->
-  <DragonOvaries_Micro.label>micro dragon ovaries</DragonOvaries_Micro.label>
+  <DragonOvaries_Micro.label>显微龙类 卵巢</DragonOvaries_Micro.label>
   <!--EN: A tiny pair of dragon ovaries.-->
-  <DragonOvaries_Tiny.description>A tiny pair of dragon ovaries.</DragonOvaries_Tiny.description>
+  <DragonOvaries_Tiny.description>一对微型龙类 卵巢。</DragonOvaries_Tiny.description>
   <!--EN: tiny dragon ovaries-->
-  <DragonOvaries_Tiny.label>tiny dragon ovaries</DragonOvaries_Tiny.label>
+  <DragonOvaries_Tiny.label>微型龙类 卵巢</DragonOvaries_Tiny.label>
   <!--EN: A average pair of dragon testicles.-->
-  <DragonTesticles_Average.description>A average pair of dragon testicles.</DragonTesticles_Average.description>
+  <DragonTesticles_Average.description>一对平均龙类 睾丸。</DragonTesticles_Average.description>
   <!--EN: average dragon testicles-->
-  <DragonTesticles_Average.label>average dragon testicles</DragonTesticles_Average.label>
+  <DragonTesticles_Average.label>平均龙类 睾丸</DragonTesticles_Average.label>
   <!--EN: A ginormous pair of dragon testicles.-->
-  <DragonTesticles_Ginormous.description>A ginormous pair of dragon testicles.</DragonTesticles_Ginormous.description>
+  <DragonTesticles_Ginormous.description>一对超巨龙类 睾丸。</DragonTesticles_Ginormous.description>
   <!--EN: ginormous dragon testicles-->
-  <DragonTesticles_Ginormous.label>ginormous dragon testicles</DragonTesticles_Ginormous.label>
+  <DragonTesticles_Ginormous.label>超巨龙类 睾丸</DragonTesticles_Ginormous.label>
   <!--EN: A huge pair of dragon testicles.-->
-  <DragonTesticles_Huge.description>A huge pair of dragon testicles.</DragonTesticles_Huge.description>
+  <DragonTesticles_Huge.description>一对巨大龙类 睾丸。</DragonTesticles_Huge.description>
   <!--EN: huge dragon testicles-->
-  <DragonTesticles_Huge.label>huge dragon testicles</DragonTesticles_Huge.label>
+  <DragonTesticles_Huge.label>巨大龙类 睾丸</DragonTesticles_Huge.label>
   <!--EN: A large pair of dragon testicles.-->
-  <DragonTesticles_Large.description>A large pair of dragon testicles.</DragonTesticles_Large.description>
+  <DragonTesticles_Large.description>一对大型龙类 睾丸。</DragonTesticles_Large.description>
   <!--EN: large dragon testicles-->
-  <DragonTesticles_Large.label>large dragon testicles</DragonTesticles_Large.label>
+  <DragonTesticles_Large.label>大型龙类 睾丸</DragonTesticles_Large.label>
   <!--EN: A micro pair of dragon testicles.-->
-  <DragonTesticles_Micro.description>A micro pair of dragon testicles.</DragonTesticles_Micro.description>
+  <DragonTesticles_Micro.description>一对显微龙类 睾丸。</DragonTesticles_Micro.description>
   <!--EN: micro dragon testicles-->
-  <DragonTesticles_Micro.label>micro dragon testicles</DragonTesticles_Micro.label>
+  <DragonTesticles_Micro.label>显微龙类 睾丸</DragonTesticles_Micro.label>
   <!--EN: A tiny pair of dragon testicles.-->
-  <DragonTesticles_Tiny.description>A tiny pair of dragon testicles.</DragonTesticles_Tiny.description>
+  <DragonTesticles_Tiny.description>一对微型龙类 睾丸。</DragonTesticles_Tiny.description>
   <!--EN: tiny dragon testicles-->
-  <DragonTesticles_Tiny.label>tiny dragon testicles</DragonTesticles_Tiny.label>
+  <DragonTesticles_Tiny.label>微型龙类 睾丸</DragonTesticles_Tiny.label>
   <!--EN: A average pair of equine ovaries.-->
-  <EquineOvaries_Average.description>A average pair of equine ovaries.</EquineOvaries_Average.description>
+  <EquineOvaries_Average.description>一对平均马类 卵巢。</EquineOvaries_Average.description>
   <!--EN: average equine ovaries-->
-  <EquineOvaries_Average.label>average equine ovaries</EquineOvaries_Average.label>
+  <EquineOvaries_Average.label>平均马类 卵巢</EquineOvaries_Average.label>
   <!--EN: A ginormous pair of equine ovaries.-->
-  <EquineOvaries_Ginormous.description>A ginormous pair of equine ovaries.</EquineOvaries_Ginormous.description>
+  <EquineOvaries_Ginormous.description>一对超巨马类 卵巢。</EquineOvaries_Ginormous.description>
   <!--EN: ginormous equine ovaries-->
-  <EquineOvaries_Ginormous.label>ginormous equine ovaries</EquineOvaries_Ginormous.label>
+  <EquineOvaries_Ginormous.label>超巨马类 卵巢</EquineOvaries_Ginormous.label>
   <!--EN: A huge pair of equine ovaries.-->
-  <EquineOvaries_Huge.description>A huge pair of equine ovaries.</EquineOvaries_Huge.description>
+  <EquineOvaries_Huge.description>一对巨大马类 卵巢。</EquineOvaries_Huge.description>
   <!--EN: huge equine ovaries-->
-  <EquineOvaries_Huge.label>huge equine ovaries</EquineOvaries_Huge.label>
+  <EquineOvaries_Huge.label>巨大马类 卵巢</EquineOvaries_Huge.label>
   <!--EN: A large pair of equine ovaries.-->
-  <EquineOvaries_Large.description>A large pair of equine ovaries.</EquineOvaries_Large.description>
+  <EquineOvaries_Large.description>一对大型马类 卵巢。</EquineOvaries_Large.description>
   <!--EN: large equine ovaries-->
-  <EquineOvaries_Large.label>large equine ovaries</EquineOvaries_Large.label>
+  <EquineOvaries_Large.label>大型马类 卵巢</EquineOvaries_Large.label>
   <!--EN: A micro pair of equine ovaries.-->
-  <EquineOvaries_Micro.description>A micro pair of equine ovaries.</EquineOvaries_Micro.description>
+  <EquineOvaries_Micro.description>一对显微马类 卵巢。</EquineOvaries_Micro.description>
   <!--EN: micro equine ovaries-->
-  <EquineOvaries_Micro.label>micro equine ovaries</EquineOvaries_Micro.label>
+  <EquineOvaries_Micro.label>显微马类 卵巢</EquineOvaries_Micro.label>
   <!--EN: A tiny pair of equine ovaries.-->
-  <EquineOvaries_Tiny.description>A tiny pair of equine ovaries.</EquineOvaries_Tiny.description>
+  <EquineOvaries_Tiny.description>一对微型马类 卵巢。</EquineOvaries_Tiny.description>
   <!--EN: tiny equine ovaries-->
-  <EquineOvaries_Tiny.label>tiny equine ovaries</EquineOvaries_Tiny.label>
+  <EquineOvaries_Tiny.label>微型马类 卵巢</EquineOvaries_Tiny.label>
   <!--EN: A average pair of equine testicles.-->
-  <EquineTesticles_Average.description>A average pair of equine testicles.</EquineTesticles_Average.description>
+  <EquineTesticles_Average.description>一对平均马类 睾丸。</EquineTesticles_Average.description>
   <!--EN: average equine testicles-->
-  <EquineTesticles_Average.label>average equine testicles</EquineTesticles_Average.label>
+  <EquineTesticles_Average.label>平均马类 睾丸</EquineTesticles_Average.label>
   <!--EN: A ginormous pair of equine testicles.-->
-  <EquineTesticles_Ginormous.description>A ginormous pair of equine testicles.</EquineTesticles_Ginormous.description>
+  <EquineTesticles_Ginormous.description>一对超巨马类 睾丸。</EquineTesticles_Ginormous.description>
   <!--EN: ginormous equine testicles-->
-  <EquineTesticles_Ginormous.label>ginormous equine testicles</EquineTesticles_Ginormous.label>
+  <EquineTesticles_Ginormous.label>超巨马类 睾丸</EquineTesticles_Ginormous.label>
   <!--EN: A huge pair of equine testicles.-->
-  <EquineTesticles_Huge.description>A huge pair of equine testicles.</EquineTesticles_Huge.description>
+  <EquineTesticles_Huge.description>一对巨大马类 睾丸。</EquineTesticles_Huge.description>
   <!--EN: huge equine testicles-->
-  <EquineTesticles_Huge.label>huge equine testicles</EquineTesticles_Huge.label>
+  <EquineTesticles_Huge.label>巨大马类 睾丸</EquineTesticles_Huge.label>
   <!--EN: A large pair of equine testicles.-->
-  <EquineTesticles_Large.description>A large pair of equine testicles.</EquineTesticles_Large.description>
+  <EquineTesticles_Large.description>一对大型马类 睾丸。</EquineTesticles_Large.description>
   <!--EN: large equine testicles-->
-  <EquineTesticles_Large.label>large equine testicles</EquineTesticles_Large.label>
+  <EquineTesticles_Large.label>大型马类 睾丸</EquineTesticles_Large.label>
   <!--EN: A micro pair of equine testicles.-->
-  <EquineTesticles_Micro.description>A micro pair of equine testicles.</EquineTesticles_Micro.description>
+  <EquineTesticles_Micro.description>一对显微马类 睾丸。</EquineTesticles_Micro.description>
   <!--EN: micro equine testicles-->
-  <EquineTesticles_Micro.label>micro equine testicles</EquineTesticles_Micro.label>
+  <EquineTesticles_Micro.label>显微马类 睾丸</EquineTesticles_Micro.label>
   <!--EN: A tiny pair of equine testicles.-->
-  <EquineTesticles_Tiny.description>A tiny pair of equine testicles.</EquineTesticles_Tiny.description>
+  <EquineTesticles_Tiny.description>一对微型马类 睾丸。</EquineTesticles_Tiny.description>
   <!--EN: tiny equine testicles-->
-  <EquineTesticles_Tiny.label>tiny equine testicles</EquineTesticles_Tiny.label>
+  <EquineTesticles_Tiny.label>微型马类 睾丸</EquineTesticles_Tiny.label>
   <!--EN: A average pair of feline ovaries.-->
-  <FelineOvaries_Average.description>A average pair of feline ovaries.</FelineOvaries_Average.description>
+  <FelineOvaries_Average.description>一对平均猫类 卵巢。</FelineOvaries_Average.description>
   <!--EN: average feline ovaries-->
-  <FelineOvaries_Average.label>average feline ovaries</FelineOvaries_Average.label>
+  <FelineOvaries_Average.label>平均猫类 卵巢</FelineOvaries_Average.label>
   <!--EN: A ginormous pair of feline ovaries.-->
-  <FelineOvaries_Ginormous.description>A ginormous pair of feline ovaries.</FelineOvaries_Ginormous.description>
+  <FelineOvaries_Ginormous.description>一对超巨猫类 卵巢。</FelineOvaries_Ginormous.description>
   <!--EN: ginormous feline ovaries-->
-  <FelineOvaries_Ginormous.label>ginormous feline ovaries</FelineOvaries_Ginormous.label>
+  <FelineOvaries_Ginormous.label>超巨猫类 卵巢</FelineOvaries_Ginormous.label>
   <!--EN: A huge pair of feline ovaries.-->
-  <FelineOvaries_Huge.description>A huge pair of feline ovaries.</FelineOvaries_Huge.description>
+  <FelineOvaries_Huge.description>一对巨大猫类 卵巢。</FelineOvaries_Huge.description>
   <!--EN: huge feline ovaries-->
-  <FelineOvaries_Huge.label>huge feline ovaries</FelineOvaries_Huge.label>
+  <FelineOvaries_Huge.label>巨大猫类 卵巢</FelineOvaries_Huge.label>
   <!--EN: A large pair of feline ovaries.-->
-  <FelineOvaries_Large.description>A large pair of feline ovaries.</FelineOvaries_Large.description>
+  <FelineOvaries_Large.description>一对大型猫类 卵巢。</FelineOvaries_Large.description>
   <!--EN: large feline ovaries-->
-  <FelineOvaries_Large.label>large feline ovaries</FelineOvaries_Large.label>
+  <FelineOvaries_Large.label>大型猫类 卵巢</FelineOvaries_Large.label>
   <!--EN: A micro pair of feline ovaries.-->
-  <FelineOvaries_Micro.description>A micro pair of feline ovaries.</FelineOvaries_Micro.description>
+  <FelineOvaries_Micro.description>一对显微猫类 卵巢。</FelineOvaries_Micro.description>
   <!--EN: micro feline ovaries-->
-  <FelineOvaries_Micro.label>micro feline ovaries</FelineOvaries_Micro.label>
+  <FelineOvaries_Micro.label>显微猫类 卵巢</FelineOvaries_Micro.label>
   <!--EN: A tiny pair of feline ovaries.-->
-  <FelineOvaries_Tiny.description>A tiny pair of feline ovaries.</FelineOvaries_Tiny.description>
+  <FelineOvaries_Tiny.description>一对微型猫类 卵巢。</FelineOvaries_Tiny.description>
   <!--EN: tiny feline ovaries-->
-  <FelineOvaries_Tiny.label>tiny feline ovaries</FelineOvaries_Tiny.label>
+  <FelineOvaries_Tiny.label>微型猫类 卵巢</FelineOvaries_Tiny.label>
   <!--EN: A average pair of feline testicles.-->
-  <FelineTesticles_Average.description>A average pair of feline testicles.</FelineTesticles_Average.description>
+  <FelineTesticles_Average.description>一对平均猫类 睾丸。</FelineTesticles_Average.description>
   <!--EN: average feline testicles-->
-  <FelineTesticles_Average.label>average feline testicles</FelineTesticles_Average.label>
+  <FelineTesticles_Average.label>平均猫类 睾丸</FelineTesticles_Average.label>
   <!--EN: A ginormous pair of feline testicles.-->
-  <FelineTesticles_Ginormous.description>A ginormous pair of feline testicles.</FelineTesticles_Ginormous.description>
+  <FelineTesticles_Ginormous.description>一对超巨猫类 睾丸。</FelineTesticles_Ginormous.description>
   <!--EN: ginormous feline testicles-->
-  <FelineTesticles_Ginormous.label>ginormous feline testicles</FelineTesticles_Ginormous.label>
+  <FelineTesticles_Ginormous.label>超巨猫类 睾丸</FelineTesticles_Ginormous.label>
   <!--EN: A huge pair of feline testicles.-->
-  <FelineTesticles_Huge.description>A huge pair of feline testicles.</FelineTesticles_Huge.description>
+  <FelineTesticles_Huge.description>一对巨大猫类 睾丸。</FelineTesticles_Huge.description>
   <!--EN: huge feline testicles-->
-  <FelineTesticles_Huge.label>huge feline testicles</FelineTesticles_Huge.label>
+  <FelineTesticles_Huge.label>巨大猫类 睾丸</FelineTesticles_Huge.label>
   <!--EN: A large pair of feline testicles.-->
-  <FelineTesticles_Large.description>A large pair of feline testicles.</FelineTesticles_Large.description>
+  <FelineTesticles_Large.description>一对大型猫类 睾丸。</FelineTesticles_Large.description>
   <!--EN: large feline testicles-->
-  <FelineTesticles_Large.label>large feline testicles</FelineTesticles_Large.label>
+  <FelineTesticles_Large.label>大型猫类 睾丸</FelineTesticles_Large.label>
   <!--EN: A micro pair of feline testicles.-->
-  <FelineTesticles_Micro.description>A micro pair of feline testicles.</FelineTesticles_Micro.description>
+  <FelineTesticles_Micro.description>一对显微猫类 睾丸。</FelineTesticles_Micro.description>
   <!--EN: micro feline testicles-->
-  <FelineTesticles_Micro.label>micro feline testicles</FelineTesticles_Micro.label>
+  <FelineTesticles_Micro.label>显微猫类 睾丸</FelineTesticles_Micro.label>
   <!--EN: A tiny pair of feline testicles.-->
-  <FelineTesticles_Tiny.description>A tiny pair of feline testicles.</FelineTesticles_Tiny.description>
+  <FelineTesticles_Tiny.description>一对微型猫类 睾丸。</FelineTesticles_Tiny.description>
   <!--EN: tiny feline testicles-->
-  <FelineTesticles_Tiny.label>tiny feline testicles</FelineTesticles_Tiny.label>
+  <FelineTesticles_Tiny.label>微型猫类 睾丸</FelineTesticles_Tiny.label>
   <!--EN: A average pair of ovaries.-->
-  <Ovaries_Average.description>A average pair of ovaries.</Ovaries_Average.description>
+  <Ovaries_Average.description>一对平均卵巢。</Ovaries_Average.description>
   <!--EN: average ovaries-->
-  <Ovaries_Average.label>average ovaries</Ovaries_Average.label>
+  <Ovaries_Average.label>平均卵巢</Ovaries_Average.label>
   <!--EN: A ginormous pair of ovaries.-->
-  <Ovaries_Ginormous.description>A ginormous pair of ovaries.</Ovaries_Ginormous.description>
+  <Ovaries_Ginormous.description>一对超巨卵巢。</Ovaries_Ginormous.description>
   <!--EN: ginormous ovaries-->
-  <Ovaries_Ginormous.label>ginormous ovaries</Ovaries_Ginormous.label>
+  <Ovaries_Ginormous.label>超巨卵巢</Ovaries_Ginormous.label>
   <!--EN: A huge pair of ovaries.-->
-  <Ovaries_Huge.description>A huge pair of ovaries.</Ovaries_Huge.description>
+  <Ovaries_Huge.description>一对巨大卵巢。</Ovaries_Huge.description>
   <!--EN: huge ovaries-->
-  <Ovaries_Huge.label>huge ovaries</Ovaries_Huge.label>
+  <Ovaries_Huge.label>巨大卵巢</Ovaries_Huge.label>
   <!--EN: A large pair of ovaries.-->
-  <Ovaries_Large.description>A large pair of ovaries.</Ovaries_Large.description>
+  <Ovaries_Large.description>一对大型卵巢。</Ovaries_Large.description>
   <!--EN: large ovaries-->
-  <Ovaries_Large.label>large ovaries</Ovaries_Large.label>
+  <Ovaries_Large.label>大型卵巢</Ovaries_Large.label>
   <!--EN: A micro pair of ovaries.-->
-  <Ovaries_Micro.description>A micro pair of ovaries.</Ovaries_Micro.description>
+  <Ovaries_Micro.description>一对显微卵巢。</Ovaries_Micro.description>
   <!--EN: micro ovaries-->
-  <Ovaries_Micro.label>micro ovaries</Ovaries_Micro.label>
+  <Ovaries_Micro.label>显微卵巢</Ovaries_Micro.label>
   <!--EN: A tiny pair of ovaries.-->
-  <Ovaries_Tiny.description>A tiny pair of ovaries.</Ovaries_Tiny.description>
+  <Ovaries_Tiny.description>一对微型卵巢。</Ovaries_Tiny.description>
   <!--EN: tiny ovaries-->
-  <Ovaries_Tiny.label>tiny ovaries</Ovaries_Tiny.label>
+  <Ovaries_Tiny.label>微型卵巢</Ovaries_Tiny.label>
   <!--EN: A average pair of procyonine ovaries.-->
-  <ProcyonineOvaries_Average.description>A average pair of procyonine ovaries.</ProcyonineOvaries_Average.description>
+  <ProcyonineOvaries_Average.description>一对平均浣熊类 卵巢。</ProcyonineOvaries_Average.description>
   <!--EN: average procyonine ovaries-->
-  <ProcyonineOvaries_Average.label>average procyonine ovaries</ProcyonineOvaries_Average.label>
+  <ProcyonineOvaries_Average.label>平均浣熊类 卵巢</ProcyonineOvaries_Average.label>
   <!--EN: A ginormous pair of procyonine ovaries.-->
-  <ProcyonineOvaries_Ginormous.description>A ginormous pair of procyonine ovaries.</ProcyonineOvaries_Ginormous.description>
+  <ProcyonineOvaries_Ginormous.description>一对超巨浣熊类 卵巢。</ProcyonineOvaries_Ginormous.description>
   <!--EN: ginormous procyonine ovaries-->
-  <ProcyonineOvaries_Ginormous.label>ginormous procyonine ovaries</ProcyonineOvaries_Ginormous.label>
+  <ProcyonineOvaries_Ginormous.label>超巨浣熊类 卵巢</ProcyonineOvaries_Ginormous.label>
   <!--EN: A huge pair of procyonine ovaries.-->
-  <ProcyonineOvaries_Huge.description>A huge pair of procyonine ovaries.</ProcyonineOvaries_Huge.description>
+  <ProcyonineOvaries_Huge.description>一对巨大浣熊类 卵巢。</ProcyonineOvaries_Huge.description>
   <!--EN: huge procyonine ovaries-->
-  <ProcyonineOvaries_Huge.label>huge procyonine ovaries</ProcyonineOvaries_Huge.label>
+  <ProcyonineOvaries_Huge.label>巨大浣熊类 卵巢</ProcyonineOvaries_Huge.label>
   <!--EN: A large pair of procyonine ovaries.-->
-  <ProcyonineOvaries_Large.description>A large pair of procyonine ovaries.</ProcyonineOvaries_Large.description>
+  <ProcyonineOvaries_Large.description>一对大型浣熊类 卵巢。</ProcyonineOvaries_Large.description>
   <!--EN: large procyonine ovaries-->
-  <ProcyonineOvaries_Large.label>large procyonine ovaries</ProcyonineOvaries_Large.label>
+  <ProcyonineOvaries_Large.label>大型浣熊类 卵巢</ProcyonineOvaries_Large.label>
   <!--EN: A micro pair of procyonine ovaries.-->
-  <ProcyonineOvaries_Micro.description>A micro pair of procyonine ovaries.</ProcyonineOvaries_Micro.description>
+  <ProcyonineOvaries_Micro.description>一对显微浣熊类 卵巢。</ProcyonineOvaries_Micro.description>
   <!--EN: micro procyonine ovaries-->
-  <ProcyonineOvaries_Micro.label>micro procyonine ovaries</ProcyonineOvaries_Micro.label>
+  <ProcyonineOvaries_Micro.label>显微浣熊类 卵巢</ProcyonineOvaries_Micro.label>
   <!--EN: A tiny pair of procyonine ovaries.-->
-  <ProcyonineOvaries_Tiny.description>A tiny pair of procyonine ovaries.</ProcyonineOvaries_Tiny.description>
+  <ProcyonineOvaries_Tiny.description>一对微型浣熊类 卵巢。</ProcyonineOvaries_Tiny.description>
   <!--EN: tiny procyonine ovaries-->
-  <ProcyonineOvaries_Tiny.label>tiny procyonine ovaries</ProcyonineOvaries_Tiny.label>
+  <ProcyonineOvaries_Tiny.label>微型浣熊类 卵巢</ProcyonineOvaries_Tiny.label>
   <!--EN: A average pair of procyonine testicles.-->
-  <ProcyonineTesticles_Average.description>A average pair of procyonine testicles.</ProcyonineTesticles_Average.description>
+  <ProcyonineTesticles_Average.description>一对平均浣熊类 睾丸。</ProcyonineTesticles_Average.description>
   <!--EN: average procyonine testicles-->
-  <ProcyonineTesticles_Average.label>average procyonine testicles</ProcyonineTesticles_Average.label>
+  <ProcyonineTesticles_Average.label>平均浣熊类 睾丸</ProcyonineTesticles_Average.label>
   <!--EN: A ginormous pair of procyonine testicles.-->
-  <ProcyonineTesticles_Ginormous.description>A ginormous pair of procyonine testicles.</ProcyonineTesticles_Ginormous.description>
+  <ProcyonineTesticles_Ginormous.description>一对超巨浣熊类 睾丸。</ProcyonineTesticles_Ginormous.description>
   <!--EN: ginormous procyonine testicles-->
-  <ProcyonineTesticles_Ginormous.label>ginormous procyonine testicles</ProcyonineTesticles_Ginormous.label>
+  <ProcyonineTesticles_Ginormous.label>超巨浣熊类 睾丸</ProcyonineTesticles_Ginormous.label>
   <!--EN: A huge pair of procyonine testicles.-->
-  <ProcyonineTesticles_Huge.description>A huge pair of procyonine testicles.</ProcyonineTesticles_Huge.description>
+  <ProcyonineTesticles_Huge.description>一对巨大浣熊类 睾丸。</ProcyonineTesticles_Huge.description>
   <!--EN: huge procyonine testicles-->
-  <ProcyonineTesticles_Huge.label>huge procyonine testicles</ProcyonineTesticles_Huge.label>
+  <ProcyonineTesticles_Huge.label>巨大浣熊类 睾丸</ProcyonineTesticles_Huge.label>
   <!--EN: A large pair of procyonine testicles.-->
-  <ProcyonineTesticles_Large.description>A large pair of procyonine testicles.</ProcyonineTesticles_Large.description>
+  <ProcyonineTesticles_Large.description>一对大型浣熊类 睾丸。</ProcyonineTesticles_Large.description>
   <!--EN: large procyonine testicles-->
-  <ProcyonineTesticles_Large.label>large procyonine testicles</ProcyonineTesticles_Large.label>
+  <ProcyonineTesticles_Large.label>大型浣熊类 睾丸</ProcyonineTesticles_Large.label>
   <!--EN: A micro pair of procyonine testicles.-->
-  <ProcyonineTesticles_Micro.description>A micro pair of procyonine testicles.</ProcyonineTesticles_Micro.description>
+  <ProcyonineTesticles_Micro.description>一对显微浣熊类 睾丸。</ProcyonineTesticles_Micro.description>
   <!--EN: micro procyonine testicles-->
-  <ProcyonineTesticles_Micro.label>micro procyonine testicles</ProcyonineTesticles_Micro.label>
+  <ProcyonineTesticles_Micro.label>显微浣熊类 睾丸</ProcyonineTesticles_Micro.label>
   <!--EN: A tiny pair of procyonine testicles.-->
-  <ProcyonineTesticles_Tiny.description>A tiny pair of procyonine testicles.</ProcyonineTesticles_Tiny.description>
+  <ProcyonineTesticles_Tiny.description>一对微型浣熊类 睾丸。</ProcyonineTesticles_Tiny.description>
   <!--EN: tiny procyonine testicles-->
-  <ProcyonineTesticles_Tiny.label>tiny procyonine testicles</ProcyonineTesticles_Tiny.label>
+  <ProcyonineTesticles_Tiny.label>微型浣熊类 睾丸</ProcyonineTesticles_Tiny.label>
   <!--EN: A average pair of rodent ovaries.-->
-  <RodentOvaries_Average.description>A average pair of rodent ovaries.</RodentOvaries_Average.description>
+  <RodentOvaries_Average.description>一对平均啮齿类 卵巢。</RodentOvaries_Average.description>
   <!--EN: average rodent ovaries-->
-  <RodentOvaries_Average.label>average rodent ovaries</RodentOvaries_Average.label>
+  <RodentOvaries_Average.label>平均啮齿类 卵巢</RodentOvaries_Average.label>
   <!--EN: A ginormous pair of rodent ovaries.-->
-  <RodentOvaries_Ginormous.description>A ginormous pair of rodent ovaries.</RodentOvaries_Ginormous.description>
+  <RodentOvaries_Ginormous.description>一对超巨啮齿类 卵巢。</RodentOvaries_Ginormous.description>
   <!--EN: ginormous rodent ovaries-->
-  <RodentOvaries_Ginormous.label>ginormous rodent ovaries</RodentOvaries_Ginormous.label>
+  <RodentOvaries_Ginormous.label>超巨啮齿类 卵巢</RodentOvaries_Ginormous.label>
   <!--EN: A huge pair of rodent ovaries.-->
-  <RodentOvaries_Huge.description>A huge pair of rodent ovaries.</RodentOvaries_Huge.description>
+  <RodentOvaries_Huge.description>一对巨大啮齿类 卵巢。</RodentOvaries_Huge.description>
   <!--EN: huge rodent ovaries-->
-  <RodentOvaries_Huge.label>huge rodent ovaries</RodentOvaries_Huge.label>
+  <RodentOvaries_Huge.label>巨大啮齿类 卵巢</RodentOvaries_Huge.label>
   <!--EN: A large pair of rodent ovaries.-->
-  <RodentOvaries_Large.description>A large pair of rodent ovaries.</RodentOvaries_Large.description>
+  <RodentOvaries_Large.description>一对大型啮齿类 卵巢。</RodentOvaries_Large.description>
   <!--EN: large rodent ovaries-->
-  <RodentOvaries_Large.label>large rodent ovaries</RodentOvaries_Large.label>
+  <RodentOvaries_Large.label>大型啮齿类 卵巢</RodentOvaries_Large.label>
   <!--EN: A micro pair of rodent ovaries.-->
-  <RodentOvaries_Micro.description>A micro pair of rodent ovaries.</RodentOvaries_Micro.description>
+  <RodentOvaries_Micro.description>一对显微啮齿类 卵巢。</RodentOvaries_Micro.description>
   <!--EN: micro rodent ovaries-->
-  <RodentOvaries_Micro.label>micro rodent ovaries</RodentOvaries_Micro.label>
+  <RodentOvaries_Micro.label>显微啮齿类 卵巢</RodentOvaries_Micro.label>
   <!--EN: A tiny pair of rodent ovaries.-->
-  <RodentOvaries_Tiny.description>A tiny pair of rodent ovaries.</RodentOvaries_Tiny.description>
+  <RodentOvaries_Tiny.description>一对微型啮齿类 卵巢。</RodentOvaries_Tiny.description>
   <!--EN: tiny rodent ovaries-->
-  <RodentOvaries_Tiny.label>tiny rodent ovaries</RodentOvaries_Tiny.label>
+  <RodentOvaries_Tiny.label>微型啮齿类 卵巢</RodentOvaries_Tiny.label>
   <!--EN: A average pair of rodent testicles.-->
-  <RodentTesticles_Average.description>A average pair of rodent testicles.</RodentTesticles_Average.description>
+  <RodentTesticles_Average.description>一对平均啮齿类 睾丸。</RodentTesticles_Average.description>
   <!--EN: average rodent testicles-->
-  <RodentTesticles_Average.label>average rodent testicles</RodentTesticles_Average.label>
+  <RodentTesticles_Average.label>平均啮齿类 睾丸</RodentTesticles_Average.label>
   <!--EN: A ginormous pair of rodent testicles.-->
-  <RodentTesticles_Ginormous.description>A ginormous pair of rodent testicles.</RodentTesticles_Ginormous.description>
+  <RodentTesticles_Ginormous.description>一对超巨啮齿类 睾丸。</RodentTesticles_Ginormous.description>
   <!--EN: ginormous rodent testicles-->
-  <RodentTesticles_Ginormous.label>ginormous rodent testicles</RodentTesticles_Ginormous.label>
+  <RodentTesticles_Ginormous.label>超巨啮齿类 睾丸</RodentTesticles_Ginormous.label>
   <!--EN: A huge pair of rodent testicles.-->
-  <RodentTesticles_Huge.description>A huge pair of rodent testicles.</RodentTesticles_Huge.description>
+  <RodentTesticles_Huge.description>一对巨大啮齿类 睾丸。</RodentTesticles_Huge.description>
   <!--EN: huge rodent testicles-->
-  <RodentTesticles_Huge.label>huge rodent testicles</RodentTesticles_Huge.label>
+  <RodentTesticles_Huge.label>巨大啮齿类 睾丸</RodentTesticles_Huge.label>
   <!--EN: A large pair of rodent testicles.-->
-  <RodentTesticles_Large.description>A large pair of rodent testicles.</RodentTesticles_Large.description>
+  <RodentTesticles_Large.description>一对大型啮齿类 睾丸。</RodentTesticles_Large.description>
   <!--EN: large rodent testicles-->
-  <RodentTesticles_Large.label>large rodent testicles</RodentTesticles_Large.label>
+  <RodentTesticles_Large.label>大型啮齿类 睾丸</RodentTesticles_Large.label>
   <!--EN: A micro pair of rodent testicles.-->
-  <RodentTesticles_Micro.description>A micro pair of rodent testicles.</RodentTesticles_Micro.description>
+  <RodentTesticles_Micro.description>一对显微啮齿类 睾丸。</RodentTesticles_Micro.description>
   <!--EN: micro rodent testicles-->
-  <RodentTesticles_Micro.label>micro rodent testicles</RodentTesticles_Micro.label>
+  <RodentTesticles_Micro.label>显微啮齿类 睾丸</RodentTesticles_Micro.label>
   <!--EN: A tiny pair of rodent testicles.-->
-  <RodentTesticles_Tiny.description>A tiny pair of rodent testicles.</RodentTesticles_Tiny.description>
+  <RodentTesticles_Tiny.description>一对微型啮齿类 睾丸。</RodentTesticles_Tiny.description>
   <!--EN: tiny rodent testicles-->
-  <RodentTesticles_Tiny.label>tiny rodent testicles</RodentTesticles_Tiny.label>
+  <RodentTesticles_Tiny.label>微型啮齿类 睾丸</RodentTesticles_Tiny.label>
   <!--EN: A average pair of testicles.-->
-  <Testicles_Average.description>A average pair of testicles.</Testicles_Average.description>
+  <Testicles_Average.description>一对平均睾丸。</Testicles_Average.description>
   <!--EN: average testicles-->
-  <Testicles_Average.label>average testicles</Testicles_Average.label>
+  <Testicles_Average.label>average 睾丸</Testicles_Average.label>
   <!--EN: A ginormous pair of testicles.-->
-  <Testicles_Ginormous.description>A ginormous pair of testicles.</Testicles_Ginormous.description>
+  <Testicles_Ginormous.description>一对超巨睾丸。</Testicles_Ginormous.description>
   <!--EN: ginormous testicles-->
-  <Testicles_Ginormous.label>ginormous testicles</Testicles_Ginormous.label>
+  <Testicles_Ginormous.label>ginormous 睾丸</Testicles_Ginormous.label>
   <!--EN: A huge pair of testicles.-->
-  <Testicles_Huge.description>A huge pair of testicles.</Testicles_Huge.description>
+  <Testicles_Huge.description>一对巨大睾丸。</Testicles_Huge.description>
   <!--EN: huge testicles-->
-  <Testicles_Huge.label>huge testicles</Testicles_Huge.label>
+  <Testicles_Huge.label>huge 睾丸</Testicles_Huge.label>
   <!--EN: A large pair of testicles.-->
-  <Testicles_Large.description>A large pair of testicles.</Testicles_Large.description>
+  <Testicles_Large.description>一对大型睾丸。</Testicles_Large.description>
   <!--EN: large testicles-->
-  <Testicles_Large.label>large testicles</Testicles_Large.label>
+  <Testicles_Large.label>large 睾丸</Testicles_Large.label>
   <!--EN: A micro pair of testicles.-->
-  <Testicles_Micro.description>A micro pair of testicles.</Testicles_Micro.description>
+  <Testicles_Micro.description>一对显微睾丸。</Testicles_Micro.description>
   <!--EN: micro testicles-->
-  <Testicles_Micro.label>micro testicles</Testicles_Micro.label>
+  <Testicles_Micro.label>micro 睾丸</Testicles_Micro.label>
   <!--EN: A tiny pair of testicles.-->
-  <Testicles_Tiny.description>A tiny pair of testicles.</Testicles_Tiny.description>
+  <Testicles_Tiny.description>一对微型睾丸。</Testicles_Tiny.description>
   <!--EN: tiny testicles-->
-  <Testicles_Tiny.label>tiny testicles</Testicles_Tiny.label>
+  <Testicles_Tiny.label>tiny 睾丸</Testicles_Tiny.label>
   <!--EN: A average pair of thrumbo ovaries.-->
-  <ThrumboOvaries_Average.description>A average pair of thrumbo ovaries.</ThrumboOvaries_Average.description>
+  <ThrumboOvaries_Average.description>一对平均敲击兽 卵巢。</ThrumboOvaries_Average.description>
   <!--EN: average thrumbo ovaries-->
-  <ThrumboOvaries_Average.label>average thrumbo ovaries</ThrumboOvaries_Average.label>
+  <ThrumboOvaries_Average.label>平均敲击兽 卵巢</ThrumboOvaries_Average.label>
   <!--EN: A ginormous pair of thrumbo ovaries.-->
-  <ThrumboOvaries_Ginormous.description>A ginormous pair of thrumbo ovaries.</ThrumboOvaries_Ginormous.description>
+  <ThrumboOvaries_Ginormous.description>一对超巨敲击兽 卵巢。</ThrumboOvaries_Ginormous.description>
   <!--EN: ginormous thrumbo ovaries-->
-  <ThrumboOvaries_Ginormous.label>ginormous thrumbo ovaries</ThrumboOvaries_Ginormous.label>
+  <ThrumboOvaries_Ginormous.label>超巨敲击兽 卵巢</ThrumboOvaries_Ginormous.label>
   <!--EN: A huge pair of thrumbo ovaries.-->
-  <ThrumboOvaries_Huge.description>A huge pair of thrumbo ovaries.</ThrumboOvaries_Huge.description>
+  <ThrumboOvaries_Huge.description>一对巨大敲击兽 卵巢。</ThrumboOvaries_Huge.description>
   <!--EN: huge thrumbo ovaries-->
-  <ThrumboOvaries_Huge.label>huge thrumbo ovaries</ThrumboOvaries_Huge.label>
+  <ThrumboOvaries_Huge.label>巨大敲击兽 卵巢</ThrumboOvaries_Huge.label>
   <!--EN: A large pair of thrumbo ovaries.-->
-  <ThrumboOvaries_Large.description>A large pair of thrumbo ovaries.</ThrumboOvaries_Large.description>
+  <ThrumboOvaries_Large.description>一对大型敲击兽 卵巢。</ThrumboOvaries_Large.description>
   <!--EN: large thrumbo ovaries-->
-  <ThrumboOvaries_Large.label>large thrumbo ovaries</ThrumboOvaries_Large.label>
+  <ThrumboOvaries_Large.label>大型敲击兽 卵巢</ThrumboOvaries_Large.label>
   <!--EN: A micro pair of thrumbo ovaries.-->
-  <ThrumboOvaries_Micro.description>A micro pair of thrumbo ovaries.</ThrumboOvaries_Micro.description>
+  <ThrumboOvaries_Micro.description>一对显微敲击兽 卵巢。</ThrumboOvaries_Micro.description>
   <!--EN: micro thrumbo ovaries-->
-  <ThrumboOvaries_Micro.label>micro thrumbo ovaries</ThrumboOvaries_Micro.label>
+  <ThrumboOvaries_Micro.label>显微敲击兽 卵巢</ThrumboOvaries_Micro.label>
   <!--EN: A tiny pair of thrumbo ovaries.-->
-  <ThrumboOvaries_Tiny.description>A tiny pair of thrumbo ovaries.</ThrumboOvaries_Tiny.description>
+  <ThrumboOvaries_Tiny.description>一对微型敲击兽 卵巢。</ThrumboOvaries_Tiny.description>
   <!--EN: tiny thrumbo ovaries-->
-  <ThrumboOvaries_Tiny.label>tiny thrumbo ovaries</ThrumboOvaries_Tiny.label>
+  <ThrumboOvaries_Tiny.label>微型敲击兽 卵巢</ThrumboOvaries_Tiny.label>
   <!--EN: A average pair of thrumbo testicles.-->
-  <ThrumboTesticles_Average.description>A average pair of thrumbo testicles.</ThrumboTesticles_Average.description>
+  <ThrumboTesticles_Average.description>一对平均敲击兽 睾丸。</ThrumboTesticles_Average.description>
   <!--EN: average thrumbo testicles-->
-  <ThrumboTesticles_Average.label>average thrumbo testicles</ThrumboTesticles_Average.label>
+  <ThrumboTesticles_Average.label>平均敲击兽 睾丸</ThrumboTesticles_Average.label>
   <!--EN: A ginormous pair of thrumbo testicles.-->
-  <ThrumboTesticles_Ginormous.description>A ginormous pair of thrumbo testicles.</ThrumboTesticles_Ginormous.description>
+  <ThrumboTesticles_Ginormous.description>一对超巨敲击兽 睾丸。</ThrumboTesticles_Ginormous.description>
   <!--EN: ginormous thrumbo testicles-->
-  <ThrumboTesticles_Ginormous.label>ginormous thrumbo testicles</ThrumboTesticles_Ginormous.label>
+  <ThrumboTesticles_Ginormous.label>超巨敲击兽 睾丸</ThrumboTesticles_Ginormous.label>
   <!--EN: A huge pair of thrumbo testicles.-->
-  <ThrumboTesticles_Huge.description>A huge pair of thrumbo testicles.</ThrumboTesticles_Huge.description>
+  <ThrumboTesticles_Huge.description>一对巨大敲击兽 睾丸。</ThrumboTesticles_Huge.description>
   <!--EN: huge thrumbo testicles-->
-  <ThrumboTesticles_Huge.label>huge thrumbo testicles</ThrumboTesticles_Huge.label>
+  <ThrumboTesticles_Huge.label>巨大敲击兽 睾丸</ThrumboTesticles_Huge.label>
   <!--EN: A large pair of thrumbo testicles.-->
-  <ThrumboTesticles_Large.description>A large pair of thrumbo testicles.</ThrumboTesticles_Large.description>
+  <ThrumboTesticles_Large.description>一对大型敲击兽 睾丸。</ThrumboTesticles_Large.description>
   <!--EN: large thrumbo testicles-->
-  <ThrumboTesticles_Large.label>large thrumbo testicles</ThrumboTesticles_Large.label>
+  <ThrumboTesticles_Large.label>大型敲击兽 睾丸</ThrumboTesticles_Large.label>
   <!--EN: A micro pair of thrumbo testicles.-->
-  <ThrumboTesticles_Micro.description>A micro pair of thrumbo testicles.</ThrumboTesticles_Micro.description>
+  <ThrumboTesticles_Micro.description>一对显微敲击兽 睾丸。</ThrumboTesticles_Micro.description>
   <!--EN: micro thrumbo testicles-->
-  <ThrumboTesticles_Micro.label>micro thrumbo testicles</ThrumboTesticles_Micro.label>
+  <ThrumboTesticles_Micro.label>显微敲击兽 睾丸</ThrumboTesticles_Micro.label>
   <!--EN: A tiny pair of thrumbo testicles.-->
-  <ThrumboTesticles_Tiny.description>A tiny pair of thrumbo testicles.</ThrumboTesticles_Tiny.description>
+  <ThrumboTesticles_Tiny.description>一对微型敲击兽 睾丸。</ThrumboTesticles_Tiny.description>
   <!--EN: tiny thrumbo testicles-->
-  <ThrumboTesticles_Tiny.label>tiny thrumbo testicles</ThrumboTesticles_Tiny.label>
+  <ThrumboTesticles_Tiny.label>微型敲击兽 睾丸</ThrumboTesticles_Tiny.label>
   <!--EN: A average pair of ursine ovaries.-->
-  <UrsineOvaries_Average.description>A average pair of ursine ovaries.</UrsineOvaries_Average.description>
+  <UrsineOvaries_Average.description>一对平均熊类 卵巢。</UrsineOvaries_Average.description>
   <!--EN: average ursine ovaries-->
-  <UrsineOvaries_Average.label>average ursine ovaries</UrsineOvaries_Average.label>
+  <UrsineOvaries_Average.label>平均熊类 卵巢</UrsineOvaries_Average.label>
   <!--EN: A ginormous pair of ursine ovaries.-->
-  <UrsineOvaries_Ginormous.description>A ginormous pair of ursine ovaries.</UrsineOvaries_Ginormous.description>
+  <UrsineOvaries_Ginormous.description>一对超巨熊类 卵巢。</UrsineOvaries_Ginormous.description>
   <!--EN: ginormous ursine ovaries-->
-  <UrsineOvaries_Ginormous.label>ginormous ursine ovaries</UrsineOvaries_Ginormous.label>
+  <UrsineOvaries_Ginormous.label>超巨熊类 卵巢</UrsineOvaries_Ginormous.label>
   <!--EN: A huge pair of ursine ovaries.-->
-  <UrsineOvaries_Huge.description>A huge pair of ursine ovaries.</UrsineOvaries_Huge.description>
+  <UrsineOvaries_Huge.description>一对巨大熊类 卵巢。</UrsineOvaries_Huge.description>
   <!--EN: huge ursine ovaries-->
-  <UrsineOvaries_Huge.label>huge ursine ovaries</UrsineOvaries_Huge.label>
+  <UrsineOvaries_Huge.label>巨大熊类 卵巢</UrsineOvaries_Huge.label>
   <!--EN: A large pair of ursine ovaries.-->
-  <UrsineOvaries_Large.description>A large pair of ursine ovaries.</UrsineOvaries_Large.description>
+  <UrsineOvaries_Large.description>一对大型熊类 卵巢。</UrsineOvaries_Large.description>
   <!--EN: large ursine ovaries-->
-  <UrsineOvaries_Large.label>large ursine ovaries</UrsineOvaries_Large.label>
+  <UrsineOvaries_Large.label>大型熊类 卵巢</UrsineOvaries_Large.label>
   <!--EN: A micro pair of ursine ovaries.-->
-  <UrsineOvaries_Micro.description>A micro pair of ursine ovaries.</UrsineOvaries_Micro.description>
+  <UrsineOvaries_Micro.description>一对显微熊类 卵巢。</UrsineOvaries_Micro.description>
   <!--EN: micro ursine ovaries-->
-  <UrsineOvaries_Micro.label>micro ursine ovaries</UrsineOvaries_Micro.label>
+  <UrsineOvaries_Micro.label>显微熊类 卵巢</UrsineOvaries_Micro.label>
   <!--EN: A tiny pair of ursine ovaries.-->
-  <UrsineOvaries_Tiny.description>A tiny pair of ursine ovaries.</UrsineOvaries_Tiny.description>
+  <UrsineOvaries_Tiny.description>一对微型熊类 卵巢。</UrsineOvaries_Tiny.description>
   <!--EN: tiny ursine ovaries-->
-  <UrsineOvaries_Tiny.label>tiny ursine ovaries</UrsineOvaries_Tiny.label>
+  <UrsineOvaries_Tiny.label>微型熊类 卵巢</UrsineOvaries_Tiny.label>
   <!--EN: A average pair of ursine testicles.-->
-  <UrsineTesticles_Average.description>A average pair of ursine testicles.</UrsineTesticles_Average.description>
+  <UrsineTesticles_Average.description>一对平均熊类 睾丸。</UrsineTesticles_Average.description>
   <!--EN: average ursine testicles-->
-  <UrsineTesticles_Average.label>average ursine testicles</UrsineTesticles_Average.label>
+  <UrsineTesticles_Average.label>平均熊类 睾丸</UrsineTesticles_Average.label>
   <!--EN: A ginormous pair of ursine testicles.-->
-  <UrsineTesticles_Ginormous.description>A ginormous pair of ursine testicles.</UrsineTesticles_Ginormous.description>
+  <UrsineTesticles_Ginormous.description>一对超巨熊类 睾丸。</UrsineTesticles_Ginormous.description>
   <!--EN: ginormous ursine testicles-->
-  <UrsineTesticles_Ginormous.label>ginormous ursine testicles</UrsineTesticles_Ginormous.label>
+  <UrsineTesticles_Ginormous.label>超巨熊类 睾丸</UrsineTesticles_Ginormous.label>
   <!--EN: A huge pair of ursine testicles.-->
-  <UrsineTesticles_Huge.description>A huge pair of ursine testicles.</UrsineTesticles_Huge.description>
+  <UrsineTesticles_Huge.description>一对巨大熊类 睾丸。</UrsineTesticles_Huge.description>
   <!--EN: huge ursine testicles-->
-  <UrsineTesticles_Huge.label>huge ursine testicles</UrsineTesticles_Huge.label>
+  <UrsineTesticles_Huge.label>巨大熊类 睾丸</UrsineTesticles_Huge.label>
   <!--EN: A large pair of ursine testicles.-->
-  <UrsineTesticles_Large.description>A large pair of ursine testicles.</UrsineTesticles_Large.description>
+  <UrsineTesticles_Large.description>一对大型熊类 睾丸。</UrsineTesticles_Large.description>
   <!--EN: large ursine testicles-->
-  <UrsineTesticles_Large.label>large ursine testicles</UrsineTesticles_Large.label>
+  <UrsineTesticles_Large.label>大型熊类 睾丸</UrsineTesticles_Large.label>
   <!--EN: A micro pair of ursine testicles.-->
-  <UrsineTesticles_Micro.description>A micro pair of ursine testicles.</UrsineTesticles_Micro.description>
+  <UrsineTesticles_Micro.description>一对显微熊类 睾丸。</UrsineTesticles_Micro.description>
   <!--EN: micro ursine testicles-->
-  <UrsineTesticles_Micro.label>micro ursine testicles</UrsineTesticles_Micro.label>
+  <UrsineTesticles_Micro.label>显微熊类 睾丸</UrsineTesticles_Micro.label>
   <!--EN: A tiny pair of ursine testicles.-->
-  <UrsineTesticles_Tiny.description>A tiny pair of ursine testicles.</UrsineTesticles_Tiny.description>
+  <UrsineTesticles_Tiny.description>一对微型熊类 睾丸。</UrsineTesticles_Tiny.description>
   <!--EN: tiny ursine testicles-->
-  <UrsineTesticles_Tiny.label>tiny ursine testicles</UrsineTesticles_Tiny.label>
+  <UrsineTesticles_Tiny.label>微型熊类 睾丸</UrsineTesticles_Tiny.label>
   <!--EN: A average pair of vulpine ovaries.-->
-  <VulpesOvaries_Average.description>A average pair of vulpine ovaries.</VulpesOvaries_Average.description>
+  <VulpesOvaries_Average.description>一对平均狐类 卵巢。</VulpesOvaries_Average.description>
   <!--EN: average vulpine ovaries-->
-  <VulpesOvaries_Average.label>average vulpine ovaries</VulpesOvaries_Average.label>
+  <VulpesOvaries_Average.label>平均狐类 卵巢</VulpesOvaries_Average.label>
   <!--EN: A ginormous pair of vulpine ovaries.-->
-  <VulpesOvaries_Ginormous.description>A ginormous pair of vulpine ovaries.</VulpesOvaries_Ginormous.description>
+  <VulpesOvaries_Ginormous.description>一对超巨狐类 卵巢。</VulpesOvaries_Ginormous.description>
   <!--EN: ginormous vulpine ovaries-->
-  <VulpesOvaries_Ginormous.label>ginormous vulpine ovaries</VulpesOvaries_Ginormous.label>
+  <VulpesOvaries_Ginormous.label>超巨狐类 卵巢</VulpesOvaries_Ginormous.label>
   <!--EN: A huge pair of vulpine ovaries.-->
-  <VulpesOvaries_Huge.description>A huge pair of vulpine ovaries.</VulpesOvaries_Huge.description>
+  <VulpesOvaries_Huge.description>一对巨大狐类 卵巢。</VulpesOvaries_Huge.description>
   <!--EN: huge vulpine ovaries-->
-  <VulpesOvaries_Huge.label>huge vulpine ovaries</VulpesOvaries_Huge.label>
+  <VulpesOvaries_Huge.label>巨大狐类 卵巢</VulpesOvaries_Huge.label>
   <!--EN: A large pair of vulpine ovaries.-->
-  <VulpesOvaries_Large.description>A large pair of vulpine ovaries.</VulpesOvaries_Large.description>
+  <VulpesOvaries_Large.description>一对大型狐类 卵巢。</VulpesOvaries_Large.description>
   <!--EN: large vulpine ovaries-->
-  <VulpesOvaries_Large.label>large vulpine ovaries</VulpesOvaries_Large.label>
+  <VulpesOvaries_Large.label>大型狐类 卵巢</VulpesOvaries_Large.label>
   <!--EN: A micro pair of vulpine ovaries.-->
-  <VulpesOvaries_Micro.description>A micro pair of vulpine ovaries.</VulpesOvaries_Micro.description>
+  <VulpesOvaries_Micro.description>一对显微狐类 卵巢。</VulpesOvaries_Micro.description>
   <!--EN: micro vulpine ovaries-->
-  <VulpesOvaries_Micro.label>micro vulpine ovaries</VulpesOvaries_Micro.label>
+  <VulpesOvaries_Micro.label>显微狐类 卵巢</VulpesOvaries_Micro.label>
   <!--EN: A tiny pair of vulpine ovaries.-->
-  <VulpesOvaries_Tiny.description>A tiny pair of vulpine ovaries.</VulpesOvaries_Tiny.description>
+  <VulpesOvaries_Tiny.description>一对微型狐类 卵巢。</VulpesOvaries_Tiny.description>
   <!--EN: tiny vulpine ovaries-->
-  <VulpesOvaries_Tiny.label>tiny vulpine ovaries</VulpesOvaries_Tiny.label>
+  <VulpesOvaries_Tiny.label>微型狐类 卵巢</VulpesOvaries_Tiny.label>
   <!--EN: A average pair of vulpine testicles.-->
-  <VulpesTesticles_Average.description>A average pair of vulpine testicles.</VulpesTesticles_Average.description>
+  <VulpesTesticles_Average.description>一对平均狐类 睾丸。</VulpesTesticles_Average.description>
   <!--EN: average vulpine testicles-->
-  <VulpesTesticles_Average.label>average vulpine testicles</VulpesTesticles_Average.label>
+  <VulpesTesticles_Average.label>平均狐类 睾丸</VulpesTesticles_Average.label>
   <!--EN: A ginormous pair of vulpine testicles.-->
-  <VulpesTesticles_Ginormous.description>A ginormous pair of vulpine testicles.</VulpesTesticles_Ginormous.description>
+  <VulpesTesticles_Ginormous.description>一对超巨狐类 睾丸。</VulpesTesticles_Ginormous.description>
   <!--EN: ginormous vulpine testicles-->
-  <VulpesTesticles_Ginormous.label>ginormous vulpine testicles</VulpesTesticles_Ginormous.label>
+  <VulpesTesticles_Ginormous.label>超巨狐类 睾丸</VulpesTesticles_Ginormous.label>
   <!--EN: A huge pair of vulpine testicles.-->
-  <VulpesTesticles_Huge.description>A huge pair of vulpine testicles.</VulpesTesticles_Huge.description>
+  <VulpesTesticles_Huge.description>一对巨大狐类 睾丸。</VulpesTesticles_Huge.description>
   <!--EN: huge vulpine testicles-->
-  <VulpesTesticles_Huge.label>huge vulpine testicles</VulpesTesticles_Huge.label>
+  <VulpesTesticles_Huge.label>巨大狐类 睾丸</VulpesTesticles_Huge.label>
   <!--EN: A large pair of vulpine testicles.-->
-  <VulpesTesticles_Large.description>A large pair of vulpine testicles.</VulpesTesticles_Large.description>
+  <VulpesTesticles_Large.description>一对大型狐类 睾丸。</VulpesTesticles_Large.description>
   <!--EN: large vulpine testicles-->
-  <VulpesTesticles_Large.label>large vulpine testicles</VulpesTesticles_Large.label>
+  <VulpesTesticles_Large.label>大型狐类 睾丸</VulpesTesticles_Large.label>
   <!--EN: A micro pair of vulpine testicles.-->
-  <VulpesTesticles_Micro.description>A micro pair of vulpine testicles.</VulpesTesticles_Micro.description>
+  <VulpesTesticles_Micro.description>一对显微狐类 睾丸。</VulpesTesticles_Micro.description>
   <!--EN: micro vulpine testicles-->
-  <VulpesTesticles_Micro.label>micro vulpine testicles</VulpesTesticles_Micro.label>
+  <VulpesTesticles_Micro.label>显微狐类 睾丸</VulpesTesticles_Micro.label>
   <!--EN: A tiny pair of vulpine testicles.-->
-  <VulpesTesticles_Tiny.description>A tiny pair of vulpine testicles.</VulpesTesticles_Tiny.description>
+  <VulpesTesticles_Tiny.description>一对微型狐类 睾丸。</VulpesTesticles_Tiny.description>
   <!--EN: tiny vulpine testicles-->
-  <VulpesTesticles_Tiny.label>tiny vulpine testicles</VulpesTesticles_Tiny.label>
+  <VulpesTesticles_Tiny.label>微型狐类 睾丸</VulpesTesticles_Tiny.label>
 </LanguageData>

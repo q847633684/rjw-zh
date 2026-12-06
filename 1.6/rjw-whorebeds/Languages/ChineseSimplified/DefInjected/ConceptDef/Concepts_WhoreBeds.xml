@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Whores prefer to work in beds.\n\nThere are specific whore beds you can build for them.-->
-  <WhoreBeds.helpText>Whores prefer to work in beds.\n\nThere are specific whore beds you can build for them.</WhoreBeds.helpText>
+  <WhoreBeds.helpText>妓女喜欢在床铺工作。\n\n可为他们建造专用妓床。</WhoreBeds.helpText>
   <!--EN: Whore beds-->
   <WhoreBeds.label>妓女床</WhoreBeds.label>
 </LanguageData>

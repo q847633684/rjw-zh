@@ -3,31 +3,31 @@
   <!--EN: Do every operation planned in the reproduction window together: organs added, taken out or replaced, and organs grafted onto others (the patient's own, and organs from storage that were chosen). The organs used from storage are used up, and the ones taken out are handed back.-->
   <DoPlannedGrafts.description>Do every operation planned in the reproduction window together: organs added, taken out or replaced, and organs grafted onto others (the patient's own, and organs from storage that were chosen). The organs used from storage are used up, and the ones taken out are handed back.</DoPlannedGrafts.description>
   <!--EN: Carrying out the planned operations.-->
-  <DoPlannedGrafts.jobString>Carrying out the planned operations.</DoPlannedGrafts.jobString>
+  <DoPlannedGrafts.jobString>正在执行计划手术。</DoPlannedGrafts.jobString>
   <!--EN: carry out planned operations (Reproductive Organs)-->
-  <DoPlannedGrafts.label>carry out planned operations (Reproductive Organs)</DoPlannedGrafts.label>
+  <DoPlannedGrafts.label>执行计划手术（生殖器官）</DoPlannedGrafts.label>
   <!--EN: The operations on the reproductive organs are not done one by one from this list. They are planned on the Surgeries page of the reproduction window: put an organ from storage in, take one out, replace one, graft one onto another, add or take off the ballsack. Everything planned is carried out together by one operation, "carry out planned operations" (it appears in this list once something is planned, and the organs it needs from storage are fetched first). Opening this does not make an operation: it opens that page for this patient.-->
   <Gonadz_OpenSurgeries.description>The operations on the reproductive organs are not done one by one from this list. They are planned on the Surgeries page of the reproduction window: put an organ from storage in, take one out, replace one, graft one onto another, add or take off the ballsack. Everything planned is carried out together by one operation, "carry out planned operations" (it appears in this list once something is planned, and the organs it needs from storage are fetched first). Opening this does not make an operation: it opens that page for this patient.</Gonadz_OpenSurgeries.description>
   <!--EN: Opening the reproductive surgeries.-->
-  <Gonadz_OpenSurgeries.jobString>Opening the reproductive surgeries.</Gonadz_OpenSurgeries.jobString>
+  <Gonadz_OpenSurgeries.jobString>正在打开生殖手术。</Gonadz_OpenSurgeries.jobString>
   <!--EN: open the reproductive surgeries-->
-  <Gonadz_OpenSurgeries.label>open the reproductive surgeries</Gonadz_OpenSurgeries.label>
+  <Gonadz_OpenSurgeries.label>打开生殖手术</Gonadz_OpenSurgeries.label>
   <!--EN: Graft an ovary onto one of the patient's ovaries (the one with the fewest grafts). It does not become an organ of its own: it is one more ovary in the cycle, of the species it came from, with its own eggs, size and genes. What lived in the item is lost.-->
   <GraftOvary.description>Graft an ovary onto one of the patient's ovaries (the one with the fewest grafts). It does not become an organ of its own: it is one more ovary in the cycle, of the species it came from, with its own eggs, size and genes. What lived in the item is lost.</GraftOvary.description>
   <!--EN: Grafting an ovary.-->
-  <GraftOvary.jobString>Grafting an ovary.</GraftOvary.jobString>
+  <GraftOvary.jobString>Grafting an 卵巢。</GraftOvary.jobString>
   <!--EN: graft an ovary onto an ovary-->
-  <GraftOvary.label>graft an ovary onto an ovary</GraftOvary.label>
+  <GraftOvary.label>graft an 卵巢 onto an 卵巢</GraftOvary.label>
   <!--EN: Graft a womb onto the patient's main womb. It does not become a womb of its own: its room is added to the main womb's, both for volume and for a litter, by the species it came from. A pregnancy the grafted womb carried is lost.-->
   <GraftWomb.description>Graft a womb onto the patient's main womb. It does not become a womb of its own: its room is added to the main womb's, both for volume and for a litter, by the species it came from. A pregnancy the grafted womb carried is lost.</GraftWomb.description>
   <!--EN: Grafting a womb.-->
-  <GraftWomb.jobString>Grafting a womb.</GraftWomb.jobString>
+  <GraftWomb.jobString>Grafting a 子宫。</GraftWomb.jobString>
   <!--EN: graft a womb onto the main womb-->
-  <GraftWomb.label>graft a womb onto the main womb</GraftWomb.label>
+  <GraftWomb.label>graft a 子宫 onto the main 子宫</GraftWomb.label>
   <!--EN: Join each ovary to the womb it was set to in the reproduction window, so its eggs implant there.-->
-  <RealignOvaries.description>Join each ovary to the womb it was set to in the reproduction window, so its eggs implant there.</RealignOvaries.description>
+  <RealignOvaries.description>将每侧卵巢接到生殖窗口指定的子宫，使其卵子在此着床。</RealignOvaries.description>
   <!--EN: Re-aligning the ovaries.-->
-  <RealignOvaries.jobString>Re-aligning the ovaries.</RealignOvaries.jobString>
+  <RealignOvaries.jobString>正在重新对齐卵巢。</RealignOvaries.jobString>
   <!--EN: re-align the ovaries (Reproductive Organs)-->
-  <RealignOvaries.label>re-align the ovaries (Reproductive Organs)</RealignOvaries.label>
+  <RealignOvaries.label>重新对齐卵巢（生殖器官）</RealignOvaries.label>
 </LanguageData>

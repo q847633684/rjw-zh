@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Humpshroom infection: {0}-->
-  <HumpshroomInfection.comps.0.discoverLetterLabel>Humpshroom infection: {0}</HumpshroomInfection.comps.0.discoverLetterLabel>
+  <HumpshroomInfection.comps.0.discoverLetterLabel>驼峰菇感染：{0}</HumpshroomInfection.comps.0.discoverLetterLabel>
   <!--EN: Fungal spores from repeated humpshroom use have taken root on {0}'s cock and balls. The infection makes them swell, slowly at first and then much faster as it spreads. Every further humpshroom feeds it. If it reaches full strength it fuses with {0} permanently, and nothing can remove it after that. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works). Keep {0} off humpshrooms.-->
   <HumpshroomInfection.comps.0.discoverLetterText>Fungal spores from repeated humpshroom use have taken root on {0}'s cock and balls. The infection makes them swell, slowly at first and then much faster as it spreads. Every further humpshroom feeds it.
 
@@ -9,19 +9,19 @@ If it reaches full strength it fuses with {0} permanently, and nothing can remov
   <!--EN: Fungal spores have taken root on the cock and balls. They make the infected organs swell, faster and faster as the infection spreads, and will eventually fuse with the host permanently.-->
   <HumpshroomInfection.description>Fungal spores have taken root on the cock and balls. They make the infected organs swell, faster and faster as the infection spreads, and will eventually fuse with the host permanently.</HumpshroomInfection.description>
   <!--EN: humpshroom infection-->
-  <HumpshroomInfection.label>humpshroom infection</HumpshroomInfection.label>
+  <HumpshroomInfection.label>驼峰菇感染</HumpshroomInfection.label>
   <!--EN: spores-->
-  <HumpshroomInfection.stages.0.label>spores</HumpshroomInfection.stages.0.label>
+  <HumpshroomInfection.stages.0.label>孢子</HumpshroomInfection.stages.0.label>
   <!--EN: budding-->
-  <HumpshroomInfection.stages.1.label>budding</HumpshroomInfection.stages.1.label>
+  <HumpshroomInfection.stages.1.label>萌芽</HumpshroomInfection.stages.1.label>
   <!--EN: swelling-->
-  <HumpshroomInfection.stages.2.label>swelling</HumpshroomInfection.stages.2.label>
+  <HumpshroomInfection.stages.2.label>肿胀</HumpshroomInfection.stages.2.label>
   <!--EN: fusing-->
-  <HumpshroomInfection.stages.3.label>fusing</HumpshroomInfection.stages.3.label>
+  <HumpshroomInfection.stages.3.label>融合中</HumpshroomInfection.stages.3.label>
   <!--EN: The humpshroom infestation has become a permanent part of the cock and balls. It cannot be treated or removed. The morphed organs produce three times the normal amount of cum, and it is especially thick.-->
   <HumpshroomMorphed.description>The humpshroom infestation has become a permanent part of the cock and balls. It cannot be treated or removed. The morphed organs produce three times the normal amount of cum, and it is especially thick.</HumpshroomMorphed.description>
   <!--EN: humpshroom morphed-->
-  <HumpshroomMorphed.label>humpshroom morphed</HumpshroomMorphed.label>
+  <HumpshroomMorphed.label>驼峰菇变形</HumpshroomMorphed.label>
   <!--EN: permanent-->
-  <HumpshroomMorphed.stages.0.label>permanent</HumpshroomMorphed.stages.0.label>
+  <HumpshroomMorphed.stages.0.label>永久</HumpshroomMorphed.stages.0.label>
 </LanguageData>

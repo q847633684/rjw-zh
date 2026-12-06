@@ -33,19 +33,19 @@
   <!--EN: bruised-->
   <RES_ThroatBruise.stages.1.label>瘀伤</RES_ThroatBruise.stages.1.label>
   <!--EN: set-->
-  <RES_ThroatTear.comps.0.labelSolidTendedWell>set</RES_ThroatTear.comps.0.labelSolidTendedWell>
+  <RES_ThroatTear.comps.0.labelSolidTendedWell>设置</RES_ThroatTear.comps.0.labelSolidTendedWell>
   <!--EN: sutured-->
-  <RES_ThroatTear.comps.0.labelTendedWell>sutured</RES_ThroatTear.comps.0.labelTendedWell>
+  <RES_ThroatTear.comps.0.labelTendedWell>已缝合</RES_ThroatTear.comps.0.labelTendedWell>
   <!--EN: sutured-->
-  <RES_ThroatTear.comps.0.labelTendedWellInner>sutured</RES_ThroatTear.comps.0.labelTendedWellInner>
+  <RES_ThroatTear.comps.0.labelTendedWellInner>已缝合</RES_ThroatTear.comps.0.labelTendedWellInner>
   <!--EN: scarred throat-->
-  <RES_ThroatTear.comps.2.permanentLabel>scarred throat</RES_ThroatTear.comps.2.permanentLabel>
+  <RES_ThroatTear.comps.2.permanentLabel>喉咙伤疤</RES_ThroatTear.comps.2.permanentLabel>
   <!--EN: Aggressive penetration tore delicate tissues within the throat. The injury is painful and may lead to bleeding or infection if not properly treated.-->
   <RES_ThroatTear.description>粗暴的插入撕裂了咽喉内的脆弱组织。这种损伤很痛苦，如果不妥善处理，可能导致出血或感染。</RES_ThroatTear.description>
   <!--EN: Torn-->
-  <RES_ThroatTear.injuryProps.destroyedLabel>Torn</RES_ThroatTear.injuryProps.destroyedLabel>
+  <RES_ThroatTear.injuryProps.destroyedLabel>撕裂</RES_ThroatTear.injuryProps.destroyedLabel>
   <!--EN: Torn-->
-  <RES_ThroatTear.injuryProps.destroyedOutLabel>Torn</RES_ThroatTear.injuryProps.destroyedOutLabel>
+  <RES_ThroatTear.injuryProps.destroyedOutLabel>撕裂</RES_ThroatTear.injuryProps.destroyedOutLabel>
   <!--EN: throat tear-->
   <RES_ThroatTear.label>咽喉撕裂</RES_ThroatTear.label>
   <!--EN: a throat tear-->

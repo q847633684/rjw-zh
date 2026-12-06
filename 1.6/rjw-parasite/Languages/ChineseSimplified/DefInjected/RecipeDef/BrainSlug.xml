@@ -3,7 +3,7 @@
   <!--EN: Cut a brain slug out of the brain. The further the slug has integrated, the lower the chance of success. Impossible once it is fully integrated.-->
   <RemoveBrainSlug.description>Cut a brain slug out of the brain. The further the slug has integrated, the lower the chance of success. Impossible once it is fully integrated.</RemoveBrainSlug.description>
   <!--EN: Removing brain slug.-->
-  <RemoveBrainSlug.jobString>Removing brain slug.</RemoveBrainSlug.jobString>
+  <RemoveBrainSlug.jobString>正在移除脑蛞蝓。</RemoveBrainSlug.jobString>
   <!--EN: remove brain slug-->
-  <RemoveBrainSlug.label>remove brain slug</RemoveBrainSlug.label>
+  <RemoveBrainSlug.label>移除脑蛞蝓</RemoveBrainSlug.label>
 </LanguageData>

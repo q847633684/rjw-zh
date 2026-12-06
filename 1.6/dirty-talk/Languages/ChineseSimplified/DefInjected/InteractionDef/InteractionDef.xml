@@ -1280,9 +1280,9 @@
   <Milking_Question.label>挤奶-问题</Milking_Question.label>
   <Milking_Question.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_thoughtLabel==producing milk, tag=Milking_Questiona, priority=1)->[is_milkproducing]-->
-    <li>r_logentry(INITIATOR_thoughtLabel==producing milk, tag=挤奶_Questiona, priority=1)-&gt;[is_milkproducing]</li>
+    <li>r_logentry(INITIATOR_thoughtLabel==producing milk, tag=Milking_Questiona, priority=1)-&gt;[is_milkproducing]</li>
     <!--EN: r_logentry(INITIATOR_thoughtLabel==producing milk, tag=Milking_Questiona, priority=1)->[is_milkproducing]-->
-    <li>r_logentry(INITIATOR_thoughtLabel==producing milk, tag=挤奶_Questiona, priority=1)-&gt;[is_milkproducing]</li>
+    <li>r_logentry(INITIATOR_thoughtLabel==producing milk, tag=Milking_Questiona, priority=1)-&gt;[is_milkproducing]</li>
     <!--EN: is_milkproducing(INITIATOR_opinion>=25)->They're [milkproducing] wonderfully, [counterpart]!-->
     <li>is_milkproducing(INITIATOR_opinion&gt;=25)-&gt; 他们是[milkproducing]不可思议,[counterpart]</li>
     <!--EN: is_milkproducing(INITIATOR_opinion>=25)->They're [milkproducing] wonderfully, thank you!-->
@@ -1296,7 +1296,7 @@
     <!--EN: is_milkproducing->The [milkproduction] is coming along nicely, [counterpart].-->
     <li>is_milkproducing-&gt;该[milkproduction]进展顺利,[counterpart]</li>
     <!--EN: r_logentry(INITIATOR_thoughtLabel==not producing milk, tag=Milking_Questionb, priority=1)->[not_milkproducing]-->
-    <li>r_logentry(INITIATOR_thoughtLabel==not producing milk, tag=挤奶_Questionb, priority=1)-&gt;[not_milkproducing]</li>
+    <li>r_logentry(INITIATOR_thoughtLabel==not producing milk, tag=Milking_Questionb, priority=1)-&gt;[not_milkproducing]</li>
     <!--EN: not_milkproducing(INITIATOR_opinion>=25)->They're not [milkproducing] at all, [counterpart]! It's [milkterrible]!-->
     <li>not_milkproducing(INITIATOR_opinion&gt;=25)-&gt; 他们不是[milkproducing]完全可以,[counterpart]它是[milkterrible]</li>
     <!--EN: not_milkproducing(INITIATOR_opinion>=25)->My [boobs] just can't compare to your [breastcompliment] [boobs]!-->
@@ -1488,9 +1488,9 @@
     <!--EN: r_logentry(INITIATOR_opinion>=25, priority=1)->[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&gt;=25, priority=1)-&gt;[good_opinion]</li>
     <!--EN: good_opinion(INITIATOR_thoughtLabel==sexually frustrated, priority=1)->[good_opinion_horny]-->
-    <li>good_opinion(INITIATOR_thoughtLabel==sexually frustrated, priority=1)-&gt;[good_opinion_性欲旺盛的]</li>
+    <li>good_opinion(INITIATOR_thoughtLabel==sexually frustrated, priority=1)-&gt;[good_opinion_horny]</li>
     <!--EN: good_opinion(INITIATOR_thoughtLabel==horny, priority=1)->[good_opinion_horny]-->
-    <li>good_opinion(INITIATOR_thoughtLabel==性欲旺盛的, priority=1)-&gt;[good_opinion_性欲旺盛的]</li>
+    <li>good_opinion(INITIATOR_thoughtLabel==horny, priority=1)-&gt;[good_opinion_horny]</li>
     <!--EN: good_opinion_horny(INITIATOR_gender==Male, RECIPIENT_gender==Male, INITIATOR_opinion>=50, INITIATOR_trait==gay)->It was even better with you involved, [counterpart]!-->
     <li>good_opinion_horny(INITIATOR_gender==Male, RECIPIENT_gender==Male, INITIATOR_opinion&gt;=50, INITIATOR_trait==gay)-&gt; 有你在身边更好,[counterpart]</li>
     <!--EN: good_opinion_horny(INITIATOR_gender==Female, RECIPIENT_gender==Female, INITIATOR_opinion>=50, INITIATOR_trait==gay)->It was even better with you involved, [counterpart]!-->
@@ -1624,7 +1624,7 @@
     <!--EN: broken2_n->[exclaim_low]...It feels-[exclaim_low]...-->
     <li>broken2_n-&gt;[exclaim_low].. 这感觉-[exclaim_low]...</li>
     <!--EN: broken1_n->[exclaim_low], just grind my [pussy] and get it over with...[exclaim_low]!-->
-    <li>broken1_n-&gt;[exclaim_low],磨我的就行了[小穴]忘掉它...[exclaim_low]</li>
+    <li>broken1_n-&gt;[exclaim_low]，磨我的[pussy]快点结束吧...[exclaim_low]</li>
     <!--EN: broken1_n->How many times...[exclaim_low]!-->
     <li>broken1_n-&gt;多少次...[exclaim_low]</li>
     <!--EN: broken1_n->[exclaim_low]! When will you give me a break, [rapist]! [exclaim_low]!-->
@@ -1698,15 +1698,15 @@
     <!--EN: r_logentry(INITIATOR_opinion>=25, priority=1)->[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&gt;=25, priority=1)-&gt;[good_opinion]</li>
     <!--EN: good_opinion(INITIATOR_thoughtLabel==sexually frustrated, tag=Colonist_Horny, priority=1)->[good_opinion_frustrated]-->
-    <li>good_opinion(INITIATOR_thoughtLabel==sexually frustrated, tag=Colonist_性欲旺盛的, priority=1)-&gt;[good_opinion_frustrated]</li>
+    <li>good_opinion(INITIATOR_thoughtLabel==sexually frustrated, tag=Colonist_Horny, priority=1)-&gt;[good_opinion_frustrated]</li>
     <!--EN: good_opinion_frustrated->Nonexistent, unfortunately!-->
     <li>good_opinion_frustrated-&gt;很不幸，根本不存在!</li>
     <!--EN: good_opinion_frustrated->I'm so [expletive_adj] horny!-->
-    <li>good_opinion_frustrated-&gt;我是如此[expletive_adj]性欲旺盛的不!</li>
+    <li>good_opinion_frustrated-&gt;我现在[expletive_adj]饥渴得要命!</li>
     <!--EN: good_opinion_frustrated(INITIATOR_gender==Male)->My [expletive_adj] balls are gonna explode!-->
     <li>good_opinion_frustrated(INITIATOR_gender==Male)-&gt; 我的[expletive_adj]球要爆炸了!</li>
     <!--EN: good_opinion(INITIATOR_thoughtLabel==horny, tag=Colonist_Horny, priority=1)->[good_opinion_horny]-->
-    <li>good_opinion(INITIATOR_thoughtLabel==horny, tag=Colonist_性欲旺盛的, priority=1)-&gt;[good_opinion_horny]</li>
+    <li>good_opinion(INITIATOR_thoughtLabel==horny, tag=Colonist_Horny, priority=1)-&gt;[good_opinion_horny]</li>
     <!--EN: good_opinion_horny->Not much going on lately...-->
     <li>good_opinion_horny-&gt;最近没什么事...</li>
     <!--EN: good_opinion_horny->Could be better...-->
@@ -1834,9 +1834,9 @@
     <!--EN: also_raped->We'll get through it together, [RECIPIENT_nameDef]...-->
     <li>also_raped-&gt;我们会一起度过的,[RECIPIENT_nameDef]...</li>
     <!--EN: not_rapist(INITIATOR_shooting_passion!=None, priority=1)->[violent_reaction]-->
-    <li>not_rapist(INITIATOR_shooting_激情!=None, priority=1)-&gt;[violent_reaction]</li>
+    <li>not_rapist(INITIATOR_shooting_passion!=None, priority=1)-&gt;[violent_reaction]</li>
     <!--EN: not_rapist(INITIATOR_melee_passion!=None, priority=1)->[violent_reaction]-->
-    <li>not_rapist(INITIATOR_melee_激情!=None, priority=1)-&gt;[violent_reaction]</li>
+    <li>not_rapist(INITIATOR_melee_passion!=None, priority=1)-&gt;[violent_reaction]</li>
     <!--EN: violent_reaction->What!? Where is the [insult]!?-->
     <li>violent_reaction-&gt;什么!？地点[insult]哦!？</li>
     <!--EN: violent_reaction->What!? I'll kill the [insult]!-->
@@ -1872,9 +1872,9 @@
     <!--EN: masochist_react(INITIATOR_trait!=masochist, priority=2)->[also_masochist]-->
     <li>masochist_react(INITIATOR_trait!=masochist, priority=2)-&gt;[also_masochist]</li>
     <!--EN: also_masochist(INITIATOR_thoughtLabel=horny, priority=1)->Lucky!-->
-    <li>also_masochist(INITIATOR_thoughtLabel=性欲旺盛的, priority=1)-&gt; 幸运!</li>
+    <li>also_masochist(INITIATOR_thoughtLabel=horny, priority=1)-&gt; 幸运!</li>
     <!--EN: also_masochist(INITIATOR_thoughtLabel=horny, priority=1)->[expletive], I wish that were me...-->
-    <li>also_masochist(INITIATOR_thoughtLabel=性欲旺盛的, priority=1)-&gt;[expletive],我希望是我...</li>
+    <li>also_masochist(INITIATOR_thoughtLabel=horny, priority=1)-&gt;[expletive],我希望是我...</li>
     <!--EN: also_masochist(INITIATOR_thoughtLabel=sexually frustrated, priority=1)->Lucky!-->
     <li>also_masochist(INITIATOR_thoughtLabel=sexually frustrated, priority=1)-&gt; 幸运!</li>
     <!--EN: also_masochist(INITIATOR_thoughtLabel=sexually frustrated, priority=1)->[expletive], I wish that were me...-->

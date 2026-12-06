@@ -3,5 +3,5 @@
   <!--EN: Marks a location where selected pawns can gather and start a UAP Group Together animation. It costs no materials and its ground marking can be hidden with a gizmo.-->
   <UAP_GroupTogetherSpot.description>Marks a location where selected pawns can gather and start a UAP Group Together animation. It costs no materials and its ground marking can be hidden with a gizmo.</UAP_GroupTogetherSpot.description>
   <!--EN: Group Together spot-->
-  <UAP_GroupTogetherSpot.label>Group Together spot</UAP_GroupTogetherSpot.label>
+  <UAP_GroupTogetherSpot.label>群聚点位</UAP_GroupTogetherSpot.label>
 </LanguageData>

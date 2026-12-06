@@ -3,39 +3,39 @@
   <!--EN: Testicles located within the body cavity. Protected from external damage and temperature fluctuations. Cannot wear external testicular equipment.-->
   <GenericInternalTesticles.description>Testicles located within the body cavity. Protected from external damage and temperature fluctuations. Cannot wear external testicular equipment.</GenericInternalTesticles.description>
   <!--EN: internal testicles-->
-  <GenericInternalTesticles.label>internal testicles</GenericInternalTesticles.label>
+  <GenericInternalTesticles.label>internal 睾丸</GenericInternalTesticles.label>
   <!--EN: internal testicles-->
-  <GenericInternalTesticles.labelNoun>internal testicles</GenericInternalTesticles.labelNoun>
+  <GenericInternalTesticles.labelNoun>internal 睾丸</GenericInternalTesticles.labelNoun>
   <!--EN: Tiny-->
-  <GenericInternalTesticles.stages.0.label>Tiny</GenericInternalTesticles.stages.0.label>
+  <GenericInternalTesticles.stages.0.label>极小</GenericInternalTesticles.stages.0.label>
   <!--EN: Small-->
-  <GenericInternalTesticles.stages.1.label>Small</GenericInternalTesticles.stages.1.label>
+  <GenericInternalTesticles.stages.1.label>偏小</GenericInternalTesticles.stages.1.label>
   <!--EN: Apocalyptic-->
-  <GenericInternalTesticles.stages.10.label>Apocalyptic</GenericInternalTesticles.stages.10.label>
+  <GenericInternalTesticles.stages.10.label>末世</GenericInternalTesticles.stages.10.label>
   <!--EN: Leviathan-->
-  <GenericInternalTesticles.stages.11.label>Leviathan</GenericInternalTesticles.stages.11.label>
+  <GenericInternalTesticles.stages.11.label>利维坦</GenericInternalTesticles.stages.11.label>
   <!--EN: Kaiju-->
-  <GenericInternalTesticles.stages.12.label>Kaiju</GenericInternalTesticles.stages.12.label>
+  <GenericInternalTesticles.stages.12.label>怪兽</GenericInternalTesticles.stages.12.label>
   <!--EN: Mythic-->
-  <GenericInternalTesticles.stages.13.label>Mythic</GenericInternalTesticles.stages.13.label>
+  <GenericInternalTesticles.stages.13.label>神话</GenericInternalTesticles.stages.13.label>
   <!--EN: Celestial-->
-  <GenericInternalTesticles.stages.14.label>Celestial</GenericInternalTesticles.stages.14.label>
+  <GenericInternalTesticles.stages.14.label>天界</GenericInternalTesticles.stages.14.label>
   <!--EN: Cosmic-->
-  <GenericInternalTesticles.stages.15.label>Cosmic</GenericInternalTesticles.stages.15.label>
+  <GenericInternalTesticles.stages.15.label>宇宙</GenericInternalTesticles.stages.15.label>
   <!--EN: Average-->
-  <GenericInternalTesticles.stages.2.label>Average</GenericInternalTesticles.stages.2.label>
+  <GenericInternalTesticles.stages.2.label>中等</GenericInternalTesticles.stages.2.label>
   <!--EN: Large-->
-  <GenericInternalTesticles.stages.3.label>Large</GenericInternalTesticles.stages.3.label>
+  <GenericInternalTesticles.stages.3.label>偏大</GenericInternalTesticles.stages.3.label>
   <!--EN: Huge-->
-  <GenericInternalTesticles.stages.4.label>Huge</GenericInternalTesticles.stages.4.label>
+  <GenericInternalTesticles.stages.4.label>巨大</GenericInternalTesticles.stages.4.label>
   <!--EN: Colossal-->
-  <GenericInternalTesticles.stages.5.label>Colossal</GenericInternalTesticles.stages.5.label>
+  <GenericInternalTesticles.stages.5.label>超巨大怪兽</GenericInternalTesticles.stages.5.label>
   <!--EN: Gargantuan-->
-  <GenericInternalTesticles.stages.6.label>Gargantuan</GenericInternalTesticles.stages.6.label>
+  <GenericInternalTesticles.stages.6.label>巨大建筑</GenericInternalTesticles.stages.6.label>
   <!--EN: Behemoth-->
-  <GenericInternalTesticles.stages.7.label>Behemoth</GenericInternalTesticles.stages.7.label>
+  <GenericInternalTesticles.stages.7.label>巨兽</GenericInternalTesticles.stages.7.label>
   <!--EN: Monolithic-->
-  <GenericInternalTesticles.stages.8.label>Monolithic</GenericInternalTesticles.stages.8.label>
+  <GenericInternalTesticles.stages.8.label>单体</GenericInternalTesticles.stages.8.label>
   <!--EN: Cataclysmic-->
-  <GenericInternalTesticles.stages.9.label>Cataclysmic</GenericInternalTesticles.stages.9.label>
+  <GenericInternalTesticles.stages.9.label>灾变</GenericInternalTesticles.stages.9.label>
 </LanguageData>

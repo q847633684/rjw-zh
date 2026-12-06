@@ -3,9 +3,9 @@
   <!--EN: They originate from experiments done by a biotech company looking to create a product line of living sex toys, a series of unfortunate lab accidents alongside a very poorly timed pirate raid lead to many of the unfinished 'products' finding their way all over sectors on the rim.-->
   <InvaderTentacle.description>They originate from experiments done by a biotech company looking to create a product line of living sex toys, a series of unfortunate lab accidents alongside a very poorly timed pirate raid lead to many of the unfinished 'products' finding their way all over sectors on the rim.</InvaderTentacle.description>
   <!--EN: invader tentacle-->
-  <InvaderTentacle.label>invader tentacle</InvaderTentacle.label>
+  <InvaderTentacle.label>入侵触手</InvaderTentacle.label>
   <!--EN: head-->
-  <InvaderTentacle.tools.0.label>head</InvaderTentacle.tools.0.label>
+  <InvaderTentacle.tools.0.label>头</InvaderTentacle.tools.0.label>
   <!--EN: tentacle-->
-  <InvaderTentacle.tools.1.label>tentacle</InvaderTentacle.tools.1.label>
+  <InvaderTentacle.tools.1.label>触手</InvaderTentacle.tools.1.label>
 </LanguageData>

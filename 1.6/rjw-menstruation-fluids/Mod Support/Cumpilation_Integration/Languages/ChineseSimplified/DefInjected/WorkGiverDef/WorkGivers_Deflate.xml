@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: deflate into-->
-  <FluidsDeflateCum.gerund>deflate into</FluidsDeflateCum.gerund>
+  <FluidsDeflateCum.gerund>排空至</FluidsDeflateCum.gerund>
   <!--EN: deflate-->
-  <FluidsDeflateCum.label>deflate</FluidsDeflateCum.label>
+  <FluidsDeflateCum.label>排空</FluidsDeflateCum.label>
   <!--EN: deflate into-->
-  <FluidsDeflateCum.verb>deflate into</FluidsDeflateCum.verb>
+  <FluidsDeflateCum.verb>排空至</FluidsDeflateCum.verb>
   <!--EN: deflate-->
-  <FluidsDeflateDownedPawn.gerund>deflate</FluidsDeflateDownedPawn.gerund>
+  <FluidsDeflateDownedPawn.gerund>排空</FluidsDeflateDownedPawn.gerund>
   <!--EN: help deflate-->
-  <FluidsDeflateDownedPawn.label>help deflate</FluidsDeflateDownedPawn.label>
+  <FluidsDeflateDownedPawn.label>协助排空</FluidsDeflateDownedPawn.label>
   <!--EN: deflate-->
-  <FluidsDeflateDownedPawn.verb>deflate</FluidsDeflateDownedPawn.verb>
+  <FluidsDeflateDownedPawn.verb>排空</FluidsDeflateDownedPawn.verb>
 </LanguageData>

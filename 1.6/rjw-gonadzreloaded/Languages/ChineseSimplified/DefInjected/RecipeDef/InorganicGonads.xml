@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Smith a pair of cobalt-chromium alloy prosthetic testicles at a smithy.-->
-  <CraftSteelTesticles.description>Smith a pair of cobalt-chromium alloy prosthetic testicles at a smithy.</CraftSteelTesticles.description>
+  <CraftSteelTesticles.description>在锻造台锻造一对钴铬合金假睾丸。</CraftSteelTesticles.description>
   <!--EN: Smithing steel testicles.-->
-  <CraftSteelTesticles.jobString>Smithing steel testicles.</CraftSteelTesticles.jobString>
+  <CraftSteelTesticles.jobString>Smithing 钢制 睾丸。</CraftSteelTesticles.jobString>
   <!--EN: smith steel testicles-->
-  <CraftSteelTesticles.label>smith steel testicles</CraftSteelTesticles.label>
+  <CraftSteelTesticles.label>smith 钢制 睾丸</CraftSteelTesticles.label>
   <!--EN: Carve a pair of wooden prosthetic testicles at an art bench.-->
-  <CraftWoodTesticles.description>Carve a pair of wooden prosthetic testicles at an art bench.</CraftWoodTesticles.description>
+  <CraftWoodTesticles.description>Carve a pair of 木制 prosthetic 睾丸 at an art bench。</CraftWoodTesticles.description>
   <!--EN: Carving wooden testicles.-->
-  <CraftWoodTesticles.jobString>Carving wooden testicles.</CraftWoodTesticles.jobString>
+  <CraftWoodTesticles.jobString>Carving 木制 睾丸。</CraftWoodTesticles.jobString>
   <!--EN: carve wooden testicles-->
-  <CraftWoodTesticles.label>carve wooden testicles</CraftWoodTesticles.label>
+  <CraftWoodTesticles.label>carve 木制 睾丸</CraftWoodTesticles.label>
   <!--EN: Replace the patient's ovaries with archotech ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallArchotechOvaries.description>Replace the patient's ovaries with archotech ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallArchotechOvaries.description>
   <!--EN: Installing archotech ovaries.-->
-  <InstallArchotechOvaries.jobString>Installing archotech ovaries.</InstallArchotechOvaries.jobString>
+  <InstallArchotechOvaries.jobString>正在安装超凡卵巢。</InstallArchotechOvaries.jobString>
   <!--EN: install archotech ovaries-->
-  <InstallArchotechOvaries.label>install archotech ovaries</InstallArchotechOvaries.label>
+  <InstallArchotechOvaries.label>安装超凡卵巢</InstallArchotechOvaries.label>
   <!--EN: Replace the patient's testicles with archotech testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallArchotechTesticles.description>Replace the patient's testicles with archotech testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallArchotechTesticles.description>
   <!--EN: Installing archotech testicles.-->
-  <InstallArchotechTesticles.jobString>Installing archotech testicles.</InstallArchotechTesticles.jobString>
+  <InstallArchotechTesticles.jobString>Installing 超凡 睾丸。</InstallArchotechTesticles.jobString>
   <!--EN: install archotech testicles-->
-  <InstallArchotechTesticles.label>install archotech testicles</InstallArchotechTesticles.label>
+  <InstallArchotechTesticles.label>install 超凡 睾丸</InstallArchotechTesticles.label>
   <!--EN: Replace the patient's testicles with steel testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallSteelTesticles.description>Replace the patient's testicles with steel testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallSteelTesticles.description>
   <!--EN: Installing steel testicles.-->
-  <InstallSteelTesticles.jobString>Installing steel testicles.</InstallSteelTesticles.jobString>
+  <InstallSteelTesticles.jobString>Installing 钢制 睾丸。</InstallSteelTesticles.jobString>
   <!--EN: install steel testicles-->
-  <InstallSteelTesticles.label>install steel testicles</InstallSteelTesticles.label>
+  <InstallSteelTesticles.label>install 钢制 睾丸</InstallSteelTesticles.label>
   <!--EN: Replace the patient's testicles with wooden testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallWoodTesticles.description>Replace the patient's testicles with wooden testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallWoodTesticles.description>
   <!--EN: Installing wooden testicles.-->
-  <InstallWoodTesticles.jobString>Installing wooden testicles.</InstallWoodTesticles.jobString>
+  <InstallWoodTesticles.jobString>Installing 木制 睾丸。</InstallWoodTesticles.jobString>
   <!--EN: install wooden testicles-->
-  <InstallWoodTesticles.label>install wooden testicles</InstallWoodTesticles.label>
+  <InstallWoodTesticles.label>install 木制 睾丸</InstallWoodTesticles.label>
 </LanguageData>

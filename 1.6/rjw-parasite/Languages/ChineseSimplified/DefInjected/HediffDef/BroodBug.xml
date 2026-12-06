@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Brood bug: {0}-->
-  <BroodBug.comps.0.discoverLetterLabel>Brood bug: {0}</BroodBug.comps.0.discoverLetterLabel>
+  <BroodBug.comps.0.discoverLetterLabel>育卵虫：{0}</BroodBug.comps.0.discoverLetterLabel>
   <!--EN: A brood bug has been found anchored inside {0}'s womb. It is slowly hijacking the reproductive system and, once it has fully taken hold, will start using the host's body to produce insect eggs.-->
   <BroodBug.comps.0.discoverLetterText>A brood bug has been found anchored inside {0}'s womb. It is slowly hijacking the reproductive system and, once it has fully taken hold, will start using the host's body to produce insect eggs.</BroodBug.comps.0.discoverLetterText>
   <!--EN: A specialized insect that anchors itself inside the womb, slowly hijacking the reproductive system to turn the afflicted individual's womb into an factory for the hive.-->
   <BroodBug.description>A specialized insect that anchors itself inside the womb, slowly hijacking the reproductive system to turn the afflicted individual's womb into an factory for the hive.</BroodBug.description>
   <!--EN: brood bug-->
-  <BroodBug.label>brood bug</BroodBug.label>
+  <BroodBug.label>育卵虫</BroodBug.label>
   <!--EN: anchoring-->
-  <BroodBug.stages.0.label>anchoring</BroodBug.stages.0.label>
+  <BroodBug.stages.0.label>锚定</BroodBug.stages.0.label>
   <!--EN: entrenched-->
-  <BroodBug.stages.1.label>entrenched</BroodBug.stages.1.label>
+  <BroodBug.stages.1.label>根深蒂固</BroodBug.stages.1.label>
   <!--EN: hijacking-->
-  <BroodBug.stages.2.label>hijacking</BroodBug.stages.2.label>
+  <BroodBug.stages.2.label>劫持</BroodBug.stages.2.label>
   <!--EN: womb hijacked-->
-  <BroodBug.stages.3.label>womb hijacked</BroodBug.stages.3.label>
+  <BroodBug.stages.3.label>子宫被劫持</BroodBug.stages.3.label>
 </LanguageData>

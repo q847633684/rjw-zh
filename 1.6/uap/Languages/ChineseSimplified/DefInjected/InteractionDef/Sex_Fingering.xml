@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: fingering-->
-  <Sex_Fingering_UAP.label>fingering</Sex_Fingering_UAP.label>
+  <Sex_Fingering_UAP.label>强迫指交</Sex_Fingering_UAP.label>
   <Sex_Fingering_UAP.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->Was fingered by [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;Was fingered by [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;让[RECIPIENT_nameDef]用手指抚弄了阴道。</li>
   </Sex_Fingering_UAP.logRulesInitiator.rulesStrings>
   <Sex_Fingering_UAP.logRulesRecipient.rulesStrings>
     <!--EN: r_logentry->Fingered [INITIATOR_nameDef].-->
-    <li>r_logentry-&gt;Fingered [INITIATOR_nameDef].</li>
+    <li>r_logentry-&gt;用手指抚弄了[INITIATOR_nameDef]的阴道。</li>
   </Sex_Fingering_UAP.logRulesRecipient.rulesStrings>
   <!--EN: (U) Fingering-->
-  <Sex_Fingering_UAP.modExtensions.0.RMBLabel>(U) Fingering</Sex_Fingering_UAP.modExtensions.0.RMBLabel>
+  <Sex_Fingering_UAP.modExtensions.0.RMBLabel>(U) 指交</Sex_Fingering_UAP.modExtensions.0.RMBLabel>
 </LanguageData>

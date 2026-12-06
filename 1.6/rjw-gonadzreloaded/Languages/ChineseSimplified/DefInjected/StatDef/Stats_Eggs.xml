@@ -3,5 +3,5 @@
   <!--EN: How fast the egg reserve of this pawn's ovaries goes down with age, compared with the usual rate of the species of each ovary. Below 100% the eggs last longer.-->
   <Gonadz_EggLossRate.description>How fast the egg reserve of this pawn's ovaries goes down with age, compared with the usual rate of the species of each ovary. Below 100% the eggs last longer.</Gonadz_EggLossRate.description>
   <!--EN: egg loss rate-->
-  <Gonadz_EggLossRate.label>egg loss rate</Gonadz_EggLossRate.label>
+  <Gonadz_EggLossRate.label>卵子流失率</Gonadz_EggLossRate.label>
 </LanguageData>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: deflating {0}-->
-  <Fluids_DeflatePawn.reportString>deflating {0}</Fluids_DeflatePawn.reportString>
+  <Fluids_DeflatePawn.reportString>正在排空 {0}</Fluids_DeflatePawn.reportString>
   <!--EN: deflating into a bucket-->
-  <Fluids_DeflateToBucket.reportString>deflating into a bucket</Fluids_DeflateToBucket.reportString>
+  <Fluids_DeflateToBucket.reportString>排入桶中</Fluids_DeflateToBucket.reportString>
 </LanguageData>

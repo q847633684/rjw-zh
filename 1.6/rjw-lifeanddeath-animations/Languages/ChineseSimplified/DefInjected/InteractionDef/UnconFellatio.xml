@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Uncon Fellatio-->
-  <Uncon_Fellatio.label>Uncon Fellatio</Uncon_Fellatio.label>
+  <Uncon_Fellatio.label>非自愿口交</Uncon_Fellatio.label>
   <Uncon_Fellatio.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->Deepthroated [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;Deepthroated [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;把[RECIPIENT_nameDef]的肉棒吃进了喉咙里。</li>
   </Uncon_Fellatio.logRulesInitiator.rulesStrings>
   <Uncon_Fellatio.logRulesRecipient.rulesStrings>
     <!--EN: r_logentry->Was deepthroated by [INITIATOR_nameDef].-->
-    <li>r_logentry-&gt;Was deepthroated by [INITIATOR_nameDef].</li>
+    <li>r_logentry-&gt;肉棒被[INITIATOR_nameDef]吃进了喉咙里。</li>
   </Uncon_Fellatio.logRulesRecipient.rulesStrings>
   <!--EN: Uncon Fellatio-->
-  <Uncon_Fellatio.modExtensions.0.RMBLabel>Uncon Fellatio</Uncon_Fellatio.modExtensions.0.RMBLabel>
+  <Uncon_Fellatio.modExtensions.0.RMBLabel>非自愿口交</Uncon_Fellatio.modExtensions.0.RMBLabel>
 </LanguageData>

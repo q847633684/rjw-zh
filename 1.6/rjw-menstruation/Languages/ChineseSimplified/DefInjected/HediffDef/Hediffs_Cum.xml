@@ -8,7 +8,7 @@
   <!--EN: antisperm antibody-->
   <Hediff_ASA.labelNoun>抗精子抗体</Hediff_ASA.labelNoun>
   <!--EN: {0} has an antisperm antibody-->
-  <Hediff_ASA.labelNounPretty>{0} has an antisperm antibody</Hediff_ASA.labelNounPretty>
+  <Hediff_ASA.labelNounPretty>{0} 有抗精子抗体</Hediff_ASA.labelNounPretty>
   <!--EN: fertile-->
   <Hediff_ForceFertile.description>可育</Hediff_ForceFertile.description>
   <!--EN: Fertile-->
@@ -16,5 +16,5 @@
   <!--EN: fertile-->
   <Hediff_ForceFertile.labelNoun>可育</Hediff_ForceFertile.labelNoun>
   <!--EN: {0} is fertile-->
-  <Hediff_ForceFertile.labelNounPretty>{0} is fertile</Hediff_ForceFertile.labelNounPretty>
+  <Hediff_ForceFertile.labelNounPretty>{0} 可育</Hediff_ForceFertile.labelNounPretty>
 </LanguageData>

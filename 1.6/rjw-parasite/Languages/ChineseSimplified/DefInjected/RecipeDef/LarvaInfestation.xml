@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Remove the larvae from the womb.-->
-  <RemoveLarvaInfestation.description>Remove the larvae from the womb.</RemoveLarvaInfestation.description>
+  <RemoveLarvaInfestation.description>Remove the 幼虫 from the 子宫。</RemoveLarvaInfestation.description>
   <!--EN: Removing larva infestation.-->
-  <RemoveLarvaInfestation.jobString>Removing larva infestation.</RemoveLarvaInfestation.jobString>
+  <RemoveLarvaInfestation.jobString>正在移除幼虫 infestation。</RemoveLarvaInfestation.jobString>
   <!--EN: remove larva infestation-->
-  <RemoveLarvaInfestation.label>remove larva infestation</RemoveLarvaInfestation.label>
+  <RemoveLarvaInfestation.label>移除幼虫寄生</RemoveLarvaInfestation.label>
 </LanguageData>

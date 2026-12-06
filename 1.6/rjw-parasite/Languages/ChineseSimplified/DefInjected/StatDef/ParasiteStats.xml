@@ -3,9 +3,9 @@
   <!--EN: How fast parasites make this creature's body parts grow (boobitis, humpshroom infections...). It multiplies the growth of the body part only, not how fast the infection builds up: 100% is normal, 0% stops the growth.-->
   <ParasiteGrowthSpeed.description>How fast parasites make this creature's body parts grow (boobitis, humpshroom infections...). It multiplies the growth of the body part only, not how fast the infection builds up: 100% is normal, 0% stops the growth.</ParasiteGrowthSpeed.description>
   <!--EN: parasite growth speed-->
-  <ParasiteGrowthSpeed.label>parasite growth speed</ParasiteGrowthSpeed.label>
+  <ParasiteGrowthSpeed.label>寄生虫生长速度</ParasiteGrowthSpeed.label>
   <!--EN: How easily this creature catches parasites. It multiplies the chance of every infection roll (sex, filth, food, attacks): 100% is normal, 50% halves it, 0% makes the creature immune.-->
   <ParasiteSusceptibility.description>How easily this creature catches parasites. It multiplies the chance of every infection roll (sex, filth, food, attacks): 100% is normal, 50% halves it, 0% makes the creature immune.</ParasiteSusceptibility.description>
   <!--EN: parasite susceptibility-->
-  <ParasiteSusceptibility.label>parasite susceptibility</ParasiteSusceptibility.label>
+  <ParasiteSusceptibility.label>寄生虫易感性</ParasiteSusceptibility.label>
 </LanguageData>
