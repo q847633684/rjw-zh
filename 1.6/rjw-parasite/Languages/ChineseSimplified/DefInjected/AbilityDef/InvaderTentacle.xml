@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<LanguageData>
-  <!--EN: Lay every invader tentacle egg that is in the wombs at once. The eggs hatch into new tentacles next to you. While an invader tentacle is lodged in the vagina, a pawn of the colony holds the eggs until she does this. It works while she is downed, as long as she is conscious.-->
-  <InvaderTentacle_LayEggs.description>Lay every invader tentacle egg that is in the wombs at once. The eggs hatch into new tentacles next to you. While an invader tentacle is lodged in the vagina, a pawn of the colony holds the eggs until she does this. It works while she is downed, as long as she is conscious.</InvaderTentacle_LayEggs.description>
-  <!--EN: lay the tentacle eggs-->
-  <InvaderTentacle_LayEggs.label>lay the tentacle eggs</InvaderTentacle_LayEggs.label>
-</LanguageData>

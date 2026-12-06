@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: vaginal-->
-  <Rape_MissionaryInside_UAP.label>vaginal</Rape_MissionaryInside_UAP.label>
+  <Rape_MissionaryInside_UAP.label>阴道性交</Rape_MissionaryInside_UAP.label>
   <Rape_MissionaryInside_UAP.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->Raped vaginally [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;Raped vaginally [RECIPIENT_nameDef].</li>
+    <!--EN: r_logentry-&amp;gt;Raped vaginally [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;对 [RECIPIENT_nameDef] 进行了阴道强奸。</li>
   </Rape_MissionaryInside_UAP.logRulesInitiator.rulesStrings>
   <Rape_MissionaryInside_UAP.logRulesRecipient.rulesStrings>
-    <!--EN: r_logentry->Was vaginally raped by [INITIATOR_nameDef].-->
-    <li>r_logentry-&gt;Was vaginally raped by [INITIATOR_nameDef].</li>
+    <!--EN: r_logentry-&amp;gt;Was vaginally raped by [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;被 [INITIATOR_nameDef] 阴道强奸了。</li>
   </Rape_MissionaryInside_UAP.logRulesRecipient.rulesStrings>
   <!--EN: (V) Missionary BEV [Cum Inside]-->
-  <Rape_MissionaryInside_UAP.modExtensions.0.RMBLabel>(V) Missionary BEV [Cum Inside]</Rape_MissionaryInside_UAP.modExtensions.0.RMBLabel>
+  <Rape_MissionaryInside_UAP.modExtensions.0.RMBLabel>(V) 传教士式 BEV [内射]</Rape_MissionaryInside_UAP.modExtensions.0.RMBLabel>
 </LanguageData>

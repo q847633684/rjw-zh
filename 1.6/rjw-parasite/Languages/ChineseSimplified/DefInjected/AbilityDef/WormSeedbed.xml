@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<LanguageData>
-  <!--EN: Grab a pawn in melee and hold it down while the worms are forced into every opening: first the stomach, then the genitals that can host worms (both at full severity), and then the core, which starts at half severity. A pawn that already has worms in the core only gets them worse (a quarter more each time). Nothing is hidden about it: the infestation is known at once. It is a hostile act: the target's faction loses goodwill, and those who see it have thoughts about it.-->
-  <WormSeedbed_ForceWorms.description>Grab a pawn in melee and hold it down while the worms are forced into every opening: first the stomach, then the genitals that can host worms (both at full severity), and then the core, which starts at half severity. A pawn that already has worms in the core only gets them worse (a quarter more each time). Nothing is hidden about it: the infestation is known at once. It is a hostile act: the target's faction loses goodwill, and those who see it have thoughts about it.</WormSeedbed_ForceWorms.description>
-  <!--EN: force the worms-->
-  <WormSeedbed_ForceWorms.label>force the worms</WormSeedbed_ForceWorms.label>
-</LanguageData>

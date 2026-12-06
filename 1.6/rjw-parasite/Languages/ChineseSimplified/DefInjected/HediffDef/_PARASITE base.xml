@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<LanguageData>
-  <!--EN: Keeps count of the parasites of this pawn, for the thoughts about them.-->
-  <ParasiteTracker.description>Keeps count of the parasites of this pawn, for the thoughts about them.</ParasiteTracker.description>
-  <!--EN: parasite tally-->
-  <ParasiteTracker.label>parasite tally</ParasiteTracker.label>
-</LanguageData>

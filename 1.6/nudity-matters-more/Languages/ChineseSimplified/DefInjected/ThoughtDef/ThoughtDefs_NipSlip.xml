@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
-  <!--EN: That was really emabrassing.-->
+  <!--EN: That was really embarrassing.-->
   <NegativeHelped.stages.0.description>那真是太尴尬了。</NegativeHelped.stages.0.description>
   <!--EN: {0} told me my nipple was out-->
   <NegativeHelped.stages.0.label>{0} 告诉我乳头露出来了</NegativeHelped.stages.0.label>
@@ -8,11 +8,11 @@
   <NegativeHelpedPrude.stages.0.description>我想找个地缝钻进去。</NegativeHelpedPrude.stages.0.description>
   <!--EN: {0} told me my nipple was out-->
   <NegativeHelpedPrude.stages.0.label>{0} 告诉我乳头露出来了</NegativeHelpedPrude.stages.0.label>
-  <!--EN: That was embarassing.-->
+  <!--EN: Glad someone I trust told me before anyone else noticed.-->
   <PositiveHelped.stages.0.description>真尴尬。</PositiveHelped.stages.0.description>
   <!--EN: {0} told me my nipple was out-->
   <PositiveHelped.stages.0.label>{0} 告诉我乳头露出来了</PositiveHelped.stages.0.label>
-  <!--EN: I can't look them in the eye.-->
+  <!--EN: Mortifying, but at least it was someone I trust.-->
   <PositiveHelpedPrude.stages.0.description>我都没法直视他们了。</PositiveHelpedPrude.stages.0.description>
   <!--EN: {0} told me my nipple was out-->
   <PositiveHelpedPrude.stages.0.label>{0} 告诉我乳头露出来了</PositiveHelpedPrude.stages.0.label>

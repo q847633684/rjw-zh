@@ -12,18 +12,6 @@
   <RJW_Traits_Brutal_Sadist_Gene.description>携带该基因的个体具有残酷的虐待倾向。</RJW_Traits_Brutal_Sadist_Gene.description>
   <!--EN: Brutal sadist-->
   <RJW_Traits_Brutal_Sadist_Gene.label>残暴的虐待狂</RJW_Traits_Brutal_Sadist_Gene.label>
-  <!--EN: Carriers of this gene thrive on being looked down upon, delighting in insults and humiliation.-->
-  <RJW_Traits_Degradee_Gene.description>Carriers of this gene thrive on being looked down upon, delighting in insults and humiliation.</RJW_Traits_Degradee_Gene.description>
-  <!--EN: Degradee-->
-  <RJW_Traits_Degradee_Gene.label>Degradee</RJW_Traits_Degradee_Gene.label>
-  <!--EN: Carriers of this gene are cruel degraders, getting a thrill out of belittling and humiliating those they desire.-->
-  <RJW_Traits_Degrader_Gene.description>Carriers of this gene are cruel degraders, getting a thrill out of belittling and humiliating those they desire.</RJW_Traits_Degrader_Gene.description>
-  <!--EN: Degrader-->
-  <RJW_Traits_Degrader_Gene.label>Degrader</RJW_Traits_Degrader_Gene.label>
-  <!--EN: Carriers of this gene are unrepentant homewreckers, drawn to the taken and never ashamed of their advances.-->
-  <RJW_Traits_Homewrecker_Gene.description>Carriers of this gene are unrepentant homewreckers, drawn to the taken and never ashamed of their advances.</RJW_Traits_Homewrecker_Gene.description>
-  <!--EN: Homewrecker-->
-  <RJW_Traits_Homewrecker_Gene.label>Homewrecker</RJW_Traits_Homewrecker_Gene.label>
   <!--EN: Carriers of this gene are insatiable.-->
   <RJW_Traits_Insatiable_Gene.description>携带该基因的个体永不满足。</RJW_Traits_Insatiable_Gene.description>
   <!--EN: Insatiable-->
@@ -40,10 +28,6 @@
   <RJW_Traits_Rapetoy_Gene.description>携带这种基因的人极度弱气。</RJW_Traits_Rapetoy_Gene.description>
   <!--EN: Rapetoy-->
   <RJW_Traits_Rapetoy_Gene.label>强奸玩具</RJW_Traits_Rapetoy_Gene.label>
-  <!--EN: Carriers of this gene are primal sexual predators, driven by instinct and willing to take what they desire by force.-->
-  <RJW_Traits_Sexual_Predator_Gene.description>Carriers of this gene are primal sexual predators, driven by instinct and willing to take what they desire by force.</RJW_Traits_Sexual_Predator_Gene.description>
-  <!--EN: Sexual predator-->
-  <RJW_Traits_Sexual_Predator_Gene.label>Sexual predator</RJW_Traits_Sexual_Predator_Gene.label>
   <!--EN: Carriers of this gene are sexually numb, they do not want to have sex, though they physically can.-->
   <RJW_Traits_Sexually_Numb_Gene.description>该基因的携带者性欲麻木，虽具备正常生理机能，却对性行为毫无兴趣。</RJW_Traits_Sexually_Numb_Gene.description>
   <!--EN: Sexually numb-->

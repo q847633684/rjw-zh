@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Humpshroom infection: {0}-->
   <HumpshroomInfection.comps.0.discoverLetterLabel>Humpshroom infection: {0}</HumpshroomInfection.comps.0.discoverLetterLabel>
@@ -18,18 +18,6 @@ If it reaches full strength it fuses with {0} permanently, and nothing can remov
   <HumpshroomInfection.stages.2.label>swelling</HumpshroomInfection.stages.2.label>
   <!--EN: fusing-->
   <HumpshroomInfection.stages.3.label>fusing</HumpshroomInfection.stages.3.label>
-  <!--EN: The humpshroom infection has taken root on the balls too. It swells them along with the cock, and goes when the infection is removed.-->
-  <HumpshroomInfectionBalls.description>The humpshroom infection has taken root on the balls too. It swells them along with the cock, and goes when the infection is removed.</HumpshroomInfectionBalls.description>
-  <!--EN: humpshroom infection (balls)-->
-  <HumpshroomInfectionBalls.label>humpshroom infection (balls)</HumpshroomInfectionBalls.label>
-  <!--EN: spores-->
-  <HumpshroomInfectionBalls.stages.0.label>spores</HumpshroomInfectionBalls.stages.0.label>
-  <!--EN: budding-->
-  <HumpshroomInfectionBalls.stages.1.label>budding</HumpshroomInfectionBalls.stages.1.label>
-  <!--EN: swelling-->
-  <HumpshroomInfectionBalls.stages.2.label>swelling</HumpshroomInfectionBalls.stages.2.label>
-  <!--EN: fusing-->
-  <HumpshroomInfectionBalls.stages.3.label>fusing</HumpshroomInfectionBalls.stages.3.label>
   <!--EN: The humpshroom infestation has become a permanent part of the cock and balls. It cannot be treated or removed. The morphed organs produce three times the normal amount of cum, and it is especially thick.-->
   <HumpshroomMorphed.description>The humpshroom infestation has become a permanent part of the cock and balls. It cannot be treated or removed. The morphed organs produce three times the normal amount of cum, and it is especially thick.</HumpshroomMorphed.description>
   <!--EN: humpshroom morphed-->

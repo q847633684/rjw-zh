@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Worm infestation (guts): {0}-->
   <WormInfestationGuts.comps.0.discoverLetterLabel>Worm infestation (guts): {0}</WormInfestationGuts.comps.0.discoverLetterLabel>
@@ -52,18 +52,4 @@ They do not clear up by themselves and cannot be tended. Have a doctor perform t
   <WormInfestationWomb.stages.2.label>bloated</WormInfestationWomb.stages.2.label>
   <!--EN: grossly bloated-->
   <WormInfestationWomb.stages.3.label>grossly bloated</WormInfestationWomb.stages.3.label>
-  <!--EN: Worms have made a nest of this testicle and are taking it over. It swells, hurts, and when the worms have it all it is ruined: it keeps its size but never makes anything but worms again. A purge of the ballsack stops it before that, if the operation is done in time.-->
-  <WormTakeover.description>Worms have made a nest of this testicle and are taking it over. It swells, hurts, and when the worms have it all it is ruined: it keeps its size but never makes anything but worms again. A purge of the ballsack stops it before that, if the operation is done in time.</WormTakeover.description>
-  <!--EN: worm takeover-->
-  <WormTakeover.label>worm takeover</WormTakeover.label>
-  <!--EN: carrying worms-->
-  <WormTakeover.stages.0.label>carrying worms</WormTakeover.stages.0.label>
-  <!--EN: taken over-->
-  <WormTakeover.stages.1.label>taken over</WormTakeover.stages.1.label>
-  <!--EN: swollen-->
-  <WormTakeover.stages.2.label>swollen</WormTakeover.stages.2.label>
-  <!--EN: bulging-->
-  <WormTakeover.stages.3.label>bulging</WormTakeover.stages.3.label>
-  <!--EN: worm factory-->
-  <WormTakeover.stages.4.label>worm factory</WormTakeover.stages.4.label>
 </LanguageData>

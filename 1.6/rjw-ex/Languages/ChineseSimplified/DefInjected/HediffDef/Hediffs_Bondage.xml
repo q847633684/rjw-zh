@@ -6,12 +6,6 @@
   <Armbinder.label>拘束手套</Armbinder.label>
   <!--EN: an armbinder-->
   <Armbinder.labelNoun>拘束手套</Armbinder.labelNoun>
-  <!--EN: A chastity belt. Restricts access to the vagina and anus from its lover, and its wearer.-->
-  <ChastityBelt.description>贞操带可以阻止性行为和手淫。</ChastityBelt.description>
-  <!--EN: chastity belt-->
-  <ChastityBelt.label>贞操带</ChastityBelt.label>
-  <!--EN: a chastity belt-->
-  <ChastityBelt.labelNoun>贞操带</ChastityBelt.labelNoun>
   <!--EN: An open chastity belt. Restricts access to the vagina for both partners and the wearer.-->
   <ChastityBeltOpen_Hediff.description>开放式贞操带。限制伴侣和佩戴者进入阴道。</ChastityBeltOpen_Hediff.description>
   <!--EN: open chastity belt-->
@@ -24,7 +18,7 @@
   <ChastityBelt_Hediff.label>贞操带</ChastityBelt_Hediff.label>
   <!--EN: a chastity belt-->
   <ChastityBelt_Hediff.labelNoun>贞操带</ChastityBelt_Hediff.labelNoun>
-  <!--EN: A chastity cage. Restricts access to the penis from its lover, and its wearer.-->
+  <!--EN: A chastity cage. Restricts access to the penis for both partners and the wearer.-->
   <ChastityCage.description>阴茎上的贞操笼，阻止勃起。</ChastityCage.description>
   <!--EN: chastity cage-->
   <ChastityCage.label>贞操笼</ChastityCage.label>

@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: scissoring-->
-  <Sex_Scissoring_UAP.label>scissoring</Sex_Scissoring_UAP.label>
+  <Sex_Scissoring_UAP.label>私处摩擦</Sex_Scissoring_UAP.label>
   <Sex_Scissoring_UAP.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->Scissored with [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;Scissored with [RECIPIENT_nameDef].</li>
+    <!--EN: r_logentry-&amp;gt;Scissored with [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;与 [RECIPIENT_nameDef] 进行了私处摩擦。</li>
   </Sex_Scissoring_UAP.logRulesInitiator.rulesStrings>
   <Sex_Scissoring_UAP.logRulesRecipient.rulesStrings>
-    <!--EN: r_logentry->Scissored with [INITIATOR_nameDef].-->
-    <li>r_logentry-&gt;Scissored with [INITIATOR_nameDef].</li>
+    <!--EN: r_logentry-&amp;gt;Scissored with [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;与 [INITIATOR_nameDef] 进行了私处摩擦。</li>
   </Sex_Scissoring_UAP.logRulesRecipient.rulesStrings>
   <!--EN: (U) Scissoring-->
-  <Sex_Scissoring_UAP.modExtensions.0.RMBLabel>(U) Scissoring</Sex_Scissoring_UAP.modExtensions.0.RMBLabel>
+  <Sex_Scissoring_UAP.modExtensions.0.RMBLabel>(U) 私处摩擦</Sex_Scissoring_UAP.modExtensions.0.RMBLabel>
 </LanguageData>

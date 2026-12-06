@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: fellatio-->
-  <Sex_Blowjob_UAP.label>fellatio</Sex_Blowjob_UAP.label>
+  <Sex_Blowjob_UAP.label>口交</Sex_Blowjob_UAP.label>
   <Sex_Blowjob_UAP.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->Fellated by [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;Fellated by [RECIPIENT_nameDef].</li>
+    <!--EN: r_logentry-&amp;gt;Fellated by [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;被 [RECIPIENT_nameDef] 口交。</li>
   </Sex_Blowjob_UAP.logRulesInitiator.rulesStrings>
   <Sex_Blowjob_UAP.logRulesRecipient.rulesStrings>
-    <!--EN: r_logentry->Fellated [INITIATOR_nameDef].-->
-    <li>r_logentry-&gt;Fellated [INITIATOR_nameDef].</li>
+    <!--EN: r_logentry-&amp;gt;Fellated [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;给 [INITIATOR_nameDef] 口交。</li>
   </Sex_Blowjob_UAP.logRulesRecipient.rulesStrings>
   <!--EN: (U) Lovin Blowjob-->
-  <Sex_Blowjob_UAP.modExtensions.0.RMBLabel>(U) Lovin Blowjob</Sex_Blowjob_UAP.modExtensions.0.RMBLabel>
+  <Sex_Blowjob_UAP.modExtensions.0.RMBLabel>(U) Lovin 口交</Sex_Blowjob_UAP.modExtensions.0.RMBLabel>
 </LanguageData>

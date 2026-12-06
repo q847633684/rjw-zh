@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: anal-->
-  <Sex_DoggystyleCondom_UAP.label>anal</Sex_DoggystyleCondom_UAP.label>
+  <Sex_DoggystyleCondom_UAP.label>肛门</Sex_DoggystyleCondom_UAP.label>
   <Sex_DoggystyleCondom_UAP.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->Had anal sex with [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;Had anal sex with [RECIPIENT_nameDef].</li>
+    <!--EN: r_logentry-&amp;gt;Had anal sex with [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;与 [RECIPIENT_nameDef] 进行了肛门性交。</li>
   </Sex_DoggystyleCondom_UAP.logRulesInitiator.rulesStrings>
   <Sex_DoggystyleCondom_UAP.logRulesRecipient.rulesStrings>
-    <!--EN: r_logentry->Had anal sex with [INITIATOR_nameDef].-->
-    <li>r_logentry-&gt;Had anal sex with [INITIATOR_nameDef].</li>
+    <!--EN: r_logentry-&amp;gt;Had anal sex with [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;与 [INITIATOR_nameDef] 进行了肛门性交。</li>
   </Sex_DoggystyleCondom_UAP.logRulesRecipient.rulesStrings>
   <!--EN: (A) Doggystyle BEV [Condom]-->
-  <Sex_DoggystyleCondom_UAP.modExtensions.0.RMBLabel>(A) Doggystyle BEV [Condom]</Sex_DoggystyleCondom_UAP.modExtensions.0.RMBLabel>
+  <Sex_DoggystyleCondom_UAP.modExtensions.0.RMBLabel>(A) 狗仔式 BEV [安全套]</Sex_DoggystyleCondom_UAP.modExtensions.0.RMBLabel>
 </LanguageData>

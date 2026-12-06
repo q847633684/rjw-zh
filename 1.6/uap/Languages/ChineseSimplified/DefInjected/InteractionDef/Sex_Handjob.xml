@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: handjob-->
-  <Sex_Handjob_UAP.label>handjob</Sex_Handjob_UAP.label>
+  <Sex_Handjob_UAP.label>打手枪</Sex_Handjob_UAP.label>
   <Sex_Handjob_UAP.logRulesInitiator.rulesStrings>
-    <!--EN: r_logentry->Received a handjob from [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;Received a handjob from [RECIPIENT_nameDef].</li>
+    <!--EN: r_logentry-&amp;gt;Received a handjob from [RECIPIENT_nameDef].-->
+    <li>r_logentry-&gt;被 [RECIPIENT_nameDef] 打手枪。</li>
   </Sex_Handjob_UAP.logRulesInitiator.rulesStrings>
   <Sex_Handjob_UAP.logRulesRecipient.rulesStrings>
-    <!--EN: r_logentry->Gave a handjob to [INITIATOR_nameDef].-->
-    <li>r_logentry-&gt;Gave a handjob to [INITIATOR_nameDef].</li>
+    <!--EN: r_logentry-&amp;gt;Gave a handjob to [INITIATOR_nameDef].-->
+    <li>r_logentry-&gt;给 [INITIATOR_nameDef] 打手枪。</li>
   </Sex_Handjob_UAP.logRulesRecipient.rulesStrings>
   <!--EN: (U) Handjob-->
-  <Sex_Handjob_UAP.modExtensions.0.RMBLabel>(U) Handjob</Sex_Handjob_UAP.modExtensions.0.RMBLabel>
+  <Sex_Handjob_UAP.modExtensions.0.RMBLabel>(U) 打手枪</Sex_Handjob_UAP.modExtensions.0.RMBLabel>
 </LanguageData>

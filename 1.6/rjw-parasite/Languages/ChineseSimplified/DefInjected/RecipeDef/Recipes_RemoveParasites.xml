@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Remove the infection with a medical operation using regular medicine.-->
   <RemoveBoobitis.description>Remove the infection with a medical operation using regular medicine.</RemoveBoobitis.description>
@@ -18,24 +18,12 @@
   <RemoveHumpshroomBreastInfection.jobString>Treating humpshroom infection (breasts).</RemoveHumpshroomBreastInfection.jobString>
   <!--EN: treat humpshroom infection (breasts)-->
   <RemoveHumpshroomBreastInfection.label>treat humpshroom infection (breasts)</RemoveHumpshroomBreastInfection.label>
-  <!--EN: Undo what the humpshroom did to the breasts with a long medical operation. Only glitterworld medicine can do it. The parts stay as large as they grew.-->
-  <RemoveHumpshroomBreastMorphed.description>Undo what the humpshroom did to the breasts with a long medical operation. Only glitterworld medicine can do it. The parts stay as large as they grew.</RemoveHumpshroomBreastMorphed.description>
-  <!--EN: Treating humpshroom morph (breasts).-->
-  <RemoveHumpshroomBreastMorphed.jobString>Treating humpshroom morph (breasts).</RemoveHumpshroomBreastMorphed.jobString>
-  <!--EN: remove humpshroom morph (breasts)-->
-  <RemoveHumpshroomBreastMorphed.label>remove humpshroom morph (breasts)</RemoveHumpshroomBreastMorphed.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
   <RemoveHumpshroomInfection.description>Remove the infection with a medical operation using herbal medicine.</RemoveHumpshroomInfection.description>
   <!--EN: Treating humpshroom infection (cock and balls).-->
   <RemoveHumpshroomInfection.jobString>Treating humpshroom infection (cock and balls).</RemoveHumpshroomInfection.jobString>
   <!--EN: treat humpshroom infection (cock and balls)-->
   <RemoveHumpshroomInfection.label>treat humpshroom infection (cock and balls)</RemoveHumpshroomInfection.label>
-  <!--EN: Undo what the humpshroom did to the cock and balls with a long medical operation. Only glitterworld medicine can do it. The parts stay as large as they grew.-->
-  <RemoveHumpshroomMorphed.description>Undo what the humpshroom did to the cock and balls with a long medical operation. Only glitterworld medicine can do it. The parts stay as large as they grew.</RemoveHumpshroomMorphed.description>
-  <!--EN: Treating humpshroom morph (cock and balls).-->
-  <RemoveHumpshroomMorphed.jobString>Treating humpshroom morph (cock and balls).</RemoveHumpshroomMorphed.jobString>
-  <!--EN: remove humpshroom morph (cock and balls)-->
-  <RemoveHumpshroomMorphed.label>remove humpshroom morph (cock and balls)</RemoveHumpshroomMorphed.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
   <RemoveMuscleParasiteInfestation.description>Remove the infection with a medical operation using herbal medicine.</RemoveMuscleParasiteInfestation.description>
   <!--EN: Treating muscle parasites.-->
