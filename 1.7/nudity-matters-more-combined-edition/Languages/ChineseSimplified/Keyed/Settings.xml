@@ -1,199 +1,199 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: anus-->
-  <NMM.OpinionTab.Anus>anus</NMM.OpinionTab.Anus>
+  <NMM.OpinionTab.Anus>肛门</NMM.OpinionTab.Anus>
   <!--EN: breasts-->
-  <NMM.OpinionTab.Breasts>breasts</NMM.OpinionTab.Breasts>
+  <NMM.OpinionTab.Breasts>乳房</NMM.OpinionTab.Breasts>
   <!--EN: chest-->
-  <NMM.OpinionTab.Chest>chest</NMM.OpinionTab.Chest>
+  <NMM.OpinionTab.Chest>胸部</NMM.OpinionTab.Chest>
   <!--EN: All colonists-->
-  <NMM.OpinionTab.FilterAllColonists>All colonists</NMM.OpinionTab.FilterAllColonists>
+  <NMM.OpinionTab.FilterAllColonists>全部殖民者</NMM.OpinionTab.FilterAllColonists>
   <!--EN: All known-->
-  <NMM.OpinionTab.FilterAllKnown>All known</NMM.OpinionTab.FilterAllKnown>
+  <NMM.OpinionTab.FilterAllKnown>全部已知</NMM.OpinionTab.FilterAllKnown>
   <!--EN: Current map-->
-  <NMM.OpinionTab.FilterCurrentMap>Current map</NMM.OpinionTab.FilterCurrentMap>
+  <NMM.OpinionTab.FilterCurrentMap>当前地图</NMM.OpinionTab.FilterCurrentMap>
   <!--EN: genitals-->
-  <NMM.OpinionTab.Genitals>genitals</NMM.OpinionTab.Genitals>
+  <NMM.OpinionTab.Genitals>生殖器</NMM.OpinionTab.Genitals>
   <!--EN: Interaction Log-->
-  <NMM.OpinionTab.InteractionLog>Interaction Log</NMM.OpinionTab.InteractionLog>
+  <NMM.OpinionTab.InteractionLog>互动记录</NMM.OpinionTab.InteractionLog>
   <!--EN: Error: Cannot display opinion. Either observer, observed pawn, or observer's memory is missing.-->
-  <NMM.OpinionTab.MissingData>Error: Cannot display opinion. Either observer, observed pawn, or observer's memory is missing.</NMM.OpinionTab.MissingData>
+  <NMM.OpinionTab.MissingData>错误：无法显示观感。缺少观察者、被观察小人或观察者的记忆。</NMM.OpinionTab.MissingData>
   <!--EN: Anus opinion: N/A (No anus detected)-->
-  <NMM.OpinionTab.NoAnusDetected>Anus opinion: N/A (No anus detected)</NMM.OpinionTab.NoAnusDetected>
+  <NMM.OpinionTab.NoAnusDetected>肛门观感：不适用（未检测到肛门）</NMM.OpinionTab.NoAnusDetected>
   <!--EN: Chest opinion: N/A (No breasts detected)-->
-  <NMM.OpinionTab.NoChestDetected>Chest opinion: N/A (No breasts detected)</NMM.OpinionTab.NoChestDetected>
+  <NMM.OpinionTab.NoChestDetected>胸部观感：不适用（未检测到乳房）</NMM.OpinionTab.NoChestDetected>
   <!--EN: {0} doesn't have any specific opinion about {1}'s chest/nipples.-->
-  <NMM.OpinionTab.NoChestOpinion>{0} doesn't have any specific opinion about {1}'s chest/nipples.</NMM.OpinionTab.NoChestOpinion>
+  <NMM.OpinionTab.NoChestOpinion>{0} 对 {1} 的胸部/乳头没有特别观感。</NMM.OpinionTab.NoChestOpinion>
   <!--EN: Genitals opinion: N/A (No genitals detected)-->
-  <NMM.OpinionTab.NoGenitalsDetected>Genitals opinion: N/A (No genitals detected)</NMM.OpinionTab.NoGenitalsDetected>
+  <NMM.OpinionTab.NoGenitalsDetected>生殖器观感：不适用（未检测到生殖器）</NMM.OpinionTab.NoGenitalsDetected>
   <!--EN: No pawn selected to view opinions.-->
-  <NMM.OpinionTab.NoPawnForOpinions>No pawn selected to view opinions.</NMM.OpinionTab.NoPawnForOpinions>
+  <NMM.OpinionTab.NoPawnForOpinions>未选择要查看观感的小人。</NMM.OpinionTab.NoPawnForOpinions>
   <!--EN: No pawn selected-->
-  <NMM.OpinionTab.NoPawnSelected>No pawn selected</NMM.OpinionTab.NoPawnSelected>
+  <NMM.OpinionTab.NoPawnSelected>未选择小人</NMM.OpinionTab.NoPawnSelected>
   <!--EN: No pawns found-->
-  <NMM.OpinionTab.NoPawnsFound>No pawns found</NMM.OpinionTab.NoPawnsFound>
+  <NMM.OpinionTab.NoPawnsFound>未找到小人</NMM.OpinionTab.NoPawnsFound>
   <!--EN: No situational opinions recorded yet.-->
-  <NMM.OpinionTab.NoSituationalOpinions>No situational opinions recorded yet.</NMM.OpinionTab.NoSituationalOpinions>
+  <NMM.OpinionTab.NoSituationalOpinions>尚未记录情境观感。</NMM.OpinionTab.NoSituationalOpinions>
   <!--EN: Observe Self ({0})-->
-  <NMM.OpinionTab.ObserveSelf>Observe Self ({0})</NMM.OpinionTab.ObserveSelf>
+  <NMM.OpinionTab.ObserveSelf>观察自身（{0}）</NMM.OpinionTab.ObserveSelf>
   <!--EN: {0} observes {1}-->
-  <NMM.OpinionTab.Observes>{0} observes {1}</NMM.OpinionTab.Observes>
+  <NMM.OpinionTab.Observes>{0} 观察 {1}</NMM.OpinionTab.Observes>
   <!--EN: {0} observes self-->
-  <NMM.OpinionTab.ObservesSelf>{0} observes self</NMM.OpinionTab.ObservesSelf>
+  <NMM.OpinionTab.ObservesSelf>{0} 观察自身</NMM.OpinionTab.ObservesSelf>
   <!--EN: {0}'s opinion about {1}'s {2}:-->
-  <NMM.OpinionTab.OpinionAbout>{0}'s opinion about {1}'s {2}:</NMM.OpinionTab.OpinionAbout>
+  <NMM.OpinionTab.OpinionAbout>{0} 对 {1} 的{2}的观感：</NMM.OpinionTab.OpinionAbout>
   <!--EN: {0} ({1})-->
-  <NMM.OpinionTab.PartAndSize>{0} ({1})</NMM.OpinionTab.PartAndSize>
+  <NMM.OpinionTab.PartAndSize>{0}（尺寸 {1}）</NMM.OpinionTab.PartAndSize>
   <!--EN: penis-->
-  <NMM.OpinionTab.Penis>penis</NMM.OpinionTab.Penis>
+  <NMM.OpinionTab.Penis>阴茎</NMM.OpinionTab.Penis>
   <!--EN: Select Pawn...-->
-  <NMM.OpinionTab.SelectPawn>Select Pawn...</NMM.OpinionTab.SelectPawn>
+  <NMM.OpinionTab.SelectPawn>选择小人……</NMM.OpinionTab.SelectPawn>
   <!--EN: Thoughts-->
-  <NMM.OpinionTab.Thoughts>Thoughts</NMM.OpinionTab.Thoughts>
+  <NMM.OpinionTab.Thoughts>想法</NMM.OpinionTab.Thoughts>
   <!--EN: Opinion Inspector-->
-  <NMM.OpinionTab.Title>Opinion Inspector</NMM.OpinionTab.Title>
+  <NMM.OpinionTab.Title>观感检视器</NMM.OpinionTab.Title>
   <!--EN: vagina-->
-  <NMM.OpinionTab.Vagina>vagina</NMM.OpinionTab.Vagina>
+  <NMM.OpinionTab.Vagina>阴道</NMM.OpinionTab.Vagina>
   <!--EN: Allow comment on pawn in same state-->
-  <NMM.Opinions.Settings.AllowSameState>Allow comment on pawn in same state</NMM.Opinions.Settings.AllowSameState>
+  <NMM.Opinions.Settings.AllowSameState>允许对处于相同状态的小人发表评论</NMM.Opinions.Settings.AllowSameState>
   <!--EN: If enabled, a naked pawn can comment on another naked pawn, etc. Default: false.-->
-  <NMM.Opinions.Settings.AllowSameStateTip>If enabled, a naked pawn can comment on another naked pawn, etc. Default: false.</NMM.Opinions.Settings.AllowSameStateTip>
+  <NMM.Opinions.Settings.AllowSameStateTip>启用后，裸体小人可以对另一名裸体小人发表评论等。默认：否。</NMM.Opinions.Settings.AllowSameStateTip>
   <!--EN: Commentary Cooldown: {0} sec-->
-  <NMM.Opinions.Settings.CommentaryCooldown>Commentary Cooldown: {0} sec</NMM.Opinions.Settings.CommentaryCooldown>
+  <NMM.Opinions.Settings.CommentaryCooldown>评论冷却：{0} 秒</NMM.Opinions.Settings.CommentaryCooldown>
   <!--EN: Social-log commentary-->
-  <NMM.Opinions.Settings.CommentaryTitle>Social-log commentary</NMM.Opinions.Settings.CommentaryTitle>
+  <NMM.Opinions.Settings.CommentaryTitle>社交日志评论</NMM.Opinions.Settings.CommentaryTitle>
   <!--EN: Enable pawn commentary on observed actions (SpeakUp mod not found; feature unavailable)-->
-  <NMM.Opinions.Settings.CommentaryUnavailable>Enable pawn commentary on observed actions (SpeakUp mod not found; feature unavailable)</NMM.Opinions.Settings.CommentaryUnavailable>
+  <NMM.Opinions.Settings.CommentaryUnavailable>启用小人对所见行为的评论（未找到 SpeakUp 模组；功能不可用）</NMM.Opinions.Settings.CommentaryUnavailable>
   <!--EN: Debugging-->
-  <NMM.Opinions.Settings.Debugging>Debugging</NMM.Opinions.Settings.Debugging>
+  <NMM.Opinions.Settings.Debugging>调试</NMM.Opinions.Settings.Debugging>
   <!--EN: Enable pawn commentary on observed actions-->
-  <NMM.Opinions.Settings.EnableCommentary>Enable pawn commentary on observed actions</NMM.Opinions.Settings.EnableCommentary>
+  <NMM.Opinions.Settings.EnableCommentary>启用小人对所见行为的评论</NMM.Opinions.Settings.EnableCommentary>
   <!--EN: Adds optional SpeakUp social-log commentary. This does not change interactions, memories, or mood effects. Default: true.-->
-  <NMM.Opinions.Settings.EnableCommentaryTip>Adds optional SpeakUp social-log commentary. This does not change interactions, memories, or mood effects. Default: true.</NMM.Opinions.Settings.EnableCommentaryTip>
+  <NMM.Opinions.Settings.EnableCommentaryTip>添加可选的 SpeakUp 社交日志评论。不会改变互动、记忆或心情效果。默认：是。</NMM.Opinions.Settings.EnableCommentaryTip>
   <!--EN: Enable debug logging-->
-  <NMM.Opinions.Settings.EnableDebugLogging>Enable debug logging</NMM.Opinions.Settings.EnableDebugLogging>
+  <NMM.Opinions.Settings.EnableDebugLogging>启用调试日志</NMM.Opinions.Settings.EnableDebugLogging>
   <!--EN: Shows detailed logs in the console for debugging purposes. Keep this disabled during normal play. Default: false.-->
-  <NMM.Opinions.Settings.EnableDebugLoggingTip>Shows detailed logs in the console for debugging purposes. Keep this disabled during normal play. Default: false.</NMM.Opinions.Settings.EnableDebugLoggingTip>
+  <NMM.Opinions.Settings.EnableDebugLoggingTip>在控制台显示详细日志以便调试。正常游戏时请保持关闭。默认：否。</NMM.Opinions.Settings.EnableDebugLoggingTip>
   <!--EN: Enable envy-->
-  <NMM.Opinions.Settings.EnableEnvy>Enable envy</NMM.Opinions.Settings.EnableEnvy>
+  <NMM.Opinions.Settings.EnableEnvy>启用羡慕</NMM.Opinions.Settings.EnableEnvy>
   <!--EN: Comparable visible parts can cause envy when the difference is significant.-->
-  <NMM.Opinions.Settings.EnableEnvyTip>Comparable visible parts can cause envy when the difference is significant.</NMM.Opinions.Settings.EnableEnvyTip>
+  <NMM.Opinions.Settings.EnableEnvyTip>当可见部位差异明显时，可比较的可见部位会引发羡慕。</NMM.Opinions.Settings.EnableEnvyTip>
   <!--EN: Enable partner jealousy-->
-  <NMM.Opinions.Settings.EnableJealousy>Enable partner jealousy</NMM.Opinions.Settings.EnableJealousy>
+  <NMM.Opinions.Settings.EnableJealousy>启用伴侣嫉妒</NMM.Opinions.Settings.EnableJealousy>
   <!--EN: Several different witnesses escalate one partner's jealousy memory.-->
-  <NMM.Opinions.Settings.EnableJealousyTip>Several different witnesses escalate one partner's jealousy memory.</NMM.Opinions.Settings.EnableJealousyTip>
+  <NMM.Opinions.Settings.EnableJealousyTip>多名不同目击者会加剧一方的嫉妒记忆。</NMM.Opinions.Settings.EnableJealousyTip>
   <!--EN: Enable social feelings-->
-  <NMM.Opinions.Settings.EnableSocialFeelings>Enable social feelings</NMM.Opinions.Settings.EnableSocialFeelings>
+  <NMM.Opinions.Settings.EnableSocialFeelings>启用社交感受</NMM.Opinions.Settings.EnableSocialFeelings>
   <!--EN: Adds short mood memories from actual nudity observations; it does not scan pawns.-->
-  <NMM.Opinions.Settings.EnableSocialFeelingsTip>Adds short mood memories from actual nudity observations; it does not scan pawns.</NMM.Opinions.Settings.EnableSocialFeelingsTip>
+  <NMM.Opinions.Settings.EnableSocialFeelingsTip>根据实际裸体观察添加短暂心情记忆；不会扫描小人。</NMM.Opinions.Settings.EnableSocialFeelingsTip>
   <!--EN: Chance of generated opinion: {0}%-->
-  <NMM.Opinions.Settings.GeneratedChance>Chance of generated opinion: {0}%</NMM.Opinions.Settings.GeneratedChance>
+  <NMM.Opinions.Settings.GeneratedChance>生成观感的几率：{0}%</NMM.Opinions.Settings.GeneratedChance>
   <!--EN: Enable or disable optional SpeakUp commentary for the '{0}' interaction. It does not affect gameplay or saved opinions.-->
-  <NMM.Opinions.Settings.InteractionToggleTip>Enable or disable optional SpeakUp commentary for the '{0}' interaction. It does not affect gameplay or saved opinions.</NMM.Opinions.Settings.InteractionToggleTip>
+  <NMM.Opinions.Settings.InteractionToggleTip>为「{0}」互动启用或禁用可选 SpeakUp 评论。不影响玩法或已保存的观感。</NMM.Opinions.Settings.InteractionToggleTip>
   <!--EN: Max Simultaneous Opinions: {0}-->
-  <NMM.Opinions.Settings.MaxSimultaneousOpinions>Max Simultaneous Opinions: {0}</NMM.Opinions.Settings.MaxSimultaneousOpinions>
+  <NMM.Opinions.Settings.MaxSimultaneousOpinions>最大同时观感数：{0}</NMM.Opinions.Settings.MaxSimultaneousOpinions>
   <!--EN: Other Commentaries-->
-  <NMM.Opinions.Settings.OtherCommentaries>Other Commentaries</NMM.Opinions.Settings.OtherCommentaries>
+  <NMM.Opinions.Settings.OtherCommentaries>其他评论</NMM.Opinions.Settings.OtherCommentaries>
   <!--EN: Sensitive-event commentary (experimental)-->
-  <NMM.Opinions.Settings.ProblematicInteractions>Sensitive-event commentary (experimental)</NMM.Opinions.Settings.ProblematicInteractions>
+  <NMM.Opinions.Settings.ProblematicInteractions>敏感事件评论（实验性）</NMM.Opinions.Settings.ProblematicInteractions>
   <!--EN: These switches add NMM's optional SpeakUp commentary only. They do not enable or disable the event, interaction log, opinion memories, or mood effects. Because roles can be ambiguous, the generated sentence may occasionally use an awkward perspective.-->
-  <NMM.Opinions.Settings.ProblematicInteractionsWarning>These switches add NMM's optional SpeakUp commentary only. They do not enable or disable the event, interaction log, opinion memories, or mood effects. Because roles can be ambiguous, the generated sentence may occasionally use an awkward perspective.</NMM.Opinions.Settings.ProblematicInteractionsWarning>
+  <NMM.Opinions.Settings.ProblematicInteractionsWarning>这些开关仅添加 NMM 的可选 SpeakUp 评论。不会启用或禁用事件、互动记录、观感记忆或心情效果。因角色可能含糊，生成的句子偶尔视角会别扭。</NMM.Opinions.Settings.ProblematicInteractionsWarning>
   <!--EN: Reset opinion settings to default-->
-  <NMM.Opinions.Settings.Reset>Reset opinion settings to default</NMM.Opinions.Settings.Reset>
+  <NMM.Opinions.Settings.Reset>将观感设置重置为默认</NMM.Opinions.Settings.Reset>
   <!--EN: Social Feelings-->
-  <NMM.Opinions.Settings.SocialFeelings>Social Feelings</NMM.Opinions.Settings.SocialFeelings>
+  <NMM.Opinions.Settings.SocialFeelings>社交感受</NMM.Opinions.Settings.SocialFeelings>
   <!--EN: NMM Opinions Generator Settings-->
-  <NMM.Opinions.Settings.Title>NMM Opinions Generator Settings</NMM.Opinions.Settings.Title>
+  <NMM.Opinions.Settings.Title>NMM 观感生成器设置</NMM.Opinions.Settings.Title>
   <!--EN: Use situational opinion generator-->
-  <NMM.Opinions.Settings.UseGenerator>Use situational opinion generator</NMM.Opinions.Settings.UseGenerator>
+  <NMM.Opinions.Settings.UseGenerator>使用情境观感生成器</NMM.Opinions.Settings.UseGenerator>
   <!--EN: If disabled, only predefined opinions will be displayed. Default: true.-->
-  <NMM.Opinions.Settings.UseGeneratorTip>If disabled, only predefined opinions will be displayed. Default: true.</NMM.Opinions.Settings.UseGeneratorTip>
+  <NMM.Opinions.Settings.UseGeneratorTip>禁用后仅显示预定义观感。默认：是。</NMM.Opinions.Settings.UseGeneratorTip>
   <!--EN: Armor doesn't strip-->
-  <NMM.Settings.ArmorDoesNotStrip>Armor doesn't strip</NMM.Settings.ArmorDoesNotStrip>
+  <NMM.Settings.ArmorDoesNotStrip>护甲不会被扒下</NMM.Settings.ArmorDoesNotStrip>
   <!--EN: Biosculpter requires nudity-->
-  <NMM.Settings.BiosculpterNudity>Biosculpter requires nudity</NMM.Settings.BiosculpterNudity>
+  <NMM.Settings.BiosculpterNudity>生物塑形舱要求裸体</NMM.Settings.BiosculpterNudity>
   <!--EN: Bra thoughts-->
-  <NMM.Settings.BraThoughts>Bra thoughts</NMM.Settings.BraThoughts>
+  <NMM.Settings.BraThoughts>胸罩相关想法</NMM.Settings.BraThoughts>
   <!--EN: Nudity Matters More-->
-  <NMM.Settings.Category>Nudity Matters More</NMM.Settings.Category>
+  <NMM.Settings.Category>裸体更重要</NMM.Settings.Category>
   <!--EN: CoverBody Debug Messages-->
-  <NMM.Settings.CoverBodyDebug>CoverBody Debug Messages</NMM.Settings.CoverBodyDebug>
+  <NMM.Settings.CoverBodyDebug>遮挡身体调试信息</NMM.Settings.CoverBodyDebug>
   <!--EN: Observe Cumpilation coverage-->
-  <NMM.Settings.CumpilationIntegration>Observe Cumpilation coverage</NMM.Settings.CumpilationIntegration>
+  <NMM.Settings.CumpilationIntegration>观察 Cumpilation 覆盖率</NMM.Settings.CumpilationIntegration>
   <!--EN: Lets NMM notice visible Cumpilation fluid coverage, add optional social reactions, and show it in the pawn status. Does not alter Cumpilation fluids or thoughts.-->
-  <NMM.Settings.CumpilationIntegrationTip>Lets NMM notice visible Cumpilation fluid coverage, add optional social reactions, and show it in the pawn status. Does not alter Cumpilation fluids or thoughts.</NMM.Settings.CumpilationIntegrationTip>
+  <NMM.Settings.CumpilationIntegrationTip>让 NMM 注意到可见的 Cumpilation 体液覆盖，添加可选社交反应，并在小人状态中显示。不改动 Cumpilation 的体液或想法。</NMM.Settings.CumpilationIntegrationTip>
   <!--EN: Developer options-->
-  <NMM.Settings.DeveloperOptions>Developer options</NMM.Settings.DeveloperOptions>
+  <NMM.Settings.DeveloperOptions>开发者选项</NMM.Settings.DeveloperOptions>
   <!--EN: Disable futa/trap menus-->
-  <NMM.Settings.DisableFutaTrapMenus>Disable futa/trap menus</NMM.Settings.DisableFutaTrapMenus>
+  <NMM.Settings.DisableFutaTrapMenus>禁用扶她/伪娘菜单</NMM.Settings.DisableFutaTrapMenus>
   <!--EN: Disable Nudity Tab-->
-  <NMM.Settings.DisableNudityTab>Disable Nudity Tab</NMM.Settings.DisableNudityTab>
+  <NMM.Settings.DisableNudityTab>禁用裸体选项卡</NMM.Settings.DisableNudityTab>
   <!--EN: Drunk Stripping-->
-  <NMM.Settings.DrunkStripping>Drunk Stripping</NMM.Settings.DrunkStripping>
+  <NMM.Settings.DrunkStripping>醉酒脱衣</NMM.Settings.DrunkStripping>
   <!--EN: Extra Prude Behaviors (more covering)-->
-  <NMM.Settings.ExtraPrudeBehaviors>Extra Prude Behaviors (more covering)</NMM.Settings.ExtraPrudeBehaviors>
+  <NMM.Settings.ExtraPrudeBehaviors>额外矜持行为（更多遮挡）</NMM.Settings.ExtraPrudeBehaviors>
   <!--EN: History Debug Messages-->
-  <NMM.Settings.HistoryDebug>History Debug Messages</NMM.Settings.HistoryDebug>
+  <NMM.Settings.HistoryDebug>历史记录调试信息</NMM.Settings.HistoryDebug>
   <!--EN: Ignore family-->
-  <NMM.Settings.IgnoreFamily>Ignore family</NMM.Settings.IgnoreFamily>
+  <NMM.Settings.IgnoreFamily>忽略家人</NMM.Settings.IgnoreFamily>
   <!--EN: Interaction Debug Messages-->
-  <NMM.Settings.InteractionDebug>Interaction Debug Messages</NMM.Settings.InteractionDebug>
+  <NMM.Settings.InteractionDebug>互动调试信息</NMM.Settings.InteractionDebug>
   <!--EN: Melee attacks can strip-->
-  <NMM.Settings.MeleeStrip>Melee attacks can strip</NMM.Settings.MeleeStrip>
+  <NMM.Settings.MeleeStrip>近战攻击可扒衣</NMM.Settings.MeleeStrip>
   <!--EN: Melee strip chance: {0}-->
-  <NMM.Settings.MeleeStripChance>Melee strip chance: {0}</NMM.Settings.MeleeStripChance>
+  <NMM.Settings.MeleeStripChance>近战扒衣几率：{0}</NMM.Settings.MeleeStripChance>
   <!--EN: Melee Strip Debug Messages-->
-  <NMM.Settings.MeleeStripDebug>Melee Strip Debug Messages</NMM.Settings.MeleeStripDebug>
+  <NMM.Settings.MeleeStripDebug>近战扒衣调试信息</NMM.Settings.MeleeStripDebug>
   <!--EN: MessageDef test [DEBUG]-->
-  <NMM.Settings.MessageDefTest>MessageDef test [DEBUG]</NMM.Settings.MessageDefTest>
+  <NMM.Settings.MessageDefTest>MessageDef 测试 [DEBUG]</NMM.Settings.MessageDefTest>
   <!--EN: Nip Slip Debug Messages-->
-  <NMM.Settings.NipSlipDebug>Nip Slip Debug Messages</NMM.Settings.NipSlipDebug>
+  <NMM.Settings.NipSlipDebug>走光调试信息</NMM.Settings.NipSlipDebug>
   <!--EN: Slip Faster [NIP SLIP DEBUG]-->
-  <NMM.Settings.NipSlipFaster>Slip Faster [NIP SLIP DEBUG]</NMM.Settings.NipSlipFaster>
+  <NMM.Settings.NipSlipFaster>更快走光 [走光 DEBUG]</NMM.Settings.NipSlipFaster>
   <!--EN: Never Check [NIP SLIP DEBUG]-->
-  <NMM.Settings.NipSlipNeverCheck>Never Check [NIP SLIP DEBUG]</NMM.Settings.NipSlipNeverCheck>
+  <NMM.Settings.NipSlipNeverCheck>从不检测 [走光 DEBUG]</NMM.Settings.NipSlipNeverCheck>
   <!--EN: Nip Slips-->
-  <NMM.Settings.NipSlips>Nip Slips</NMM.Settings.NipSlips>
+  <NMM.Settings.NipSlips>走光</NMM.Settings.NipSlips>
   <!--EN: Nudity and clothing-->
-  <NMM.Settings.NudityAndClothing>Nudity and clothing</NMM.Settings.NudityAndClothing>
+  <NMM.Settings.NudityAndClothing>裸体与服装</NMM.Settings.NudityAndClothing>
   <!--EN: Observations and integrations-->
-  <NMM.Settings.ObservationsAndIntegrations>Observations and integrations</NMM.Settings.ObservationsAndIntegrations>
+  <NMM.Settings.ObservationsAndIntegrations>观察与整合</NMM.Settings.ObservationsAndIntegrations>
   <!--EN: Outdoor observation range: {0} tiles-->
-  <NMM.Settings.OutdoorObservationRange>Outdoor observation range: {0} tiles</NMM.Settings.OutdoorObservationRange>
+  <NMM.Settings.OutdoorObservationRange>室外观察范围：{0} 格</NMM.Settings.OutdoorObservationRange>
   <!--EN: Pawn tab-->
-  <NMM.Settings.PawnTab>Pawn tab</NMM.Settings.PawnTab>
+  <NMM.Settings.PawnTab>小人选项卡</NMM.Settings.PawnTab>
   <!--EN: Reserved for the readable full redesign; it currently uses the vanilla layout.-->
-  <NMM.Settings.PawnTabEnhancedDescription>Reserved for the readable full redesign; it currently uses the vanilla layout.</NMM.Settings.PawnTabEnhancedDescription>
+  <NMM.Settings.PawnTabEnhancedDescription>预留给可读性全面改版；当前仍使用原版布局。</NMM.Settings.PawnTabEnhancedDescription>
   <!--EN: Style: Enhanced (in development)-->
-  <NMM.Settings.PawnTabStyleEnhanced>Style: Enhanced (in development)</NMM.Settings.PawnTabStyleEnhanced>
+  <NMM.Settings.PawnTabStyleEnhanced>样式：增强版（开发中）</NMM.Settings.PawnTabStyleEnhanced>
   <!--EN: Style: Vanilla (NMM + Opinions)-->
-  <NMM.Settings.PawnTabStyleVanilla>Style: Vanilla (NMM + Opinions)</NMM.Settings.PawnTabStyleVanilla>
+  <NMM.Settings.PawnTabStyleVanilla>样式：原版（NMM + 观感）</NMM.Settings.PawnTabStyleVanilla>
   <!--EN: The established NMM tab with its full Opinions panel.-->
-  <NMM.Settings.PawnTabVanillaDescription>The established NMM tab with its full Opinions panel.</NMM.Settings.PawnTabVanillaDescription>
+  <NMM.Settings.PawnTabVanillaDescription>成熟的 NMM 选项卡，含完整观感面板。</NMM.Settings.PawnTabVanillaDescription>
   <!--EN: Flash effect for prudes-->
-  <NMM.Settings.PrudeFlash>Flash effect for prudes</NMM.Settings.PrudeFlash>
+  <NMM.Settings.PrudeFlash>矜持者闪屏效果</NMM.Settings.PrudeFlash>
   <!--EN: Flash effect more often-->
-  <NMM.Settings.PrudeFlashOften>Flash effect more often</NMM.Settings.PrudeFlashOften>
+  <NMM.Settings.PrudeFlashOften>更频繁的闪屏效果</NMM.Settings.PrudeFlashOften>
   <!--EN: Prudes break faster [DEBUG]-->
-  <NMM.Settings.PrudesBreakFaster>Prudes break faster [DEBUG]</NMM.Settings.PrudesBreakFaster>
+  <NMM.Settings.PrudesBreakFaster>矜持者更快崩溃 [DEBUG]</NMM.Settings.PrudesBreakFaster>
   <!--EN: Observe non-colony pawns-->
-  <NMM.Settings.ScanAllMapPawns>Observe non-colony pawns</NMM.Settings.ScanAllMapPawns>
+  <NMM.Settings.ScanAllMapPawns>观察非殖民地小人</NMM.Settings.ScanAllMapPawns>
   <!--EN: When enabled, observations include eligible visitors, caravan members, and other humanlike pawns on the map. Disable to scan only free colonists and prisoners.-->
-  <NMM.Settings.ScanAllMapPawnsTip>When enabled, observations include eligible visitors, caravan members, and other humanlike pawns on the map. Disable to scan only free colonists and prisoners.</NMM.Settings.ScanAllMapPawnsTip>
+  <NMM.Settings.ScanAllMapPawnsTip>启用后，观察包括符合条件的访客、远行队成员及地图上其他类人小人。禁用则仅扫描自由殖民者与囚犯。</NMM.Settings.ScanAllMapPawnsTip>
   <!--EN: Show Hands-->
-  <NMM.Settings.ShowHands>Show Hands</NMM.Settings.ShowHands>
+  <NMM.Settings.ShowHands>显示双手</NMM.Settings.ShowHands>
   <!--EN: Show nudity observation messages-->
-  <NMM.Settings.ShowObservationMessages>Show nudity observation messages</NMM.Settings.ShowObservationMessages>
+  <NMM.Settings.ShowObservationMessages>显示裸体观察消息</NMM.Settings.ShowObservationMessages>
   <!--EN: Off by default: individual observation messages are very noisy in larger colonies.-->
-  <NMM.Settings.ShowObservationMessagesTip>Off by default: individual observation messages are very noisy in larger colonies.</NMM.Settings.ShowObservationMessagesTip>
+  <NMM.Settings.ShowObservationMessagesTip>默认关闭：大型殖民地中单条观察消息过于嘈杂。</NMM.Settings.ShowObservationMessagesTip>
   <!--EN: DBH sauna/swimming/hottub is naked-->
-  <NMM.Settings.SwimNaked>DBH sauna/swimming/hottub is naked</NMM.Settings.SwimNaked>
+  <NMM.Settings.SwimNaked>DBH 桑拿/游泳/热水浴缸视为裸体</NMM.Settings.SwimNaked>
   <!--EN: Use RJW Quirks for exhibitionism and voyeurism-->
-  <NMM.Settings.UseRjwQuirks>Use RJW Quirks for exhibitionism and voyeurism</NMM.Settings.UseRjwQuirks>
+  <NMM.Settings.UseRjwQuirks>用 RJW Quirks 判定暴露狂与窥淫</NMM.Settings.UseRjwQuirks>
   <!--EN: Recognizes RJW Quirks' Exhibitionist quirk and Privacy Please's Voyeur quirk as alternatives to NMM's matching traits. Existing NMM traits always remain valid.-->
-  <NMM.Settings.UseRjwQuirksTip>Recognizes RJW Quirks' Exhibitionist quirk and Privacy Please's Voyeur quirk as alternatives to NMM's matching traits. Existing NMM traits always remain valid.</NMM.Settings.UseRjwQuirksTip>
+  <NMM.Settings.UseRjwQuirksTip>将 RJW Quirks 的暴露狂怪癖与 Privacy Please 的窥淫怪癖视为 NMM 对应特性的替代。已有 NMM 特性始终有效。</NMM.Settings.UseRjwQuirksTip>
   <!--EN: Wet Shirt Debug Messages-->
-  <NMM.Settings.WetShirtDebug>Wet Shirt Debug Messages</NMM.Settings.WetShirtDebug>
+  <NMM.Settings.WetShirtDebug>湿身衬衫调试信息</NMM.Settings.WetShirtDebug>
   <!--EN: Wet Shirts-->
-  <NMM.Settings.WetShirts>Wet Shirts</NMM.Settings.WetShirts>
+  <NMM.Settings.WetShirts>湿身衬衫</NMM.Settings.WetShirts>
 </LanguageData>
