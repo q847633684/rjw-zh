@@ -15,9 +15,6 @@
 		<li IfModActive="vegapnk.cumpilation" IfModNotActive="winderig.processor">1.6/Cumpilation/1.6/Mods/Not-Semen-Processor</li>
 		<!-- RJW 拉伸 -->
 		<li IfModActive="eltoro.stretching">1.6/rjw-elt-stretching</li>
-		<!-- 裸露更重要（含 Combined Edition 合并的 opinions）-->
-		<li IfModActive="dord.nuditymattersmore">1.6/nudity-matters-more</li>
-		<li IfModActive="dord.nuditymattersmore">1.6/nudity-matters-more-opinions/Common</li>
 		<!-- RJW FB -->
 		<li IfModActive="rjw.fb">1.6/rjw-fb</li>
 		<!-- RJW FC -->
@@ -103,8 +100,6 @@
 		<li IfModActive="Ludeon.rimworld.Ideology">1.6/Cumpilation/1.6/Mods/Ideology</li>
 		<li IfModActive="vegapnk.cumpilation" IfModNotActive="winderig.processor">1.6/Cumpilation/1.6/Mods/Not-Semen-Processor</li>
 		<li IfModActive="eltoro.stretching">1.6/rjw-elt-stretching</li>
-		<li IfModActive="dord.nuditymattersmore">1.6/nudity-matters-more</li>
-		<li IfModActive="dord.nuditymattersmore">1.6/nudity-matters-more-opinions/Common</li>
 		<li IfModActive="rjw.fb">1.6/rjw-fb</li>
 		<li IfModActive="rjw.fc">1.6/rjw-fc</li>
 		<li IfModActive="ed86.rjwinsects">1.6/rjw-insects</li>

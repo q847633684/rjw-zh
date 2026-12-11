@@ -89,21 +89,21 @@
   <!--EN: Enables the "Explain Attraction" float menu on RMB.-->
   <DebugAttraction_desc>启用右键菜单上的“景点介绍”浮动菜单。</DebugAttraction_desc>
   <!--EN: Debug log interaction info-->
-  <DebugInteraction>收集互动的Debug日志信息</DebugInteraction>
+  <DebugInteraction>记录互动调试日志</DebugInteraction>
   <!--EN: Verbose mode for the interaction module.-->
   <DebugInteraction_desc>互动模块的详细模式。</DebugInteraction_desc>
   <!--EN: Debug log hookup search info-->
-  <DebugLogJoinInBed>收集爬床的Debug日志信息</DebugLogJoinInBed>
+  <DebugLogJoinInBed>记录约炮检索调试日志</DebugLogJoinInBed>
   <!--EN: Enables some very spamming debug logs to help find bugs in JoinInBed operations. \nOnly devs (or someone helping them find a bug) should enable this.-->
-  <DebugLogJoinInBed_desc>启用一些垃圾的Debug日志，以帮助查找爬床中的错误。只有开发人员（或帮助他们找到bug的人）才应该启用此功能。</DebugLogJoinInBed_desc>
+  <DebugLogJoinInBed_desc>启用大量刷屏的调试日志，用于排查约炮/爬床逻辑中的错误。\n仅限开发者或协助排查漏洞的人员启用。</DebugLogJoinInBed_desc>
   <!--EN: Debug log nymph info-->
-  <DebugNymph>收集流莺的Debug日志信息</DebugNymph>
+  <DebugNymph>记录流莺调试日志</DebugNymph>
   <!--EN: Verbose mode for the nymph module.-->
   <DebugNymph_desc>流莺模块的详细模式。</DebugNymph_desc>
   <!--EN: Debug log rape info-->
-  <DebugRape>收集强奸的Debug日志信息</DebugRape>
+  <DebugRape>记录强奸调试日志</DebugRape>
   <!--EN: Enables some very spamming debug logs to help find bugs in rape operations.\nOnly devs (or someone helping them find a bug) should enable this.-->
-  <DebugRape_desc>启用一些非常多的垃圾Debug日志，以帮助查找强奸操作中的错误。只有开发人员（或帮助他们发现bug的人）才应该启用此功能。</DebugRape_desc>
+  <DebugRape_desc>启用大量刷屏的调试日志，用于排查强奸逻辑中的错误。\n仅限开发者或协助排查漏洞的人员启用。</DebugRape_desc>
   <!--EN: Detected-->
   <DebugSupportedModsDetected_name>已检测到</DebugSupportedModsDetected_name>
   <!--EN: Not found-->
@@ -387,7 +387,7 @@
   <!--EN: Controls how sexual characteristics added by RJW are displayed.-->
   <RJW_ShowParts_desc>控制 RJW 添加的性特征如何显示。</RJW_ShowParts_desc>
   <!--EN: Show RJW designations-->
-  <RJW_designation_box>显示RJWmod的按钮</RJW_designation_box>
+  <RJW_designation_box>显示 RJW 指令按钮</RJW_designation_box>
   <!--EN: Toggles showing RJW group of buttons in the pawn control GUI.-->
   <RJW_designation_box_desc>是否在小人控制GUI上显示RJW的按钮。</RJW_designation_box_desc>
   <!--EN: Female infertility age (animals)-->
@@ -643,7 +643,7 @@
   <!--EN: Visitors are allowed to rape comfort pawns.-->
   <VisitorsCanCP_desc>访客可以强奸泄欲囚犯。</VisitorsCanCP_desc>
   <!--EN: EXPERIMENTAL - DO NOT REPORT BUGS IF THIS IS ENABLED. \n\nNo rules for sex. Most limiting requirements are turned off. Enjoy the wildest side of Rimworld.-->
-  <WildMode_desc>实验-如果启用此选项，则不报告错误！所有的限制与前提条件都不复存在！享受最狂野的RimWorld吧！</WildMode_desc>
+  <WildMode_desc>实验性功能——若启用此项请勿反馈报错！\n\n取消性行为规则，移除绝大多数限制与前置条件。尽情享受最狂野的边缘世界吧！</WildMode_desc>
   <!--EN: Wild mode-->
   <WildMode_name>狂野模式</WildMode_name>
   <!--EN: % of life expectancy-->
@@ -679,7 +679,7 @@
   <!--EN: Double-penetration-->
   <double_penetration>双洞齐插频率</double_penetration>
   <!--EN: Frequency of double-penetration, simultaneous anal and vaginal. Requires a multi-penis, such as a hemipenis. Note that this frequency is further adjusted by factors such as available orifices, etc.\n\nValid range: 1 - 300\nDefault:60-->
-  <double_penetration_desc>调节双洞齐飞的频率，同时需要肛门和阴道。需要多根阴茎，如半阴茎（详见wiki-Hemipenis）注意，此频率受其他因素影响，如：洞洞是否可用等。有效范围：1-200。默认：60。</double_penetration_desc>
+  <double_penetration_desc>调节双洞齐飞（同时插入肛门与阴道）的频率。需要多根阴茎（如半阴茎）。注意，实际频率受可用部位等因素影响。\n有效范围：1–200\n默认：60</double_penetration_desc>
   <!--EN: Egg pregnancy duration modifier.-->
   <egg_pregnancy_duration>虫卵妊娠持续时间调整</egg_pregnancy_duration>
   <!--EN: Bigger -&gt; Longer.-->
@@ -815,7 +815,7 @@
   <!--EN: Phantasy pregnancy-->
   <phantasy_pregnancy>加速成长</phantasy_pregnancy>
   <!--EN: World is filled with wicked nanomachines that accelerate children growth until they reach reproductive lifestage.\n\nHas no effect on non humans and non reproductive races.\n\nLikely doesn't work with other pregnancy mods.-->
-  <phantasy_pregnancy_desc>世界上到处都是邪恶的纳米机器人，它们可以加速儿童的成长，直到他们发育完善。对非人类和非生殖种族没有影响。可能不适用于其他妊娠MODs。</phantasy_pregnancy_desc>
+  <phantasy_pregnancy_desc>世界上充满了邪恶的纳米机械，会加速幼年体成长直至进入可生育阶段。对非人类及无生殖能力种族无效，且可能与其他妊娠模组不兼容。</phantasy_pregnancy_desc>
   <!--EN: Enable rape-->
   <rape_enabled>启用强奸</rape_enabled>
   <!--EN: See what you like? Take it by force, you can make a hat out of it later.-->
@@ -835,7 +835,7 @@
   <!--EN: Legacy Sex age limiters-->
   <sex_age_legacymode>统一不同种族的性交年龄</sex_age_legacymode>
   <!--EN: Legacy age limiters for Humanlike Pawns, pretty much broken for races with non human life expectancy, but ppl want this back so whatever.\n When disabled uses race reproductive lifestage as teen, and pawn growth (100%) as adult.-->
-  <sex_age_legacymode_desc>传统的人类的年龄限制，对于非人类预期寿命的种族来说几乎已经失效了，但ppl希望这一切都能恢复。</sex_age_legacymode_desc>
+  <sex_age_legacymode_desc>旧版类人角色年龄限制逻辑，对非人类寿命长度的种族几乎已失效，但应玩家要求保留了该选项。</sex_age_legacymode_desc>
   <!--EN: 0% for no decay.\n1000000% for Rapeturnus Planet. Recommended range: 50% to 200%.-->
   <sexneed_decay_rate_desc>0%表示无衰减。\n1000000%将使这个星球都狂暴。建议范围：50%至200%。</sexneed_decay_rate_desc>
   <!--EN: Sex need decay rate (%)-->
