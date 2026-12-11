@@ -151,7 +151,7 @@
   <!--EN: add a humanoid testicle-->
   <AddHumanoidTesticles.label>正在添加人形 睾丸</AddHumanoidTesticles.label>
   <!--EN: Add an insect egg sac to the patient without taking out any organ they have. It does the job of a womb (the eggs of the patient are kept in it).-->
-  <AddInsectEggSac.description>Add an insect egg sac to the patient without taking out any organ they have. It does the job of a womb (the eggs of the patient are kept in it).</AddInsectEggSac.description>
+  <AddInsectEggSac.description>在不摘除患者任何现有器官的情况下为其植入一个昆虫育卵囊。它能承担子宫的功能（用于存放患者的卵）。</AddInsectEggSac.description>
   <!--EN: Adding an insect egg sac.-->
   <AddInsectEggSac.jobString>正在添加虫卵囊。</AddInsectEggSac.jobString>
   <!--EN: add an insect egg sac-->

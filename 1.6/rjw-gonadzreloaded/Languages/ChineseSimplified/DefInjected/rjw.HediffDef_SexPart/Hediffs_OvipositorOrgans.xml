@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: A vast, glistening sac behind the ovipositor of a broodmother queen, supercharged by the essence of a real hive queen. It makes and holds far more eggs than a plain broodmother sack, and replaces it.-->
-  <BroodmotherQueenBroodsac.description>A vast, glistening sac behind the ovipositor of a broodmother queen, supercharged by the essence of a real hive queen. It makes and holds far more eggs than a plain broodmother sack, and replaces it.</BroodmotherQueenBroodsac.description>
+  <BroodmotherQueenBroodsac.description>位于育母虫后产卵器后方、泛着微光的巨大囊袋，受真正虫后精华的强化，其产卵与储卵能力远超普通育母囊袋，并会取而代之。</BroodmotherQueenBroodsac.description>
   <!--EN: broodmother queen broodsac-->
   <BroodmotherQueenBroodsac.label>broodmother queen 育囊</BroodmotherQueenBroodsac.label>
   <!--EN: a broodmother queen broodsac-->
@@ -41,7 +41,7 @@
   <!--EN: Monolithic-->
   <BroodmotherQueenBroodsac.stages.9.label>单体</BroodmotherQueenBroodsac.stages.9.label>
   <!--EN: The ovarioles behind the ovipositor of a insect: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
-  <GenericOvarioles.description>The ovarioles behind the ovipositor of a insect: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</GenericOvarioles.description>
+  <GenericOvarioles.description>昆虫产卵器后方的卵巢管：即制造虫卵的卵管。体积越大，产卵速度越快。</GenericOvarioles.description>
   <!--EN: insect ovarioles-->
   <GenericOvarioles.label>虫类 产卵器卵巢管</GenericOvarioles.label>
   <!--EN: a set of insect ovarioles-->
@@ -121,7 +121,7 @@
   <!--EN: Monolithic-->
   <GenericTestioles.stages.9.label>单体</GenericTestioles.stages.9.label>
   <!--EN: The ovarioles behind the ovipositor of a hive queen: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
-  <HiveQueenOvarioles.description>The ovarioles behind the ovipositor of a hive queen: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</HiveQueenOvarioles.description>
+  <HiveQueenOvarioles.description>虫后产卵器后方的卵巢管：即制造虫卵的卵管。体积越大，产卵速度越快。</HiveQueenOvarioles.description>
   <!--EN: hive queen ovarioles-->
   <HiveQueenOvarioles.label>虫后 产卵器卵巢管</HiveQueenOvarioles.label>
   <!--EN: a set of hive queen ovarioles-->
@@ -201,7 +201,7 @@
   <!--EN: Monolithic-->
   <InsectAuxiliaryBroodsac.stages.9.label>单体</InsectAuxiliaryBroodsac.stages.9.label>
   <!--EN: A bloated, glistening sac behind the ovipositor of a hive queen, where eggs are made and stored until the body lays them. It replaces the ovaries.-->
-  <InsectBroodmotherSack.description>A bloated, glistening sac behind the ovipositor of a hive queen, where eggs are made and stored until the body lays them. It replaces the ovaries.</InsectBroodmotherSack.description>
+  <InsectBroodmotherSack.description>位于虫后产卵器后方、鼓胀而泛着微光的囊袋，用于制造并储存虫卵直至产出，会替代原有的卵巢。</InsectBroodmotherSack.description>
   <!--EN: insect broodmother sack-->
   <InsectBroodmotherSack.label>昆虫育母囊</InsectBroodmotherSack.label>
   <!--EN: an insect broodmother sack-->
@@ -241,7 +241,7 @@
   <!--EN: Monolithic-->
   <InsectBroodmotherSack.stages.9.label>单体</InsectBroodmotherSack.stages.9.label>
   <!--EN: The ovarioles behind the ovipositor of a locust: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
-  <LocustOvarioles.description>The ovarioles behind the ovipositor of a locust: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</LocustOvarioles.description>
+  <LocustOvarioles.description>飞蝗产卵器后方的卵巢管：即制造虫卵的卵管。体积越大，产卵速度越快。</LocustOvarioles.description>
   <!--EN: locust ovarioles-->
   <LocustOvarioles.label>蝗虫 产卵器卵巢管</LocustOvarioles.label>
   <!--EN: a set of locust ovarioles-->
@@ -321,7 +321,7 @@
   <!--EN: Monolithic-->
   <LocustTestioles.stages.9.label>单体</LocustTestioles.stages.9.label>
   <!--EN: The ovarioles behind the ovipositor of a megascarab: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
-  <MegascarabOvarioles.description>The ovarioles behind the ovipositor of a megascarab: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</MegascarabOvarioles.description>
+  <MegascarabOvarioles.description>巨型圣甲虫产卵器后方的卵巢管：即制造虫卵的卵管。体积越大，产卵速度越快。</MegascarabOvarioles.description>
   <!--EN: megascarab ovarioles-->
   <MegascarabOvarioles.label>巨型甲虫 产卵器卵巢管</MegascarabOvarioles.label>
   <!--EN: a set of megascarab ovarioles-->
@@ -401,7 +401,7 @@
   <!--EN: Monolithic-->
   <MegascarabTestioles.stages.9.label>单体</MegascarabTestioles.stages.9.label>
   <!--EN: The ovarioles behind the ovipositor of a megaspider: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
-  <MegaspiderOvarioles.description>The ovarioles behind the ovipositor of a megaspider: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</MegaspiderOvarioles.description>
+  <MegaspiderOvarioles.description>巨型蜘蛛产卵器后方的卵巢管：即制造虫卵的卵管。体积越大，产卵速度越快。</MegaspiderOvarioles.description>
   <!--EN: megaspider ovarioles-->
   <MegaspiderOvarioles.label>巨蛛 产卵器卵巢管</MegaspiderOvarioles.label>
   <!--EN: a set of megaspider ovarioles-->
@@ -561,7 +561,7 @@
   <!--EN: Monolithic-->
   <PlaceholderOvipositorOrganMale.stages.9.label>单体</PlaceholderOvipositorOrganMale.stages.9.label>
   <!--EN: The ovarioles behind the ovipositor of a spelopede: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.-->
-  <SpelopedeOvarioles.description>The ovarioles behind the ovipositor of a spelopede: the egg tubes where its eggs are made. The bigger they are, the faster eggs are made.</SpelopedeOvarioles.description>
+  <SpelopedeOvarioles.description>洞穴爬虫产卵器后方的卵巢管：即制造虫卵的卵管。体积越大，产卵速度越快。</SpelopedeOvarioles.description>
   <!--EN: spelopede ovarioles-->
   <SpelopedeOvarioles.label>洞穴甲虫 产卵器卵巢管</SpelopedeOvarioles.label>
   <!--EN: a set of spelopede ovarioles-->

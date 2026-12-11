@@ -3,11 +3,11 @@
   <!--EN: Gain Masochist trait-->
   <AddTrait_Masocist>获得受虐狂特性</AddTrait_Masocist>
   <!--EN: Chance to gain masochist trait after being raped, 5% after feeling broken stage.-->
-  <AddTrait_Masocist_desc>精神崩坏（严重崩坏）后获得受虐狂特性。\n\n作弊是小狗！</AddTrait_Masocist_desc>
+  <AddTrait_Masocist_desc>被强奸后有几率获得受虐狂特性，处于精神崩溃（严重崩坏）阶段后概率为 5%。\n\n作弊是小狗！</AddTrait_Masocist_desc>
   <!--EN: Gain Necrophiliac trait-->
   <AddTrait_Necrophiliac>获得恋尸癖特性</AddTrait_Necrophiliac>
   <!--EN: Chance to gain necrophiliac trait after 10 sex acts, &gt;50% of which with corpses.-->
-  <AddTrait_Necrophiliac_desc>亵渎10次尸体后有50%的几率获得恋尸癖特性。\n\n作弊是小狗！</AddTrait_Necrophiliac_desc>
+  <AddTrait_Necrophiliac_desc>累计进行 10 次性行为且其中超过 50% 的对象为尸体后，有几率获得恋尸癖特性。\n\n作弊是小狗！</AddTrait_Necrophiliac_desc>
   <!--EN: Gain Nerves trait-->
   <AddTrait_Nerves>获得意志动荡特性</AddTrait_Nerves>
   <!--EN: Gain nerves trait after being raped.-->
@@ -15,15 +15,15 @@
   <!--EN: Gain Hypersexual trait-->
   <AddTrait_Nymphomaniac>获得性爱成瘾特性</AddTrait_Nymphomaniac>
   <!--EN: Chance to gain hypersexual trait after 10 sex acts, while under HumpShroom addiction.-->
-  <AddTrait_Nymphomaniac_desc>驼峰菇成瘾后获得性爱成瘾特性。\n\n作弊是小狗！</AddTrait_Nymphomaniac_desc>
+  <AddTrait_Nymphomaniac_desc>在驼峰菇成瘾状态下累计进行 10 次性行为后，有几率获得性瘾（色情狂）特性。\n\n作弊是小狗！</AddTrait_Nymphomaniac_desc>
   <!--EN: Gain Rapist trait-->
   <AddTrait_Rapist>获得强奸犯特性</AddTrait_Rapist>
   <!--EN: Chance to gain rapist trait after 10 sex acts, &gt;12% of which are rapes.-->
-  <AddTrait_Rapist_desc>强奸10次后有12%的几率获得强奸犯特性。\n\n作弊是小狗！</AddTrait_Rapist_desc>
+  <AddTrait_Rapist_desc>累计进行 10 次性行为且其中超过 12% 为强奸后，有几率获得强奸犯特性。\n\n作弊是小狗！</AddTrait_Rapist_desc>
   <!--EN: Gain Zoophiliac trait-->
   <AddTrait_Zoophiliac>获得恋兽癖特性</AddTrait_Zoophiliac>
   <!--EN: Chance to gain zoophiliac trait after 10 sex acts, &gt;50% of which with animals.-->
-  <AddTrait_Zoophiliac_desc>兽交10次后有50%的几率获得恋兽癖特性。\n\n作弊是小狗！</AddTrait_Zoophiliac_desc>
+  <AddTrait_Zoophiliac_desc>累计进行 10 次性行为且其中超过 50% 的对象为动物后，有几率获得恋兽癖特性。\n\n作弊是小狗！</AddTrait_Zoophiliac_desc>
   <!--EN: Allow youth sex-->
   <AllowYouthSex>允许青春期性行为</AllowYouthSex>
   <!--EN: Allow sex between humanlikes that are in reproductive lifestage but their growth havent reached 100%.-->
@@ -31,7 +31,7 @@
   <!--EN: RMB DeepTalk-->
   <Allow_RMB_DeepTalk>右键深度对话</Allow_RMB_DeepTalk>
   <!--EN: Allows RMB-Social-DeepTalk interaction (+12 relations).-->
-  <Allow_RMB_DeepTalk_desc>允许鼠标右键手动深度对话互动（+12种对话选项）。\n\n作弊是小狗！</Allow_RMB_DeepTalk_desc>
+  <Allow_RMB_DeepTalk_desc>允许右键菜单触发深度交谈互动（关系 +12）。\n\n作弊是小狗！</Allow_RMB_DeepTalk_desc>
   <!--EN: All-->
   <AllowedSex.All>全部</AllowedSex.All>
   <!--EN: Gay-->
@@ -215,7 +215,7 @@
   <!--EN: Interspecies impregnation modifier (%)-->
   <InterspeciesImpregnantionModifier>跨种族受孕修正（%）</InterspeciesImpregnantionModifier>
   <!--EN: Interspecies impregnation modifier in percent. At 20% this cuts the normal chance to fifth of same-species, and so on.\n\nValid range: 0 - 100%-->
-  <InterspeciesImpregnantionModifier_desc>跨种族受孕修正百分比。在20%的情况下，这将使跨种族受孕率降至20%，以此类推。有效范围：0-100%。</InterspeciesImpregnantionModifier_desc>
+  <InterspeciesImpregnantionModifier_desc>跨种族受孕修正百分比。设为 20% 时会将正常受孕几率降至五分之一，以此类推。有效范围：0–100%。</InterspeciesImpregnantionModifier_desc>
   <!--EN: Equal to same-species.-->
   <InterspeciesMaximum>同物种间平等。</InterspeciesMaximum>
   <!--EN: Enable traps-->
@@ -271,7 +271,7 @@
   <!--EN: Governs Humanlike-Animal pregnancies.\n\n left - born babies will be of beast race. \n\n right - born babies will be of humanlike race. \n\nValid range: 0 - 100%-->
   <OffspringIsHuman2_desc>管理类人和动物怀孕。向左生婴儿将是动物种族。向右出生的婴儿将是类人种族。</OffspringIsHuman2_desc>
   <!--EN: Governs Animal-Animal pregnancies.\n100% means born babies will be of "mother" race. \nAt 0% means born babies will be of "father" race.\n\nValid range: 0 - 100%-->
-  <OffspringIsHuman_desc>管理类人和动物怀孕。100%意味着出生的婴儿将是“母亲”种族。0%意味着出生的婴儿将是“父亲”种族。有效范围：0-100%。</OffspringIsHuman_desc>
+  <OffspringIsHuman_desc>控制动物与动物之间的怀孕后代种族。100% 表示出生幼崽为“母亲”种族，0% 表示为“父亲”种族。有效范围：0–100%。</OffspringIsHuman_desc>
   <!--EN: Humanlike DNA inheritance-->
   <OffspringLookLikeTheirMother>类人DNA遗传</OffspringLookLikeTheirMother>
   <!--EN: Governs humanlike pregnancies. \n100% means born babies will be of mothers race. \nAt 0% means born babies will be of father race.\n\nValid range: 0 - 100%-->
@@ -509,7 +509,7 @@
   <!--EN: Hookup minimum attraction-->
   <SettingMinimumFuckabilityToHookup>爬床的最小性能力</SettingMinimumFuckabilityToHookup>
   <!--EN: Controls how attractive (RJW) both pawns must be other to consider a hookup.\n Default is 10%.-->
-  <SettingMinimumFuckabilityToHookup_desc>控制两个小人的吸引力（RJW）两个小人必须作其他考虑才能爬床。默认值为10%</SettingMinimumFuckabilityToHookup_desc>
+  <SettingMinimumFuckabilityToHookup_desc>控制双方在考虑约炮/滥交时，彼此必须达到的最低性吸引力（RJW）。\n默认值为 10%</SettingMinimumFuckabilityToHookup_desc>
   <!--EN: Hookup minimum opinion-->
   <SettingMinimumRelationshipToHookup>爬床的最低限度的好感</SettingMinimumRelationshipToHookup>
   <!--EN: Controls minimum pawns opinion for each other to consider a hookup.\n Default is 20.\n Nymphomaniac &gt; 0.-->

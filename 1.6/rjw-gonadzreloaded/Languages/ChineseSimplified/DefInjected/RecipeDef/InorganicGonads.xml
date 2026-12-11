@@ -13,25 +13,25 @@
   <!--EN: carve wooden testicles-->
   <CraftWoodTesticles.label>carve 木制 睾丸</CraftWoodTesticles.label>
   <!--EN: Replace the patient's ovaries with archotech ovaries. The old ones are taken out and handed back. To keep them, use the add operation.-->
-  <InstallArchotechOvaries.description>Replace the patient's ovaries with archotech ovaries. The old ones are taken out and handed back. To keep them, use the add operation.</InstallArchotechOvaries.description>
+  <InstallArchotechOvaries.description>将患者的卵巢替换为远古超智卵巢。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallArchotechOvaries.description>
   <!--EN: Installing archotech ovaries.-->
   <InstallArchotechOvaries.jobString>正在安装超凡卵巢。</InstallArchotechOvaries.jobString>
   <!--EN: install archotech ovaries-->
   <InstallArchotechOvaries.label>安装超凡卵巢</InstallArchotechOvaries.label>
   <!--EN: Replace the patient's testicles with archotech testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
-  <InstallArchotechTesticles.description>Replace the patient's testicles with archotech testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallArchotechTesticles.description>
+  <InstallArchotechTesticles.description>将患者的睾丸替换为远古超智睾丸。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallArchotechTesticles.description>
   <!--EN: Installing archotech testicles.-->
   <InstallArchotechTesticles.jobString>Installing 超凡 睾丸。</InstallArchotechTesticles.jobString>
   <!--EN: install archotech testicles-->
   <InstallArchotechTesticles.label>install 超凡 睾丸</InstallArchotechTesticles.label>
   <!--EN: Replace the patient's testicles with steel testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
-  <InstallSteelTesticles.description>Replace the patient's testicles with steel testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallSteelTesticles.description>
+  <InstallSteelTesticles.description>将患者的睾丸替换为钢铁睾丸。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallSteelTesticles.description>
   <!--EN: Installing steel testicles.-->
   <InstallSteelTesticles.jobString>Installing 钢制 睾丸。</InstallSteelTesticles.jobString>
   <!--EN: install steel testicles-->
   <InstallSteelTesticles.label>install 钢制 睾丸</InstallSteelTesticles.label>
   <!--EN: Replace the patient's testicles with wooden testicles. The old ones are taken out and handed back. To keep them, use the add operation.-->
-  <InstallWoodTesticles.description>Replace the patient's testicles with wooden testicles. The old ones are taken out and handed back. To keep them, use the add operation.</InstallWoodTesticles.description>
+  <InstallWoodTesticles.description>将患者的睾丸替换为木制睾丸。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallWoodTesticles.description>
   <!--EN: Installing wooden testicles.-->
   <InstallWoodTesticles.jobString>Installing 木制 睾丸。</InstallWoodTesticles.jobString>
   <!--EN: install wooden testicles-->

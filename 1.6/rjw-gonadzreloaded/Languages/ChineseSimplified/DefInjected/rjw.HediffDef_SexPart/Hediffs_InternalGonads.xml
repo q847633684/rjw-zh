@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: Testicles located within the body cavity. Protected from external damage and temperature fluctuations. Cannot wear external testicular equipment.-->
-  <GenericInternalTesticles.description>Testicles located within the body cavity. Protected from external damage and temperature fluctuations. Cannot wear external testicular equipment.</GenericInternalTesticles.description>
+  <GenericInternalTesticles.description>位于体腔内部的睾丸。免受外界创伤与温度波动影响，但也无法穿戴外置睾丸器具。</GenericInternalTesticles.description>
   <!--EN: internal testicles-->
   <GenericInternalTesticles.label>internal 睾丸</GenericInternalTesticles.label>
   <!--EN: internal testicles-->

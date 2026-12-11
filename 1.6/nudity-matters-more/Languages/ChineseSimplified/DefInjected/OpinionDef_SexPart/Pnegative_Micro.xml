@@ -916,11 +916,11 @@
     <!--EN: The size of {PAWN_nameShortPossessive} penis is truly alarming. Not in a good way.-->
     <li>{PAWN_nameShortPossessive} 阴茎的大小确实令人震惊。不太好。</li>
     <!--EN: That tiny shaft and those small, shriveled balls on {PAWN_nameShort} are quite the unfortunate sight.-->
-    <li>Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.</li>
+    <li>{PAWN_nameShort}那根细小的肉棒和干瘪的小睾丸，看着实在有点寒碜。</li>
     <!--EN: I hope {PAWN_nameShort} never tries to compare {PAWN_possessive} self. That penis is just sad.-->
     <li>I hope {PAWN_nameShort} never tries to compare {PAWN_possessive} self.那个阴茎真是悲伤。</li>
     <!--EN: {PAWN_nameShortPossessive} penis seemed to recoil from view, a truly timid little thing.-->
-    <li>Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.</li>
+    <li>{PAWN_nameShortPossessive}的阴茎仿佛羞于见人般缩成一团，真是个胆怯的小家伙。</li>
     <!--EN: The lack of any real head or foreskin on {PAWN_nameShortPossessive} tiny penis made it even more pitiful.-->
     <li>{PAWN_nameShortPossessive}小小的阴茎上没有任何真正的头部或包皮，这让它更加可怜。</li>
     <!--EN: I'd be embarrassed if my own looked like {PAWN_nameShortPossessive}. That thing is minuscule.-->
@@ -1218,7 +1218,7 @@
     <!--EN: A truly humble presentation, {PAWN_nameShortPossessive} penis is quite small.-->
     <li>一个真正谦虚的演示，{PAWN_nameShortPossessive} 阴茎非常小。</li>
     <!--EN: I hope {PAWN_nameShort} isn't too bothered by {PAWN_possessive} rather small penis.-->
-    <li>Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.</li>
+    <li>真希望{PAWN_nameShort}不会太在意{PAWN_possessive}那根偏小的阴茎。</li>
     <!--EN: The shaft is very slender, and the head of {PAWN_nameShortPossessive} penis is quite undeveloped.-->
     <li>阴茎非常细长，{PAWN_nameShortPossessive}阴茎的头部相当不发达。</li>
     <!--EN: {PAWN_nameShortPossessive} penis is a minor anatomical detail, rather than a striking feature.-->
