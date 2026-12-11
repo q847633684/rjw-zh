@@ -287,4 +287,16 @@
   <VaginalWeight>阴道性交几率</VaginalWeight>
   <!--EN: Fertility stat: {VALUE}%-->
   <VanillaFertilityImpactor>生育力属性：{VALUE}%</VanillaFertilityImpactor>
+  <!--EN: Quirk gained : {PAWN}-->
+  <LetterLabelGainedQuirkFromSex>获得怪癖：{PAWN}</LetterLabelGainedQuirkFromSex>
+  <!--EN: A sexual experience has caused {PAWN} to gain the {QUIRK} quirk.-->
+  <GainedQuirkFromSex>一次性的经历使{PAWN}获得了“{QUIRK}”怪癖。</GainedQuirkFromSex>
+  <!--EN: Aphrodisiac-assisted overstimulation has permanently rewired {PAWN}'s brain. {PAWN_pronoun} has gained the {QUIRK} quirk.-->
+  <GainedQuirkFromSexRJW_Nymphomaniac>春药带来的过度刺激永久改变了{PAWN}的大脑。{PAWN_pronoun}获得了“{QUIRK}”怪癖。</GainedQuirkFromSexRJW_Nymphomaniac>
+  <!--EN: Quirks and traits gained: {PAWN}-->
+  <LetterLabelGainedMultipleFromSex>获得怪癖与特性：{PAWN}</LetterLabelGainedMultipleFromSex>
+  <!--EN: A powerful sexual experience has caused {PAWN} to gain the following quirks or traits:-->
+  <GainedMultipleFromSex>一次强烈的性经历使{PAWN}获得了以下怪癖或特性：</GainedMultipleFromSex>
+  <!--EN:   - {0}-->
+  <GainedMultipleFromSexListItem>  - {0}</GainedMultipleFromSexListItem>
 </LanguageData>

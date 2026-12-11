@@ -72,4 +72,18 @@
   <SexcardEditDevEntry>RJW：性取向卡片 NG</SexcardEditDevEntry>
   <!--EN: Show sexuality-->
   <SexcardTooltip>显示性取向</SexcardTooltip>
+  <!--EN: Quirks-->
+  <Quirks>怪癖</Quirks>
+  <!--EN: No Quirks, vanilla.-->
+  <NoQuirks>无怪癖，很普通。</NoQuirks>
+  <!--EN: Change-->
+  <ChangeQuirks>修改</ChangeQuirks>
+  <!--EN: Remove all-->
+  <RemoveAllQuirks>全部移除</RemoveAllQuirks>
+  <!--EN: (Debug) Add all-->
+  <DebugAddAllQuirks>（调试）全部添加</DebugAddAllQuirks>
+  <!--EN: Add {0}-->
+  <AddQuirk>添加 {0}</AddQuirk>
+  <!--EN: Remove {0}-->
+  <RemoveQuirk>移除 {0}</RemoveQuirk>
 </LanguageData>
