@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Enabling this causes all limitations and consequences of ideology precepts to be applied.-->
-  <ideology_precept_effects_desc>启用此选项后，文化教条的所有限制和后果都将生效。</ideology_precept_effects_desc>
+  <ideology_precept_effects_desc>启用后，意识形态戒律的所有限制和后果都将生效。</ideology_precept_effects_desc>
   <!--EN: Enable precept effects-->
-  <ideology_precept_effects_title>启用教条效果</ideology_precept_effects_title>
+  <ideology_precept_effects_title>启用戒律效果</ideology_precept_effects_title>
   <!--EN: Role requirements-->
   <roleRequirement_header>角色要求</roleRequirement_header>
   <!--EN: Eligible ages is based on the race's minimum age for sex.-->
@@ -23,5 +23,5 @@
   <!--EN: Child patch-->
   <roleRequirement_notChild_title>儿童补丁</roleRequirement_notChild_title>
   <!--EN: Ideology-->
-  <settings_tabs_ideology>文化</settings_tabs_ideology>
+  <settings_tabs_ideology>意识形态</settings_tabs_ideology>
 </LanguageData>

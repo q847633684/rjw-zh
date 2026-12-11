@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: To marry a child is vile, and only the lowest and most disgusting would suggest it.-->
-  <Marriage_Child_Abhorrent.description>To marry a child is vile, and only the lowest and most disgusting would suggest it.</Marriage_Child_Abhorrent.description>
+  <Marriage_Child_Abhorrent.description>与儿童结婚是可鄙的，只有最低贱和最令人厌恶的人才会建议这样做。</Marriage_Child_Abhorrent.description>
   <!--EN: abhorrent-->
-  <Marriage_Child_Abhorrent.label>abhorrent</Marriage_Child_Abhorrent.label>
+  <Marriage_Child_Abhorrent.label>令人厌恶的</Marriage_Child_Abhorrent.label>
   <!--EN: Marriage is a hallowed institution that transcends age.-->
-  <Marriage_Child_Accepted.description>Marriage is a hallowed institution that transcends age.</Marriage_Child_Accepted.description>
+  <Marriage_Child_Accepted.description>婚姻是一种神圣的制度，超越了年龄的界限。</Marriage_Child_Accepted.description>
   <!--EN: accepted-->
-  <Marriage_Child_Accepted.label>accepted</Marriage_Child_Accepted.label>
+  <Marriage_Child_Accepted.label>可接受</Marriage_Child_Accepted.label>
   <!--EN: The young should not be bound into marriage too soon, except in times of desperation.-->
-  <Marriage_Child_Disapproved.description>The young should not be bound into marriage too soon, except in times of desperation.</Marriage_Child_Disapproved.description>
+  <Marriage_Child_Disapproved.description>年轻人不应该过早地被束缚在婚姻中，除非是在绝望的情况下。</Marriage_Child_Disapproved.description>
   <!--EN: disapproved-->
-  <Marriage_Child_Disapproved.label>disapproved</Marriage_Child_Disapproved.label>
+  <Marriage_Child_Disapproved.label>不赞成</Marriage_Child_Disapproved.label>
   <!--EN: A child brings the blessings of long life and sweet pleasure into a sacred matrimony, uplifting both participants.-->
-  <Marriage_Child_Honorable.description>A child brings the blessings of long life and sweet pleasure into a sacred matrimony, uplifting both participants.</Marriage_Child_Honorable.description>
+  <Marriage_Child_Honorable.description>孩子为神圣的婚姻带来了长寿和甜蜜的快乐，提升了双方。</Marriage_Child_Honorable.description>
   <!--EN: honorable-->
-  <Marriage_Child_Honorable.label>honorable</Marriage_Child_Honorable.label>
+  <Marriage_Child_Honorable.label>值得尊敬</Marriage_Child_Honorable.label>
   <!--EN: Marriage to a child is rightly forbidden. They are too young to consent to such a pact.-->
-  <Marriage_Child_Prohibited.description>Marriage to a child is rightly forbidden. They are too young to consent to such a pact.</Marriage_Child_Prohibited.description>
+  <Marriage_Child_Prohibited.description>与儿童结婚是理所当然的禁止。他们太年轻，无法对这种契约表示同意。</Marriage_Child_Prohibited.description>
   <!--EN: prohibited-->
-  <Marriage_Child_Prohibited.label>prohibited</Marriage_Child_Prohibited.label>
+  <Marriage_Child_Prohibited.label>禁止</Marriage_Child_Prohibited.label>
 </LanguageData>

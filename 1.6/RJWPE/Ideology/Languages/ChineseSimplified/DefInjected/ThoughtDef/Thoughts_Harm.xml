@@ -1,83 +1,83 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: I hurt another child. I drew blood. What is wrong with me?-->
-  <Harm_Child_Abhorrent.stages.0.description>I hurt another child. I drew blood. What is wrong with me?</Harm_Child_Abhorrent.stages.0.description>
+  <Harm_Child_Abhorrent.stages.0.description>我伤害了另一个孩子。我弄得他流血了。我到底怎么了？</Harm_Child_Abhorrent.stages.0.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Abhorrent.stages.0.label>harmed a child</Harm_Child_Abhorrent.stages.0.label>
+  <Harm_Child_Abhorrent.stages.0.label>伤害了孩子</Harm_Child_Abhorrent.stages.0.label>
   <!--EN: I attacked an innocent child. I drew blood. I am a monster.-->
-  <Harm_Child_Abhorrent.stages.1.description>I attacked an innocent child. I drew blood. I am a monster.</Harm_Child_Abhorrent.stages.1.description>
+  <Harm_Child_Abhorrent.stages.1.description>我袭击了一个无辜的孩子。我见血了。我就是个怪物。</Harm_Child_Abhorrent.stages.1.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Abhorrent.stages.1.label>harmed a child</Harm_Child_Abhorrent.stages.1.label>
+  <Harm_Child_Abhorrent.stages.1.label>伤害了孩子</Harm_Child_Abhorrent.stages.1.label>
   <!--EN: I harmed another kid. They started it.-->
-  <Harm_Child_Accepted.stages.0.description>I harmed another kid. They started it.</Harm_Child_Accepted.stages.0.description>
+  <Harm_Child_Accepted.stages.0.description>我伤害了另一个孩子。是他们先挑衅的。</Harm_Child_Accepted.stages.0.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Accepted.stages.0.label>harmed a child</Harm_Child_Accepted.stages.0.label>
+  <Harm_Child_Accepted.stages.0.label>伤害了孩子</Harm_Child_Accepted.stages.0.label>
   <!--EN: I harmed a kid. It had to be done.-->
-  <Harm_Child_Accepted.stages.1.description>I harmed a kid. It had to be done.</Harm_Child_Accepted.stages.1.description>
+  <Harm_Child_Accepted.stages.1.description>我伤害了一个孩子。这是必须的。</Harm_Child_Accepted.stages.1.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Accepted.stages.1.label>harmed a child</Harm_Child_Accepted.stages.1.label>
+  <Harm_Child_Accepted.stages.1.label>伤害了孩子</Harm_Child_Accepted.stages.1.label>
   <!--EN: I have attacked another kid. I'd better keep my head down.-->
-  <Harm_Child_Disapproved.stages.0.description>I have attacked another kid. I'd better keep my head down.</Harm_Child_Disapproved.stages.0.description>
+  <Harm_Child_Disapproved.stages.0.description>我又打了一个孩子。我最好低调点。</Harm_Child_Disapproved.stages.0.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Disapproved.stages.0.label>harmed a child</Harm_Child_Disapproved.stages.0.label>
+  <Harm_Child_Disapproved.stages.0.label>伤害了孩子</Harm_Child_Disapproved.stages.0.label>
   <!--EN: I have attacked a minor. Was that justifiable?-->
-  <Harm_Child_Disapproved.stages.1.description>I have attacked a minor. Was that justifiable?</Harm_Child_Disapproved.stages.1.description>
+  <Harm_Child_Disapproved.stages.1.description>我袭击了一个未成年人。这样做合理吗？</Harm_Child_Disapproved.stages.1.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Disapproved.stages.1.label>harmed a child</Harm_Child_Disapproved.stages.1.label>
+  <Harm_Child_Disapproved.stages.1.label>伤害了孩子</Harm_Child_Disapproved.stages.1.label>
   <!--EN: I really fucked that kid up.-->
-  <Harm_Child_Honorable.stages.0.description>I really fucked that kid up.</Harm_Child_Honorable.stages.0.description>
+  <Harm_Child_Honorable.stages.0.description>我真是彻底毁了那孩子。</Harm_Child_Honorable.stages.0.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Honorable.stages.0.label>harmed a child</Harm_Child_Honorable.stages.0.label>
+  <Harm_Child_Honorable.stages.0.label>伤害了孩子</Harm_Child_Honorable.stages.0.label>
   <!--EN: I really fucked that kid up. It's fun when they are that weak.-->
-  <Harm_Child_Honorable.stages.1.description>I really fucked that kid up. It's fun when they are that weak.</Harm_Child_Honorable.stages.1.description>
+  <Harm_Child_Honorable.stages.1.description>我真是彻底毁了那孩子。他们这么弱的时候，玩起来真过瘾。</Harm_Child_Honorable.stages.1.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Honorable.stages.1.label>harmed a child</Harm_Child_Honorable.stages.1.label>
+  <Harm_Child_Honorable.stages.1.label>伤害了孩子</Harm_Child_Honorable.stages.1.label>
   <!--EN: I saw someone hurting a kid. Someone needs to do something!-->
-  <Harm_Child_Know_Abhorrent.stages.0.description>I saw someone hurting a kid. Someone needs to do something!</Harm_Child_Know_Abhorrent.stages.0.description>
+  <Harm_Child_Know_Abhorrent.stages.0.description>我看到有人伤害了一个孩子。必须有人采取行动！</Harm_Child_Know_Abhorrent.stages.0.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Know_Abhorrent.stages.0.label>harmed a child</Harm_Child_Know_Abhorrent.stages.0.label>
+  <Harm_Child_Know_Abhorrent.stages.0.label>伤害了孩子</Harm_Child_Know_Abhorrent.stages.0.label>
   <!--EN: I have witnessed someone hurting a child. There must be justice or this place must burn.-->
-  <Harm_Child_Know_Abhorrent.stages.1.description>I have witnessed someone hurting a child. There must be justice or this place must burn.</Harm_Child_Know_Abhorrent.stages.1.description>
+  <Harm_Child_Know_Abhorrent.stages.1.description>我目睹了有人伤害了一个孩子。必须有正义或这个地方必须燃烧。</Harm_Child_Know_Abhorrent.stages.1.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Know_Abhorrent.stages.1.label>harmed a child</Harm_Child_Know_Abhorrent.stages.1.label>
+  <Harm_Child_Know_Abhorrent.stages.1.label>伤害了孩子</Harm_Child_Know_Abhorrent.stages.1.label>
   <!--EN: Someone hurt some kid. I had better be careful.-->
-  <Harm_Child_Know_Accepted.stages.0.description>Someone hurt some kid. I had better be careful.</Harm_Child_Know_Accepted.stages.0.description>
+  <Harm_Child_Know_Accepted.stages.0.description>有人伤害了一个孩子。我最好小心点。</Harm_Child_Know_Accepted.stages.0.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Know_Accepted.stages.0.label>harmed a child</Harm_Child_Know_Accepted.stages.0.label>
+  <Harm_Child_Know_Accepted.stages.0.label>伤害了孩子</Harm_Child_Know_Accepted.stages.0.label>
   <!--EN: Someone hurt a kid... I guess they might have had it coming...-->
-  <Harm_Child_Know_Accepted.stages.1.description>Someone hurt a kid... I guess they might have had it coming...</Harm_Child_Know_Accepted.stages.1.description>
+  <Harm_Child_Know_Accepted.stages.1.description>有人伤害了一个孩子……我猜他们可能活该……</Harm_Child_Know_Accepted.stages.1.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Know_Accepted.stages.1.label>harmed a child</Harm_Child_Know_Accepted.stages.1.label>
+  <Harm_Child_Know_Accepted.stages.1.label>伤害了孩子</Harm_Child_Know_Accepted.stages.1.label>
   <!--EN: Someone just hurt a kid. I should say something.-->
-  <Harm_Child_Know_Disapproved.stages.0.description>Someone just hurt a kid. I should say something.</Harm_Child_Know_Disapproved.stages.0.description>
+  <Harm_Child_Know_Disapproved.stages.0.description>有人刚刚伤害了一个孩子。我应该说点什么。</Harm_Child_Know_Disapproved.stages.0.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Know_Disapproved.stages.0.label>harmed a child</Harm_Child_Know_Disapproved.stages.0.label>
+  <Harm_Child_Know_Disapproved.stages.0.label>伤害了孩子</Harm_Child_Know_Disapproved.stages.0.label>
   <!--EN: Someone just harmed a kid. Perhaps I should say something?-->
-  <Harm_Child_Know_Disapproved.stages.1.description>Someone just harmed a kid. Perhaps I should say something?</Harm_Child_Know_Disapproved.stages.1.description>
+  <Harm_Child_Know_Disapproved.stages.1.description>有人刚刚伤害了一个孩子。也许我应该说点什么？</Harm_Child_Know_Disapproved.stages.1.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Know_Disapproved.stages.1.label>harmed a child</Harm_Child_Know_Disapproved.stages.1.label>
+  <Harm_Child_Know_Disapproved.stages.1.label>伤害了孩子</Harm_Child_Know_Disapproved.stages.1.label>
   <!--EN: I just saw someone hurt a kid. They do that for fun around here.-->
-  <Harm_Child_Know_Honorable.stages.0.description>I just saw someone hurt a kid. They do that for fun around here.</Harm_Child_Know_Honorable.stages.0.description>
+  <Harm_Child_Know_Honorable.stages.0.description>我刚刚看到有人伤害了一个孩子。他们这样做是为了好玩。</Harm_Child_Know_Honorable.stages.0.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Know_Honorable.stages.0.label>harmed a child</Harm_Child_Know_Honorable.stages.0.label>
+  <Harm_Child_Know_Honorable.stages.0.label>伤害了孩子</Harm_Child_Know_Honorable.stages.0.label>
   <!--EN: I just saw someone harm a kid. I hope I get my chance to do the same, soon.-->
-  <Harm_Child_Know_Honorable.stages.1.description>I just saw someone harm a kid. I hope I get my chance to do the same, soon.</Harm_Child_Know_Honorable.stages.1.description>
+  <Harm_Child_Know_Honorable.stages.1.description>我刚刚看到有人伤害了一个孩子。我希望我能尽快有机会这样做。</Harm_Child_Know_Honorable.stages.1.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Know_Honorable.stages.1.label>harmed a child</Harm_Child_Know_Honorable.stages.1.label>
+  <Harm_Child_Know_Honorable.stages.1.label>伤害了孩子</Harm_Child_Know_Honorable.stages.1.label>
   <!--EN: Someone has harmed a child. That's against the rules, right?-->
-  <Harm_Child_Know_Prohibited.stages.0.description>Someone has harmed a child. That's against the rules, right?</Harm_Child_Know_Prohibited.stages.0.description>
+  <Harm_Child_Know_Prohibited.stages.0.description>有人伤害了一个孩子。这是违反规则的，对吧？</Harm_Child_Know_Prohibited.stages.0.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Know_Prohibited.stages.0.label>harmed a child</Harm_Child_Know_Prohibited.stages.0.label>
+  <Harm_Child_Know_Prohibited.stages.0.label>伤害了孩子</Harm_Child_Know_Prohibited.stages.0.label>
   <!--EN: Someone has harmed a child. How can that possibly have been justified?-->
-  <Harm_Child_Know_Prohibited.stages.1.description>Someone has harmed a child. How can that possibly have been justified?</Harm_Child_Know_Prohibited.stages.1.description>
+  <Harm_Child_Know_Prohibited.stages.1.description>有人伤害了一个孩子。怎么可能被正当化？</Harm_Child_Know_Prohibited.stages.1.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Know_Prohibited.stages.1.label>harmed a child</Harm_Child_Know_Prohibited.stages.1.label>
+  <Harm_Child_Know_Prohibited.stages.1.label>伤害了孩子</Harm_Child_Know_Prohibited.stages.1.label>
   <!--EN: I have harmed another child. I am in so much trouble.-->
-  <Harm_Child_Prohibited.stages.0.description>I have harmed another child. I am in so much trouble.</Harm_Child_Prohibited.stages.0.description>
+  <Harm_Child_Prohibited.stages.0.description>我伤害了另一个孩子。我陷入了这么多的麻烦。</Harm_Child_Prohibited.stages.0.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Prohibited.stages.0.label>harmed a child</Harm_Child_Prohibited.stages.0.label>
+  <Harm_Child_Prohibited.stages.0.label>伤害了孩子</Harm_Child_Prohibited.stages.0.label>
   <!--EN: I have harmed a child and the blood cannot be washed from my hands.-->
-  <Harm_Child_Prohibited.stages.1.description>I have harmed a child and the blood cannot be washed from my hands.</Harm_Child_Prohibited.stages.1.description>
+  <Harm_Child_Prohibited.stages.1.description>我伤害了一个孩子，血无法从我的手中洗去。</Harm_Child_Prohibited.stages.1.description>
   <!--EN: harmed a child-->
-  <Harm_Child_Prohibited.stages.1.label>harmed a child</Harm_Child_Prohibited.stages.1.label>
+  <Harm_Child_Prohibited.stages.1.label>伤害了孩子</Harm_Child_Prohibited.stages.1.label>
 </LanguageData>

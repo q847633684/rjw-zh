@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Children must be protected. To be violent with a child is an irredeemable act.-->
-  <Harm_Child_Abhorrent.description>Children must be protected. To be violent with a child is an irredeemable act.</Harm_Child_Abhorrent.description>
+  <Harm_Child_Abhorrent.description>必须保护儿童。对儿童施暴是不可挽回的行为。</Harm_Child_Abhorrent.description>
   <!--EN: abhorrent-->
-  <Harm_Child_Abhorrent.label>abhorrent</Harm_Child_Abhorrent.label>
+  <Harm_Child_Abhorrent.label>令人憎恶</Harm_Child_Abhorrent.label>
   <!--EN: A child is just another mouth to feed. Either they are useful or they are not.-->
-  <Harm_Child_Accepted.description>A child is just another mouth to feed. Either they are useful or they are not.</Harm_Child_Accepted.description>
+  <Harm_Child_Accepted.description>孩子只是另一个需要喂饱的嘴。要么有用，要么没用。</Harm_Child_Accepted.description>
   <!--EN: accepted-->
-  <Harm_Child_Accepted.label>accepted</Harm_Child_Accepted.label>
+  <Harm_Child_Accepted.label>可接受</Harm_Child_Accepted.label>
   <!--EN: Only the honorless, the weak, or the desperate resort to harming children.-->
-  <Harm_Child_Disapproved.description>Only the honorless, the weak, or the desperate resort to harming children.</Harm_Child_Disapproved.description>
+  <Harm_Child_Disapproved.description>只有无耻、弱小或绝望的人才会伤害儿童。</Harm_Child_Disapproved.description>
   <!--EN: disapproved-->
-  <Harm_Child_Disapproved.label>disapproved</Harm_Child_Disapproved.label>
+  <Harm_Child_Disapproved.label>不赞成</Harm_Child_Disapproved.label>
   <!--EN: Few are the pleasures deeper than drawing the blood of the innocent.-->
-  <Harm_Child_Honorable.description>Few are the pleasures deeper than drawing the blood of the innocent.</Harm_Child_Honorable.description>
+  <Harm_Child_Honorable.description>很少有比伤害无辜者更令人愉快的乐趣。</Harm_Child_Honorable.description>
   <!--EN: honorable-->
-  <Harm_Child_Honorable.label>honorable</Harm_Child_Honorable.label>
+  <Harm_Child_Honorable.label>值得尊敬</Harm_Child_Honorable.label>
   <!--EN: Regardless of our position on violence between adults, harming a child is despicable.-->
-  <Harm_Child_Prohibited.description>Regardless of our position on violence between adults, harming a child is despicable.</Harm_Child_Prohibited.description>
+  <Harm_Child_Prohibited.description>无论我们对成年人之间的暴力持何种立场，伤害儿童都是可耻的。</Harm_Child_Prohibited.description>
   <!--EN: prohibited-->
-  <Harm_Child_Prohibited.label>prohibited</Harm_Child_Prohibited.label>
+  <Harm_Child_Prohibited.label>禁止</Harm_Child_Prohibited.label>
 </LanguageData>

@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Replacements-->
-  <replacements_header>Replacements</replacements_header>
+  <replacements_header>替换项</replacements_header>
   <!--EN: Voice Patch-->
-  <settings_tabs_voice>Voice Patch</settings_tabs_voice>
+  <settings_tabs_voice>语音补丁</settings_tabs_voice>
   <!--EN: Attemps to replace the sex animation sounds with child-like ones.-->
-  <voice_replacement_desc>Attemps to replace the sex animation sounds with child-like ones.</voice_replacement_desc>
+  <voice_replacement_desc>尝试用儿童般的声音替换性动画声音。</voice_replacement_desc>
   <!--EN: Child voices (experimental)-->
-  <voice_replacement_title>Child voices (experimental)</voice_replacement_title>
+  <voice_replacement_title>儿童声音（实验性）</voice_replacement_title>
 </LanguageData>

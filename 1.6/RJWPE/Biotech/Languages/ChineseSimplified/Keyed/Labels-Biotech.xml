@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Multiplier for the amount by which a pawn (biologically) ages per tick.-->
-  <ageless_age_tick_factor_desc>Multiplier for the amount by which a pawn (biologically) ages per tick.</ageless_age_tick_factor_desc>
+  <ageless_age_tick_factor_desc>角色（生物学）每 tick 衰老量的倍率。</ageless_age_tick_factor_desc>
   <!--EN: Edit-->
-  <ageless_age_tick_factor_edit>Edit</ageless_age_tick_factor_edit>
+  <ageless_age_tick_factor_edit>编辑</ageless_age_tick_factor_edit>
   <!--EN: Age-->
-  <ageless_age_tick_factor_editor_axis_x>Age</ageless_age_tick_factor_editor_axis_x>
+  <ageless_age_tick_factor_editor_axis_x>年龄</ageless_age_tick_factor_editor_axis_x>
   <!--EN: Multiplier-->
-  <ageless_age_tick_factor_editor_axis_y>Multiplier</ageless_age_tick_factor_editor_axis_y>
+  <ageless_age_tick_factor_editor_axis_y>倍率</ageless_age_tick_factor_editor_axis_y>
   <!--EN: -&gt; As this is for becoming ageless, you cannot go above a multipler of 1.-->
-  <ageless_age_tick_factor_editor_info>-&gt; As this is for becoming ageless, you cannot go above a multipler of 1.</ageless_age_tick_factor_editor_info>
+  <ageless_age_tick_factor_editor_info>-&gt; 由于这是用于变为不老，倍率不能高于 1。</ageless_age_tick_factor_editor_info>
   <!--EN: Ageless gene age tick factor-->
-  <ageless_age_tick_factor_editor_title>Ageless gene age tick factor</ageless_age_tick_factor_editor_title>
+  <ageless_age_tick_factor_editor_title>不老基因年龄 tick 因子</ageless_age_tick_factor_editor_title>
   <!--EN: Age tick factor-->
-  <ageless_age_tick_factor_title>Age tick factor</ageless_age_tick_factor_title>
+  <ageless_age_tick_factor_title>年龄 tick 因子</ageless_age_tick_factor_title>
   <!--EN: Carriers of this gene have archites in the bloodstream which continuously reverse the process of aging. Starting at the age of {0}, carriers begin to biologically age slower. By {1}, the aging process stops completely.-->
-  <ageless_gene_desc>Carriers of this gene have archites in the bloodstream which continuously reverse the process of aging. Starting at the age of {0}, carriers begin to biologically age slower. By {1}, the aging process stops completely.</ageless_gene_desc>
+  <ageless_gene_desc>携带此基因者的血液中含有古菌体，可持续逆转衰老过程。从 {0} 岁开始，携带者的生物学衰老速度开始减慢。到 {1} 岁时，衰老过程完全停止。</ageless_gene_desc>
   <!--EN: Ageless gene-->
-  <ageless_header>Ageless gene</ageless_header>
+  <ageless_header>不老基因</ageless_header>
   <!--EN: Disable giggling-->
-  <baby_disable_giggling_title>Disable giggling</baby_disable_giggling_title>
+  <baby_disable_giggling_title>禁用咯咯笑</baby_disable_giggling_title>
   <!--EN: Baby options-->
-  <baby_header>Baby options</baby_header>
+  <baby_header>婴儿选项</baby_header>
   <!--EN: Biotech-->
-  <settings_tabs_biotech>Biotech</settings_tabs_biotech>
+  <settings_tabs_biotech>生物科技</settings_tabs_biotech>
 </LanguageData>
