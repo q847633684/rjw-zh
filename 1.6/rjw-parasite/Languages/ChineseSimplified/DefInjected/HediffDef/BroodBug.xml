@@ -3,9 +3,9 @@
   <!--EN: Brood bug: {0}-->
   <BroodBug.comps.0.discoverLetterLabel>育卵虫：{0}</BroodBug.comps.0.discoverLetterLabel>
   <!--EN: A brood bug has been found anchored inside {0}'s womb. It is slowly hijacking the reproductive system and, once it has fully taken hold, will start using the host's body to produce insect eggs.-->
-  <BroodBug.comps.0.discoverLetterText>A brood bug has been found anchored inside {0}'s womb. It is slowly hijacking the reproductive system and, once it has fully taken hold, will start using the host's body to produce insect eggs.</BroodBug.comps.0.discoverLetterText>
+  <BroodBug.comps.0.discoverLetterText>在{0}的子宫内发现了一只已附着的育卵虫。它正在缓慢劫持宿主的生殖系统，一旦完全扎根，便会开始利用宿主的身体孕育虫卵。</BroodBug.comps.0.discoverLetterText>
   <!--EN: A specialized insect that anchors itself inside the womb, slowly hijacking the reproductive system to turn the afflicted individual's womb into an factory for the hive.-->
-  <BroodBug.description>A specialized insect that anchors itself inside the womb, slowly hijacking the reproductive system to turn the afflicted individual's womb into an factory for the hive.</BroodBug.description>
+  <BroodBug.description>一种会附着在子宫内的特化昆虫，缓慢劫持生殖系统，将感染者的子宫改造成虫巢的产卵工厂。</BroodBug.description>
   <!--EN: brood bug-->
   <BroodBug.label>育卵虫</BroodBug.label>
   <!--EN: anchoring-->

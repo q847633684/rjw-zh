@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: The pawn’s uterus contains more fluid than it can comfortably hold. The resulting distension causes a heavy pressure deep in the lower abdomen, making movement slower and more awkward.-->
-  <MenstruationFluids_Cumflation_Vaginal.description>The pawn’s uterus contains more fluid than it can comfortably hold. The resulting distension causes a heavy pressure deep in the lower abdomen, making movement slower and more awkward.</MenstruationFluids_Cumflation_Vaginal.description>
+  <MenstruationFluids_Cumflation_Vaginal.description>该角色的子宫内积聚了超出舒适承受量的液体。由此产生的膨胀感在下腹深处形成沉重压迫，使行动变得迟缓而笨拙。</MenstruationFluids_Cumflation_Vaginal.description>
   <!--EN: cumflation-->
   <MenstruationFluids_Cumflation_Vaginal.label>精液膨胀</MenstruationFluids_Cumflation_Vaginal.label>
   <!--EN: cumflation-->
@@ -15,9 +15,9 @@
   <!--EN: overinflated-->
   <MenstruationFluids_Cumflation_Vaginal.stages.3.label>过度胀满</MenstruationFluids_Cumflation_Vaginal.stages.3.label>
   <!--EN: The pawn’s uterus is heavily overfilled with fluid. The stretched womb presses painfully against the cervix and surrounding pelvic tissues, and pressure begins forcing liquid into the narrow fallopian tubes.-->
-  <MenstruationFluids_Cumflation_Vaginal.stages.3.overrideTooltip>The pawn’s uterus is heavily overfilled with fluid. The stretched womb presses painfully against the cervix and surrounding pelvic tissues, and pressure begins forcing liquid into the narrow fallopian tubes.</MenstruationFluids_Cumflation_Vaginal.stages.3.overrideTooltip>
+  <MenstruationFluids_Cumflation_Vaginal.stages.3.overrideTooltip>该角色的子宫被液体严重灌满。被撑开的子宫痛苦地压迫着宫颈与周围盆腔组织，压力开始将液体挤入狭窄的输卵管。</MenstruationFluids_Cumflation_Vaginal.stages.3.overrideTooltip>
   <!--EN: severely overinflated-->
   <MenstruationFluids_Cumflation_Vaginal.stages.4.label>严重过度胀满</MenstruationFluids_Cumflation_Vaginal.stages.4.label>
   <!--EN: The uterus is massively distended with fluid. Pressure spreads through the pelvis as liquid is forced into the fallopian tubes, leaving the lower abdomen swollen and painfully stretched. Movement becomes extremely difficult.-->
-  <MenstruationFluids_Cumflation_Vaginal.stages.4.overrideTooltip>The uterus is massively distended with fluid. Pressure spreads through the pelvis as liquid is forced into the fallopian tubes, leaving the lower abdomen swollen and painfully stretched. Movement becomes extremely difficult.</MenstruationFluids_Cumflation_Vaginal.stages.4.overrideTooltip>
+  <MenstruationFluids_Cumflation_Vaginal.stages.4.overrideTooltip>子宫因液体而极度膨胀。随着液体被强行挤入输卵管，压迫感传遍整个盆腔，下腹部肿胀紧绷且疼痛难忍，行动变得极其困难。</MenstruationFluids_Cumflation_Vaginal.stages.4.overrideTooltip>
 </LanguageData>

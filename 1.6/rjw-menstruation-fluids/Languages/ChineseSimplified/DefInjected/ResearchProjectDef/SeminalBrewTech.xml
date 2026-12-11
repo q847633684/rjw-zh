@@ -1,20 +1,20 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Refine mixtures of human and animal semen into a drinkable base, then combine it with herbal ingredients to produce specialized brews at a campfire or cooking stove. Their beneficial effects can be strengthened through repeated doses, but excessive concentrations may cause serious drawbacks. Despite refinement, every brew retains a distinct and often overpowering taste of cum.-->
-  <SeminalBrewingTech.description>Refine mixtures of human and animal semen into a drinkable base, then combine it with herbal ingredients to produce specialized brews at a campfire or cooking stove. Their beneficial effects can be strengthened through repeated doses, but excessive concentrations may cause serious drawbacks. Despite refinement, every brew retains a distinct and often overpowering taste of cum.</SeminalBrewingTech.description>
+  <SeminalBrewingTech.description>将人类与动物精液的混合物精炼为可饮用的基底，再与草药原料调配，在营火或炉灶上酿制出特殊药酿。多次服用可增强其有益效果，但浓度过高可能带来严重副作用。尽管经过精炼，每一种药酿仍保留着明显且往往浓烈刺鼻的精液味道。</SeminalBrewingTech.description>
   <SeminalBrewingTech.generalRules.rulesStrings>
     <!--EN: subject->seminal brewing-->
-    <li>subject-&gt;seminal brewing</li>
+    <li>subject-&gt;精液酿造</li>
     <!--EN: subject_story->joined a short-lived semen-drinking commune on a cult world-->
-    <li>subject_story-&gt;joined a short-lived semen-drinking commune on a cult world</li>
+    <li>subject_story-&gt;曾在一颗邪教星球上加入过一个短命的饮精公社</li>
     <!--EN: subject_story->experimented with seminal brews while treating neighboring tribes-->
-    <li>subject_story-&gt;experimented with seminal brews while treating neighboring tribes</li>
+    <li>subject_story-&gt;在为邻近部落治病时曾拿精液药酿做过实验</li>
     <!--EN: subject_story->legalized the medicinal consumption of semen across several core worlds when [ANYPAWN_pronoun] had the authority to do so-->
-    <li>subject_story-&gt;legalized the medicinal consumption of semen across several core worlds when [ANYPAWN_pronoun] had the authority to do so</li>
+    <li>subject_story-&gt;在[ANYPAWN_pronoun]掌权期间，曾在数个核心世界将精液药用合法化</li>
     <!--EN: subject_story->was caught masturbating into an injured patient's tea, hastily called it an experimental medicine, and was as surprised as everyone else when it actually worked-->
-    <li>subject_story-&gt;was caught masturbating into an injured patient's tea, hastily called it an experimental medicine, and was as surprised as everyone else when it actually worked</li>
+    <li>subject_story-&gt;曾被抓到往伤员的茶水里手淫，慌忙辩称那是实验性药物，结果居然真的见效时自己也和大家一样惊讶</li>
     <!--EN: subject_gerund->brewing seminal mixtures-->
-    <li>subject_gerund-&gt;brewing seminal mixtures</li>
+    <li>subject_gerund-&gt;酿造精液混合饮品</li>
   </SeminalBrewingTech.generalRules.rulesStrings>
   <!--EN: seminal brewing-->
   <SeminalBrewingTech.label>精液调制</SeminalBrewingTech.label>

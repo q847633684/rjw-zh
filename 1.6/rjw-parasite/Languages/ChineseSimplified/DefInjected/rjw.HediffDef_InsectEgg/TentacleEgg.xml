@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: A small invader tentacle egg, pumped into the womb by an invader tentacle parasite. It will be born within a day and hatch into a new tentacle.-->
-  <TentacleEgg.description>A small invader tentacle egg, pumped into the womb by an invader tentacle parasite. It will be born within a day and hatch into a new tentacle.</TentacleEgg.description>
+  <TentacleEgg.description>一枚小小的入侵触手卵，由寄生在体内的入侵触手泵入子宫。它将在一天内产出并孵化成新的触手。</TentacleEgg.description>
   <!--EN: tentacle egg-->
   <TentacleEgg.label>触手卵</TentacleEgg.label>
 </LanguageData>

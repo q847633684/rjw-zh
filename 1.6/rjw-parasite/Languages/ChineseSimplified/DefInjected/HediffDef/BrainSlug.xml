@@ -3,11 +3,11 @@
   <!--EN: Brain slug: {0}-->
   <BrainSlug.comps.0.discoverLetterLabel>脑蛞蝓：{0}</BrainSlug.comps.0.discoverLetterLabel>
   <!--EN: A brain slug has crawled into {0}'s ear and begun to integrate itself with the brain. As it settles in, {0}'s psychic sensitivity and consciousness will rise, but so will {0}'s need for sleep and food. It can still be removed by surgery on the brain, and the further the integration has gone the harder the operation becomes. Once the integration is complete it becomes a permanent part of {0} and can never be removed.-->
-  <BrainSlug.comps.0.discoverLetterText>A brain slug has crawled into {0}'s ear and begun to integrate itself with the brain. As it settles in, {0}'s psychic sensitivity and consciousness will rise, but so will {0}'s need for sleep and food.
+  <BrainSlug.comps.0.discoverLetterText>一只脑蛞蝓爬进了{0}的耳朵并开始与大脑融合。随着它逐渐安定下来，{0}的心灵敏感度与意识水平将会提升，但对睡眠和食物的需求也会随之增加。
 
-It can still be removed by surgery on the brain, and the further the integration has gone the harder the operation becomes. Once the integration is complete it becomes a permanent part of {0} and can never be removed.</BrainSlug.comps.0.discoverLetterText>
+目前仍可通过脑部手术将其摘除，融合程度越深，手术难度越大。一旦完全融合，它将成为{0}身体永久的一部分，再也无法移除。</BrainSlug.comps.0.discoverLetterText>
   <!--EN: A slug burrowed into the brain, slowly integrating with it. It sharpens the mind (psychic sensitivity, consciousness) at the price of more sleep and more food. Once fully integrated it can never be removed.-->
-  <BrainSlug.description>A slug burrowed into the brain, slowly integrating with it. It sharpens the mind (psychic sensitivity, consciousness) at the price of more sleep and more food. Once fully integrated it can never be removed.</BrainSlug.description>
+  <BrainSlug.description>钻入大脑并缓缓与之融合的蛞蝓。它以更多的睡眠和食物消耗为代价，敏锐了心智（提高心灵敏感度与意识）。一旦完全融合便无法再被移除。</BrainSlug.description>
   <!--EN: brain slug-->
   <BrainSlug.label>脑蛞蝓</BrainSlug.label>
   <!--EN: burrowing-->

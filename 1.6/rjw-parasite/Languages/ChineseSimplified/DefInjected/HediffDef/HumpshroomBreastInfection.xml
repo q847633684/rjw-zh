@@ -3,11 +3,11 @@
   <!--EN: Humpshroom infection: {0}-->
   <HumpshroomBreastInfection.comps.0.discoverLetterLabel>驼峰菇感染：{0}</HumpshroomBreastInfection.comps.0.discoverLetterLabel>
   <!--EN: Fungal spores from repeated humpshroom use have taken root in {0}'s breasts. The infection makes them swell, slowly at first and then much faster as it spreads. Every further humpshroom feeds it. If it reaches full strength it fuses with {0} permanently, and nothing can remove it after that. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works). Keep {0} off humpshrooms.-->
-  <HumpshroomBreastInfection.comps.0.discoverLetterText>Fungal spores from repeated humpshroom use have taken root in {0}'s breasts. The infection makes them swell, slowly at first and then much faster as it spreads. Every further humpshroom feeds it.
+  <HumpshroomBreastInfection.comps.0.discoverLetterText>反复食用驼峰菇带来的真菌孢子已在{0}的乳房中扎根。感染会使乳房不断膨胀，起初缓慢，随后随着扩散而急剧加速；每次继续食用驼峰菇都会助长其蔓延。
 
-If it reaches full strength it fuses with {0} permanently, and nothing can remove it after that. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works). Keep {0} off humpshrooms.</HumpshroomBreastInfection.comps.0.discoverLetterText>
+一旦感染发展到极致，便会与{0}永久融合，此后任何手段都无法清除。在此之前，医生可使用草药（更高级药物亦可）通过手术将其切除。请勿再让{0}食用驼峰菇。</HumpshroomBreastInfection.comps.0.discoverLetterText>
   <!--EN: Fungal spores have taken root in the breasts. They make them swell, faster and faster as the infection spreads, and will eventually fuse with the host permanently.-->
-  <HumpshroomBreastInfection.description>Fungal spores have taken root in the breasts. They make them swell, faster and faster as the infection spreads, and will eventually fuse with the host permanently.</HumpshroomBreastInfection.description>
+  <HumpshroomBreastInfection.description>真菌孢子已在乳房中扎根。随着感染扩散，乳房会越来越快地膨胀，最终将与宿主永久融合。</HumpshroomBreastInfection.description>
   <!--EN: humpshroom breast infection-->
   <HumpshroomBreastInfection.label>驼峰菇乳房感染</HumpshroomBreastInfection.label>
   <!--EN: spores-->
@@ -19,7 +19,7 @@ If it reaches full strength it fuses with {0} permanently, and nothing can remov
   <!--EN: fusing-->
   <HumpshroomBreastInfection.stages.3.label>融合中</HumpshroomBreastInfection.stages.3.label>
   <!--EN: The humpshroom infestation has become a permanent part of the breasts. It cannot be treated or removed. The morphed breasts produce three times the normal amount of milk.-->
-  <HumpshroomBreastMorphed.description>The humpshroom infestation has become a permanent part of the breasts. It cannot be treated or removed. The morphed breasts produce three times the normal amount of milk.</HumpshroomBreastMorphed.description>
+  <HumpshroomBreastMorphed.description>驼峰菇寄生已成为乳房永久的一部分，无法治疗或移除。异化后的乳房产奶量是正常水平的三倍。</HumpshroomBreastMorphed.description>
   <!--EN: humpshroom breasts morphed-->
   <HumpshroomBreastMorphed.label>驼峰菇乳房变形</HumpshroomBreastMorphed.label>
   <!--EN: permanent-->

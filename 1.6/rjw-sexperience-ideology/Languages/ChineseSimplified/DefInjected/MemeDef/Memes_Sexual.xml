@@ -4,37 +4,37 @@
   <Lewd.description>大变态！</Lewd.description>
   <Lewd.generalRules.rulesStrings>
     <!--EN: memeAdjective-&gt;horny-->
-    <li>memeAdjective-&gt;horny</li>
+    <li>memeAdjective-&gt;饥渴</li>
     <!--EN: memeAdjective-&gt;lewd-->
-    <li>memeAdjective-&gt;lewd</li>
+    <li>memeAdjective-&gt;淫靡</li>
     <!--EN: memeAdjective-&gt;arousing-->
-    <li>memeAdjective-&gt;arousing</li>
+    <li>memeAdjective-&gt;撩人</li>
     <!--EN: memeAdjective-&gt;sexy-->
-    <li>memeAdjective-&gt;sexy</li>
+    <li>memeAdjective-&gt;性感</li>
     <!--EN: memeAdjective-&gt;estrous-->
-    <li>memeAdjective-&gt;estrous</li>
+    <li>memeAdjective-&gt;发情</li>
     <!--EN: memeAdjective-&gt;decadent-->
-    <li>memeAdjective-&gt;decadent</li>
+    <li>memeAdjective-&gt;颓废纵欲</li>
     <!--EN: memeHyphenPrefix-&gt;estro-->
-    <li>memeHyphenPrefix-&gt;estro</li>
+    <li>memeHyphenPrefix-&gt;发情</li>
     <!--EN: memeHyphenPrefix-&gt;lust-->
-    <li>memeHyphenPrefix-&gt;lust</li>
+    <li>memeHyphenPrefix-&gt;色欲</li>
     <!--EN: memeConcept-&gt;lust-->
-    <li>memeConcept-&gt;lust</li>
+    <li>memeConcept-&gt;色欲</li>
     <!--EN: memeConcept-&gt;libido-->
-    <li>memeConcept-&gt;libido</li>
+    <li>memeConcept-&gt;性欲</li>
     <!--EN: memeConcept-&gt;estrus-->
-    <li>memeConcept-&gt;estrus</li>
+    <li>memeConcept-&gt;发情</li>
     <!--EN: memeConcept-&gt;arousal-->
-    <li>memeConcept-&gt;arousal</li>
+    <li>memeConcept-&gt;情动</li>
     <!--EN: memeConcept-&gt;desire-->
-    <li>memeConcept-&gt;desire</li>
+    <li>memeConcept-&gt;欲望</li>
     <!--EN: memeConcept-&gt;sex-->
-    <li>memeConcept-&gt;sex</li>
+    <li>memeConcept-&gt;性爱</li>
     <!--EN: memeConcept-&gt;perversion-->
-    <li>memeConcept-&gt;perversion</li>
+    <li>memeConcept-&gt;变态</li>
     <!--EN: r_deityName-&gt;slaanesh-->
-    <li>r_deityName-&gt;slaanesh</li>
+    <li>r_deityName-&gt;色孽</li>
   </Lewd.generalRules.rulesStrings>
   <!--EN: lewd-->
   <Lewd.label>淫秽放荡</Lewd.label>
@@ -42,13 +42,13 @@
   <Necrophile.description>硬硬的，嘿嘿……</Necrophile.description>
   <Necrophile.generalRules.rulesStrings>
     <!--EN: r_deityName-&gt;sonic-->
-    <li>r_deityName-&gt;sonic</li>
+    <li>r_deityName-&gt;索尼克</li>
     <!--EN: r_deityName-&gt;mega man-->
-    <li>r_deityName-&gt;mega man</li>
+    <li>r_deityName-&gt;洛克人</li>
     <!--EN: memeConcept-&gt;corpse-->
-    <li>memeConcept-&gt;corpse</li>
+    <li>memeConcept-&gt;尸体</li>
     <!--EN: memeConcept-&gt;dead-->
-    <li>memeConcept-&gt;dead</li>
+    <li>memeConcept-&gt;死者</li>
   </Necrophile.generalRules.rulesStrings>
   <!--EN: necrophile-->
   <Necrophile.label>恋尸癖</Necrophile.label>
@@ -56,51 +56,51 @@
   <Rapist.description>雷普，最高！</Rapist.description>
   <Rapist.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Rapist)        -&gt;[deity0_name] loves rape.-->
-    <li>creation(tag=meme_Rapist)        -&gt;[deity0_name] loves rape.</li>
+    <li>creation(tag=meme_Rapist)        -&gt;[deity0_name]热爱强奸。</li>
     <!--EN: episode(uses=1,tag=meme_Rapist)  -&gt;[deity0_name] raped everyone until death during rape.-->
-    <li>episode(uses=1,tag=meme_Rapist)  -&gt;[deity0_name] raped everyone until death during rape.</li>
+    <li>episode(uses=1,tag=meme_Rapist)  -&gt;[deity0_name]强奸了所有人，直到他们在强奸中死去。</li>
     <!--EN: setup(tag=meme_Rapist)           -&gt;[founderName] is always horny.-->
-    <li>setup(tag=meme_Rapist)           -&gt;[founderName] is always horny.</li>
+    <li>setup(tag=meme_Rapist)           -&gt;[founderName]总是饥渴难耐。</li>
     <!--EN: story(uses=1,tag=meme_Rapist)    -&gt;[founderName] raped everyone. No one can stop [founderName]. [founderName] died trying to rape planet.-->
-    <li>story(uses=1,tag=meme_Rapist)    -&gt;[founderName] raped everyone. No one can stop [founderName]. [founderName] died trying to rape planet.</li>
+    <li>story(uses=1,tag=meme_Rapist)    -&gt;[founderName]强奸了所有人，无人能阻止[founderName]。[founderName]最终在试图强奸整颗星球时死去。</li>
     <!--EN: lessonIntro(tag=meme_Rapist)         -&gt;Rape is best! Rape is best! Rape is best!-->
-    <li>lessonIntro(tag=meme_Rapist)         -&gt;Rape is best! Rape is best! Rape is best!</li>
+    <li>lessonIntro(tag=meme_Rapist)         -&gt;强奸至上！强奸至上！强奸至上！</li>
     <!--EN: lesson(tag=meme_Rapist)              -&gt;Rape is best! Rape is best! Rape is best! Rape is best!-->
-    <li>lesson(tag=meme_Rapist)              -&gt;Rape is best! Rape is best! Rape is best! Rape is best!</li>
+    <li>lesson(tag=meme_Rapist)              -&gt;强奸至上！强奸至上！强奸至上！强奸至上！</li>
     <!--EN: lessonReinforcement(tag=meme_Rapist) -&gt;Rape is best! Rape is best! Rape is best! Rape is best! Rape is best!-->
-    <li>lessonReinforcement(tag=meme_Rapist) -&gt;Rape is best! Rape is best! Rape is best! Rape is best! Rape is best!</li>
+    <li>lessonReinforcement(tag=meme_Rapist) -&gt;强奸至上！强奸至上！强奸至上！强奸至上！强奸至上！</li>
     <!--EN: archistBasis(tag=meme_Rapist)    -&gt;Human history is history of rape.-->
-    <li>archistBasis(tag=meme_Rapist)    -&gt;Human history is history of rape.</li>
+    <li>archistBasis(tag=meme_Rapist)    -&gt;人类的历史就是一部强奸的历史。</li>
     <!--EN: archistFact(tag=meme_Rapist)     -&gt;Even archotechs cannot stop rapists.-->
-    <li>archistFact(tag=meme_Rapist)     -&gt;Even archotechs cannot stop rapists.</li>
+    <li>archistFact(tag=meme_Rapist)     -&gt;就连远古超智也无法阻止强奸犯。</li>
     <!--EN: archistProphecy(tag=meme_Rapist) -&gt;[inTheEnd], the rapists never stop raping.-->
-    <li>archistProphecy(tag=meme_Rapist) -&gt;[inTheEnd], the rapists never stop raping.</li>
+    <li>archistProphecy(tag=meme_Rapist) -&gt;[inTheEnd]，强奸犯永不会停止施暴。</li>
     <!--EN: animistFact(tag=meme_Rapist)     -&gt;The most powerful spirits are those of rapists, and spirits of rapists will rape all.-->
-    <li>animistFact(tag=meme_Rapist)     -&gt;The most powerful spirits are those of rapists, and spirits of rapists will rape all.</li>
+    <li>animistFact(tag=meme_Rapist)     -&gt;最强大的灵体属于强奸犯，而强奸犯的灵体终将强奸万物。</li>
     <!--EN: animistProphecy(tag=meme_Rapist) -&gt;[itIsSaid] that a powerful spirit of destruction will seek to end the universe, but that a million-raped rapist will wield the spirit of the [relic0_name] and rape the destroyer.-->
-    <li>animistProphecy(tag=meme_Rapist) -&gt;[itIsSaid] that a powerful spirit of destruction will seek to end the universe, but that a million-raped rapist will wield the spirit of the [relic0_name] and rape the destroyer.</li>
+    <li>animistProphecy(tag=meme_Rapist) -&gt;[itIsSaid]一股强大的毁灭之灵企图终结宇宙，但一位历经百万次强奸的强奸犯将挥舞[relic0_name]之灵，反过来强奸那毁灭者。</li>
   </Rapist.descriptionMaker.rules.rulesStrings>
   <Rapist.generalRules.rulesStrings>
     <!--EN: memeAdjective-&gt;violent-->
-    <li>memeAdjective-&gt;violent</li>
+    <li>memeAdjective-&gt;暴虐</li>
     <!--EN: memeAdjective-&gt;raping-->
-    <li>memeAdjective-&gt;raping</li>
+    <li>memeAdjective-&gt;施暴</li>
     <!--EN: memeHyphenPrefix-&gt;rapist-->
-    <li>memeHyphenPrefix-&gt;rapist</li>
+    <li>memeHyphenPrefix-&gt;强奸</li>
     <!--EN: memeHyphenPrefix-&gt;molester-->
-    <li>memeHyphenPrefix-&gt;molester</li>
+    <li>memeHyphenPrefix-&gt;侵犯</li>
     <!--EN: memeHyphenPrefix-&gt;pervert-->
-    <li>memeHyphenPrefix-&gt;pervert</li>
+    <li>memeHyphenPrefix-&gt;变态</li>
     <!--EN: memeConcept-&gt;rapist-->
-    <li>memeConcept-&gt;rapist</li>
+    <li>memeConcept-&gt;强奸犯</li>
     <!--EN: memeConcept-&gt;pervert-->
-    <li>memeConcept-&gt;pervert</li>
+    <li>memeConcept-&gt;变态</li>
     <!--EN: r_deityName-&gt;slaanesh-->
-    <li>r_deityName-&gt;slaanesh</li>
+    <li>r_deityName-&gt;色孽</li>
     <!--EN: memeLeaderNoun-&gt;stallion-->
-    <li>memeLeaderNoun-&gt;stallion</li>
+    <li>memeLeaderNoun-&gt;种马</li>
     <!--EN: memeLeaderNoun-&gt;grand rapist-->
-    <li>memeLeaderNoun-&gt;grand rapist</li>
+    <li>memeLeaderNoun-&gt;大强奸魔</li>
   </Rapist.generalRules.rulesStrings>
   <!--EN: rapist-->
   <Rapist.label>强奸至上</Rapist.label>
@@ -108,45 +108,45 @@
   <Zoophile.description>与动物性交的人。</Zoophile.description>
   <Zoophile.descriptionMaker.rules.rulesStrings>
     <!--EN: creation(tag=meme_Zoophile)        -&gt;[deity0_name] loves breeding with beasts.-->
-    <li>creation(tag=meme_Zoophile)        -&gt;[deity0_name] loves breeding with beasts.</li>
+    <li>creation(tag=meme_Zoophile)        -&gt;[deity0_name]热爱与野兽交配繁衍。</li>
     <!--EN: episode(uses=1,tag=meme_Zoophile)  -&gt;[deity0_name] said to all, "Sigmar forbids this!"-->
-    <li>episode(uses=1,tag=meme_Zoophile)  -&gt;[deity0_name] said to all, "Sigmar forbids this!"</li>
+    <li>episode(uses=1,tag=meme_Zoophile)  -&gt;[deity0_name]对众人宣告：“西格玛禁止此事！”</li>
     <!--EN: setup(tag=meme_Zoophile)           -&gt;Someday, [founderName] was so horny that accidentally fucked with an animal and loved it.-->
-    <li>setup(tag=meme_Zoophile)           -&gt;Someday, [founderName] was so horny that accidentally fucked with an animal and loved it.</li>
+    <li>setup(tag=meme_Zoophile)           -&gt;某天，[founderName]欲火难耐，阴差阳错地与一只野兽交合，并从此爱上了这种感觉。</li>
     <!--EN: story(uses=1,tag=meme_Zoophile)    -&gt;For spreading animals, [founderName] started to breed with animals.-->
-    <li>story(uses=1,tag=meme_Zoophile)    -&gt;For spreading animals, [founderName] started to breed with animals.</li>
+    <li>story(uses=1,tag=meme_Zoophile)    -&gt;为了繁衍兽群，[founderName]开始与野兽交配。</li>
     <!--EN: lessonIntro(tag=meme_Zoophile)         -&gt;Someday, i had sex with animal. It was much better than humans!-->
-    <li>lessonIntro(tag=meme_Zoophile)         -&gt;Someday, i had sex with animal. It was much better than humans!</li>
+    <li>lessonIntro(tag=meme_Zoophile)         -&gt;有一天我与野兽交合了，那比跟人类做爽多了！</li>
     <!--EN: lesson(tag=meme_Zoophile)              -&gt;Only the animals can satisfy me.-->
-    <li>lesson(tag=meme_Zoophile)              -&gt;Only the animals can satisfy me.</li>
+    <li>lesson(tag=meme_Zoophile)              -&gt;只有野兽才能满足我。</li>
     <!--EN: lessonReinforcement(tag=meme_Zoophile) -&gt;Breed with animals. It is the eternal hapiness.-->
-    <li>lessonReinforcement(tag=meme_Zoophile) -&gt;Breed with animals. It is the eternal hapiness.</li>
+    <li>lessonReinforcement(tag=meme_Zoophile) -&gt;与野兽交配吧，那才是永恒的幸福。</li>
     <!--EN: archistBasis(tag=meme_Zoophile)    -&gt;Archists are always seeking ultimate pleasure.-->
-    <li>archistBasis(tag=meme_Zoophile)    -&gt;Archists are always seeking ultimate pleasure.</li>
+    <li>archistBasis(tag=meme_Zoophile)    -&gt;超智信徒总是在追寻终极的快感。</li>
     <!--EN: archistFact(tag=meme_Zoophile)     -&gt;That was breeding with animals.-->
-    <li>archistFact(tag=meme_Zoophile)     -&gt;That was breeding with animals.</li>
+    <li>archistFact(tag=meme_Zoophile)     -&gt;那便是与野兽交配繁衍。</li>
     <!--EN: archistProphecy(tag=meme_Zoophile) -&gt;[inTheEnd], the archotechs will finally unlock the interspecies breeding, so that they may lead ultimate pleasure.-->
-    <li>archistProphecy(tag=meme_Zoophile) -&gt;[inTheEnd], the archotechs will finally unlock the interspecies breeding, so that they may lead ultimate pleasure.</li>
+    <li>archistProphecy(tag=meme_Zoophile) -&gt;[inTheEnd]，远古超智终将解锁跨物种繁育，引领世人走向终极快感。</li>
     <!--EN: animistFact(tag=meme_Zoophile)     -&gt;The most powerful spirits are those of beasts, and spirits of beasts will be restless unless beasts rule.-->
-    <li>animistFact(tag=meme_Zoophile)     -&gt;The most powerful spirits are those of beasts, and spirits of beasts will be restless unless beasts rule.</li>
+    <li>animistFact(tag=meme_Zoophile)     -&gt;最强大的灵体属于野兽，若非野兽主宰一切，兽灵便永难安息。</li>
     <!--EN: animistProphecy(tag=meme_Zoophile) -&gt;[itIsSaid] that a powerful spirit of destruction will seek to end the universe, but that a human-born beast will wield the spirit of the [relic0_name] and destroy the destroyer.-->
-    <li>animistProphecy(tag=meme_Zoophile) -&gt;[itIsSaid] that a powerful spirit of destruction will seek to end the universe, but that a human-born beast will wield the spirit of the [relic0_name] and destroy the destroyer.</li>
+    <li>animistProphecy(tag=meme_Zoophile) -&gt;[itIsSaid]一股强大的毁灭之灵企图终结宇宙，但一位人身兽魂的生灵将挥舞[relic0_name]之灵，摧毁那毁灭者。</li>
   </Zoophile.descriptionMaker.rules.rulesStrings>
   <Zoophile.generalRules.rulesStrings>
     <!--EN: memeAdjective-&gt;bestial-->
-    <li>memeAdjective-&gt;bestial</li>
+    <li>memeAdjective-&gt;兽性的</li>
     <!--EN: memeAdjective-&gt;zoophile-->
-    <li>memeAdjective-&gt;zoophile</li>
+    <li>memeAdjective-&gt;恋兽</li>
     <!--EN: memeHyphenPrefix-&gt;bestial-->
-    <li>memeHyphenPrefix-&gt;bestial</li>
+    <li>memeHyphenPrefix-&gt;兽欲</li>
     <!--EN: memeConcept-&gt;breeding-->
     <li>memeConcept->繁衍</li>
     <!--EN: memeConcept-&gt;bestiality-->
-    <li>memeConcept-&gt;bestiality</li>
+    <li>memeConcept-&gt;兽交</li>
     <!--EN: memeConcept-&gt;zoophile-->
-    <li>memeConcept-&gt;zoophile</li>
+    <li>memeConcept-&gt;恋兽</li>
     <!--EN: memeLeaderNoun-&gt;livestock-->
-    <li>memeLeaderNoun-&gt;livestock</li>
+    <li>memeLeaderNoun-&gt;牲畜</li>
   </Zoophile.generalRules.rulesStrings>
   <!--EN: zoophile-->
   <Zoophile.label>恋兽癖</Zoophile.label>

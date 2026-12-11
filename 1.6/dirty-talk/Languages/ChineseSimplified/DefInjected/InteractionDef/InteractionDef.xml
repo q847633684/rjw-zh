@@ -1919,7 +1919,7 @@
     <li>r_logentry(tag=Sexlife_Generic_Good_Rapistb)-&gt; 这不行,[RECIPIENT_nameDef]</li>
   </Sexlife_Generic_Good_Rapist.logRulesInitiator.rulesStrings>
   <!--EN: sexlife-generic-good-rapistb-->
-  <Sexlife_Generic_Good_Rapistb.label>Sexlife-common-good-rapistb</Sexlife_Generic_Good_Rapistb.label>
+  <Sexlife_Generic_Good_Rapistb.label>性生活-通用-良好-强奸犯b</Sexlife_Generic_Good_Rapistb.label>
   <Sexlife_Generic_Good_Rapistb.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_trait==rapist, priority=2)->[rapist]-->
     <li>r_logentry(INITIATOR_trait==rapist, priority=2)-&gt;[rapist]</li>

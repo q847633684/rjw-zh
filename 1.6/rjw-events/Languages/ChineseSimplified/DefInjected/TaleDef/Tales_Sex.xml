@@ -4,34 +4,34 @@
   <AttendedOrgy.label>参加了群交</AttendedOrgy.label>
   <AttendedOrgy.rulePack.rulesStrings>
     <!--EN: tale_noun-&gt;[ATTENDER_nameDef] attending [ORGANIZER_nameDef]'s orgy-->
-    <li>tale_noun-&gt;[ATTENDER_nameDef] attending [ORGANIZER_nameDef]'s orgy</li>
+    <li>tale_noun-&gt;[ATTENDER_nameDef]参加[ORGANIZER_nameDef]举办的狂欢派对</li>
     <!--EN: tale_noun-&gt;[ATTENDER_nameDef] having sex with [ORGANIZER_nameDef] at their orgy-->
-    <li>tale_noun-&gt;[ATTENDER_nameDef] having sex with [ORGANIZER_nameDef] at their orgy</li>
+    <li>tale_noun-&gt;[ATTENDER_nameDef]在狂欢派对上与[ORGANIZER_nameDef]交欢</li>
     <!--EN: image-&gt;[ATTENDER_nameFull] making out with [ORGANIZER_nameFull] [circumstance_group]-->
-    <li>image-&gt;[ATTENDER_nameFull] making out with [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[ATTENDER_nameFull]与[ORGANIZER_nameFull]亲热纠缠[circumstance_group]</li>
     <!--EN: image-&gt;[ATTENDER_nameFull] getting a drink from [ORGANIZER_nameFull] [circumstance_group]-->
-    <li>image-&gt;[ATTENDER_nameFull] getting a drink from [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[ATTENDER_nameFull]从[ORGANIZER_nameFull]手中接过一杯酒[circumstance_group]</li>
     <!--EN: image-&gt;[ATTENDER_nameFull] chatting with [ORGANIZER_nameFull] [circumstance_group]-->
-    <li>image-&gt;[ATTENDER_nameFull] chatting with [ORGANIZER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[ATTENDER_nameFull]与[ORGANIZER_nameFull]闲聊[circumstance_group]</li>
     <!--EN: image-&gt;[ORGANIZER_nameFull] welcoming [ATTENDER_nameFull] [circumstance_group]-->
-    <li>image-&gt;[ORGANIZER_nameFull] welcoming [ATTENDER_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[ORGANIZER_nameFull]欢迎[ATTENDER_nameFull]的到来[circumstance_group]</li>
     <!--EN: image-&gt;[ORGANIZER_nameFull] introducing [ATTENDER_nameFull] to a friend [circumstance_group]-->
-    <li>image-&gt;[ORGANIZER_nameFull] introducing [ATTENDER_nameFull] to a friend [circumstance_group]</li>
+    <li>image-&gt;[ORGANIZER_nameFull]将[ATTENDER_nameFull]介绍给一位朋友[circumstance_group]</li>
     <!--EN: circumstance_phrase-&gt;with a broad grin-->
-    <li>circumstance_phrase-&gt;with a broad grin</li>
+    <li>circumstance_phrase-&gt;，脸上挂着灿烂的笑容</li>
     <!--EN: circumstance_phrase-&gt;with a laugh-->
-    <li>circumstance_phrase-&gt;with a laugh</li>
+    <li>circumstance_phrase-&gt;，伴随着一阵笑声</li>
     <!--EN: circumstance_phrase-&gt;with a [AdjectiveFriendly] smile-->
-    <li>circumstance_phrase-&gt;with a [AdjectiveFriendly] smile</li>
+    <li>circumstance_phrase-&gt;，带着[AdjectiveFriendly]的微笑</li>
     <!--EN: circumstance_phrase-&gt;while laughing uproariously-->
-    <li>circumstance_phrase-&gt;while laughing uproariously</li>
+    <li>circumstance_phrase-&gt;，放声大笑着</li>
     <!--EN: circumstance_phrase-&gt;while [AdjectiveFriendly]-->
-    <li>circumstance_phrase-&gt;while [AdjectiveFriendly]</li>
+    <li>circumstance_phrase-&gt;，显得十分[AdjectiveFriendly]</li>
     <!--EN: desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]s are involved in the conversation.-->
-    <li>desc_sentence-&gt;[Quantity_adjphrase] [PersonJob]s are involved in the conversation.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase]名[PersonJob]也参与了这场交谈。</li>
     <!--EN: desc_sentence-&gt;The area is decorated with [Color] and [Color].-->
-    <li>desc_sentence-&gt;The area is decorated with [Color] and [Color].</li>
+    <li>desc_sentence-&gt;周围用[Color]和[Color]点缀装饰。</li>
     <!--EN: desc_sentence-&gt;[Quantity_adjphrase] [Animal]s play nearby.-->
-    <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal]s play nearby.</li>
+    <li>desc_sentence-&gt;[Quantity_adjphrase]只[Animal]在附近嬉戏。</li>
   </AttendedOrgy.rulePack.rulesStrings>
 </LanguageData>

@@ -3,11 +3,11 @@
   <!--EN: Fibrous mechanites: {0}-->
   <FibrousMechaniteStrain.comps.0.discoverLetterLabel>纤维机械液：{0}</FibrousMechaniteStrain.comps.0.discoverLetterLabel>
   <!--EN: Fibrous mechanites have taken hold in {0}'s muscles. They make {0} stronger and faster, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth. They fade on their own after a few weeks, or a doctor can remove them sooner with an operation that needs herbal medicine (better medicine also works).-->
-  <FibrousMechaniteStrain.comps.0.discoverLetterText>Fibrous mechanites have taken hold in {0}'s muscles. They make {0} stronger and faster, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth.
+  <FibrousMechaniteStrain.comps.0.discoverLetterText>纤维机械液已在{0}的肌肉中扎根。它们会让{0}变得更强壮、更敏捷，但随着扩散会引发愈发剧烈的疼痛，并增加休息需求。它们可通过性行为和污秽环境传播。
 
-They fade on their own after a few weeks, or a doctor can remove them sooner with an operation that needs herbal medicine (better medicine also works).</FibrousMechaniteStrain.comps.0.discoverLetterText>
+数周后它们会自行消退，也可由医生使用草药（更高级药物亦可）进行手术提前清除。</FibrousMechaniteStrain.comps.0.discoverLetterText>
   <!--EN: Semi-coherent mechanites which develop fibrous links in muscle tissue, spread by close contact. They enhance the host's strength, but also cause intense pain.-->
-  <FibrousMechaniteStrain.description>Semi-coherent mechanites which develop fibrous links in muscle tissue, spread by close contact. They enhance the host's strength, but also cause intense pain.</FibrousMechaniteStrain.description>
+  <FibrousMechaniteStrain.description>在肌肉组织中形成纤维连接的半聚合机械液，通过密切接触传播。它们能增强宿主力量，但也会造成剧烈疼痛。</FibrousMechaniteStrain.description>
   <!--EN: fibrous mechanite strain-->
   <FibrousMechaniteStrain.label>纤维机械液负荷</FibrousMechaniteStrain.label>
   <!--EN: mild pain-->
@@ -17,11 +17,11 @@ They fade on their own after a few weeks, or a doctor can remove them sooner wit
   <!--EN: Muscle parasites: {0}-->
   <MuscleParasiteInfestation.comps.0.discoverLetterLabel>肌肉寄生虫：{0}</MuscleParasiteInfestation.comps.0.discoverLetterLabel>
   <!--EN: Parasitic creatures have been found in {0}'s muscles. They cause weakness, clumsiness and a need for more rest, and they spread the longer they are left. They can be passed on through sex and filth. They cannot be tended. Have a doctor perform the operation to remove them from {0}, which needs herbal medicine (better medicine also works).-->
-  <MuscleParasiteInfestation.comps.0.discoverLetterText>Parasitic creatures have been found in {0}'s muscles. They cause weakness, clumsiness and a need for more rest, and they spread the longer they are left. They can be passed on through sex and filth.
+  <MuscleParasiteInfestation.comps.0.discoverLetterText>在{0}的肌肉中发现了寄生虫。它们会导致虚弱、行动笨拙以及需要更多休息，放任不管则会不断扩散。它们可通过性行为和污秽环境传播。
 
-They cannot be tended. Have a doctor perform the operation to remove them from {0}, which needs herbal medicine (better medicine also works).</MuscleParasiteInfestation.comps.0.discoverLetterText>
+此症无法通过常规照料治愈，请安排医生使用草药（更高级药物亦可）为{0}进行手术摘除。</MuscleParasiteInfestation.comps.0.discoverLetterText>
   <!--EN: Parasitic creatures in the muscles, caught from close contact and filth. They cause weakness, a lack of coordination and a need for more rest, and spread through the muscles the longer they are left.-->
-  <MuscleParasiteInfestation.description>Parasitic creatures in the muscles, caught from close contact and filth. They cause weakness, a lack of coordination and a need for more rest, and spread through the muscles the longer they are left.</MuscleParasiteInfestation.description>
+  <MuscleParasiteInfestation.description>寄生在肌肉中的生物，因密切接触或污秽环境而感染。它们会导致虚弱、协调能力下降与更高的休息需求，拖延越久在肌肉中扩散越广。</MuscleParasiteInfestation.description>
   <!--EN: muscle parasite infestation-->
   <MuscleParasiteInfestation.label>肌肉寄生虫</MuscleParasiteInfestation.label>
   <!--EN: light-->
@@ -33,11 +33,11 @@ They cannot be tended. Have a doctor perform the operation to remove them from {
   <!--EN: Sensory mechanites: {0}-->
   <SensoryMechaniteStrain.comps.0.discoverLetterLabel>感官机械液：{0}</SensoryMechaniteStrain.comps.0.discoverLetterLabel>
   <!--EN: Sensory mechanites have taken hold in {0}'s nervous system. They sharpen {0}'s senses and speech, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth. They fade on their own after a few weeks, or a doctor can remove them sooner with an operation that needs herbal medicine (better medicine also works).-->
-  <SensoryMechaniteStrain.comps.0.discoverLetterText>Sensory mechanites have taken hold in {0}'s nervous system. They sharpen {0}'s senses and speech, but cause pain that gets worse as they spread, and make {0} need more rest. They can be passed on through sex and filth.
+  <SensoryMechaniteStrain.comps.0.discoverLetterText>感官机械液已在{0}的神经系统中扎根。它们能敏锐{0}的感官与言语能力，但随着扩散会引发愈发剧烈的疼痛，并增加休息需求。它们可通过性行为和污秽环境传播。
 
-They fade on their own after a few weeks, or a doctor can remove them sooner with an operation that needs herbal medicine (better medicine also works).</SensoryMechaniteStrain.comps.0.discoverLetterText>
+数周后它们会自行消退，也可由医生使用草药（更高级药物亦可）进行手术提前清除。</SensoryMechaniteStrain.comps.0.discoverLetterText>
   <!--EN: Semi-coherent mechanites which reside in the nervous system, spread by close contact. They enhance the host's senses, but also cause intense pain.-->
-  <SensoryMechaniteStrain.description>Semi-coherent mechanites which reside in the nervous system, spread by close contact. They enhance the host's senses, but also cause intense pain.</SensoryMechaniteStrain.description>
+  <SensoryMechaniteStrain.description>潜伏在神经系统中的半聚合机械液，通过密切接触传播。它们能增强宿主感官，但也会造成剧烈疼痛。</SensoryMechaniteStrain.description>
   <!--EN: sensory mechanite strain-->
   <SensoryMechaniteStrain.label>感官机械液负荷</SensoryMechaniteStrain.label>
   <!--EN: mild pain-->

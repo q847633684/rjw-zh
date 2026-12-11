@@ -604,7 +604,7 @@
     <!--EN: friend(RECIPIENT_gender==Male, INITIATOR_gender==Male)->man-->
     <li>friend(RECIPIENT_gender==Male, INITIATOR_gender==Male)-&gt; 男子</li>
     <!--EN: friend(RECIPIENT_gender==Female, INITIATOR_gender==Female)->gurl-->
-    <li>friend(RECIPIENT_gender==Female, INITIATOR_gender==Female)-&gt; Gurl</li>
+    <li>friend(RECIPIENT_gender==Female, INITIATOR_gender==Female)-&gt; 姐妹</li>
     <!--EN: friend(RECIPIENT_gender==Female, INITIATOR_gender==Female)->girlfriend-->
     <li>friend(RECIPIENT_gender==Female, INITIATOR_gender==Female)-&gt; 女朋友</li>
     <!--EN: counterpart->[neutral]-->
@@ -652,7 +652,7 @@
     <!--EN: exclaim_high->OGH-->
     <li>exclaim_high-&gt;哼哼的</li>
     <!--EN: exclaim_high->EEK-->
-    <li>exclaim_high-&gt;EEK</li>
+    <li>exclaim_high-&gt;咿呀</li>
     <!--EN: exclaim_high->ERGH-->
     <li>exclaim_high-&gt;额角</li>
     <!--EN: exclaim_high->OOF-->
@@ -1080,13 +1080,13 @@
     <!--EN: penis->tube steak-->
     <li>penis-&gt;插管牛排</li>
     <!--EN: ass->ass-->
-    <li>ass-&gt;ass</li>
+    <li>ass-&gt;屁股</li>
     <!--EN: ass->booty-->
     <li>ass-&gt;战利品</li>
     <!--EN: ass->bootie-->
     <li>ass-&gt;短靴</li>
     <!--EN: ass->butt-->
-    <li>ass-&gt;ass</li>
+    <li>ass-&gt;屁股</li>
     <!--EN: ass->bum-->
     <li>ass-&gt;流浪汉</li>
     <!--EN: ass->backside-->
@@ -1096,7 +1096,7 @@
     <!--EN: ass->bottom-->
     <li>ass-&gt;底</li>
     <!--EN: ass->derriere-->
-    <li>ass-&gt;Derriere</li>
+    <li>ass-&gt;翘臀</li>
     <!--EN: ass->tush-->
     <li>ass-&gt;树种</li>
     <!--EN: ass->posterior-->
@@ -1116,7 +1116,7 @@
     <!--EN: ass->hindquarters-->
     <li>ass-&gt;后肢</li>
     <!--EN: ass->arse-->
-    <li>ass-&gt;ass</li>
+    <li>ass-&gt;屁股</li>
     <!--EN: ass->buns-->
     <li>ass-&gt;小圆面包</li>
     <!--EN: ass->patootie-->
@@ -1176,7 +1176,7 @@
     <!--EN: vagina->foof-->
     <li>vagina-&gt;同伴</li>
     <!--EN: vagina->furburger-->
-    <li>vagina-&gt;Furburger</li>
+    <li>vagina-&gt;毛鲍鱼</li>
     <!--EN: vagina->clunge-->
     <li>vagina-&gt;破烂</li>
     <!--EN: vagina->nunny-->
@@ -1280,9 +1280,9 @@
     <!--EN: boobs->titties-->
     <li>boobs-&gt;乳头</li>
     <!--EN: boobs->bongos-->
-    <li>boobs-&gt;Bongos</li>
+    <li>boobs-&gt;大奶子</li>
     <!--EN: boobs->tatas-->
-    <li>boobs-&gt;Tatas</li>
+    <li>boobs-&gt;咪咪</li>
     <!--EN: boobs->chesticles-->
     <li>boobs-&gt;令人毛骨悚然的</li>
     <!--EN: boobs->gazongas-->
@@ -1310,7 +1310,7 @@
     <!--EN: boobs->twin peaks-->
     <li>boobs-&gt;双峰</li>
     <!--EN: boobs->titter tots-->
-    <li>boobs-&gt;Titter tots</li>
+    <li>boobs-&gt;小酥胸</li>
     <!--EN: boobs->shoulder boulders-->
     <li>boobs-&gt;肩膀巨石</li>
     <!--EN: boobs->party pillows-->
@@ -1320,7 +1320,7 @@
     <!--EN: boobs->dumplings-->
     <li>boobs-&gt;水饺</li>
     <!--EN: cum->cum-->
-    <li>cum-&gt;cum</li>
+    <li>cum-&gt;精液</li>
     <!--EN: cum->seed-->
     <li>cum-&gt;种子</li>
     <!--EN: cum->splooge-->

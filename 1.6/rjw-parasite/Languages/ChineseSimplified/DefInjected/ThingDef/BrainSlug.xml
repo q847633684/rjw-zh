@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!--EN: A pale, slick slug bred to find its way into a willing host's ear. Once inside it burrows into the brain and slowly integrates itself, sharpening the mind and the body's demands in equal measure. It can be cut out early, but the longer it is left the harder the surgery, and after it has fully integrated it cannot be removed.-->
-  <BrainSlug.description>A pale, slick slug bred to find its way into a willing host's ear. Once inside it burrows into the brain and slowly integrates itself, sharpening the mind and the body's demands in equal measure. It can be cut out early, but the longer it is left the harder the surgery, and after it has fully integrated it cannot be removed.</BrainSlug.description>
+  <BrainSlug.description>一种苍白滑腻的蛞蝓，经培育专门钻入自愿宿主的耳中。进入后会钻进大脑并缓缓融合，在敏锐心智的同时同等提高身体的消耗需求。早期可通过手术切除，但拖得越久手术越困难，完全融合后便无法再移除。</BrainSlug.description>
   <!--EN: Let {0} crawl in-->
   <BrainSlug.ingestible.ingestCommandString>让 {0} 爬入</BrainSlug.ingestible.ingestCommandString>
   <!--EN: Letting {0} crawl into their ear.-->

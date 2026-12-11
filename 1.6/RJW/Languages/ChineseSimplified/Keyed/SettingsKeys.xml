@@ -844,8 +844,6 @@
   <sexneed_fix_desc>修正不正确的性需求阈值，但会显著减少性交和强奸的触发条件。</sexneed_fix_desc>
   <!--EN: Sex need fix-->
   <sexneed_fix_name>性需求修复</sexneed_fix_name>
-  <!--EN: Frequency of 69 (mutual oral). Requires both partners to have genitalia. Note that this frequency is further adjusted by factors such as whoring, rape, etc.\n\nValid range: 1 - 300\nDefault: 69-->
-  <sixtynine_desc>69频率（互口）需要两个小人都拥有生殖器。注意，此频率受其他因素影响，如：揽客、强奸等。有效范围：1-200。默认：69。</sixtynine_desc>
   <!--EN: Animal on animal volume modifier-->
   <sounds_animal_on_animal_volume>兽交音量</sounds_animal_on_animal_volume>
   <!--EN: Additional volume modifier for Animal on animal sex-->

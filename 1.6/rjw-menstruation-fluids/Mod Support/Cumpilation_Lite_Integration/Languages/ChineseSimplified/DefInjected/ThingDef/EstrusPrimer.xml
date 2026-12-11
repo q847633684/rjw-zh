@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A brew made from a refined mixture of human and animal semen with added humpshroom. When taken during anestrus, it makes the ovaries responsive to sexual stimulation, giving each sex act a chance to trigger ovulation. Higher concentrations increase this chance. It also has a mild aphrodisiac effect and retains a somewhat milder, though still strong, taste of cum.-->
-  <MenstruationFluids_EstrusPrimer.description>A brew made from a refined mixture of human and animal semen with added humpshroom. When taken during anestrus, it makes the ovaries responsive to sexual stimulation, giving each sex act a chance to trigger ovulation. Higher concentrations increase this chance. It also has a mild aphrodisiac effect and retains a somewhat milder, though still strong, taste of cum.</MenstruationFluids_EstrusPrimer.description>
+  <MenstruationFluids_EstrusPrimer.description>由精炼的人兽混合精液加入驼峰菇酿制而成的药酿。在非发情期饮用可使卵巢对性刺激产生反应，让每次性行为都有几率诱发排卵；浓度越高几率越大。它还具有温和的催情效果，并保留了略微柔和但依然浓烈的精液味。</MenstruationFluids_EstrusPrimer.description>
   <!--EN: Drink {0}-->
   <MenstruationFluids_EstrusPrimer.ingestible.ingestCommandString>饮用 {0}</MenstruationFluids_EstrusPrimer.ingestible.ingestCommandString>
   <!--EN: Drinking {0}.-->
@@ -9,7 +9,7 @@
   <!--EN: estrus primer-->
   <MenstruationFluids_EstrusPrimer.label>发情诱导剂</MenstruationFluids_EstrusPrimer.label>
   <!--EN: A carefully refined mixture of human and animal semen, primarily used as a base for more advanced brews. Drinking it raw helps the drinker grow accustomed to the strong taste of cum.-->
-  <MenstruationFluids_SemenBrew.description>A carefully refined mixture of human and animal semen, primarily used as a base for more advanced brews. Drinking it raw helps the drinker grow accustomed to the strong taste of cum.</MenstruationFluids_SemenBrew.description>
+  <MenstruationFluids_SemenBrew.description>经过精心精炼的人兽混合精液，主要用作更高级药酿的基础原料。直接生饮有助于饮用者逐渐适应浓烈的精液味道。</MenstruationFluids_SemenBrew.description>
   <!--EN: Drink {0}-->
   <MenstruationFluids_SemenBrew.ingestible.ingestCommandString>饮用 {0}</MenstruationFluids_SemenBrew.ingestible.ingestCommandString>
   <!--EN: Drinking {0}.-->
