@@ -15,15 +15,15 @@
   <!--EN: Graft an ovary onto one of the patient's ovaries (the one with the fewest grafts). It does not become an organ of its own: it is one more ovary in the cycle, of the species it came from, with its own eggs, size and genes. What lived in the item is lost.-->
   <GraftOvary.description>将一个卵巢嫁接到患者现有的某个卵巢上（优先选择嫁接数最少的一侧）。它不会成为独立器官，而是作为其所属物种的又一个卵巢参与排卵周期，保留自身的卵子、尺寸与基因。原有器官物品中寄宿的特殊状态将会丢失。</GraftOvary.description>
   <!--EN: Grafting an ovary.-->
-  <GraftOvary.jobString>Grafting an 卵巢。</GraftOvary.jobString>
+  <GraftOvary.jobString>正在嫁接卵巢。</GraftOvary.jobString>
   <!--EN: graft an ovary onto an ovary-->
-  <GraftOvary.label>graft an 卵巢 onto an 卵巢</GraftOvary.label>
+  <GraftOvary.label>将卵巢嫁接到卵巢上</GraftOvary.label>
   <!--EN: Graft a womb onto the patient's main womb. It does not become a womb of its own: its room is added to the main womb's, both for volume and for a litter, by the species it came from. A pregnancy the grafted womb carried is lost.-->
   <GraftWomb.description>将一个子宫嫁接到患者的主子宫上。它不会成为独立子宫，而是按其所属物种的规格将容积与可容纳胎数上限叠加至主子宫。嫁接子宫原本怀有的妊娠将会丢失。</GraftWomb.description>
   <!--EN: Grafting a womb.-->
-  <GraftWomb.jobString>Grafting a 子宫。</GraftWomb.jobString>
+  <GraftWomb.jobString>正在嫁接子宫。</GraftWomb.jobString>
   <!--EN: graft a womb onto the main womb-->
-  <GraftWomb.label>graft a 子宫 onto the main 子宫</GraftWomb.label>
+  <GraftWomb.label>将子宫嫁接到主子宫上</GraftWomb.label>
   <!--EN: Join each ovary to the womb it was set to in the reproduction window, so its eggs implant there.-->
   <RealignOvaries.description>将每侧卵巢接到生殖窗口指定的子宫，使其卵子在此着床。</RealignOvaries.description>
   <!--EN: Re-aligning the ovaries.-->

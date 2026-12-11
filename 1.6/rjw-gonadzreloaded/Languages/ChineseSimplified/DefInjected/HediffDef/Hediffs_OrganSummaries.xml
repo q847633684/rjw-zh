@@ -15,7 +15,7 @@
   <!--EN: The testicles of the pawn that are inside the body, with the size of each.-->
   <Gonadz_InternalBallsack.description>角色体内睾丸及各自尺寸。</Gonadz_InternalBallsack.description>
   <!--EN: internal testicles-->
-  <Gonadz_InternalBallsack.label>internal 睾丸</Gonadz_InternalBallsack.label>
+  <Gonadz_InternalBallsack.label>体内睾丸</Gonadz_InternalBallsack.label>
   <!--EN: The ovaries of the pawn, with the size of each.-->
   <Gonadz_OvarySummary.description>该角色的卵巢及各自尺寸。</Gonadz_OvarySummary.description>
   <!--EN: ovaries-->

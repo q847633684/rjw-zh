@@ -90,7 +90,7 @@
   </FootjobRP.rulePack.rulesStrings>
   <MutualHandholdingRP.rulePack.rulesStrings>
     <!--EN: sent-&gt;[INITIATOR_nameDef] and [RECIPIENT_nameDef] held hands [adjective].-->
-    <li>sent-&gt;[INITIATOR_nameDef]并[RECIPIENT_nameDef] held hands [adjective]。</li>
+    <li>sent-&gt;[INITIATOR_nameDef]与[RECIPIENT_nameDef][adjective]牵着手。</li>
     <!--EN: adjective-&gt;lovingly-->
     <li>adjective-&gt;充满爱意地</li>
     <!--EN: adjective-&gt;tenderly-->
@@ -102,7 +102,7 @@
   </MutualHandholdingRP.rulePack.rulesStrings>
   <MutualTailholdingRP.rulePack.rulesStrings>
     <!--EN: sent-&gt;[INITIATOR_nameDef] and [RECIPIENT_nameDef] [adjective] intertwined tails.-->
-    <li>sent-&gt;[INITIATOR_nameDef]并[RECIPIENT_nameDef] [adjective] intertwined tails。</li>
+    <li>sent-&gt;[INITIATOR_nameDef]与[RECIPIENT_nameDef][adjective]缠绕着尾巴。</li>
     <!--EN: adjective-&gt;lovingly-->
     <li>adjective-&gt;充满爱意地</li>
     <!--EN: adjective-&gt;tenderly-->
@@ -130,7 +130,7 @@
   </OtherSexRP.rulePack.rulesStrings>
   <ScissoringRP.rulePack.rulesStrings>
     <!--EN: sent-&gt;[INITIATOR_nameDef] and [RECIPIENT_nameDef] [fucked], [acton].-->
-    <li>sent-&gt;[INITIATOR_nameDef]并[RECIPIENT_nameDef] [fucked]，[acton]。</li>
+    <li>sent-&gt;[INITIATOR_nameDef]与[RECIPIENT_nameDef][fucked]，[acton]。</li>
     <!--EN: sent-&gt;[INITIATOR_nameDef] [fucked2] and [reaction].-->
     <li>sent-&gt;[INITIATOR_nameDef] [fucked2]并[reaction]。</li>
     <!--EN: sent-&gt;[RECIPIENT_nameDef] [reaction2] [fucked3].-->

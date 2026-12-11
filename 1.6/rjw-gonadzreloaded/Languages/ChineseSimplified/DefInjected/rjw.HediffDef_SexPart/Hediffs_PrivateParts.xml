@@ -5,7 +5,7 @@
   <!--EN: ovary-->
   <GenericOvaries.label>卵巢</GenericOvaries.label>
   <!--EN: a pair of ovary-->
-  <GenericOvaries.labelNoun>a pair of 卵巢</GenericOvaries.labelNoun>
+  <GenericOvaries.labelNoun>一对卵巢</GenericOvaries.labelNoun>
   <!--EN: Tiny-->
   <GenericOvaries.stages.0.label>极小</GenericOvaries.stages.0.label>
   <!--EN: Small-->
@@ -45,7 +45,7 @@
   <!--EN: testicle-->
   <GenericTesticles.label>睾丸</GenericTesticles.label>
   <!--EN: a pair of testicle-->
-  <GenericTesticles.labelNoun>a pair of 睾丸</GenericTesticles.labelNoun>
+  <GenericTesticles.labelNoun>一对睾丸</GenericTesticles.labelNoun>
   <!--EN: Micro-->
   <GenericTesticles.stages.0.label>微型</GenericTesticles.stages.0.label>
   <!--EN: Small-->
@@ -85,7 +85,7 @@
   <!--EN: gooey ovary-->
   <GooeyOvaries.label>黏液 卵巢</GooeyOvaries.label>
   <!--EN: a pair of gooey ovary-->
-  <GooeyOvaries.labelNoun>a pair of 黏液 卵巢</GooeyOvaries.labelNoun>
+  <GooeyOvaries.labelNoun>一对黏液 卵巢</GooeyOvaries.labelNoun>
   <!--EN: Tiny-->
   <GooeyOvaries.stages.0.label>极小</GooeyOvaries.stages.0.label>
   <!--EN: Small-->
@@ -125,7 +125,7 @@
   <!--EN: gooey testicle-->
   <GooeyTesticles.label>黏液 睾丸</GooeyTesticles.label>
   <!--EN: a pair of gooey testicle-->
-  <GooeyTesticles.labelNoun>a pair of 黏液 睾丸</GooeyTesticles.labelNoun>
+  <GooeyTesticles.labelNoun>一对黏液 睾丸</GooeyTesticles.labelNoun>
   <!--EN: Micro-->
   <GooeyTesticles.stages.0.label>微型</GooeyTesticles.stages.0.label>
   <!--EN: Small-->
@@ -165,7 +165,7 @@
   <!--EN: humanoid ovary-->
   <HumanoidOvaries.label>人形 卵巢</HumanoidOvaries.label>
   <!--EN: a pair of ovary-->
-  <HumanoidOvaries.labelNoun>a pair of 卵巢</HumanoidOvaries.labelNoun>
+  <HumanoidOvaries.labelNoun>一对卵巢</HumanoidOvaries.labelNoun>
   <!--EN: Tiny-->
   <HumanoidOvaries.stages.0.label>极小</HumanoidOvaries.stages.0.label>
   <!--EN: Small-->
@@ -205,7 +205,7 @@
   <!--EN: humanoid testicle-->
   <HumanoidTesticles.label>人形 睾丸</HumanoidTesticles.label>
   <!--EN: a pair of testicle-->
-  <HumanoidTesticles.labelNoun>a pair of 睾丸</HumanoidTesticles.labelNoun>
+  <HumanoidTesticles.labelNoun>一对睾丸</HumanoidTesticles.labelNoun>
   <!--EN: Micro-->
   <HumanoidTesticles.stages.0.label>微型</HumanoidTesticles.stages.0.label>
   <!--EN: Small-->
@@ -243,9 +243,9 @@
   <!--EN: Ovaries located within the body cavity.-->
   <InternalOvaries.description>卵巢位于体腔内。</InternalOvaries.description>
   <!--EN: internal ovary-->
-  <InternalOvaries.label>internal 卵巢</InternalOvaries.label>
+  <InternalOvaries.label>体内卵巢</InternalOvaries.label>
   <!--EN: internal ovary-->
-  <InternalOvaries.labelNoun>internal 卵巢</InternalOvaries.labelNoun>
+  <InternalOvaries.labelNoun>体内卵巢</InternalOvaries.labelNoun>
   <!--EN: Tiny-->
   <InternalOvaries.stages.0.label>极小</InternalOvaries.stages.0.label>
   <!--EN: Small-->
@@ -283,9 +283,9 @@
   <!--EN: Testicles located within the body cavity. Protected from external damage. Cannot wear external testicular equipment.-->
   <InternalTesticles.description>位于体腔内的睾丸。免外部损伤。无法佩戴外部睾丸装备。</InternalTesticles.description>
   <!--EN: internal testicle-->
-  <InternalTesticles.label>internal 睾丸</InternalTesticles.label>
+  <InternalTesticles.label>体内睾丸</InternalTesticles.label>
   <!--EN: internal testicle-->
-  <InternalTesticles.labelNoun>internal 睾丸</InternalTesticles.labelNoun>
+  <InternalTesticles.labelNoun>体内睾丸</InternalTesticles.labelNoun>
   <!--EN: Tiny-->
   <InternalTesticles.stages.0.label>极小</InternalTesticles.stages.0.label>
   <!--EN: Small-->
@@ -323,7 +323,7 @@
   <!--EN: plant ovary-->
   <PlantOvaries.label>植物 卵巢</PlantOvaries.label>
   <!--EN: a pair of plant ovary-->
-  <PlantOvaries.labelNoun>a pair of 植物 卵巢</PlantOvaries.labelNoun>
+  <PlantOvaries.labelNoun>一对植物 卵巢</PlantOvaries.labelNoun>
   <!--EN: Tiny-->
   <PlantOvaries.stages.0.label>极小</PlantOvaries.stages.0.label>
   <!--EN: Small-->
@@ -363,7 +363,7 @@
   <!--EN: plant testicle-->
   <PlantTesticles.label>植物 睾丸</PlantTesticles.label>
   <!--EN: a pair of plant testicle-->
-  <PlantTesticles.labelNoun>a pair of 植物 睾丸</PlantTesticles.labelNoun>
+  <PlantTesticles.labelNoun>一对植物 睾丸</PlantTesticles.labelNoun>
   <!--EN: Micro-->
   <PlantTesticles.stages.0.label>微型</PlantTesticles.stages.0.label>
   <!--EN: Small-->

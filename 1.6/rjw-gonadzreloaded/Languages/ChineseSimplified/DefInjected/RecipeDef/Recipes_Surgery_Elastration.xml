@@ -9,7 +9,7 @@
   <!--EN: Remove the elastration band. If done early enough, the testicles may survive. If done too late, they are already dead and will need to be removed anyway.-->
   <RemoveElastrationBand.description>移除弹性阉割圈。若移除得足够早，睾丸或许还能存活；若拖得太久，睾丸早已坏死，最终仍需手术摘除。</RemoveElastrationBand.description>
   <!--EN: Removing elastration band.-->
-  <RemoveElastrationBand.jobString>正在移除去势环 band。</RemoveElastrationBand.jobString>
+  <RemoveElastrationBand.jobString>正在移除去势环。</RemoveElastrationBand.jobString>
   <!--EN: remove elastration band-->
   <RemoveElastrationBand.label>移除去势环</RemoveElastrationBand.label>
 </LanguageData>

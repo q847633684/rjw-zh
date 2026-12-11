@@ -279,7 +279,7 @@
   <!--EN: Cataclysmic-->
   <CrocodilusTesticles.stages.9.label>灾变</CrocodilusTesticles.stages.9.label>
   <!--EN: A pair of dragon ovary. Capable of producing extraordinary clutches of eggs.-->
-  <DragonOvaries.description>一对龙类 卵巢. Capable of producing extraordinary clutches of eggs。</DragonOvaries.description>
+  <DragonOvaries.description>一对龙类卵巢，能够产下数量惊人的龙卵。</DragonOvaries.description>
   <!--EN: dragon ovary-->
   <DragonOvaries.label>龙类 卵巢</DragonOvaries.label>
   <!--EN: dragon ovary-->
@@ -319,7 +319,7 @@
   <!--EN: Monolithic-->
   <DragonOvaries.stages.9.label>单体</DragonOvaries.stages.9.label>
   <!--EN: A pair of dragon testicle. Enormous, heat-resistant, and faintly luminescent.-->
-  <DragonTesticles.description>一对龙类 睾丸. Enormous, heat-resistant, and faintly luminescent。</DragonTesticles.description>
+  <DragonTesticles.description>一对龙类睾丸，巨大、耐高温且泛着微光。</DragonTesticles.description>
   <!--EN: dragon testicle-->
   <DragonTesticles.label>龙类 睾丸</DragonTesticles.label>
   <!--EN: dragon testicle-->
@@ -439,7 +439,7 @@
   <!--EN: Monolithic-->
   <EquineOvaries.stages.9.label>单体</EquineOvaries.stages.9.label>
   <!--EN: A pair of large equine testicle.-->
-  <EquineTesticles.description>一对large 马类 睾丸。</EquineTesticles.description>
+  <EquineTesticles.description>一对大型马类睾丸。</EquineTesticles.description>
   <!--EN: equine testicle-->
   <EquineTesticles.label>马类 睾丸</EquineTesticles.label>
   <!--EN: equine testicle-->

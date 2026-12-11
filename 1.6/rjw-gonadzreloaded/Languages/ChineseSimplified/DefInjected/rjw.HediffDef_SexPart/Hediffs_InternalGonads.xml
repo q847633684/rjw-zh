@@ -3,9 +3,9 @@
   <!--EN: Testicles located within the body cavity. Protected from external damage and temperature fluctuations. Cannot wear external testicular equipment.-->
   <GenericInternalTesticles.description>位于体腔内部的睾丸。免受外界创伤与温度波动影响，但也无法穿戴外置睾丸器具。</GenericInternalTesticles.description>
   <!--EN: internal testicles-->
-  <GenericInternalTesticles.label>internal 睾丸</GenericInternalTesticles.label>
+  <GenericInternalTesticles.label>体内睾丸</GenericInternalTesticles.label>
   <!--EN: internal testicles-->
-  <GenericInternalTesticles.labelNoun>internal 睾丸</GenericInternalTesticles.labelNoun>
+  <GenericInternalTesticles.labelNoun>体内睾丸</GenericInternalTesticles.labelNoun>
   <!--EN: Tiny-->
   <GenericInternalTesticles.stages.0.label>极小</GenericInternalTesticles.stages.0.label>
   <!--EN: Small-->

@@ -3,7 +3,7 @@
   <!--EN: The womb is stretched by a litter that is more than it was made for. It hurts, and the womb is slowly stretching to take it.-->
   <Gonadz_WombStrain.description>子宫正被超出其原本承受上限的一窝胎体撑大。这会带来疼痛，而子宫也在缓慢拉伸以勉强容纳。</Gonadz_WombStrain.description>
   <!--EN: strained womb-->
-  <Gonadz_WombStrain.label>strained 子宫</Gonadz_WombStrain.label>
+  <Gonadz_WombStrain.label>过载子宫</Gonadz_WombStrain.label>
   <!--EN: a little strained-->
   <Gonadz_WombStrain.stages.0.label>略有负荷</Gonadz_WombStrain.stages.0.label>
   <!--EN: stretched-->

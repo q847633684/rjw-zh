@@ -1,8 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: {pawn} enjoys partners who are menstruating and enjoys having menstrual blood on {pawn_possessive} penis-->
-  <RedWings.description>一种免疫抑制剂。
-可以治疗抗精子抗体，但会在24小时内降低身体抵抗感染和疾病的能力。</RedWings.description>
+  <RedWings.description>{pawn}喜欢正在来月经的伴侣，并享受经血沾在{pawn_possessive}阴茎上的感觉。</RedWings.description>
   <!--EN: Red Wings-->
-  <RedWings.label>生殖器</RedWings.label>
+  <RedWings.label>经血癖</RedWings.label>
 </LanguageData>

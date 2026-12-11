@@ -3,9 +3,9 @@
   <!--EN: A vast, glistening sac behind the ovipositor of a broodmother queen, supercharged by the essence of a real hive queen. It makes and holds far more eggs than a plain broodmother sack, and replaces it.-->
   <BroodmotherQueenBroodsac.description>位于育母虫后产卵器后方、泛着微光的巨大囊袋，受真正虫后精华的强化，其产卵与储卵能力远超普通育母囊袋，并会取而代之。</BroodmotherQueenBroodsac.description>
   <!--EN: broodmother queen broodsac-->
-  <BroodmotherQueenBroodsac.label>broodmother queen 育囊</BroodmotherQueenBroodsac.label>
+  <BroodmotherQueenBroodsac.label>育母虫后育囊</BroodmotherQueenBroodsac.label>
   <!--EN: a broodmother queen broodsac-->
-  <BroodmotherQueenBroodsac.labelNoun>a broodmother queen 育囊</BroodmotherQueenBroodsac.labelNoun>
+  <BroodmotherQueenBroodsac.labelNoun>一个育母虫后育囊</BroodmotherQueenBroodsac.labelNoun>
   <!--EN: Micro-->
   <BroodmotherQueenBroodsac.stages.0.label>微型</BroodmotherQueenBroodsac.stages.0.label>
   <!--EN: Tiny-->
@@ -45,7 +45,7 @@
   <!--EN: insect ovarioles-->
   <GenericOvarioles.label>虫类 产卵器卵巢管</GenericOvarioles.label>
   <!--EN: a set of insect ovarioles-->
-  <GenericOvarioles.labelNoun>a set of 虫类 产卵器卵巢管</GenericOvarioles.labelNoun>
+  <GenericOvarioles.labelNoun>一组虫类 产卵器卵巢管</GenericOvarioles.labelNoun>
   <!--EN: Micro-->
   <GenericOvarioles.stages.0.label>微型</GenericOvarioles.stages.0.label>
   <!--EN: Tiny-->
@@ -85,7 +85,7 @@
   <!--EN: insect testioles-->
   <GenericTestioles.label>虫类 产卵器精巢管</GenericTestioles.label>
   <!--EN: a set of insect testioles-->
-  <GenericTestioles.labelNoun>a set of 虫类 产卵器精巢管</GenericTestioles.labelNoun>
+  <GenericTestioles.labelNoun>一组虫类 产卵器精巢管</GenericTestioles.labelNoun>
   <!--EN: Micro-->
   <GenericTestioles.stages.0.label>微型</GenericTestioles.stages.0.label>
   <!--EN: Tiny-->
@@ -125,7 +125,7 @@
   <!--EN: hive queen ovarioles-->
   <HiveQueenOvarioles.label>虫后 产卵器卵巢管</HiveQueenOvarioles.label>
   <!--EN: a set of hive queen ovarioles-->
-  <HiveQueenOvarioles.labelNoun>a set of 虫后 产卵器卵巢管</HiveQueenOvarioles.labelNoun>
+  <HiveQueenOvarioles.labelNoun>一组虫后 产卵器卵巢管</HiveQueenOvarioles.labelNoun>
   <!--EN: Micro-->
   <HiveQueenOvarioles.stages.0.label>微型</HiveQueenOvarioles.stages.0.label>
   <!--EN: Tiny-->
@@ -163,9 +163,9 @@
   <!--EN: A womb that has become a second sac for the eggs of a hive queen. It makes her main broodsac hold more eggs.-->
   <InsectAuxiliaryBroodsac.description>子宫成为虫后虫卵的第二储存囊。使其主育囊容纳更多卵。</InsectAuxiliaryBroodsac.description>
   <!--EN: auxiliary broodsac-->
-  <InsectAuxiliaryBroodsac.label>auxiliary 育囊</InsectAuxiliaryBroodsac.label>
+  <InsectAuxiliaryBroodsac.label>辅助育囊</InsectAuxiliaryBroodsac.label>
   <!--EN: an auxiliary broodsac-->
-  <InsectAuxiliaryBroodsac.labelNoun>an auxiliary 育囊</InsectAuxiliaryBroodsac.labelNoun>
+  <InsectAuxiliaryBroodsac.labelNoun>一个辅助育囊</InsectAuxiliaryBroodsac.labelNoun>
   <!--EN: Micro-->
   <InsectAuxiliaryBroodsac.stages.0.label>微型</InsectAuxiliaryBroodsac.stages.0.label>
   <!--EN: Tiny-->
@@ -245,7 +245,7 @@
   <!--EN: locust ovarioles-->
   <LocustOvarioles.label>蝗虫 产卵器卵巢管</LocustOvarioles.label>
   <!--EN: a set of locust ovarioles-->
-  <LocustOvarioles.labelNoun>a set of 蝗虫 产卵器卵巢管</LocustOvarioles.labelNoun>
+  <LocustOvarioles.labelNoun>一组蝗虫 产卵器卵巢管</LocustOvarioles.labelNoun>
   <!--EN: Micro-->
   <LocustOvarioles.stages.0.label>微型</LocustOvarioles.stages.0.label>
   <!--EN: Tiny-->
@@ -285,7 +285,7 @@
   <!--EN: locust testioles-->
   <LocustTestioles.label>蝗虫 产卵器精巢管</LocustTestioles.label>
   <!--EN: a set of locust testioles-->
-  <LocustTestioles.labelNoun>a set of 蝗虫 产卵器精巢管</LocustTestioles.labelNoun>
+  <LocustTestioles.labelNoun>一组蝗虫 产卵器精巢管</LocustTestioles.labelNoun>
   <!--EN: Micro-->
   <LocustTestioles.stages.0.label>微型</LocustTestioles.stages.0.label>
   <!--EN: Tiny-->
@@ -325,7 +325,7 @@
   <!--EN: megascarab ovarioles-->
   <MegascarabOvarioles.label>巨型甲虫 产卵器卵巢管</MegascarabOvarioles.label>
   <!--EN: a set of megascarab ovarioles-->
-  <MegascarabOvarioles.labelNoun>a set of 巨型甲虫 产卵器卵巢管</MegascarabOvarioles.labelNoun>
+  <MegascarabOvarioles.labelNoun>一组巨型甲虫 产卵器卵巢管</MegascarabOvarioles.labelNoun>
   <!--EN: Micro-->
   <MegascarabOvarioles.stages.0.label>微型</MegascarabOvarioles.stages.0.label>
   <!--EN: Tiny-->
@@ -365,7 +365,7 @@
   <!--EN: megascarab testioles-->
   <MegascarabTestioles.label>巨型甲虫 产卵器精巢管</MegascarabTestioles.label>
   <!--EN: a set of megascarab testioles-->
-  <MegascarabTestioles.labelNoun>a set of 巨型甲虫 产卵器精巢管</MegascarabTestioles.labelNoun>
+  <MegascarabTestioles.labelNoun>一组巨型甲虫 产卵器精巢管</MegascarabTestioles.labelNoun>
   <!--EN: Micro-->
   <MegascarabTestioles.stages.0.label>微型</MegascarabTestioles.stages.0.label>
   <!--EN: Tiny-->
@@ -405,7 +405,7 @@
   <!--EN: megaspider ovarioles-->
   <MegaspiderOvarioles.label>巨蛛 产卵器卵巢管</MegaspiderOvarioles.label>
   <!--EN: a set of megaspider ovarioles-->
-  <MegaspiderOvarioles.labelNoun>a set of 巨蛛 产卵器卵巢管</MegaspiderOvarioles.labelNoun>
+  <MegaspiderOvarioles.labelNoun>一组巨蛛 产卵器卵巢管</MegaspiderOvarioles.labelNoun>
   <!--EN: Micro-->
   <MegaspiderOvarioles.stages.0.label>微型</MegaspiderOvarioles.stages.0.label>
   <!--EN: Tiny-->
@@ -445,7 +445,7 @@
   <!--EN: megaspider testioles-->
   <MegaspiderTestioles.label>巨蛛 产卵器精巢管</MegaspiderTestioles.label>
   <!--EN: a set of megaspider testioles-->
-  <MegaspiderTestioles.labelNoun>a set of 巨蛛 产卵器精巢管</MegaspiderTestioles.labelNoun>
+  <MegaspiderTestioles.labelNoun>一组巨蛛 产卵器精巢管</MegaspiderTestioles.labelNoun>
   <!--EN: Micro-->
   <MegaspiderTestioles.stages.0.label>微型</MegaspiderTestioles.stages.0.label>
   <!--EN: Tiny-->
@@ -565,7 +565,7 @@
   <!--EN: spelopede ovarioles-->
   <SpelopedeOvarioles.label>洞穴甲虫 产卵器卵巢管</SpelopedeOvarioles.label>
   <!--EN: a set of spelopede ovarioles-->
-  <SpelopedeOvarioles.labelNoun>a set of 洞穴甲虫 产卵器卵巢管</SpelopedeOvarioles.labelNoun>
+  <SpelopedeOvarioles.labelNoun>一组洞穴甲虫 产卵器卵巢管</SpelopedeOvarioles.labelNoun>
   <!--EN: Micro-->
   <SpelopedeOvarioles.stages.0.label>微型</SpelopedeOvarioles.stages.0.label>
   <!--EN: Tiny-->
@@ -605,7 +605,7 @@
   <!--EN: spelopede testioles-->
   <SpelopedeTestioles.label>洞穴甲虫 产卵器精巢管</SpelopedeTestioles.label>
   <!--EN: a set of spelopede testioles-->
-  <SpelopedeTestioles.labelNoun>a set of 洞穴甲虫 产卵器精巢管</SpelopedeTestioles.labelNoun>
+  <SpelopedeTestioles.labelNoun>一组洞穴甲虫 产卵器精巢管</SpelopedeTestioles.labelNoun>
   <!--EN: Micro-->
   <SpelopedeTestioles.stages.0.label>微型</SpelopedeTestioles.stages.0.label>
   <!--EN: Tiny-->

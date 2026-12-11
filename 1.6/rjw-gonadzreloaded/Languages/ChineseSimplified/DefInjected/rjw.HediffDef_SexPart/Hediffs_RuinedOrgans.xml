@@ -3,9 +3,9 @@
   <!--EN: A testicle that has been ruined. It is as big as it was, but it adds nothing to fertility and is left out of the roll for the species of a child. It cannot be taken out as an organ.-->
   <RuinedTesticles.description>一颗已经毁坏的睾丸。体积虽与原先相同，但不再提供任何生育力，也不会参与子代物种的判定，且无法作为器官被摘除。</RuinedTesticles.description>
   <!--EN: ruined testicle-->
-  <RuinedTesticles.label>ruined 睾丸</RuinedTesticles.label>
+  <RuinedTesticles.label>损毁睾丸</RuinedTesticles.label>
   <!--EN: a ruined testicle-->
-  <RuinedTesticles.labelNoun>a ruined 睾丸</RuinedTesticles.labelNoun>
+  <RuinedTesticles.labelNoun>一颗损毁睾丸</RuinedTesticles.labelNoun>
   <!--EN: Micro-->
   <RuinedTesticles.stages.0.label>微型</RuinedTesticles.stages.0.label>
   <!--EN: Small-->

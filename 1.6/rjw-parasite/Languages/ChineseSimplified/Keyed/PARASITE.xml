@@ -17,17 +17,17 @@
   <!--EN: An invader tentacle has forced itself into {0}!-->
   <RJW_TentacleInvaded>一条入侵触手强行钻入了 {0}！</RJW_TentacleInvaded>
   <!--EN: {0} has given birth to a stack of {1} humpshrooms!-->
-  <RJW_WombHumpshroomBirth>{0} 产下了一堆共 {1} 个 humpshroom！</RJW_WombHumpshroomBirth>
+  <RJW_WombHumpshroomBirth>{0} 产下了一堆共 {1} 个驼峰菇！</RJW_WombHumpshroomBirth>
   <!--EN: {1}'s humpshroom morphed cock has seeded {0}'s womb. Humpshroom spores have taken root there and are growing like a pregnancy, only much faster: in about 15 days it will reach term. {0} will get hungrier and slower as it grows, and cannot become pregnant meanwhile.\n\nAt term {0} will give birth to a stack of 10 to 30 humpshrooms, and the infestation will be gone. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works).-->
-  <RJW_WombHumpshroomDiscovered>{1} 经 humpshroom 畸变的阴茎向 {0} 的子宫授种。humpshroom 孢子在其中扎根，如妊娠般生长，却快得多：约 15 天即可足月。生长期间 {0} 会更饿、更慢，且无法再次受孕。\n\n足月时 {0} 将产下 10 至 30 个 humpshroom 的一堆，侵染随之结束。此前医生可用需草药（更好药品亦可）的手术移除。</RJW_WombHumpshroomDiscovered>
+  <RJW_WombHumpshroomDiscovered>{1} 经驼峰菇畸变的阴茎向 {0} 的子宫授种。驼峰菇孢子在其中扎根，如妊娠般生长，却快得多：约 15 天即可足月。生长期间 {0} 会更饿、更慢，且无法再次受孕。\n\n足月时 {0} 将产下一堆 10 至 30 个驼峰菇，侵染随之结束。此前医生可用需草药（更好药品亦可）的手术移除。</RJW_WombHumpshroomDiscovered>
   <!--EN: Womb humpshroom infestation: {0}-->
-  <RJW_WombHumpshroomDiscoveredLabel>子宫 humpshroom 侵染：{0}</RJW_WombHumpshroomDiscoveredLabel>
+  <RJW_WombHumpshroomDiscoveredLabel>子宫驼峰菇侵染：{0}</RJW_WombHumpshroomDiscoveredLabel>
   <!--EN: Humpshroom spores have taken root in {0}'s womb and are growing like a pregnancy, only much faster: in about 15 days it will reach term. {0} will get hungrier and slower as it grows, and cannot become pregnant meanwhile.\n\nAt term {0} will give birth to a stack of 10 to 30 humpshrooms, and the infestation will be gone. Until then a doctor can remove it with an operation that needs herbal medicine (better medicine also works).-->
-  <RJW_WombHumpshroomDiscovered_NoSource>humpshroom 孢子已在 {0} 的子宫扎根，如妊娠般生长，却快得多：约 15 天即可足月。生长期间 {0} 会更饿、更慢，且无法再次受孕。\n\n足月时 {0} 将产下 10 至 30 个 humpshroom 的一堆，侵染随之结束。此前医生可用需草药（更好药品亦可）的手术移除。</RJW_WombHumpshroomDiscovered_NoSource>
+  <RJW_WombHumpshroomDiscovered_NoSource>驼峰菇孢子已在 {0} 的子宫扎根，如妊娠般生长，却快得多：约 15 天即可足月。生长期间 {0} 会更饿、更慢，且无法再次受孕。\n\n足月时 {0} 将产下一堆 10 至 30 个驼峰菇，侵染随之结束。此前医生可用需草药（更好药品亦可）的手术移除。</RJW_WombHumpshroomDiscovered_NoSource>
   <!--EN: Nymphs always have a parasite-->
   <nymph_guaranteed_parasite>宁芙必定带有寄生</nymph_guaranteed_parasite>
   <!--EN: Newly generated nymphs that would otherwise have no parasitic infection get one anyway (picked by the parasites' spawn chances). Parasites that can't spawn naturally, like humpshroom infections or brain slugs, are never picked.-->
-  <nymph_guaranteed_parasite_desc>新生成的宁芙若本无寄生感染，也会按各寄生的生成几率随机获得一种。无法自然生成的寄生（如 humpshroom 感染、脑蛞蝓）不会被选中。</nymph_guaranteed_parasite_desc>
+  <nymph_guaranteed_parasite_desc>新生成的宁芙若本无寄生感染，也会按各寄生的生成几率随机获得一种。无法自然生成的寄生（如驼峰菇感染、脑蛞蝓）不会被选中。</nymph_guaranteed_parasite_desc>
   <!--EN: Nymph spawn parasite multiplier-->
   <nymph_spawn_with_parasite_mul>宁芙生成寄生倍率</nymph_spawn_with_parasite_mul>
   <!--EN: Multiplier to spawn nymphs with parasites (parasite base chance * this)-->
@@ -119,11 +119,11 @@
   <!--EN: Body part growth speed-->
   <parasite_growth_mul>部位生长速度</parasite_growth_mul>
   <!--EN: Multiplier of how fast parasites make body parts grow: the breasts with boobitis, the cock and balls or breasts with humpshroom infections, and any parasite added later that grows a body part. 1 is normal, 0 stops the growth, 2 doubles it. It only changes the growth of the body part, not how fast the infection itself builds up or when a humpshroom infection becomes permanent.-->
-  <parasite_growth_mul_desc>寄生促使部位生长的速度倍率：波霸症的乳房、humpshroom 的阴茎睾丸或乳房，及日后任何促生长的寄生。1 正常，0 停止生长，2 加倍。仅影响部位生长，不影响感染积累速度或 humpshroom 永久化时机。</parasite_growth_mul_desc>
+  <parasite_growth_mul_desc>寄生促使部位生长的速度倍率：波霸症的乳房、驼峰菇感染的阴茎睾丸或乳房，及日后任何促生长的寄生。1 正常，0 停止生长，2 加倍。仅影响部位生长，不影响感染积累速度或驼峰菇永久化时机。</parasite_growth_mul_desc>
   <!--EN: Humpshroom infections-->
-  <parasite_humpshroom>humpshroom 感染</parasite_humpshroom>
+  <parasite_humpshroom>驼峰菇感染</parasite_humpshroom>
   <!--EN: Toggles consuming humpshrooms risking humpshroom infection (penis and breasts). When off, humpshrooms can't start new infections; existing ones are still fed by every dose.-->
-  <parasite_humpshroom_desc>开关食用 humpshroom 引发感染的风险（阴茎与乳房）。关闭后无法新发；已有感染仍会因每次摄入而维持。</parasite_humpshroom_desc>
+  <parasite_humpshroom_desc>开关食用驼峰菇引发感染的风险（阴茎与乳房）。关闭后无法新发；已有感染仍会因每次摄入而维持。</parasite_humpshroom_desc>
   <!--EN: Log infection statistics now-->
   <parasite_log_stats_now>立即记录感染统计</parasite_log_stats_now>
   <!--EN: Min parasite severity to spread-->
@@ -167,7 +167,7 @@ Example: at the default of -1 (slightly dirty), outdoor spread is 1.5 times as l
   <!--EN: Show body growth alerts-->
   <parasite_show_growth_alerts>显示部位生长提醒</parasite_show_growth_alerts>
   <!--EN: Boobitis sends a letter every time the breasts grow a cup size. Off by default, as at high severity this is a lot of letters. (Humpshroom infections grow the body parts without any alert.)-->
-  <parasite_show_growth_alerts_desc>波霸症每次乳房增大一罩杯时发送信件。默认关闭，高严重度时信件极多。（humpshroom 感染生长部位无提醒。）</parasite_show_growth_alerts_desc>
+  <parasite_show_growth_alerts_desc>波霸症每次乳房增大一罩杯时发送信件。默认关闭，高严重度时信件极多。（驼峰菇感染生长部位无提醒。）</parasite_show_growth_alerts_desc>
   <!--EN: Log every infection roll (very verbose)-->
   <parasite_show_roll_to_catch>记录每次感染判定（极冗长）</parasite_show_roll_to_catch>
   <!--EN: Logs each individual infection roll with the dice that came up, and the reasons a pawn was not eligible (no body part, already infected, still immune). Very noisy: it writes a line for every roll, so only use it to follow a single case. For rates over time, use "Log infection statistics" instead.-->

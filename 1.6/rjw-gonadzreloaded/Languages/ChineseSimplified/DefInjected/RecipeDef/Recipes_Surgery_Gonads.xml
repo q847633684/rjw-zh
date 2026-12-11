@@ -3,313 +3,313 @@
   <!--EN: The first operation that took out organs; no longer offered, kept for bills made with it. Take out one of the patient's testicles, ovaries or the organs behind an ovipositor and hand it back as an item. The patient is neutered when no gonad of their own is left.-->
   <HarvestGonads.description>早期用于摘除器官的旧版手术；现已不再提供，仅为兼容已创建的手术清单而保留。取出患者的一侧睾丸、卵巢或产卵器后方的器官并作为物品交还。当患者体内不再留有自身的性腺时即视为绝育。</HarvestGonads.description>
   <!--EN: Removing an organ.-->
-  <HarvestGonads.jobString>正在移除an organ。</HarvestGonads.jobString>
+  <HarvestGonads.jobString>正在移除器官。</HarvestGonads.jobString>
   <!--EN: remove an organ (old)-->
-  <HarvestGonads.label>移除organ (old)</HarvestGonads.label>
+  <HarvestGonads.label>移除器官（旧版）</HarvestGonads.label>
   <!--EN: Take out a ovary of a different kind and put an avian ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallAvianOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗鸟类卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallAvianOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallAvianOvaries.jobString>正在替换卵巢。</InstallAvianOvaries.jobString>
   <!--EN: replace with an avian ovary-->
-  <InstallAvianOvaries.label>替换为 an 禽类 卵巢</InstallAvianOvaries.label>
+  <InstallAvianOvaries.label>替换为禽类卵巢</InstallAvianOvaries.label>
   <!--EN: Take out a ovary of a different kind and put a bovine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallBovineOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗牛类卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallBovineOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallBovineOvaries.jobString>正在替换卵巢。</InstallBovineOvaries.jobString>
   <!--EN: replace with a bovine ovary-->
-  <InstallBovineOvaries.label>替换为 a 牛类 卵巢</InstallBovineOvaries.label>
+  <InstallBovineOvaries.label>替换为牛类卵巢</InstallBovineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a bovine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallBovineTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗牛类睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallBovineTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallBovineTesticles.jobString>正在替换睾丸。</InstallBovineTesticles.jobString>
   <!--EN: replace with a bovine testicle-->
-  <InstallBovineTesticles.label>替换为 a 牛类 睾丸</InstallBovineTesticles.label>
+  <InstallBovineTesticles.label>替换为牛类睾丸</InstallBovineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a canine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallCanineOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗犬类卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallCanineOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallCanineOvaries.jobString>正在替换卵巢。</InstallCanineOvaries.jobString>
   <!--EN: replace with a canine ovary-->
-  <InstallCanineOvaries.label>替换为 a 犬类 卵巢</InstallCanineOvaries.label>
+  <InstallCanineOvaries.label>替换为犬类卵巢</InstallCanineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a canine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallCanineTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗犬类睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallCanineTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallCanineTesticles.jobString>正在替换睾丸。</InstallCanineTesticles.jobString>
   <!--EN: replace with a canine testicle-->
-  <InstallCanineTesticles.label>替换为 a 犬类 睾丸</InstallCanineTesticles.label>
+  <InstallCanineTesticles.label>替换为犬类睾丸</InstallCanineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a crocodilian ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallCrocodilusOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗鳄类卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallCrocodilusOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallCrocodilusOvaries.jobString>正在替换卵巢。</InstallCrocodilusOvaries.jobString>
   <!--EN: replace with a crocodilian ovary-->
-  <InstallCrocodilusOvaries.label>替换为 a 鳄类 卵巢</InstallCrocodilusOvaries.label>
+  <InstallCrocodilusOvaries.label>替换为鳄类卵巢</InstallCrocodilusOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a crocodilian testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallCrocodilusTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗鳄类睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallCrocodilusTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallCrocodilusTesticles.jobString>正在替换睾丸。</InstallCrocodilusTesticles.jobString>
   <!--EN: replace with a crocodilian testicle-->
-  <InstallCrocodilusTesticles.label>替换为 a 鳄类 睾丸</InstallCrocodilusTesticles.label>
+  <InstallCrocodilusTesticles.label>替换为鳄类睾丸</InstallCrocodilusTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a dragon ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallDragonOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗龙类卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallDragonOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallDragonOvaries.jobString>正在替换卵巢。</InstallDragonOvaries.jobString>
   <!--EN: replace with a dragon ovary-->
-  <InstallDragonOvaries.label>替换为 a 龙类 卵巢</InstallDragonOvaries.label>
+  <InstallDragonOvaries.label>替换为龙类卵巢</InstallDragonOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a dragon testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallDragonTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗龙类睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallDragonTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallDragonTesticles.jobString>正在替换睾丸。</InstallDragonTesticles.jobString>
   <!--EN: replace with a dragon testicle-->
-  <InstallDragonTesticles.label>替换为 a 龙类 睾丸</InstallDragonTesticles.label>
+  <InstallDragonTesticles.label>替换为龙类睾丸</InstallDragonTesticles.label>
   <!--EN: Take out a ovary of a different kind and put an elephant ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallElephantOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗象类卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallElephantOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallElephantOvaries.jobString>正在替换卵巢。</InstallElephantOvaries.jobString>
   <!--EN: replace with an elephant ovary-->
-  <InstallElephantOvaries.label>替换为 an 象类 卵巢</InstallElephantOvaries.label>
+  <InstallElephantOvaries.label>替换为象类卵巢</InstallElephantOvaries.label>
   <!--EN: Take out a ovary of a different kind and put an equine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallEquineOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗马类卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallEquineOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallEquineOvaries.jobString>正在替换卵巢。</InstallEquineOvaries.jobString>
   <!--EN: replace with an equine ovary-->
-  <InstallEquineOvaries.label>替换为 an 马类 卵巢</InstallEquineOvaries.label>
+  <InstallEquineOvaries.label>替换为马类卵巢</InstallEquineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put an equine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallEquineTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗马类睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallEquineTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallEquineTesticles.jobString>正在替换睾丸。</InstallEquineTesticles.jobString>
   <!--EN: replace with an equine testicle-->
-  <InstallEquineTesticles.label>替换为 an 马类 睾丸</InstallEquineTesticles.label>
+  <InstallEquineTesticles.label>替换为马类睾丸</InstallEquineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a feline ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallFelineOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗猫科卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallFelineOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallFelineOvaries.jobString>正在替换卵巢。</InstallFelineOvaries.jobString>
   <!--EN: replace with a feline ovary-->
-  <InstallFelineOvaries.label>替换为 a 猫类 卵巢</InstallFelineOvaries.label>
+  <InstallFelineOvaries.label>替换为猫类卵巢</InstallFelineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a feline testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallFelineTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗猫科睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallFelineTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallFelineTesticles.jobString>正在替换睾丸。</InstallFelineTesticles.jobString>
   <!--EN: replace with a feline testicle-->
-  <InstallFelineTesticles.label>替换为 a 猫类 睾丸</InstallFelineTesticles.label>
+  <InstallFelineTesticles.label>替换为猫类睾丸</InstallFelineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put an ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallGenericOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗普通卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallGenericOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallGenericOvaries.jobString>正在替换卵巢。</InstallGenericOvaries.jobString>
   <!--EN: replace with an ovary-->
-  <InstallGenericOvaries.label>替换为 an 卵巢</InstallGenericOvaries.label>
+  <InstallGenericOvaries.label>替换为卵巢</InstallGenericOvaries.label>
   <!--EN: Replace the patient's ovarioles with insect ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallGenericOvarioles.description>将患者的卵巢管替换为昆虫卵巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallGenericOvarioles.description>
   <!--EN: Installing insect ovarioles.-->
-  <InstallGenericOvarioles.jobString>Installing 虫类 产卵器卵巢管。</InstallGenericOvarioles.jobString>
+  <InstallGenericOvarioles.jobString>正在安装虫类产卵器卵巢管。</InstallGenericOvarioles.jobString>
   <!--EN: install insect ovarioles-->
-  <InstallGenericOvarioles.label>install 虫类 产卵器卵巢管</InstallGenericOvarioles.label>
+  <InstallGenericOvarioles.label>安装虫类产卵器卵巢管</InstallGenericOvarioles.label>
   <!--EN: Take out a testicle of a different kind and put a testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallGenericTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗普通睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallGenericTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallGenericTesticles.jobString>正在替换睾丸。</InstallGenericTesticles.jobString>
   <!--EN: replace with a testicle-->
-  <InstallGenericTesticles.label>替换为 a 睾丸</InstallGenericTesticles.label>
+  <InstallGenericTesticles.label>替换为睾丸</InstallGenericTesticles.label>
   <!--EN: Replace the patient's testioles with insect testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallGenericTestioles.description>将患者的精巢管替换为昆虫精巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallGenericTestioles.description>
   <!--EN: Installing insect testioles.-->
-  <InstallGenericTestioles.jobString>Installing 虫类 产卵器精巢管。</InstallGenericTestioles.jobString>
+  <InstallGenericTestioles.jobString>正在安装虫类产卵器精巢管。</InstallGenericTestioles.jobString>
   <!--EN: install insect testioles-->
-  <InstallGenericTestioles.label>install 虫类 产卵器精巢管</InstallGenericTestioles.label>
+  <InstallGenericTestioles.label>安装虫类产卵器精巢管</InstallGenericTestioles.label>
   <!--EN: Take out a ovary of a different kind and put a gooey ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallGooeyOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗史莱姆卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallGooeyOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallGooeyOvaries.jobString>正在替换卵巢。</InstallGooeyOvaries.jobString>
   <!--EN: replace with a gooey ovary-->
-  <InstallGooeyOvaries.label>替换为 a 黏液 卵巢</InstallGooeyOvaries.label>
+  <InstallGooeyOvaries.label>替换为黏液卵巢</InstallGooeyOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a gooey testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallGooeyTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗史莱姆睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallGooeyTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallGooeyTesticles.jobString>正在替换睾丸。</InstallGooeyTesticles.jobString>
   <!--EN: replace with a gooey testicle-->
-  <InstallGooeyTesticles.label>替换为 a 黏液 睾丸</InstallGooeyTesticles.label>
+  <InstallGooeyTesticles.label>替换为黏液睾丸</InstallGooeyTesticles.label>
   <!--EN: Replace the patient's ovarioles with hive queen ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallHiveQueenOvarioles.description>将患者的卵巢管替换为虫后卵巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallHiveQueenOvarioles.description>
   <!--EN: Installing hive queen ovarioles.-->
-  <InstallHiveQueenOvarioles.jobString>Installing 虫后 产卵器卵巢管。</InstallHiveQueenOvarioles.jobString>
+  <InstallHiveQueenOvarioles.jobString>正在安装虫后产卵器卵巢管。</InstallHiveQueenOvarioles.jobString>
   <!--EN: install hive queen ovarioles-->
-  <InstallHiveQueenOvarioles.label>install 虫后 产卵器卵巢管</InstallHiveQueenOvarioles.label>
+  <InstallHiveQueenOvarioles.label>安装虫后产卵器卵巢管</InstallHiveQueenOvarioles.label>
   <!--EN: Take out a ovary of a different kind and put a humanoid ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallHumanoidOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗类人卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallHumanoidOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallHumanoidOvaries.jobString>正在替换卵巢。</InstallHumanoidOvaries.jobString>
   <!--EN: replace with a humanoid ovary-->
-  <InstallHumanoidOvaries.label>替换为 a 人形 卵巢</InstallHumanoidOvaries.label>
+  <InstallHumanoidOvaries.label>替换为类人卵巢</InstallHumanoidOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a humanoid testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallHumanoidTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗类人睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallHumanoidTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallHumanoidTesticles.jobString>正在替换睾丸。</InstallHumanoidTesticles.jobString>
   <!--EN: replace with a humanoid testicle-->
-  <InstallHumanoidTesticles.label>替换为 a 人形 睾丸</InstallHumanoidTesticles.label>
+  <InstallHumanoidTesticles.label>替换为类人睾丸</InstallHumanoidTesticles.label>
   <!--EN: Replace the patient's ovarioles with locust ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallLocustOvarioles.description>将患者的卵巢管替换为飞蝗卵巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallLocustOvarioles.description>
   <!--EN: Installing locust ovarioles.-->
-  <InstallLocustOvarioles.jobString>Installing 蝗虫 产卵器卵巢管。</InstallLocustOvarioles.jobString>
+  <InstallLocustOvarioles.jobString>正在安装蝗虫产卵器卵巢管。</InstallLocustOvarioles.jobString>
   <!--EN: install locust ovarioles-->
-  <InstallLocustOvarioles.label>install 蝗虫 产卵器卵巢管</InstallLocustOvarioles.label>
+  <InstallLocustOvarioles.label>安装蝗虫产卵器卵巢管</InstallLocustOvarioles.label>
   <!--EN: Replace the patient's testioles with locust testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallLocustTestioles.description>将患者的精巢管替换为飞蝗精巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallLocustTestioles.description>
   <!--EN: Installing locust testioles.-->
-  <InstallLocustTestioles.jobString>Installing 蝗虫 产卵器精巢管。</InstallLocustTestioles.jobString>
+  <InstallLocustTestioles.jobString>正在安装蝗虫产卵器精巢管。</InstallLocustTestioles.jobString>
   <!--EN: install locust testioles-->
-  <InstallLocustTestioles.label>install 蝗虫 产卵器精巢管</InstallLocustTestioles.label>
+  <InstallLocustTestioles.label>安装蝗虫产卵器精巢管</InstallLocustTestioles.label>
   <!--EN: Take out a ovary of a different kind and put a marine mammal ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallMarineMammalOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗海洋哺乳动物卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallMarineMammalOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallMarineMammalOvaries.jobString>正在替换卵巢。</InstallMarineMammalOvaries.jobString>
   <!--EN: replace with a marine mammal ovary-->
-  <InstallMarineMammalOvaries.label>替换为 a 海洋哺乳类 卵巢</InstallMarineMammalOvaries.label>
+  <InstallMarineMammalOvaries.label>替换为海洋哺乳类卵巢</InstallMarineMammalOvaries.label>
   <!--EN: Replace the patient's ovarioles with megascarab ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallMegascarabOvarioles.description>将患者的卵巢管替换为巨型圣甲虫卵巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallMegascarabOvarioles.description>
   <!--EN: Installing megascarab ovarioles.-->
-  <InstallMegascarabOvarioles.jobString>Installing 巨型甲虫 产卵器卵巢管。</InstallMegascarabOvarioles.jobString>
+  <InstallMegascarabOvarioles.jobString>正在安装巨型甲虫产卵器卵巢管。</InstallMegascarabOvarioles.jobString>
   <!--EN: install megascarab ovarioles-->
-  <InstallMegascarabOvarioles.label>install 巨型甲虫 产卵器卵巢管</InstallMegascarabOvarioles.label>
+  <InstallMegascarabOvarioles.label>安装巨型甲虫产卵器卵巢管</InstallMegascarabOvarioles.label>
   <!--EN: Replace the patient's testioles with megascarab testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallMegascarabTestioles.description>将患者的精巢管替换为巨型圣甲虫精巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallMegascarabTestioles.description>
   <!--EN: Installing megascarab testioles.-->
-  <InstallMegascarabTestioles.jobString>Installing 巨型甲虫 产卵器精巢管。</InstallMegascarabTestioles.jobString>
+  <InstallMegascarabTestioles.jobString>正在安装巨型甲虫产卵器精巢管。</InstallMegascarabTestioles.jobString>
   <!--EN: install megascarab testioles-->
-  <InstallMegascarabTestioles.label>install 巨型甲虫 产卵器精巢管</InstallMegascarabTestioles.label>
+  <InstallMegascarabTestioles.label>安装巨型甲虫产卵器精巢管</InstallMegascarabTestioles.label>
   <!--EN: Replace the patient's ovarioles with megaspider ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallMegaspiderOvarioles.description>将患者的卵巢管替换为巨型蜘蛛卵巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallMegaspiderOvarioles.description>
   <!--EN: Installing megaspider ovarioles.-->
-  <InstallMegaspiderOvarioles.jobString>Installing 巨蛛 产卵器卵巢管。</InstallMegaspiderOvarioles.jobString>
+  <InstallMegaspiderOvarioles.jobString>正在安装巨蛛产卵器卵巢管。</InstallMegaspiderOvarioles.jobString>
   <!--EN: install megaspider ovarioles-->
-  <InstallMegaspiderOvarioles.label>install 巨蛛 产卵器卵巢管</InstallMegaspiderOvarioles.label>
+  <InstallMegaspiderOvarioles.label>安装巨蛛产卵器卵巢管</InstallMegaspiderOvarioles.label>
   <!--EN: Replace the patient's testioles with megaspider testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallMegaspiderTestioles.description>将患者的精巢管替换为巨型蜘蛛精巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallMegaspiderTestioles.description>
   <!--EN: Installing megaspider testioles.-->
-  <InstallMegaspiderTestioles.jobString>Installing 巨蛛 产卵器精巢管。</InstallMegaspiderTestioles.jobString>
+  <InstallMegaspiderTestioles.jobString>正在安装巨蛛产卵器精巢管。</InstallMegaspiderTestioles.jobString>
   <!--EN: install megaspider testioles-->
-  <InstallMegaspiderTestioles.label>install 巨蛛 产卵器精巢管</InstallMegaspiderTestioles.label>
+  <InstallMegaspiderTestioles.label>安装巨蛛产卵器精巢管</InstallMegaspiderTestioles.label>
   <!--EN: Take out a ovary of a different kind and put a plant ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallPlantOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗植物卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallPlantOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallPlantOvaries.jobString>正在替换卵巢。</InstallPlantOvaries.jobString>
   <!--EN: replace with a plant ovary-->
-  <InstallPlantOvaries.label>替换为 a 植物 卵巢</InstallPlantOvaries.label>
+  <InstallPlantOvaries.label>替换为植物卵巢</InstallPlantOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a plant testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallPlantTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗植物睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallPlantTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallPlantTesticles.jobString>正在替换睾丸。</InstallPlantTesticles.jobString>
   <!--EN: replace with a plant testicle-->
-  <InstallPlantTesticles.label>替换为 a 植物 睾丸</InstallPlantTesticles.label>
+  <InstallPlantTesticles.label>替换为植物睾丸</InstallPlantTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a procyonine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallProcyonineOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗浣熊科卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallProcyonineOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallProcyonineOvaries.jobString>正在替换卵巢。</InstallProcyonineOvaries.jobString>
   <!--EN: replace with a procyonine ovary-->
-  <InstallProcyonineOvaries.label>替换为 a 浣熊类 卵巢</InstallProcyonineOvaries.label>
+  <InstallProcyonineOvaries.label>替换为浣熊类卵巢</InstallProcyonineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a procyonine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallProcyonineTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗浣熊科睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallProcyonineTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallProcyonineTesticles.jobString>正在替换睾丸。</InstallProcyonineTesticles.jobString>
   <!--EN: replace with a procyonine testicle-->
-  <InstallProcyonineTesticles.label>替换为 a 浣熊类 睾丸</InstallProcyonineTesticles.label>
+  <InstallProcyonineTesticles.label>替换为浣熊类睾丸</InstallProcyonineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a reptile ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallReptileOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗爬行动物卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallReptileOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallReptileOvaries.jobString>正在替换卵巢。</InstallReptileOvaries.jobString>
   <!--EN: replace with a reptile ovary-->
-  <InstallReptileOvaries.label>替换为 a 爬行类 卵巢</InstallReptileOvaries.label>
+  <InstallReptileOvaries.label>替换为爬行类卵巢</InstallReptileOvaries.label>
   <!--EN: Take out a ovary of a different kind and put a rodent ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallRodentOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗啮齿类卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallRodentOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallRodentOvaries.jobString>正在替换卵巢。</InstallRodentOvaries.jobString>
   <!--EN: replace with a rodent ovary-->
-  <InstallRodentOvaries.label>替换为 a 啮齿类 卵巢</InstallRodentOvaries.label>
+  <InstallRodentOvaries.label>替换为啮齿类卵巢</InstallRodentOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a rodent testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallRodentTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗啮齿类睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallRodentTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallRodentTesticles.jobString>正在替换睾丸。</InstallRodentTesticles.jobString>
   <!--EN: replace with a rodent testicle-->
-  <InstallRodentTesticles.label>替换为 a 啮齿类 睾丸</InstallRodentTesticles.label>
+  <InstallRodentTesticles.label>替换为啮齿类睾丸</InstallRodentTesticles.label>
   <!--EN: Replace the patient's ovarioles with spelopede ovarioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallSpelopedeOvarioles.description>将患者的卵巢管替换为洞穴爬虫卵巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallSpelopedeOvarioles.description>
   <!--EN: Installing spelopede ovarioles.-->
-  <InstallSpelopedeOvarioles.jobString>Installing 洞穴甲虫 产卵器卵巢管。</InstallSpelopedeOvarioles.jobString>
+  <InstallSpelopedeOvarioles.jobString>正在安装洞穴甲虫产卵器卵巢管。</InstallSpelopedeOvarioles.jobString>
   <!--EN: install spelopede ovarioles-->
-  <InstallSpelopedeOvarioles.label>install 洞穴甲虫 产卵器卵巢管</InstallSpelopedeOvarioles.label>
+  <InstallSpelopedeOvarioles.label>安装洞穴甲虫产卵器卵巢管</InstallSpelopedeOvarioles.label>
   <!--EN: Replace the patient's testioles with spelopede testioles. The old ones are taken out and handed back. To keep them, use the add operation.-->
   <InstallSpelopedeTestioles.description>将患者的精巢管替换为洞穴爬虫精巢管。原有器官会被取出并交还；若想保留原有器官，请使用“添加”手术。</InstallSpelopedeTestioles.description>
   <!--EN: Installing spelopede testioles.-->
-  <InstallSpelopedeTestioles.jobString>Installing 洞穴甲虫 产卵器精巢管。</InstallSpelopedeTestioles.jobString>
+  <InstallSpelopedeTestioles.jobString>正在安装洞穴甲虫产卵器精巢管。</InstallSpelopedeTestioles.jobString>
   <!--EN: install spelopede testioles-->
-  <InstallSpelopedeTestioles.label>install 洞穴甲虫 产卵器精巢管</InstallSpelopedeTestioles.label>
+  <InstallSpelopedeTestioles.label>安装洞穴甲虫产卵器精巢管</InstallSpelopedeTestioles.label>
   <!--EN: Take out a ovary of a different kind and put a thrumbo ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallThrumboOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗敲击兽卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallThrumboOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallThrumboOvaries.jobString>正在替换卵巢。</InstallThrumboOvaries.jobString>
   <!--EN: replace with a thrumbo ovary-->
-  <InstallThrumboOvaries.label>替换为 a 敲击兽 卵巢</InstallThrumboOvaries.label>
+  <InstallThrumboOvaries.label>替换为敲击兽卵巢</InstallThrumboOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a thrumbo testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallThrumboTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗敲击兽睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallThrumboTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallThrumboTesticles.jobString>正在替换睾丸。</InstallThrumboTesticles.jobString>
   <!--EN: replace with a thrumbo testicle-->
-  <InstallThrumboTesticles.label>替换为 a 敲击兽 睾丸</InstallThrumboTesticles.label>
+  <InstallThrumboTesticles.label>替换为敲击兽睾丸</InstallThrumboTesticles.label>
   <!--EN: Take out a ovary of a different kind and put an ursine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallUrsineOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗熊科卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallUrsineOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallUrsineOvaries.jobString>正在替换卵巢。</InstallUrsineOvaries.jobString>
   <!--EN: replace with an ursine ovary-->
-  <InstallUrsineOvaries.label>替换为 an 熊类 卵巢</InstallUrsineOvaries.label>
+  <InstallUrsineOvaries.label>替换为熊类卵巢</InstallUrsineOvaries.label>
   <!--EN: Take out a testicle of a different kind and put an ursine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallUrsineTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗熊科睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallUrsineTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallUrsineTesticles.jobString>正在替换睾丸。</InstallUrsineTesticles.jobString>
   <!--EN: replace with an ursine testicle-->
-  <InstallUrsineTesticles.label>替换为 an 熊类 睾丸</InstallUrsineTesticles.label>
+  <InstallUrsineTesticles.label>替换为熊类睾丸</InstallUrsineTesticles.label>
   <!--EN: Take out a ovary of a different kind and put a vulpine ovary in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallVulpesOvaries.description>摘除患者原有不同类型的卵巢，并植入一颗狐科卵巢作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallVulpesOvaries.description>
   <!--EN: Replacing a ovary.-->
   <InstallVulpesOvaries.jobString>正在替换卵巢。</InstallVulpesOvaries.jobString>
   <!--EN: replace with a vulpine ovary-->
-  <InstallVulpesOvaries.label>替换为 a 狐类 卵巢</InstallVulpesOvaries.label>
+  <InstallVulpesOvaries.label>替换为狐类卵巢</InstallVulpesOvaries.label>
   <!--EN: Take out a testicle of a different kind and put a vulpine testicle in its place. The old one is handed back. To keep it, use the add operation.-->
   <InstallVulpesTesticles.description>摘除患者原有不同类型的睾丸，并植入一颗狐科睾丸作为替代。原有器官会作为物品交还；若想保留原有器官，请使用“添加”手术。</InstallVulpesTesticles.description>
   <!--EN: Replacing a testicle.-->
   <InstallVulpesTesticles.jobString>正在替换睾丸。</InstallVulpesTesticles.jobString>
   <!--EN: replace with a vulpine testicle-->
-  <InstallVulpesTesticles.label>替换为 a 狐类 睾丸</InstallVulpesTesticles.label>
+  <InstallVulpesTesticles.label>替换为狐类睾丸</InstallVulpesTesticles.label>
   <!--EN: Take out all of the patient's ovaries and hand them back as items. 100 work, plus 100 for each ovary. The patient is neutered when no gonad of their own is left.-->
   <RemoveAllOvaries.description>摘除患者的全部卵巢并作为物品交还。基础工作量为 100，每多一个卵巢额外增加 100。当患者体内不再留有自身的性腺时即视为绝育。</RemoveAllOvaries.description>
   <!--EN: Removing all ovaries.-->
-  <RemoveAllOvaries.jobString>正在移除all 卵巢。</RemoveAllOvaries.jobString>
+  <RemoveAllOvaries.jobString>正在移除全部卵巢。</RemoveAllOvaries.jobString>
   <!--EN: remove all ovaries-->
   <RemoveAllOvaries.label>移除全部卵巢</RemoveAllOvaries.label>
   <!--EN: Take out all of the patient's testicles and hand them back as items. 100 work, plus 100 for each testicle. The patient is neutered when no gonad of their own is left.-->
   <RemoveAllTesticles.description>摘除患者的全部睾丸并作为物品交还。基础工作量为 100，每多一个睾丸额外增加 100。当患者体内不再留有自身的性腺时即视为绝育。</RemoveAllTesticles.description>
   <!--EN: Removing all testicles.-->
-  <RemoveAllTesticles.jobString>正在移除all 睾丸。</RemoveAllTesticles.jobString>
+  <RemoveAllTesticles.jobString>正在移除全部睾丸。</RemoveAllTesticles.jobString>
   <!--EN: remove all testicles-->
-  <RemoveAllTesticles.label>remove all 睾丸</RemoveAllTesticles.label>
+  <RemoveAllTesticles.label>移除全部睾丸</RemoveAllTesticles.label>
   <!--EN: Take out one of the patient's ovaries and hand it back as an item. The patient is neutered when no gonad of their own is left.-->
   <RemoveOvary.description>摘除患者的一个卵巢并作为物品交还。当患者体内不再留有自身的性腺时即视为绝育。</RemoveOvary.description>
   <!--EN: Removing an ovary.-->
-  <RemoveOvary.jobString>正在移除an 卵巢。</RemoveOvary.jobString>
+  <RemoveOvary.jobString>正在移除卵巢。</RemoveOvary.jobString>
   <!--EN: remove an ovary-->
   <RemoveOvary.label>移除卵巢</RemoveOvary.label>
   <!--EN: Take out one of the organs behind the patient's ovipositor (ovarioles, testioles) and hand it back as an item.-->
   <RemoveOvipositorOrgan.description>取出患者产卵器后器官之一（卵巢管、精巢管）作为物品交还。</RemoveOvipositorOrgan.description>
   <!--EN: Removing an ovipositor organ.-->
-  <RemoveOvipositorOrgan.jobString>正在移除an 产卵器 organ。</RemoveOvipositorOrgan.jobString>
+  <RemoveOvipositorOrgan.jobString>正在移除产卵器器官。</RemoveOvipositorOrgan.jobString>
   <!--EN: remove an ovipositor organ-->
-  <RemoveOvipositorOrgan.label>移除产卵器 organ</RemoveOvipositorOrgan.label>
+  <RemoveOvipositorOrgan.label>移除产卵器器官</RemoveOvipositorOrgan.label>
   <!--EN: Take out one of the patient's testicles and hand it back as an item. The patient is neutered when no gonad of their own is left.-->
   <RemoveTesticle.description>摘除患者的一个睾丸并作为物品交还。当患者体内不再留有自身的性腺时即视为绝育。</RemoveTesticle.description>
   <!--EN: Removing a testicle.-->
-  <RemoveTesticle.jobString>正在移除a 睾丸。</RemoveTesticle.jobString>
+  <RemoveTesticle.jobString>正在移除睾丸。</RemoveTesticle.jobString>
   <!--EN: remove a testicle-->
   <RemoveTesticle.label>移除睾丸</RemoveTesticle.label>
   <!--EN: Take out one of the patient's wombs and hand it back as an item. A pawn needs a womb to carry a pregnancy.-->
   <RemoveWomb.description>取出患者一侧子宫作为物品交还。角色需要子宫才能妊娠。</RemoveWomb.description>
   <!--EN: Removing a womb.-->
-  <RemoveWomb.jobString>正在移除a 子宫。</RemoveWomb.jobString>
+  <RemoveWomb.jobString>正在移除子宫。</RemoveWomb.jobString>
   <!--EN: remove a womb-->
   <RemoveWomb.label>移除子宫</RemoveWomb.label>
 </LanguageData>
