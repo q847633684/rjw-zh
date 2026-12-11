@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<LanguageData>
-  <!--EN: An unlocked legbinder that prevents any pawn it's attached to from using their legs.-->
-  <UnlockedLegbinder.description>一种未上锁的腿部束缚器，可以阻止任何被束缚的奴隶使用双腿。</UnlockedLegbinder.description>
-  <!--EN: unlocked legbinder-->
-  <UnlockedLegbinder.label>未上锁：腿部束缚器</UnlockedLegbinder.label>
-</LanguageData>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!--EN: A legbinder that prevents any pawn it's attached to from using their legs.-->
-  <Legbinder.description>阻止佩戴者使用腿部的腿缚器。</Legbinder.description>
-  <!--EN: legbinder-->
-  <Legbinder.label>拘束靴</Legbinder.label>
-</LanguageData>
