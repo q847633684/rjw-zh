@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Grab a pawn in melee and hold it down while the worms are forced into every opening: first the stomach, then the genitals that can host worms (both at full severity), and then the core, which starts at half severity. A pawn that already has worms in the core only gets them worse (a quarter more each time). Nothing is hidden about it: the infestation is known at once. It is a hostile act: the target's faction loses goodwill, and those who see it have thoughts about it.-->
-  <WormSeedbed_ForceWorms.description>Grab a pawn in melee and hold it down while the worms are forced into every opening: first the stomach, then the genitals that can host worms (both at full severity), and then the core, which starts at half severity. A pawn that already has worms in the core only gets them worse (a quarter more each time). Nothing is hidden about it: the infestation is known at once. It is a hostile act: the target's faction loses goodwill, and those who see it have thoughts about it.</WormSeedbed_ForceWorms.description>
+  <WormSeedbed_ForceWorms.description>在近战中抓住一名角色并将其按住，将蠕虫强行塞入其每一处孔窍：先是胃部，接着是所有可寄生的生殖器官（均直接达到最高严重度），最后是蠕虫核心（初始严重度为一半）。如果目标核心中本就寄生着蠕虫，则只会使其进一步恶化（每次增加四分之一）。整个过程毫无遮掩，寄生会立即暴露。这属于敌对行为：目标派系会降低好感度，目击者也会因此产生相应想法。</WormSeedbed_ForceWorms.description>
   <!--EN: force the worms-->
-  <WormSeedbed_ForceWorms.label>force the worms</WormSeedbed_ForceWorms.label>
+  <WormSeedbed_ForceWorms.label>强行灌虫</WormSeedbed_ForceWorms.label>
 </LanguageData>

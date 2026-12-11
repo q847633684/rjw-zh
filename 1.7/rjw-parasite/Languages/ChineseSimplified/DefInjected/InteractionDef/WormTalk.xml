@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: talk about worms-->
-  <WormTalk.label>talk about worms</WormTalk.label>
+  <WormTalk.label>谈论蠕虫</WormTalk.label>
   <WormTalk.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->[INITIATOR_nameDef] went on and on about how much [INITIATOR_pronoun] loves worms to [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] went on and on about how much [INITIATOR_pronoun] loves worms to [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]对着[RECIPIENT_nameDef]滔滔不绝地讲[INITIATOR_pronoun]有多爱蠕虫。</li>
     <!--EN: r_logentry->[INITIATOR_nameDef] talked about nothing but worms with [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] talked about nothing but worms with [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]和[RECIPIENT_nameDef]聊天时三句不离蠕虫。</li>
     <!--EN: r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] all about the worms again.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] told [RECIPIENT_nameDef] all about the worms again.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]又把关于蠕虫的一切向[RECIPIENT_nameDef]说了一遍。</li>
     <!--EN: r_logentry->[INITIATOR_nameDef] praised the worms to [RECIPIENT_nameDef], at length.-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] praised the worms to [RECIPIENT_nameDef], at length.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]向[RECIPIENT_nameDef]大篇幅地赞美了蠕虫。</li>
   </WormTalk.logRulesInitiator.rulesStrings>
 </LanguageData>

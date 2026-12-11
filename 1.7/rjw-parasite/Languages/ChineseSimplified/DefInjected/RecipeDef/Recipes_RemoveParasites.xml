@@ -19,11 +19,11 @@
   <!--EN: treat humpshroom infection (breasts)-->
   <RemoveHumpshroomBreastInfection.label>治疗驼峰菇感染（乳房）</RemoveHumpshroomBreastInfection.label>
   <!--EN: Undo what the humpshroom did to the breasts with a long medical operation. Only glitterworld medicine can do it. The parts stay as large as they grew.-->
-  <RemoveHumpshroomBreastMorphed.description>Undo what the humpshroom did to the breasts with a long medical operation. Only glitterworld medicine can do it. The parts stay as large as they grew.</RemoveHumpshroomBreastMorphed.description>
+  <RemoveHumpshroomBreastMorphed.description>通过漫长的外科手术逆转驼峰菇对乳房造成的畸变。唯有闪耀世界医药才能胜任。乳房尺寸会维持在增大后的状态。</RemoveHumpshroomBreastMorphed.description>
   <!--EN: Treating humpshroom morph (breasts).-->
-  <RemoveHumpshroomBreastMorphed.jobString>Treating humpshroom morph (breasts).</RemoveHumpshroomBreastMorphed.jobString>
+  <RemoveHumpshroomBreastMorphed.jobString>正在治疗驼峰菇畸变（乳房）。</RemoveHumpshroomBreastMorphed.jobString>
   <!--EN: remove humpshroom morph (breasts)-->
-  <RemoveHumpshroomBreastMorphed.label>remove humpshroom morph (breasts)</RemoveHumpshroomBreastMorphed.label>
+  <RemoveHumpshroomBreastMorphed.label>清除驼峰菇畸变（乳房）</RemoveHumpshroomBreastMorphed.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
   <RemoveHumpshroomInfection.description>用草药进行医疗手术移除感染。</RemoveHumpshroomInfection.description>
   <!--EN: Treating humpshroom infection (cock and balls).-->
@@ -31,11 +31,11 @@
   <!--EN: treat humpshroom infection (cock and balls)-->
   <RemoveHumpshroomInfection.label>治疗驼峰菇感染（阴茎与睾丸）</RemoveHumpshroomInfection.label>
   <!--EN: Undo what the humpshroom did to the cock and balls with a long medical operation. Only glitterworld medicine can do it. The parts stay as large as they grew.-->
-  <RemoveHumpshroomMorphed.description>Undo what the humpshroom did to the cock and balls with a long medical operation. Only glitterworld medicine can do it. The parts stay as large as they grew.</RemoveHumpshroomMorphed.description>
+  <RemoveHumpshroomMorphed.description>通过漫长的外科手术逆转驼峰菇对阴茎与睾丸造成的畸变。唯有闪耀世界医药才能胜任。器官尺寸会维持在增大后的状态。</RemoveHumpshroomMorphed.description>
   <!--EN: Treating humpshroom morph (cock and balls).-->
-  <RemoveHumpshroomMorphed.jobString>Treating humpshroom morph (cock and balls).</RemoveHumpshroomMorphed.jobString>
+  <RemoveHumpshroomMorphed.jobString>正在治疗驼峰菇畸变（阴茎与睾丸）。</RemoveHumpshroomMorphed.jobString>
   <!--EN: remove humpshroom morph (cock and balls)-->
-  <RemoveHumpshroomMorphed.label>remove humpshroom morph (cock and balls)</RemoveHumpshroomMorphed.label>
+  <RemoveHumpshroomMorphed.label>清除驼峰菇畸变（阴茎与睾丸）</RemoveHumpshroomMorphed.label>
   <!--EN: Remove the infection with a medical operation using herbal medicine.-->
   <RemoveMuscleParasiteInfestation.description>用草药进行医疗手术移除感染。</RemoveMuscleParasiteInfestation.description>
   <!--EN: Treating muscle parasites.-->

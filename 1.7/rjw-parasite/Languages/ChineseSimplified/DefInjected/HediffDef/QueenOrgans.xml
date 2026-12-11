@@ -1,75 +1,75 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A huge second stomach where the jelly of a broodmother queen is kept until it is full. It makes the body use food a good deal better than a plain hive queen's. The stomach takes only a quarter of the damage it is dealt.-->
-  <BroodmotherQueenCrop.description>A huge second stomach where the jelly of a broodmother queen is kept until it is full. It makes the body use food a good deal better than a plain hive queen's. The stomach takes only a quarter of the damage it is dealt.</BroodmotherQueenCrop.description>
+  <BroodmotherQueenCrop.description>育母女皇用来储存虫胶直到装满的巨大第二胃部。它让身体对食物的利用率远高于普通虫巢女皇。胃部所受伤害仅为其承受值的四分之一。</BroodmotherQueenCrop.description>
   <!--EN: broodmother crop-->
-  <BroodmotherQueenCrop.label>broodmother crop</BroodmotherQueenCrop.label>
+  <BroodmotherQueenCrop.label>育母嗉囊</BroodmotherQueenCrop.label>
   <!--EN: a broodmother crop-->
-  <BroodmotherQueenCrop.labelNoun>a broodmother crop</BroodmotherQueenCrop.labelNoun>
+  <BroodmotherQueenCrop.labelNoun>一个育母嗉囊</BroodmotherQueenCrop.labelNoun>
   <!--EN: Micro-->
-  <BroodmotherQueenCrop.stages.0.label>Micro</BroodmotherQueenCrop.stages.0.label>
+  <BroodmotherQueenCrop.stages.0.label>微型</BroodmotherQueenCrop.stages.0.label>
   <!--EN: Tiny-->
-  <BroodmotherQueenCrop.stages.1.label>Tiny</BroodmotherQueenCrop.stages.1.label>
+  <BroodmotherQueenCrop.stages.1.label>极小</BroodmotherQueenCrop.stages.1.label>
   <!--EN: Average-->
-  <BroodmotherQueenCrop.stages.2.label>Average</BroodmotherQueenCrop.stages.2.label>
+  <BroodmotherQueenCrop.stages.2.label>中等</BroodmotherQueenCrop.stages.2.label>
   <!--EN: Large-->
-  <BroodmotherQueenCrop.stages.3.label>Large</BroodmotherQueenCrop.stages.3.label>
+  <BroodmotherQueenCrop.stages.3.label>偏大</BroodmotherQueenCrop.stages.3.label>
   <!--EN: Huge-->
-  <BroodmotherQueenCrop.stages.4.label>Huge</BroodmotherQueenCrop.stages.4.label>
+  <BroodmotherQueenCrop.stages.4.label>巨大</BroodmotherQueenCrop.stages.4.label>
   <!--EN: Ginormous-->
-  <BroodmotherQueenCrop.stages.5.label>Ginormous</BroodmotherQueenCrop.stages.5.label>
+  <BroodmotherQueenCrop.stages.5.label>硕大无比</BroodmotherQueenCrop.stages.5.label>
   <!--EN: Swollen glands in the jaw of a broodmother queen that make insect jelly. The bigger they are, the more jelly they make, and making it costs nutrition. The jaw takes only a quarter of the damage it is dealt.-->
-  <BroodmotherQueenJellyGlands.description>Swollen glands in the jaw of a broodmother queen that make insect jelly. The bigger they are, the more jelly they make, and making it costs nutrition. The jaw takes only a quarter of the damage it is dealt.</BroodmotherQueenJellyGlands.description>
+  <BroodmotherQueenJellyGlands.description>育母女皇下颌中用于分泌虫胶的肿大腺体。腺体越大，分泌的虫胶就越多，而分泌过程会消耗营养。下颌所受伤害仅为其承受值的四分之一。</BroodmotherQueenJellyGlands.description>
   <!--EN: broodmother royal jelly glands-->
-  <BroodmotherQueenJellyGlands.label>broodmother royal jelly glands</BroodmotherQueenJellyGlands.label>
+  <BroodmotherQueenJellyGlands.label>育母王浆腺</BroodmotherQueenJellyGlands.label>
   <!--EN: a set of broodmother royal jelly glands-->
-  <BroodmotherQueenJellyGlands.labelNoun>a set of broodmother royal jelly glands</BroodmotherQueenJellyGlands.labelNoun>
+  <BroodmotherQueenJellyGlands.labelNoun>一组育母王浆腺</BroodmotherQueenJellyGlands.labelNoun>
   <!--EN: Micro-->
-  <BroodmotherQueenJellyGlands.stages.0.label>Micro</BroodmotherQueenJellyGlands.stages.0.label>
+  <BroodmotherQueenJellyGlands.stages.0.label>微型</BroodmotherQueenJellyGlands.stages.0.label>
   <!--EN: Tiny-->
-  <BroodmotherQueenJellyGlands.stages.1.label>Tiny</BroodmotherQueenJellyGlands.stages.1.label>
+  <BroodmotherQueenJellyGlands.stages.1.label>极小</BroodmotherQueenJellyGlands.stages.1.label>
   <!--EN: Average-->
-  <BroodmotherQueenJellyGlands.stages.2.label>Average</BroodmotherQueenJellyGlands.stages.2.label>
+  <BroodmotherQueenJellyGlands.stages.2.label>中等</BroodmotherQueenJellyGlands.stages.2.label>
   <!--EN: Large-->
-  <BroodmotherQueenJellyGlands.stages.3.label>Large</BroodmotherQueenJellyGlands.stages.3.label>
+  <BroodmotherQueenJellyGlands.stages.3.label>偏大</BroodmotherQueenJellyGlands.stages.3.label>
   <!--EN: Huge-->
-  <BroodmotherQueenJellyGlands.stages.4.label>Huge</BroodmotherQueenJellyGlands.stages.4.label>
+  <BroodmotherQueenJellyGlands.stages.4.label>巨大</BroodmotherQueenJellyGlands.stages.4.label>
   <!--EN: Ginormous-->
-  <BroodmotherQueenJellyGlands.stages.5.label>Ginormous</BroodmotherQueenJellyGlands.stages.5.label>
+  <BroodmotherQueenJellyGlands.stages.5.label>硕大无比</BroodmotherQueenJellyGlands.stages.5.label>
   <!--EN: A second stomach where the jelly of a hive queen is kept until it is full. Having two stomachs makes the body use food better. The stomach takes only a third of the damage it is dealt.-->
-  <HiveQueenCrop.description>A second stomach where the jelly of a hive queen is kept until it is full. Having two stomachs makes the body use food better. The stomach takes only a third of the damage it is dealt.</HiveQueenCrop.description>
+  <HiveQueenCrop.description>虫巢女皇用来储存虫胶直到装满的第二胃部。拥有两个胃能让身体更高效地利用食物。胃部所受伤害仅为其承受值的三分之一。</HiveQueenCrop.description>
   <!--EN: crop-->
-  <HiveQueenCrop.label>crop</HiveQueenCrop.label>
+  <HiveQueenCrop.label>嗉囊</HiveQueenCrop.label>
   <!--EN: a crop-->
-  <HiveQueenCrop.labelNoun>a crop</HiveQueenCrop.labelNoun>
+  <HiveQueenCrop.labelNoun>一个嗉囊</HiveQueenCrop.labelNoun>
   <!--EN: Micro-->
-  <HiveQueenCrop.stages.0.label>Micro</HiveQueenCrop.stages.0.label>
+  <HiveQueenCrop.stages.0.label>微型</HiveQueenCrop.stages.0.label>
   <!--EN: Tiny-->
-  <HiveQueenCrop.stages.1.label>Tiny</HiveQueenCrop.stages.1.label>
+  <HiveQueenCrop.stages.1.label>极小</HiveQueenCrop.stages.1.label>
   <!--EN: Average-->
-  <HiveQueenCrop.stages.2.label>Average</HiveQueenCrop.stages.2.label>
+  <HiveQueenCrop.stages.2.label>中等</HiveQueenCrop.stages.2.label>
   <!--EN: Large-->
-  <HiveQueenCrop.stages.3.label>Large</HiveQueenCrop.stages.3.label>
+  <HiveQueenCrop.stages.3.label>偏大</HiveQueenCrop.stages.3.label>
   <!--EN: Huge-->
-  <HiveQueenCrop.stages.4.label>Huge</HiveQueenCrop.stages.4.label>
+  <HiveQueenCrop.stages.4.label>巨大</HiveQueenCrop.stages.4.label>
   <!--EN: Ginormous-->
-  <HiveQueenCrop.stages.5.label>Ginormous</HiveQueenCrop.stages.5.label>
+  <HiveQueenCrop.stages.5.label>硕大无比</HiveQueenCrop.stages.5.label>
   <!--EN: Glands in the jaw of a hive queen that make insect jelly. The bigger they are, the more jelly they make, and making it costs nutrition. The jaw takes only a third of the damage it is dealt.-->
-  <HiveQueenJellyGlands.description>Glands in the jaw of a hive queen that make insect jelly. The bigger they are, the more jelly they make, and making it costs nutrition. The jaw takes only a third of the damage it is dealt.</HiveQueenJellyGlands.description>
+  <HiveQueenJellyGlands.description>虫巢女皇下颌中用于分泌虫胶的腺体。腺体越大，分泌的虫胶就越多，而分泌过程会消耗营养。下颌所受伤害仅为其承受值的三分之一。</HiveQueenJellyGlands.description>
   <!--EN: royal jelly glands-->
-  <HiveQueenJellyGlands.label>royal jelly glands</HiveQueenJellyGlands.label>
+  <HiveQueenJellyGlands.label>王浆腺</HiveQueenJellyGlands.label>
   <!--EN: a set of royal jelly glands-->
-  <HiveQueenJellyGlands.labelNoun>a set of royal jelly glands</HiveQueenJellyGlands.labelNoun>
+  <HiveQueenJellyGlands.labelNoun>一组王浆腺</HiveQueenJellyGlands.labelNoun>
   <!--EN: Micro-->
-  <HiveQueenJellyGlands.stages.0.label>Micro</HiveQueenJellyGlands.stages.0.label>
+  <HiveQueenJellyGlands.stages.0.label>微型</HiveQueenJellyGlands.stages.0.label>
   <!--EN: Tiny-->
-  <HiveQueenJellyGlands.stages.1.label>Tiny</HiveQueenJellyGlands.stages.1.label>
+  <HiveQueenJellyGlands.stages.1.label>极小</HiveQueenJellyGlands.stages.1.label>
   <!--EN: Average-->
-  <HiveQueenJellyGlands.stages.2.label>Average</HiveQueenJellyGlands.stages.2.label>
+  <HiveQueenJellyGlands.stages.2.label>中等</HiveQueenJellyGlands.stages.2.label>
   <!--EN: Large-->
-  <HiveQueenJellyGlands.stages.3.label>Large</HiveQueenJellyGlands.stages.3.label>
+  <HiveQueenJellyGlands.stages.3.label>偏大</HiveQueenJellyGlands.stages.3.label>
   <!--EN: Huge-->
-  <HiveQueenJellyGlands.stages.4.label>Huge</HiveQueenJellyGlands.stages.4.label>
+  <HiveQueenJellyGlands.stages.4.label>巨大</HiveQueenJellyGlands.stages.4.label>
   <!--EN: Ginormous-->
-  <HiveQueenJellyGlands.stages.5.label>Ginormous</HiveQueenJellyGlands.stages.5.label>
+  <HiveQueenJellyGlands.stages.5.label>硕大无比</HiveQueenJellyGlands.stages.5.label>
 </LanguageData>

@@ -1,75 +1,75 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A hive queen whose body has been supercharged by the essence of a real hive queen. Its broodsac is huge and makes eggs at a staggering rate, and it holds far more of them than a plain hive queen does.-->
-  <BroodmotherQueen.description>A hive queen whose body has been supercharged by the essence of a real hive queen. Its broodsac is huge and makes eggs at a staggering rate, and it holds far more of them than a plain hive queen does.</BroodmotherQueen.description>
+  <BroodmotherQueen.description>一具经由真正虫巢女皇精华强化过的虫巢女皇躯体。其卵囊极其庞大，产卵速度惊人，能容纳的虫卵数量远超普通虫巢女皇。</BroodmotherQueen.description>
   <!--EN: broodmother queen-->
-  <BroodmotherQueen.label>broodmother queen</BroodmotherQueen.label>
+  <BroodmotherQueen.label>育母女皇</BroodmotherQueen.label>
   <!--EN: supercharged-->
-  <BroodmotherQueen.stages.0.label>supercharged</BroodmotherQueen.stages.0.label>
+  <BroodmotherQueen.stages.0.label>已超载强化</BroodmotherQueen.stages.0.label>
   <!--EN: The body of a hive queen. The change is finished: the pawn's body makes insect jelly, lays egg sacs that hatch into larvae of the colony, and can call, command and fight alongside insects. It never looks quite human again.-->
-  <HiveQueenBody.description>The body of a hive queen. The change is finished: the pawn's body makes insect jelly, lays egg sacs that hatch into larvae of the colony, and can call, command and fight alongside insects. It never looks quite human again.</HiveQueenBody.description>
+  <HiveQueenBody.description>虫巢女皇的躯体。蜕变已经完成：该角色的身体能够分泌虫胶、产下可孵化为殖民地幼虫的卵囊，并能召唤、支配虫子并与之并肩作战。其外表再也无法完全像人类了。</HiveQueenBody.description>
   <!--EN: hive queen-->
-  <HiveQueenBody.label>hive queen</HiveQueenBody.label>
+  <HiveQueenBody.label>虫后</HiveQueenBody.label>
   <!--EN: transformed-->
-  <HiveQueenBody.stages.0.label>transformed</HiveQueenBody.stages.0.label>
+  <HiveQueenBody.stages.0.label>已蜕变</HiveQueenBody.stages.0.label>
   <!--EN: Sealed in a chrysalis of her own jelly while the caravan carries her on. The jelly in her crop heals her, as it would in a real chrysalis. When the caravan reaches a map the chrysalis takes shape there.-->
-  <HiveQueenCocoon.description>Sealed in a chrysalis of her own jelly while the caravan carries her on. The jelly in her crop heals her, as it would in a real chrysalis. When the caravan reaches a map the chrysalis takes shape there.</HiveQueenCocoon.description>
+  <HiveQueenCocoon.description>在远行队继续赶路期间，她将自己封在由自身虫胶构成的虫茧里。嗉囊中的虫胶会像在真正的虫茧中一样持续治愈她。当远行队抵达地图时，虫茧便会在原地成形。</HiveQueenCocoon.description>
   <!--EN: chrysalis (on the road)-->
-  <HiveQueenCocoon.label>chrysalis (on the road)</HiveQueenCocoon.label>
+  <HiveQueenCocoon.label>虫茧（行进中）</HiveQueenCocoon.label>
   <!--EN: The broodmother sack is full to bursting and stretching to hold more. If it is left full long enough it grows bigger. Laying eggs sets the stretching back.-->
-  <HiveQueenEngorged.description>The broodmother sack is full to bursting and stretching to hold more. If it is left full long enough it grows bigger. Laying eggs sets the stretching back.</HiveQueenEngorged.description>
+  <HiveQueenEngorged.description>育母卵囊已满到快要撑破，正不断扩张以容纳更多虫卵。如果长时间保持满载状态，它会变得更大。产卵则会让扩张进度回退。</HiveQueenEngorged.description>
   <!--EN: engorged sack-->
-  <HiveQueenEngorged.label>engorged sack</HiveQueenEngorged.label>
+  <HiveQueenEngorged.label>胀满的卵囊</HiveQueenEngorged.label>
   <!--EN: full-->
-  <HiveQueenEngorged.stages.0.label>full</HiveQueenEngorged.stages.0.label>
+  <HiveQueenEngorged.stages.0.label>满的</HiveQueenEngorged.stages.0.label>
   <!--EN: stretching-->
-  <HiveQueenEngorged.stages.1.label>stretching</HiveQueenEngorged.stages.1.label>
+  <HiveQueenEngorged.stages.1.label>正在扩张</HiveQueenEngorged.stages.1.label>
   <!--EN: straining-->
-  <HiveQueenEngorged.stages.2.label>straining</HiveQueenEngorged.stages.2.label>
+  <HiveQueenEngorged.stages.2.label>紧绷欲裂</HiveQueenEngorged.stages.2.label>
   <!--EN: Hatched in a frenzy to drag the queen's enemies down. It takes less damage, hits harder, moves faster, feels no pain and needs no food, and it burns itself out in a day.-->
-  <HiveQueenFrenzy.description>Hatched in a frenzy to drag the queen's enemies down. It takes less damage, hits harder, moves faster, feels no pain and needs no food, and it burns itself out in a day.</HiveQueenFrenzy.description>
+  <HiveQueenFrenzy.description>在狂乱中孵化，只为扑倒女皇的敌人。它承受的伤害更少、攻击更猛、移动更快、不知疼痛且无需进食，但会在一天后燃尽生命。</HiveQueenFrenzy.description>
   <!--EN: frenzied-->
-  <HiveQueenFrenzy.label>frenzied</HiveQueenFrenzy.label>
+  <HiveQueenFrenzy.label>狂乱</HiveQueenFrenzy.label>
   <!--EN: Called out of the hive mind by a hive queen. It has given up every bodily function that does not help it defend her: it takes less damage, hits harder, moves faster, feels no pain and needs no food. It burns itself out in three days and dissolves.-->
-  <HiveQueenGuard.description>Called out of the hive mind by a hive queen. It has given up every bodily function that does not help it defend her: it takes less damage, hits harder, moves faster, feels no pain and needs no food. It burns itself out in three days and dissolves.</HiveQueenGuard.description>
+  <HiveQueenGuard.description>由虫巢女皇从虫巢意识中召唤而出。它舍弃了一切无助于保护女皇的生理机能：承受的伤害更少、攻击更猛、移动更快、不知疼痛且无需进食。它会在三天后燃尽生命并溶解。</HiveQueenGuard.description>
   <!--EN: queen's guard-->
-  <HiveQueenGuard.label>queen's guard</HiveQueenGuard.label>
+  <HiveQueenGuard.label>女皇守卫</HiveQueenGuard.label>
   <!--EN: This larva is feeding up to turn into a pupa.-->
-  <HiveQueenLarva.description>This larva is feeding up to turn into a pupa.</HiveQueenLarva.description>
+  <HiveQueenLarva.description>这只幼虫正在不断进食，准备化蛹。</HiveQueenLarva.description>
   <!--EN: growing larva-->
-  <HiveQueenLarva.label>growing larva</HiveQueenLarva.label>
+  <HiveQueenLarva.label>成长中的幼虫</HiveQueenLarva.label>
   <!--EN: An organ cut from the body of a hive queen. It has taken root in the womb and is slowly rebuilding its host, from the inside out, into something that can lead a hive. The change is painful and leaves the body twisted and strange to look at. It cannot be removed.-->
-  <HiveQueenOrgan.description>An organ cut from the body of a hive queen. It has taken root in the womb and is slowly rebuilding its host, from the inside out, into something that can lead a hive. The change is painful and leaves the body twisted and strange to look at. It cannot be removed.</HiveQueenOrgan.description>
+  <HiveQueenOrgan.description>从虫巢女皇体内切下的器官。它已在子宫内扎根，正由内而外地将宿主缓缓重塑为能够统领虫巢的存在。这一蜕变过程痛苦不堪，还会让躯体变得扭曲怪异。该器官无法移除。</HiveQueenOrgan.description>
   <!--EN: hive queen organ-->
-  <HiveQueenOrgan.label>hive queen organ</HiveQueenOrgan.label>
+  <HiveQueenOrgan.label>虫巢女皇器官</HiveQueenOrgan.label>
   <!--EN: taking root-->
-  <HiveQueenOrgan.stages.0.label>taking root</HiveQueenOrgan.stages.0.label>
+  <HiveQueenOrgan.stages.0.label>生根</HiveQueenOrgan.stages.0.label>
   <!--EN: burrowing-->
-  <HiveQueenOrgan.stages.1.label>burrowing</HiveQueenOrgan.stages.1.label>
+  <HiveQueenOrgan.stages.1.label>钻入</HiveQueenOrgan.stages.1.label>
   <!--EN: almost complete-->
-  <HiveQueenOrgan.stages.10.label>almost complete</HiveQueenOrgan.stages.10.label>
+  <HiveQueenOrgan.stages.10.label>近乎完成</HiveQueenOrgan.stages.10.label>
   <!--EN: spreading-->
-  <HiveQueenOrgan.stages.2.label>spreading</HiveQueenOrgan.stages.2.label>
+  <HiveQueenOrgan.stages.2.label>蔓延中</HiveQueenOrgan.stages.2.label>
   <!--EN: reshaping-->
-  <HiveQueenOrgan.stages.3.label>reshaping</HiveQueenOrgan.stages.3.label>
+  <HiveQueenOrgan.stages.3.label>重塑中</HiveQueenOrgan.stages.3.label>
   <!--EN: reshaping-->
-  <HiveQueenOrgan.stages.4.label>reshaping</HiveQueenOrgan.stages.4.label>
+  <HiveQueenOrgan.stages.4.label>重塑中</HiveQueenOrgan.stages.4.label>
   <!--EN: reshaping-->
-  <HiveQueenOrgan.stages.5.label>reshaping</HiveQueenOrgan.stages.5.label>
+  <HiveQueenOrgan.stages.5.label>重塑中</HiveQueenOrgan.stages.5.label>
   <!--EN: metamorphosis-->
-  <HiveQueenOrgan.stages.6.label>metamorphosis</HiveQueenOrgan.stages.6.label>
+  <HiveQueenOrgan.stages.6.label>蜕变中</HiveQueenOrgan.stages.6.label>
   <!--EN: metamorphosis-->
-  <HiveQueenOrgan.stages.7.label>metamorphosis</HiveQueenOrgan.stages.7.label>
+  <HiveQueenOrgan.stages.7.label>蜕变中</HiveQueenOrgan.stages.7.label>
   <!--EN: settling-->
-  <HiveQueenOrgan.stages.8.label>settling</HiveQueenOrgan.stages.8.label>
+  <HiveQueenOrgan.stages.8.label>趋于稳定</HiveQueenOrgan.stages.8.label>
   <!--EN: settling-->
-  <HiveQueenOrgan.stages.9.label>settling</HiveQueenOrgan.stages.9.label>
+  <HiveQueenOrgan.stages.9.label>趋于稳定</HiveQueenOrgan.stages.9.label>
   <!--EN: Called out of the hive mind to drag the colony's enemies down, for no one in particular. It takes less damage, hits harder, moves faster, feels no pain and needs no food, and it burns itself out in three to four days.-->
-  <HiveQueenSwarm.description>Called out of the hive mind to drag the colony's enemies down, for no one in particular. It takes less damage, hits harder, moves faster, feels no pain and needs no food, and it burns itself out in three to four days.</HiveQueenSwarm.description>
+  <HiveQueenSwarm.description>从虫巢意识中召唤而出，不听命于任何人，只为扑倒殖民地的敌人。它承受的伤害更少、攻击更猛、移动更快、不知疼痛且无需进食，会在三到四天内燃尽生命。</HiveQueenSwarm.description>
   <!--EN: swarming-->
-  <HiveQueenSwarm.label>swarming</HiveQueenSwarm.label>
+  <HiveQueenSwarm.label>涌动</HiveQueenSwarm.label>
   <!--EN: Grown in a host for the one purpose of bursting. It is fragile and quick, feels no pain and needs no food. If it is killed it bursts into acid that burns the enemies around it. It dissolves harmlessly after three days.-->
-  <HiveQueenVolatile.description>Grown in a host for the one purpose of bursting. It is fragile and quick, feels no pain and needs no food. If it is killed it bursts into acid that burns the enemies around it. It dissolves harmlessly after three days.</HiveQueenVolatile.description>
+  <HiveQueenVolatile.description>在宿主体内培育，唯一的目的就是自爆。它脆弱而敏捷，不知疼痛且无需进食。一旦被击杀便会爆裂出酸液，灼伤周围的敌人。三天后会无害地溶解。</HiveQueenVolatile.description>
   <!--EN: volatile-->
-  <HiveQueenVolatile.label>volatile</HiveQueenVolatile.label>
+  <HiveQueenVolatile.label>易爆</HiveQueenVolatile.label>
 </LanguageData>

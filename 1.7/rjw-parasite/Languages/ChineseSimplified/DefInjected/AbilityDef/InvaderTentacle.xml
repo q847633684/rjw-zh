@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Lay every invader tentacle egg that is in the wombs at once. The eggs hatch into new tentacles next to you. While an invader tentacle is lodged in the vagina, a pawn of the colony holds the eggs until she does this. It works while she is downed, as long as she is conscious.-->
-  <InvaderTentacle_LayEggs.description>Lay every invader tentacle egg that is in the wombs at once. The eggs hatch into new tentacles next to you. While an invader tentacle is lodged in the vagina, a pawn of the colony holds the eggs until she does this. It works while she is downed, as long as she is conscious.</InvaderTentacle_LayEggs.description>
+  <InvaderTentacle_LayEggs.description>一次性产下子宫中所有的入侵触手卵。这些卵会在你身旁孵化成新的触手。当阴道内驻留着入侵触手时，殖民地的小人会一直留存这些卵直到主动产下。只要意识清醒，即使处于倒地状态也可以使用。</InvaderTentacle_LayEggs.description>
   <!--EN: lay the tentacle eggs-->
-  <InvaderTentacle_LayEggs.label>lay the tentacle eggs</InvaderTentacle_LayEggs.label>
+  <InvaderTentacle_LayEggs.label>产下触手卵</InvaderTentacle_LayEggs.label>
 </LanguageData>

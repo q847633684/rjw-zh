@@ -1,77 +1,77 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: moral guide present-->
-  <WormFeeding.comps.0.label>moral guide present</WormFeeding.comps.0.label>
+  <WormFeeding.comps.0.label>传道者出席</WormFeeding.comps.0.label>
   <!--EN: participant count-->
-  <WormFeeding.comps.1.label>participant count</WormFeeding.comps.1.label>
+  <WormFeeding.comps.1.label>参与者数量</WormFeeding.comps.1.label>
   <!--EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.-->
-  <WormFeeding.description>Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.</WormFeeding.description>
+  <WormFeeding.description>参与者将在 {MOODDAYS} 天内获得 {MINMOOD} 到 {MAXMOOD} 的心情值，这取决于仪式的效果。</WormFeeding.description>
   <!--EN: The {0} was terrible! The dead was fed to the worms clumsily.-->
-  <WormFeeding.outcomeChances.0.description>The {0} was terrible! The dead was fed to the worms clumsily.</WormFeeding.outcomeChances.0.description>
+  <WormFeeding.outcomeChances.0.description>这次{0}糟糕透了！把逝者喂给蠕虫的过程笨手笨脚。</WormFeeding.outcomeChances.0.description>
   <!--EN: Terrible-->
-  <WormFeeding.outcomeChances.0.label>Terrible</WormFeeding.outcomeChances.0.label>
+  <WormFeeding.outcomeChances.0.label>糟糕的</WormFeeding.outcomeChances.0.label>
   <!--EN: The {0} was dull. It was done, and that was all.-->
-  <WormFeeding.outcomeChances.1.description>The {0} was dull. It was done, and that was all.</WormFeeding.outcomeChances.1.description>
+  <WormFeeding.outcomeChances.1.description>这次{0}平淡无奇。只是走完了流程，仅此而已。</WormFeeding.outcomeChances.1.description>
   <!--EN: Dull-->
-  <WormFeeding.outcomeChances.1.label>Dull</WormFeeding.outcomeChances.1.label>
+  <WormFeeding.outcomeChances.1.label>平淡</WormFeeding.outcomeChances.1.label>
   <!--EN: The {0} was good. The worms took the dead, and the faithful with them.-->
-  <WormFeeding.outcomeChances.2.description>The {0} was good. The worms took the dead, and the faithful with them.</WormFeeding.outcomeChances.2.description>
+  <WormFeeding.outcomeChances.2.description>这次{0}很不错。蠕虫接纳了逝者，也接纳了在场的信徒。</WormFeeding.outcomeChances.2.description>
   <!--EN: Good-->
-  <WormFeeding.outcomeChances.2.label>Good</WormFeeding.outcomeChances.2.label>
+  <WormFeeding.outcomeChances.2.label>良好</WormFeeding.outcomeChances.2.label>
   <!--EN: The {0} was wonderful! Nothing was lost.-->
-  <WormFeeding.outcomeChances.3.description>The {0} was wonderful! Nothing was lost.</WormFeeding.outcomeChances.3.description>
+  <WormFeeding.outcomeChances.3.description>这次{0}棒极了！一切都物尽其用，毫无浪费。</WormFeeding.outcomeChances.3.description>
   <!--EN: Great-->
-  <WormFeeding.outcomeChances.3.label>Great</WormFeeding.outcomeChances.3.label>
+  <WormFeeding.outcomeChances.3.label>极佳</WormFeeding.outcomeChances.3.label>
   <!--EN: leader present-->
-  <WormKneading.comps.2.label>leader present</WormKneading.comps.2.label>
+  <WormKneading.comps.2.label>领袖在场</WormKneading.comps.2.label>
   <!--EN: participant count-->
-  <WormKneading.comps.3.label>participant count</WormKneading.comps.3.label>
+  <WormKneading.comps.3.label>参与者数量</WormKneading.comps.3.label>
   <!--EN: an altar-->
-  <WormKneading.comps.4.expectedThingLabelTip>an altar</WormKneading.comps.4.expectedThingLabelTip>
+  <WormKneading.comps.4.expectedThingLabelTip>祭坛</WormKneading.comps.4.expectedThingLabelTip>
   <!--EN: started at altar-->
-  <WormKneading.comps.4.label>started at altar</WormKneading.comps.4.label>
+  <WormKneading.comps.4.label>由祭坛开始仪式</WormKneading.comps.4.label>
   <!--EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.-->
-  <WormKneading.description>Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.</WormKneading.description>
+  <WormKneading.description>参与者将在 {MOODDAYS} 天内获得 {MINMOOD} 到 {MAXMOOD} 的心情值，这取决于仪式的效果。</WormKneading.description>
   <!--EN: The {0} was terrible! Nobody could find the rhythm.-->
-  <WormKneading.outcomeChances.0.description>The {0} was terrible! Nobody could find the rhythm.</WormKneading.outcomeChances.0.description>
+  <WormKneading.outcomeChances.0.description>这次{0}糟糕透了！没人能跟上节拍。</WormKneading.outcomeChances.0.description>
   <!--EN: Terrible-->
-  <WormKneading.outcomeChances.0.label>Terrible</WormKneading.outcomeChances.0.label>
+  <WormKneading.outcomeChances.0.label>糟糕的</WormKneading.outcomeChances.0.label>
   <!--EN: The {0} was dull. Hands got tired and nothing stirred.-->
-  <WormKneading.outcomeChances.1.description>The {0} was dull. Hands got tired and nothing stirred.</WormKneading.outcomeChances.1.description>
+  <WormKneading.outcomeChances.1.description>这次{0}平淡无奇。双手都揉酸了，却毫无动静。</WormKneading.outcomeChances.1.description>
   <!--EN: Dull-->
-  <WormKneading.outcomeChances.1.label>Dull</WormKneading.outcomeChances.1.label>
+  <WormKneading.outcomeChances.1.label>平淡</WormKneading.outcomeChances.1.label>
   <!--EN: The {0} was good. Everyone moved as one belly.-->
-  <WormKneading.outcomeChances.2.description>The {0} was good. Everyone moved as one belly.</WormKneading.outcomeChances.2.description>
+  <WormKneading.outcomeChances.2.description>这次{0}很不错。所有人都如同一个肚腹般同步律动。</WormKneading.outcomeChances.2.description>
   <!--EN: Good-->
-  <WormKneading.outcomeChances.2.label>Good</WormKneading.outcomeChances.2.label>
+  <WormKneading.outcomeChances.2.label>良好</WormKneading.outcomeChances.2.label>
   <!--EN: The {0} was wonderful! The whole room moved as one.-->
-  <WormKneading.outcomeChances.3.description>The {0} was wonderful! The whole room moved as one.</WormKneading.outcomeChances.3.description>
+  <WormKneading.outcomeChances.3.description>这次{0}棒极了！整个房间都融为了一体。</WormKneading.outcomeChances.3.description>
   <!--EN: Great-->
-  <WormKneading.outcomeChances.3.label>Great</WormKneading.outcomeChances.3.label>
+  <WormKneading.outcomeChances.3.label>极佳</WormKneading.outcomeChances.3.label>
   <!--EN: moral guide present-->
-  <WormSeeding.comps.2.label>moral guide present</WormSeeding.comps.2.label>
+  <WormSeeding.comps.2.label>传道者出席</WormSeeding.comps.2.label>
   <!--EN: participant count-->
-  <WormSeeding.comps.3.label>participant count</WormSeeding.comps.3.label>
+  <WormSeeding.comps.3.label>参与者数量</WormSeeding.comps.3.label>
   <!--EN: an altar-->
-  <WormSeeding.comps.4.expectedThingLabelTip>an altar</WormSeeding.comps.4.expectedThingLabelTip>
+  <WormSeeding.comps.4.expectedThingLabelTip>祭坛</WormSeeding.comps.4.expectedThingLabelTip>
   <!--EN: started at altar-->
-  <WormSeeding.comps.4.label>started at altar</WormSeeding.comps.4.label>
+  <WormSeeding.comps.4.label>由祭坛开始仪式</WormSeeding.comps.4.label>
   <!--EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.-->
-  <WormSeeding.description>Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days.</WormSeeding.description>
+  <WormSeeding.description>参与者将在 {MOODDAYS} 天内获得 {MINMOOD} 到 {MAXMOOD} 的心情值，这取决于仪式的效果。</WormSeeding.description>
   <!--EN: The {0} was terrible! The speech stumbled and the worms felt like an afterthought.-->
-  <WormSeeding.outcomeChances.0.description>The {0} was terrible! The speech stumbled and the worms felt like an afterthought.</WormSeeding.outcomeChances.0.description>
+  <WormSeeding.outcomeChances.0.description>这次{0}糟糕透了！演说结结巴巴，蠕虫仿佛成了无关紧要的配角。</WormSeeding.outcomeChances.0.description>
   <!--EN: Terrible-->
-  <WormSeeding.outcomeChances.0.label>Terrible</WormSeeding.outcomeChances.0.label>
+  <WormSeeding.outcomeChances.0.label>糟糕的</WormSeeding.outcomeChances.0.label>
   <!--EN: The {0} was dull. It did not feel holy.-->
-  <WormSeeding.outcomeChances.1.description>The {0} was dull. It did not feel holy.</WormSeeding.outcomeChances.1.description>
+  <WormSeeding.outcomeChances.1.description>这次{0}平淡无奇。丝毫感受不到神圣感。</WormSeeding.outcomeChances.1.description>
   <!--EN: Dull-->
-  <WormSeeding.outcomeChances.1.label>Dull</WormSeeding.outcomeChances.1.label>
+  <WormSeeding.outcomeChances.1.label>平淡</WormSeeding.outcomeChances.1.label>
   <!--EN: The {0} was good. The worms were felt in the room.-->
-  <WormSeeding.outcomeChances.2.description>The {0} was good. The worms were felt in the room.</WormSeeding.outcomeChances.2.description>
+  <WormSeeding.outcomeChances.2.description>这次{0}很不错。房间里能真切感受到蠕虫的存在。</WormSeeding.outcomeChances.2.description>
   <!--EN: Good-->
-  <WormSeeding.outcomeChances.2.label>Good</WormSeeding.outcomeChances.2.label>
+  <WormSeeding.outcomeChances.2.label>良好</WormSeeding.outcomeChances.2.label>
   <!--EN: The {0} was wonderful! The worms took a new host and everyone felt them.-->
-  <WormSeeding.outcomeChances.3.description>The {0} was wonderful! The worms took a new host and everyone felt them.</WormSeeding.outcomeChances.3.description>
+  <WormSeeding.outcomeChances.3.description>这次{0}棒极了！蠕虫喜获新宿主，每个人都感受到了它们的存在。</WormSeeding.outcomeChances.3.description>
   <!--EN: Great-->
-  <WormSeeding.outcomeChances.3.label>Great</WormSeeding.outcomeChances.3.label>
+  <WormSeeding.outcomeChances.3.label>极佳</WormSeeding.outcomeChances.3.label>
 </LanguageData>

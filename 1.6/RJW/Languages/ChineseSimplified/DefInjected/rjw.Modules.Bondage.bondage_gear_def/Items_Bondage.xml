@@ -2,8 +2,8 @@
 <LanguageData>
   <!--EN: Chains with cuffs. Useful for restricting someone's movement and manipulation freedom. Prevents* hand-to-hand fighting attempts.
 *gag is advised for complete neutralization-->
-  <PrisonerChains.description>Chains with cuffs. Useful for restricting someone's movement and manipulation freedom. Prevents* hand-to-hand fighting attempts.
-*gag is advised for complete neutralization</PrisonerChains.description>
+  <PrisonerChains.description>带手铐的铁链，可用于限制他人的移动与操作自由，并阻止*近身格斗尝试。
+*建议配合口球以实现彻底制服</PrisonerChains.description>
   <!--EN: chains-->
-  <PrisonerChains.label>chains</PrisonerChains.label>
+  <PrisonerChains.label>链条</PrisonerChains.label>
 </LanguageData>

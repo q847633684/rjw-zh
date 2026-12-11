@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The broodsac, where the eggs are made and kept, was lost. It grows back by itself, and the gonads with it.-->
-  <HiveQueenMissingBroodsac.description>The broodsac, where the eggs are made and kept, was lost. It grows back by itself, and the gonads with it.</HiveQueenMissingBroodsac.description>
+  <HiveQueenMissingBroodsac.description>用于制造与储存虫卵的卵囊已经缺失。它会自行再生，性腺也会随之长回。</HiveQueenMissingBroodsac.description>
   <!--EN: missing broodsac-->
-  <HiveQueenMissingBroodsac.label>missing broodsac</HiveQueenMissingBroodsac.label>
+  <HiveQueenMissingBroodsac.label>缺失卵囊</HiveQueenMissingBroodsac.label>
   <!--EN: The crop, the second stomach, was lost. It grows back by itself, and the stomach with it.-->
-  <HiveQueenMissingCrop.description>The crop, the second stomach, was lost. It grows back by itself, and the stomach with it.</HiveQueenMissingCrop.description>
+  <HiveQueenMissingCrop.description>作为第二胃部的嗉囊已经缺失。它会自行再生，胃部也会随之长回。</HiveQueenMissingCrop.description>
   <!--EN: missing crop-->
-  <HiveQueenMissingCrop.label>missing crop</HiveQueenMissingCrop.label>
+  <HiveQueenMissingCrop.label>缺失嗉囊</HiveQueenMissingCrop.label>
   <!--EN: The royal jelly glands in the jaw were lost. They grow back by themselves, and the jaw with them.-->
-  <HiveQueenMissingGlands.description>The royal jelly glands in the jaw were lost. They grow back by themselves, and the jaw with them.</HiveQueenMissingGlands.description>
+  <HiveQueenMissingGlands.description>下颌中的王浆腺已经缺失。它们会自行再生，下颌也会随之长回。</HiveQueenMissingGlands.description>
   <!--EN: missing jelly glands-->
-  <HiveQueenMissingGlands.label>missing jelly glands</HiveQueenMissingGlands.label>
+  <HiveQueenMissingGlands.label>缺失王浆腺</HiveQueenMissingGlands.label>
   <!--EN: The ovipositor was lost. It grows back by itself, and the genitals with it.-->
-  <HiveQueenMissingOvipositor.description>The ovipositor was lost. It grows back by itself, and the genitals with it.</HiveQueenMissingOvipositor.description>
+  <HiveQueenMissingOvipositor.description>产卵器已经缺失。它会自行再生，生殖器官也会随之长回。</HiveQueenMissingOvipositor.description>
   <!--EN: missing ovipositor-->
-  <HiveQueenMissingOvipositor.label>missing ovipositor</HiveQueenMissingOvipositor.label>
+  <HiveQueenMissingOvipositor.label>缺失产卵器</HiveQueenMissingOvipositor.label>
 </LanguageData>

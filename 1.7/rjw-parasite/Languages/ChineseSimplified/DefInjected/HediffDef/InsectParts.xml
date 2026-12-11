@@ -1,105 +1,105 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Refined chitinous mandibles of a broodmother queen in place of a jaw. They eat a little faster, and the queen speaks through them with a voice that carries.-->
-  <HiveQueen_BroodMandibles.description>Refined chitinous mandibles of a broodmother queen in place of a jaw. They eat a little faster, and the queen speaks through them with a voice that carries.</HiveQueen_BroodMandibles.description>
+  <HiveQueen_BroodMandibles.description>取代下颌的精致育母女皇甲壳口器。进食速度略微加快，女皇通过它发出的声音也更具穿透力。</HiveQueen_BroodMandibles.description>
   <!--EN: broodmother mandibles-->
-  <HiveQueen_BroodMandibles.label>broodmother mandibles</HiveQueen_BroodMandibles.label>
+  <HiveQueen_BroodMandibles.label>育母口器</HiveQueen_BroodMandibles.label>
   <!--EN: broodmother mandibles-->
-  <HiveQueen_BroodMandibles.labelNoun>broodmother mandibles</HiveQueen_BroodMandibles.labelNoun>
+  <HiveQueen_BroodMandibles.labelNoun>育母口器</HiveQueen_BroodMandibles.labelNoun>
   <!--EN: A jointed, chitin-covered arm that grew where a lost one was. It works as well as a natural arm.-->
-  <HiveQueen_InsectArm.description>A jointed, chitin-covered arm that grew where a lost one was. It works as well as a natural arm.</HiveQueen_InsectArm.description>
+  <HiveQueen_InsectArm.description>在缺失手臂处长出的带关节甲壳手臂。其功能与天然手臂无异。</HiveQueen_InsectArm.description>
   <!--EN: insectoid arm-->
-  <HiveQueen_InsectArm.label>insectoid arm</HiveQueen_InsectArm.label>
+  <HiveQueen_InsectArm.label>虫族手臂</HiveQueen_InsectArm.label>
   <!--EN: an insectoid arm-->
-  <HiveQueen_InsectArm.labelNoun>an insectoid arm</HiveQueen_InsectArm.labelNoun>
+  <HiveQueen_InsectArm.labelNoun>一条虫族手臂</HiveQueen_InsectArm.labelNoun>
   <!--EN: A small hearing organ that grew where a lost ear was. It hears as well as a natural ear.-->
-  <HiveQueen_InsectEar.description>A small hearing organ that grew where a lost ear was. It hears as well as a natural ear.</HiveQueen_InsectEar.description>
+  <HiveQueen_InsectEar.description>在缺失耳朵处长出的小型听觉器官。其听力与天然耳朵无异。</HiveQueen_InsectEar.description>
   <!--EN: insectoid ear-->
-  <HiveQueen_InsectEar.label>insectoid ear</HiveQueen_InsectEar.label>
+  <HiveQueen_InsectEar.label>虫族耳朵</HiveQueen_InsectEar.label>
   <!--EN: an insectoid ear-->
-  <HiveQueen_InsectEar.labelNoun>an insectoid ear</HiveQueen_InsectEar.labelNoun>
+  <HiveQueen_InsectEar.labelNoun>一只虫族耳朵</HiveQueen_InsectEar.labelNoun>
   <!--EN: A faceted insect eye that grew where a lost one was. It sees as well as a natural eye.-->
-  <HiveQueen_InsectEye.description>A faceted insect eye that grew where a lost one was. It sees as well as a natural eye.</HiveQueen_InsectEye.description>
+  <HiveQueen_InsectEye.description>在缺失眼睛处长出的虫族复眼。其视力与天然眼睛无异。</HiveQueen_InsectEye.description>
   <!--EN: compound eye-->
-  <HiveQueen_InsectEye.label>compound eye</HiveQueen_InsectEye.label>
+  <HiveQueen_InsectEye.label>复眼</HiveQueen_InsectEye.label>
   <!--EN: a compound eye-->
-  <HiveQueen_InsectEye.labelNoun>a compound eye</HiveQueen_InsectEye.labelNoun>
+  <HiveQueen_InsectEye.labelNoun>一只复眼</HiveQueen_InsectEye.labelNoun>
   <!--EN: A small chitinous finger that grew where a lost one was. It works as well as a natural finger.-->
-  <HiveQueen_InsectFinger.description>A small chitinous finger that grew where a lost one was. It works as well as a natural finger.</HiveQueen_InsectFinger.description>
+  <HiveQueen_InsectFinger.description>在缺失手指处长出的小型甲壳手指。其功能与天然手指无异。</HiveQueen_InsectFinger.description>
   <!--EN: insectoid finger-->
-  <HiveQueen_InsectFinger.label>insectoid finger</HiveQueen_InsectFinger.label>
+  <HiveQueen_InsectFinger.label>虫族手指</HiveQueen_InsectFinger.label>
   <!--EN: an insectoid finger-->
-  <HiveQueen_InsectFinger.labelNoun>an insectoid finger</HiveQueen_InsectFinger.labelNoun>
+  <HiveQueen_InsectFinger.labelNoun>一根虫族手指</HiveQueen_InsectFinger.labelNoun>
   <!--EN: A chitinous foot that grew where a lost one was. It works as well as a natural foot.-->
-  <HiveQueen_InsectFoot.description>A chitinous foot that grew where a lost one was. It works as well as a natural foot.</HiveQueen_InsectFoot.description>
+  <HiveQueen_InsectFoot.description>在缺失脚部处长出的甲壳脚。其功能与天然脚部无异。</HiveQueen_InsectFoot.description>
   <!--EN: insectoid foot-->
-  <HiveQueen_InsectFoot.label>insectoid foot</HiveQueen_InsectFoot.label>
+  <HiveQueen_InsectFoot.label>虫族脚</HiveQueen_InsectFoot.label>
   <!--EN: an insectoid foot-->
-  <HiveQueen_InsectFoot.labelNoun>an insectoid foot</HiveQueen_InsectFoot.labelNoun>
+  <HiveQueen_InsectFoot.labelNoun>一只虫族脚</HiveQueen_InsectFoot.labelNoun>
   <!--EN: A chitinous hand that grew where a lost one was. It works as well as a natural hand.-->
-  <HiveQueen_InsectHand.description>A chitinous hand that grew where a lost one was. It works as well as a natural hand.</HiveQueen_InsectHand.description>
+  <HiveQueen_InsectHand.description>在缺失手部处长出的甲壳手。其功能与天然手部无异。</HiveQueen_InsectHand.description>
   <!--EN: insectoid hand-->
-  <HiveQueen_InsectHand.label>insectoid hand</HiveQueen_InsectHand.label>
+  <HiveQueen_InsectHand.label>虫族手</HiveQueen_InsectHand.label>
   <!--EN: an insectoid hand-->
-  <HiveQueen_InsectHand.labelNoun>an insectoid hand</HiveQueen_InsectHand.labelNoun>
+  <HiveQueen_InsectHand.labelNoun>一只虫族手</HiveQueen_InsectHand.labelNoun>
   <!--EN: A simple insectoid heart that grew where a lost one was. It pumps as well as a natural heart.-->
-  <HiveQueen_InsectHeart.description>A simple insectoid heart that grew where a lost one was. It pumps as well as a natural heart.</HiveQueen_InsectHeart.description>
+  <HiveQueen_InsectHeart.description>在缺失心脏处长出的简易虫族心脏。其泵血功能与天然心脏无异。</HiveQueen_InsectHeart.description>
   <!--EN: insectoid heart-->
-  <HiveQueen_InsectHeart.label>insectoid heart</HiveQueen_InsectHeart.label>
+  <HiveQueen_InsectHeart.label>虫族心脏</HiveQueen_InsectHeart.label>
   <!--EN: an insectoid heart-->
-  <HiveQueen_InsectHeart.labelNoun>an insectoid heart</HiveQueen_InsectHeart.labelNoun>
+  <HiveQueen_InsectHeart.labelNoun>一颗虫族心脏</HiveQueen_InsectHeart.labelNoun>
   <!--EN: A simple insectoid kidney that grew where a lost one was. It works as well as a natural kidney.-->
-  <HiveQueen_InsectKidney.description>A simple insectoid kidney that grew where a lost one was. It works as well as a natural kidney.</HiveQueen_InsectKidney.description>
+  <HiveQueen_InsectKidney.description>在缺失肾脏处长出的简易虫族肾脏。其功能与天然肾脏无异。</HiveQueen_InsectKidney.description>
   <!--EN: insectoid kidney-->
-  <HiveQueen_InsectKidney.label>insectoid kidney</HiveQueen_InsectKidney.label>
+  <HiveQueen_InsectKidney.label>虫族肾脏</HiveQueen_InsectKidney.label>
   <!--EN: an insectoid kidney-->
-  <HiveQueen_InsectKidney.labelNoun>an insectoid kidney</HiveQueen_InsectKidney.labelNoun>
+  <HiveQueen_InsectKidney.labelNoun>一颗虫族肾脏</HiveQueen_InsectKidney.labelNoun>
   <!--EN: A jointed, chitin-covered leg that grew where a lost one was. It works as well as a natural leg.-->
-  <HiveQueen_InsectLeg.description>A jointed, chitin-covered leg that grew where a lost one was. It works as well as a natural leg.</HiveQueen_InsectLeg.description>
+  <HiveQueen_InsectLeg.description>在缺失腿部处长出的带关节甲壳腿。其功能与天然腿部无异。</HiveQueen_InsectLeg.description>
   <!--EN: insectoid leg-->
-  <HiveQueen_InsectLeg.label>insectoid leg</HiveQueen_InsectLeg.label>
+  <HiveQueen_InsectLeg.label>虫族腿</HiveQueen_InsectLeg.label>
   <!--EN: an insectoid leg-->
-  <HiveQueen_InsectLeg.labelNoun>an insectoid leg</HiveQueen_InsectLeg.labelNoun>
+  <HiveQueen_InsectLeg.labelNoun>一条虫族腿</HiveQueen_InsectLeg.labelNoun>
   <!--EN: A simple insectoid liver that grew where a lost one was. It works as well as a natural liver.-->
-  <HiveQueen_InsectLiver.description>A simple insectoid liver that grew where a lost one was. It works as well as a natural liver.</HiveQueen_InsectLiver.description>
+  <HiveQueen_InsectLiver.description>在缺失肝脏处长出的简易虫族肝脏。其功能与天然肝脏无异。</HiveQueen_InsectLiver.description>
   <!--EN: insectoid liver-->
-  <HiveQueen_InsectLiver.label>insectoid liver</HiveQueen_InsectLiver.label>
+  <HiveQueen_InsectLiver.label>虫族肝脏</HiveQueen_InsectLiver.label>
   <!--EN: an insectoid liver-->
-  <HiveQueen_InsectLiver.labelNoun>an insectoid liver</HiveQueen_InsectLiver.labelNoun>
+  <HiveQueen_InsectLiver.labelNoun>一颗虫族肝脏</HiveQueen_InsectLiver.labelNoun>
   <!--EN: A simple insectoid lung that grew where a lost one was. It works as well as a natural lung.-->
-  <HiveQueen_InsectLung.description>A simple insectoid lung that grew where a lost one was. It works as well as a natural lung.</HiveQueen_InsectLung.description>
+  <HiveQueen_InsectLung.description>在缺失肺部处长出的简易虫族肺。其功能与天然肺部无异。</HiveQueen_InsectLung.description>
   <!--EN: insectoid lung-->
-  <HiveQueen_InsectLung.label>insectoid lung</HiveQueen_InsectLung.label>
+  <HiveQueen_InsectLung.label>虫族肺</HiveQueen_InsectLung.label>
   <!--EN: an insectoid lung-->
-  <HiveQueen_InsectLung.labelNoun>an insectoid lung</HiveQueen_InsectLung.labelNoun>
+  <HiveQueen_InsectLung.labelNoun>一叶虫族肺</HiveQueen_InsectLung.labelNoun>
   <!--EN: Chitinous mandibles in place of a jaw. They eat a little faster, but speech through them is hard to understand.-->
-  <HiveQueen_InsectMandibles.description>Chitinous mandibles in place of a jaw. They eat a little faster, but speech through them is hard to understand.</HiveQueen_InsectMandibles.description>
+  <HiveQueen_InsectMandibles.description>取代下颌的甲壳口器。进食速度略微加快，但通过它说出的话难以听懂。</HiveQueen_InsectMandibles.description>
   <!--EN: insectoid mandibles-->
-  <HiveQueen_InsectMandibles.label>insectoid mandibles</HiveQueen_InsectMandibles.label>
+  <HiveQueen_InsectMandibles.label>虫族口器</HiveQueen_InsectMandibles.label>
   <!--EN: insectoid mandibles-->
-  <HiveQueen_InsectMandibles.labelNoun>insectoid mandibles</HiveQueen_InsectMandibles.labelNoun>
+  <HiveQueen_InsectMandibles.labelNoun>虫族口器</HiveQueen_InsectMandibles.labelNoun>
   <!--EN: A small scent organ that grew where a lost nose was. It smells as well as a natural nose.-->
-  <HiveQueen_InsectNose.description>A small scent organ that grew where a lost nose was. It smells as well as a natural nose.</HiveQueen_InsectNose.description>
+  <HiveQueen_InsectNose.description>在缺失鼻子处长出的小型嗅觉器官。其嗅觉与天然鼻子无异。</HiveQueen_InsectNose.description>
   <!--EN: insectoid nose-->
-  <HiveQueen_InsectNose.label>insectoid nose</HiveQueen_InsectNose.label>
+  <HiveQueen_InsectNose.label>虫族鼻子</HiveQueen_InsectNose.label>
   <!--EN: an insectoid nose-->
-  <HiveQueen_InsectNose.labelNoun>an insectoid nose</HiveQueen_InsectNose.labelNoun>
+  <HiveQueen_InsectNose.labelNoun>一个虫族鼻子</HiveQueen_InsectNose.labelNoun>
   <!--EN: A simple insectoid stomach in place of a natural one. It digests as well as a natural stomach.-->
-  <HiveQueen_InsectStomach.description>A simple insectoid stomach in place of a natural one. It digests as well as a natural stomach.</HiveQueen_InsectStomach.description>
+  <HiveQueen_InsectStomach.description>取代天然胃部的简易虫族胃。其消化功能与天然胃部无异。</HiveQueen_InsectStomach.description>
   <!--EN: insectoid stomach-->
-  <HiveQueen_InsectStomach.label>insectoid stomach</HiveQueen_InsectStomach.label>
+  <HiveQueen_InsectStomach.label>虫族胃</HiveQueen_InsectStomach.label>
   <!--EN: an insectoid stomach-->
-  <HiveQueen_InsectStomach.labelNoun>an insectoid stomach</HiveQueen_InsectStomach.labelNoun>
+  <HiveQueen_InsectStomach.labelNoun>一个虫族胃</HiveQueen_InsectStomach.labelNoun>
   <!--EN: A small chitinous toe that grew where a lost one was. It works as well as a natural toe.-->
-  <HiveQueen_InsectToe.description>A small chitinous toe that grew where a lost one was. It works as well as a natural toe.</HiveQueen_InsectToe.description>
+  <HiveQueen_InsectToe.description>在缺失脚趾处长出的小型甲壳脚趾。其功能与天然脚趾无异。</HiveQueen_InsectToe.description>
   <!--EN: insectoid toe-->
-  <HiveQueen_InsectToe.label>insectoid toe</HiveQueen_InsectToe.label>
+  <HiveQueen_InsectToe.label>虫族脚趾</HiveQueen_InsectToe.label>
   <!--EN: an insectoid toe-->
-  <HiveQueen_InsectToe.labelNoun>an insectoid toe</HiveQueen_InsectToe.labelNoun>
+  <HiveQueen_InsectToe.labelNoun>一根虫族脚趾</HiveQueen_InsectToe.labelNoun>
   <!--EN: A thin, rough tongue that grew where a lost one was. It works as well as a natural tongue.-->
-  <HiveQueen_InsectTongue.description>A thin, rough tongue that grew where a lost one was. It works as well as a natural tongue.</HiveQueen_InsectTongue.description>
+  <HiveQueen_InsectTongue.description>在缺失舌头处长出的纤细粗糙舌头。其功能与天然舌头无异。</HiveQueen_InsectTongue.description>
   <!--EN: insectoid tongue-->
-  <HiveQueen_InsectTongue.label>insectoid tongue</HiveQueen_InsectTongue.label>
+  <HiveQueen_InsectTongue.label>虫族舌头</HiveQueen_InsectTongue.label>
   <!--EN: an insectoid tongue-->
-  <HiveQueen_InsectTongue.labelNoun>an insectoid tongue</HiveQueen_InsectTongue.labelNoun>
+  <HiveQueen_InsectTongue.labelNoun>一条虫族舌头</HiveQueen_InsectTongue.labelNoun>
 </LanguageData>

@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Raw, pent-up urges sharpen this pawn's senses and body. The longer they are denied, the deadlier they become - and the less they care for careful work.-->
-  <RJW_SexualPredator_Instinct.description>Raw, pent-up urges sharpen this pawn's senses and body. The longer they are denied, the deadlier they become - and the less they care for careful work.</RJW_SexualPredator_Instinct.description>
+  <RJW_SexualPredator_Instinct.description>压抑的原始冲动让这名小人的感官与躯体愈发敏锐。被压抑得越久，他们就越致命——也越无心从事细致工作。</RJW_SexualPredator_Instinct.description>
   <!--EN: predatory instinct-->
-  <RJW_SexualPredator_Instinct.label>predatory instinct</RJW_SexualPredator_Instinct.label>
+  <RJW_SexualPredator_Instinct.label>掠食本能</RJW_SexualPredator_Instinct.label>
   <!--EN: stirring-->
-  <RJW_SexualPredator_Instinct.stages.0.label>stirring</RJW_SexualPredator_Instinct.stages.0.label>
+  <RJW_SexualPredator_Instinct.stages.0.label>蠢动</RJW_SexualPredator_Instinct.stages.0.label>
   <!--EN: restless-->
-  <RJW_SexualPredator_Instinct.stages.1.label>restless</RJW_SexualPredator_Instinct.stages.1.label>
+  <RJW_SexualPredator_Instinct.stages.1.label>躁动</RJW_SexualPredator_Instinct.stages.1.label>
   <!--EN: hunting-->
-  <RJW_SexualPredator_Instinct.stages.2.label>hunting</RJW_SexualPredator_Instinct.stages.2.label>
+  <RJW_SexualPredator_Instinct.stages.2.label>狩猎</RJW_SexualPredator_Instinct.stages.2.label>
   <!--EN: feral-->
-  <RJW_SexualPredator_Instinct.stages.3.label>feral</RJW_SexualPredator_Instinct.stages.3.label>
+  <RJW_SexualPredator_Instinct.stages.3.label>狂野</RJW_SexualPredator_Instinct.stages.3.label>
   <!--EN: about to snap-->
-  <RJW_SexualPredator_Instinct.stages.4.label>about to snap</RJW_SexualPredator_Instinct.stages.4.label>
+  <RJW_SexualPredator_Instinct.stages.4.label>濒临失控</RJW_SexualPredator_Instinct.stages.4.label>
 </LanguageData>

@@ -1,39 +1,39 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: feeding speech-->
-  <Speech_WormFeeding.label>feeding speech</Speech_WormFeeding.label>
+  <Speech_WormFeeding.label>喂虫演说</Speech_WormFeeding.label>
   <Speech_WormFeeding.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].-->
     <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
     <!--EN: speechtopic->nothing being lost-->
-    <li>speechtopic-&gt;nothing being lost</li>
+    <li>speechtopic-&gt;万物皆不浪费</li>
     <!--EN: speechtopic->the dead feeding the living-->
-    <li>speechtopic-&gt;the dead feeding the living</li>
+    <li>speechtopic-&gt;逝者滋养生者</li>
     <!--EN: speechtopic->the worms taking everyone in the end-->
-    <li>speechtopic-&gt;the worms taking everyone in the end</li>
+    <li>speechtopic-&gt;蠕虫终将接纳所有人</li>
     <!--EN: speechtopic->the brood that remembers-->
-    <li>speechtopic-&gt;the brood that remembers</li>
+    <li>speechtopic-&gt;铭记一切的虫群</li>
     <!--EN: speechtopic->a place in the swarm-->
-    <li>speechtopic-&gt;a place in the swarm</li>
+    <li>speechtopic-&gt;在虫群中占有一席之地</li>
     <!--EN: speechtopic->the dead as a gift-->
-    <li>speechtopic-&gt;the dead as a gift</li>
+    <li>speechtopic-&gt;以逝者为献礼</li>
   </Speech_WormFeeding.logRulesInitiator.rulesStrings>
   <!--EN: seeding speech-->
-  <Speech_WormSeeding.label>seeding speech</Speech_WormSeeding.label>
+  <Speech_WormSeeding.label>播种演说</Speech_WormSeeding.label>
   <Speech_WormSeeding.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].-->
     <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
     <!--EN: speechtopic->the worms taking a new host-->
-    <li>speechtopic-&gt;the worms taking a new host</li>
+    <li>speechtopic-&gt;蠕虫喜获新宿主</li>
     <!--EN: speechtopic->the joy of being a nest-->
-    <li>speechtopic-&gt;the joy of being a nest</li>
+    <li>speechtopic-&gt;成为巢穴的喜悦</li>
     <!--EN: speechtopic->giving oneself to the brood-->
-    <li>speechtopic-&gt;giving oneself to the brood</li>
+    <li>speechtopic-&gt;将自身奉献给虫群</li>
     <!--EN: speechtopic->what the worms give in return-->
-    <li>speechtopic-&gt;what the worms give in return</li>
+    <li>speechtopic-&gt;蠕虫的回馈</li>
     <!--EN: speechtopic->the end of fear-->
-    <li>speechtopic-&gt;the end of fear</li>
+    <li>speechtopic-&gt;恐惧的终结</li>
     <!--EN: speechtopic->becoming one belly-->
-    <li>speechtopic-&gt;becoming one belly</li>
+    <li>speechtopic-&gt;化作同一个肚腹</li>
   </Speech_WormSeeding.logRulesInitiator.rulesStrings>
 </LanguageData>

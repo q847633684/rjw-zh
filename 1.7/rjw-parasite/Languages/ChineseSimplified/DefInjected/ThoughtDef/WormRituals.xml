@@ -1,51 +1,51 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The feeding of the worms was dull. It was done, and that was all.-->
-  <WormFeeding_Dull.stages.0.description>The feeding of the worms was dull. It was done, and that was all.</WormFeeding_Dull.stages.0.description>
+  <WormFeeding_Dull.stages.0.description>这场饲虫仪式十分沉闷。走完过场，仅此而已。</WormFeeding_Dull.stages.0.description>
   <!--EN: dull feeding-->
-  <WormFeeding_Dull.stages.0.label>dull feeding</WormFeeding_Dull.stages.0.label>
+  <WormFeeding_Dull.stages.0.label>沉闷的饲虫仪式</WormFeeding_Dull.stages.0.label>
   <!--EN: We fed the worms with our dead. They are in us now, and the dead is too.-->
-  <WormFeeding_Good.stages.0.description>We fed the worms with our dead. They are in us now, and the dead is too.</WormFeeding_Good.stages.0.description>
+  <WormFeeding_Good.stages.0.description>我们用逝者喂养了蠕虫。它们如今在我们体内，逝者亦然。</WormFeeding_Good.stages.0.description>
   <!--EN: good feeding-->
-  <WormFeeding_Good.stages.0.label>good feeding</WormFeeding_Good.stages.0.label>
+  <WormFeeding_Good.stages.0.label>不错的饲虫仪式</WormFeeding_Good.stages.0.label>
   <!--EN: We fed the worms with our dead and felt them take every bit. Nothing is lost.-->
-  <WormFeeding_Great.stages.0.description>We fed the worms with our dead and felt them take every bit. Nothing is lost.</WormFeeding_Great.stages.0.description>
+  <WormFeeding_Great.stages.0.description>我们用逝者喂养了蠕虫，感受着它们吞下每一寸血肉。一无所失。</WormFeeding_Great.stages.0.description>
   <!--EN: wonderful feeding-->
-  <WormFeeding_Great.stages.0.label>wonderful feeding</WormFeeding_Great.stages.0.label>
+  <WormFeeding_Great.stages.0.label>美妙的饲虫仪式</WormFeeding_Great.stages.0.label>
   <!--EN: The feeding of the worms was terrible. The body was fed clumsily, and nothing felt right.-->
-  <WormFeeding_Terrible.stages.0.description>The feeding of the worms was terrible. The body was fed clumsily, and nothing felt right.</WormFeeding_Terrible.stages.0.description>
+  <WormFeeding_Terrible.stages.0.description>这场饲虫仪式糟透了。喂食遗体的过程笨手笨脚，一切都不对劲。</WormFeeding_Terrible.stages.0.description>
   <!--EN: terrible feeding-->
-  <WormFeeding_Terrible.stages.0.label>terrible feeding</WormFeeding_Terrible.stages.0.label>
+  <WormFeeding_Terrible.stages.0.label>糟糕的饲虫仪式</WormFeeding_Terrible.stages.0.label>
   <!--EN: The communal kneading was dull. My hands were tired and nothing stirred.-->
-  <WormKneading_Dull.stages.0.description>The communal kneading was dull. My hands were tired and nothing stirred.</WormKneading_Dull.stages.0.description>
+  <WormKneading_Dull.stages.0.description>这场集体揉腹十分沉闷。我手都酸了，里面却毫无动静。</WormKneading_Dull.stages.0.description>
   <!--EN: dull kneading-->
-  <WormKneading_Dull.stages.0.label>dull kneading</WormKneading_Dull.stages.0.label>
+  <WormKneading_Dull.stages.0.label>沉闷的揉腹</WormKneading_Dull.stages.0.label>
   <!--EN: We kneaded together, and it felt good to be one belly, one rhythm.-->
-  <WormKneading_Good.stages.0.description>We kneaded together, and it felt good to be one belly, one rhythm.</WormKneading_Good.stages.0.description>
+  <WormKneading_Good.stages.0.description>我们一同揉腹，融为同一副腹腔、同一股律动的感觉真好。</WormKneading_Good.stages.0.description>
   <!--EN: good kneading-->
-  <WormKneading_Good.stages.0.label>good kneading</WormKneading_Good.stages.0.label>
+  <WormKneading_Good.stages.0.label>不错的揉腹</WormKneading_Good.stages.0.label>
   <!--EN: We kneaded together until the whole room moved as one. I have never felt so close to them.-->
-  <WormKneading_Great.stages.0.description>We kneaded together until the whole room moved as one. I have never felt so close to them.</WormKneading_Great.stages.0.description>
+  <WormKneading_Great.stages.0.description>我们一同揉腹，直到整个房间都随同一律动起伏。我从未觉得与他们如此亲近。</WormKneading_Great.stages.0.description>
   <!--EN: wonderful kneading-->
-  <WormKneading_Great.stages.0.label>wonderful kneading</WormKneading_Great.stages.0.label>
+  <WormKneading_Great.stages.0.label>美妙的揉腹</WormKneading_Great.stages.0.label>
   <!--EN: The communal kneading was awkward. Nobody could find the rhythm.-->
-  <WormKneading_Terrible.stages.0.description>The communal kneading was awkward. Nobody could find the rhythm.</WormKneading_Terrible.stages.0.description>
+  <WormKneading_Terrible.stages.0.description>这场集体揉腹尴尬极了。没人能找准节奏。</WormKneading_Terrible.stages.0.description>
   <!--EN: terrible kneading-->
-  <WormKneading_Terrible.stages.0.label>terrible kneading</WormKneading_Terrible.stages.0.label>
+  <WormKneading_Terrible.stages.0.label>糟糕的揉腹</WormKneading_Terrible.stages.0.label>
   <!--EN: The rite of seeding was dull. It lacked the feeling of something holy.-->
-  <WormSeeding_Dull.stages.0.description>The rite of seeding was dull. It lacked the feeling of something holy.</WormSeeding_Dull.stages.0.description>
+  <WormSeeding_Dull.stages.0.description>这场播种仪式十分沉闷，缺乏神圣的氛围。</WormSeeding_Dull.stages.0.description>
   <!--EN: dull rite-->
-  <WormSeeding_Dull.stages.0.label>dull rite</WormSeeding_Dull.stages.0.label>
+  <WormSeeding_Dull.stages.0.label>沉闷的仪式</WormSeeding_Dull.stages.0.label>
   <!--EN: The rite of seeding was good. I felt the worms near.-->
-  <WormSeeding_Good.stages.0.description>The rite of seeding was good. I felt the worms near.</WormSeeding_Good.stages.0.description>
+  <WormSeeding_Good.stages.0.description>这场播种仪式不错。我感受到了蠕虫就在近旁。</WormSeeding_Good.stages.0.description>
   <!--EN: good rite-->
-  <WormSeeding_Good.stages.0.label>good rite</WormSeeding_Good.stages.0.label>
+  <WormSeeding_Good.stages.0.label>不错的仪式</WormSeeding_Good.stages.0.label>
   <!--EN: The rite of seeding was wonderful. The worms took a new host, and I felt them in the room.-->
-  <WormSeeding_Great.stages.0.description>The rite of seeding was wonderful. The worms took a new host, and I felt them in the room.</WormSeeding_Great.stages.0.description>
+  <WormSeeding_Great.stages.0.description>这场播种仪式太棒了。蠕虫接纳了新的宿主，我能感受到它们就在房间里。</WormSeeding_Great.stages.0.description>
   <!--EN: wonderful rite-->
-  <WormSeeding_Great.stages.0.label>wonderful rite</WormSeeding_Great.stages.0.label>
+  <WormSeeding_Great.stages.0.label>美妙的仪式</WormSeeding_Great.stages.0.label>
   <!--EN: The rite of seeding was terrible. The speaker stumbled, and the worms seemed to be an afterthought.-->
-  <WormSeeding_Terrible.stages.0.description>The rite of seeding was terrible. The speaker stumbled, and the worms seemed to be an afterthought.</WormSeeding_Terrible.stages.0.description>
+  <WormSeeding_Terrible.stages.0.description>这场播种仪式糟透了。主持者结结巴巴，蠕虫仿佛成了无关紧要的配角。</WormSeeding_Terrible.stages.0.description>
   <!--EN: terrible rite-->
-  <WormSeeding_Terrible.stages.0.label>terrible rite</WormSeeding_Terrible.stages.0.label>
+  <WormSeeding_Terrible.stages.0.label>糟糕的仪式</WormSeeding_Terrible.stages.0.label>
 </LanguageData>

@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A frenzied larva in the balls.-->
-  <FrenzyLarvaBalls.description>A frenzied larva in the balls.</FrenzyLarvaBalls.description>
+  <FrenzyLarvaBalls.description>寄生在睾丸里的狂乱幼虫。</FrenzyLarvaBalls.description>
   <!--EN: frenzied larva (balls)-->
-  <FrenzyLarvaBalls.label>frenzied larva (balls)</FrenzyLarvaBalls.label>
+  <FrenzyLarvaBalls.label>狂乱幼虫（睾丸）</FrenzyLarvaBalls.label>
   <!--EN: A frenzied larva in the stomach.-->
-  <FrenzyLarvaStomach.description>A frenzied larva in the stomach.</FrenzyLarvaStomach.description>
+  <FrenzyLarvaStomach.description>寄生在胃部里的狂乱幼虫。</FrenzyLarvaStomach.description>
   <!--EN: frenzied larva (stomach)-->
-  <FrenzyLarvaStomach.label>frenzied larva (stomach)</FrenzyLarvaStomach.label>
+  <FrenzyLarvaStomach.label>狂乱幼虫（胃部）</FrenzyLarvaStomach.label>
   <!--EN: A frenzied larva in the womb.-->
-  <FrenzyLarvaWomb.description>A frenzied larva in the womb.</FrenzyLarvaWomb.description>
+  <FrenzyLarvaWomb.description>寄生在子宫里的狂乱幼虫。</FrenzyLarvaWomb.description>
   <!--EN: frenzied larva (womb)-->
-  <FrenzyLarvaWomb.label>frenzied larva (womb)</FrenzyLarvaWomb.label>
+  <FrenzyLarvaWomb.label>狂乱幼虫（子宫）</FrenzyLarvaWomb.label>
 </LanguageData>

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Implant a hive queen organ in the womb. It will slowly remake the patient into a queen of the hive. The change is painful and cannot be undone.-->
-  <InstallHiveQueenOrgan.description>Implant a hive queen organ in the womb. It will slowly remake the patient into a queen of the hive. The change is painful and cannot be undone.</InstallHiveQueenOrgan.description>
+  <InstallHiveQueenOrgan.description>在子宫内植入一枚虫巢女皇器官。它会缓缓将患者重塑为虫巢的女皇。这一过程痛苦不堪且不可逆转。</InstallHiveQueenOrgan.description>
   <!--EN: Implanting hive queen organ.-->
-  <InstallHiveQueenOrgan.jobString>Implanting hive queen organ.</InstallHiveQueenOrgan.jobString>
+  <InstallHiveQueenOrgan.jobString>正在植入虫巢女皇器官。</InstallHiveQueenOrgan.jobString>
   <!--EN: implant hive queen organ-->
-  <InstallHiveQueenOrgan.label>implant hive queen organ</InstallHiveQueenOrgan.label>
+  <InstallHiveQueenOrgan.label>植入虫巢女皇器官</InstallHiveQueenOrgan.label>
 </LanguageData>

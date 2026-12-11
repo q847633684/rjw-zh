@@ -17,19 +17,19 @@
   <!--EN: womb hijacked-->
   <BroodBug.stages.3.label>子宫被劫持</BroodBug.stages.3.label>
   <!--EN: A brood bug that has anchored itself in an ovary and takes it over for the hive. Once fully integrated it shortens the time between two layings of the bugs in the wombs; in a hive queen it adds to the eggs she makes, and it speeds up the growth of the hive queen organ.-->
-  <BroodBugOvary.description>A brood bug that has anchored itself in an ovary and takes it over for the hive. Once fully integrated it shortens the time between two layings of the bugs in the wombs; in a hive queen it adds to the eggs she makes, and it speeds up the growth of the hive queen organ.</BroodBugOvary.description>
+  <BroodBugOvary.description>一只已锚定在卵巢内、并将其据为虫巢所用的育卵虫。完全融合后，它会缩短子宫中育卵虫两次产卵的间隔；在虫巢女皇体内时，它能增加产卵数量，并加快虫巢女皇器官的生长。</BroodBugOvary.description>
   <!--EN: brood bug-->
-  <BroodBugOvary.label>brood bug</BroodBugOvary.label>
+  <BroodBugOvary.label>育卵虫</BroodBugOvary.label>
   <!--EN: anchoring-->
-  <BroodBugOvary.stages.0.label>anchoring</BroodBugOvary.stages.0.label>
+  <BroodBugOvary.stages.0.label>锚定</BroodBugOvary.stages.0.label>
   <!--EN: entrenched-->
-  <BroodBugOvary.stages.1.label>entrenched</BroodBugOvary.stages.1.label>
+  <BroodBugOvary.stages.1.label>根深蒂固</BroodBugOvary.stages.1.label>
   <!--EN: hijacking-->
-  <BroodBugOvary.stages.2.label>hijacking</BroodBugOvary.stages.2.label>
+  <BroodBugOvary.stages.2.label>劫持</BroodBugOvary.stages.2.label>
   <!--EN: ovary hijacked-->
-  <BroodBugOvary.stages.3.label>ovary hijacked</BroodBugOvary.stages.3.label>
+  <BroodBugOvary.stages.3.label>卵巢已被劫持</BroodBugOvary.stages.3.label>
   <!--EN: The brood bugs in the ovaries are building a womb of their own for the hive. When it is done it comes with a fully integrated brood bug.-->
-  <BroodBugWombGrowth.description>The brood bugs in the ovaries are building a womb of their own for the hive. When it is done it comes with a fully integrated brood bug.</BroodBugWombGrowth.description>
+  <BroodBugWombGrowth.description>卵巢中的育卵虫正在为虫巢构筑一座属于它们自己的子宫。建成后，该子宫会自带一只完全融合的育卵虫。</BroodBugWombGrowth.description>
   <!--EN: growing a parasitic womb-->
-  <BroodBugWombGrowth.label>growing a parasitic womb</BroodBugWombGrowth.label>
+  <BroodBugWombGrowth.label>正在生长寄生子宫</BroodBugWombGrowth.label>
 </LanguageData>

@@ -53,17 +53,17 @@
   <!--EN: grossly bloated-->
   <WormInfestationWomb.stages.3.label>严重鼓胀</WormInfestationWomb.stages.3.label>
   <!--EN: Worms have made a nest of this testicle and are taking it over. It swells, hurts, and when the worms have it all it is ruined: it keeps its size but never makes anything but worms again. A purge of the ballsack stops it before that, if the operation is done in time.-->
-  <WormTakeover.description>Worms have made a nest of this testicle and are taking it over. It swells, hurts, and when the worms have it all it is ruined: it keeps its size but never makes anything but worms again. A purge of the ballsack stops it before that, if the operation is done in time.</WormTakeover.description>
+  <WormTakeover.description>蠕虫在这颗睾丸里筑了巢，正将其彻底据为己有。它会肿胀、疼痛，一旦被蠕虫完全占据就会彻底毁掉：体积依旧庞大，却再也只能产出蠕虫。若能及时进行阴囊净化手术，便可在那之前阻止它。</WormTakeover.description>
   <!--EN: worm takeover-->
-  <WormTakeover.label>worm takeover</WormTakeover.label>
+  <WormTakeover.label>蠕虫侵占</WormTakeover.label>
   <!--EN: carrying worms-->
-  <WormTakeover.stages.0.label>carrying worms</WormTakeover.stages.0.label>
+  <WormTakeover.stages.0.label>携带蠕虫</WormTakeover.stages.0.label>
   <!--EN: taken over-->
-  <WormTakeover.stages.1.label>taken over</WormTakeover.stages.1.label>
+  <WormTakeover.stages.1.label>已被侵占</WormTakeover.stages.1.label>
   <!--EN: swollen-->
-  <WormTakeover.stages.2.label>swollen</WormTakeover.stages.2.label>
+  <WormTakeover.stages.2.label>肿胀</WormTakeover.stages.2.label>
   <!--EN: bulging-->
-  <WormTakeover.stages.3.label>bulging</WormTakeover.stages.3.label>
+  <WormTakeover.stages.3.label>鼓胀</WormTakeover.stages.3.label>
   <!--EN: worm factory-->
-  <WormTakeover.stages.4.label>worm factory</WormTakeover.stages.4.label>
+  <WormTakeover.stages.4.label>蠕虫工厂</WormTakeover.stages.4.label>
 </LanguageData>

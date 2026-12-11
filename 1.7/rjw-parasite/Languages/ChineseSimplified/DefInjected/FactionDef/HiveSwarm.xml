@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Insects called out of the hive mind by a broodmother queen, who answer to no one. They leave the colony and its friends alone, and go for its enemies.-->
-  <HiveSwarm.description>Insects called out of the hive mind by a broodmother queen, who answer to no one. They leave the colony and its friends alone, and go for its enemies.</HiveSwarm.description>
+  <HiveSwarm.description>由育母女皇从虫巢意识中召唤而出的虫子，不听命于任何人。它们不会伤害殖民地及其友军，只会扑向殖民地的敌人。</HiveSwarm.description>
   <!--EN: The Swarm-->
-  <HiveSwarm.fixedName>The Swarm</HiveSwarm.fixedName>
+  <HiveSwarm.fixedName>虫群</HiveSwarm.fixedName>
   <!--EN: hive swarm-->
-  <HiveSwarm.label>hive swarm</HiveSwarm.label>
+  <HiveSwarm.label>虫巢虫群</HiveSwarm.label>
   <!--EN: insect-->
-  <HiveSwarm.pawnSingular>insect</HiveSwarm.pawnSingular>
+  <HiveSwarm.pawnSingular>昆虫</HiveSwarm.pawnSingular>
   <!--EN: insects-->
-  <HiveSwarm.pawnsPlural>insects</HiveSwarm.pawnsPlural>
+  <HiveSwarm.pawnsPlural>虫子</HiveSwarm.pawnsPlural>
 </LanguageData>

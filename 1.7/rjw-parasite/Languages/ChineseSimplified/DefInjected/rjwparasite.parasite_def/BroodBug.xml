@@ -5,7 +5,7 @@
   <!--EN: brood bug-->
   <BroodBug.label>育卵虫</BroodBug.label>
   <!--EN: A brood bug that has anchored itself in an ovary and takes it over for the hive. Once fully integrated it shortens the time between two layings of the bugs in the wombs; in a hive queen it adds to the eggs she makes. A pawn with ovary bugs and no womb grows a parasitic womb.-->
-  <BroodBugOvary.description>A brood bug that has anchored itself in an ovary and takes it over for the hive. Once fully integrated it shortens the time between two layings of the bugs in the wombs; in a hive queen it adds to the eggs she makes. A pawn with ovary bugs and no womb grows a parasitic womb.</BroodBugOvary.description>
+  <BroodBugOvary.description>一只锚定在卵巢内并为虫巢接管了该器官的育卵虫。完全融合后，它会缩短子宫内育卵虫两次产卵的间隔时间；在虫巢女皇体内则会增加其产卵量。拥有卵巢育卵虫却没有子宫的小人会长出一个寄生子宫。</BroodBugOvary.description>
   <!--EN: brood bug (ovary)-->
-  <BroodBugOvary.label>brood bug (ovary)</BroodBugOvary.label>
+  <BroodBugOvary.label>育卵虫（卵巢）</BroodBugOvary.label>
 </LanguageData>

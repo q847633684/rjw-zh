@@ -1,29 +1,29 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A large, slimy egg-sac-like structure with a hive queen sealed inside. It holds her still while it heals her on the jelly from her crop.-->
-  <HiveQueenChrysalis.description>A large, slimy egg-sac-like structure with a hive queen sealed inside. It holds her still while it heals her on the jelly from her crop.</HiveQueenChrysalis.description>
+  <HiveQueenChrysalis.description>一个巨大而黏滑的卵囊状结构，内部封存着一名虫巢女皇。它会将她固定在原地，并消耗她嗉囊中的虫胶为其疗伤。</HiveQueenChrysalis.description>
   <!--EN: chrysalis-->
-  <HiveQueenChrysalis.label>chrysalis</HiveQueenChrysalis.label>
+  <HiveQueenChrysalis.label>虫茧</HiveQueenChrysalis.label>
   <!--EN: A slimy sac laid by a hive queen, with a developing larva inside. It will hatch after a while.-->
-  <HiveQueenEggSac.description>A slimy sac laid by a hive queen, with a developing larva inside. It will hatch after a while.</HiveQueenEggSac.description>
+  <HiveQueenEggSac.description>由虫巢女皇产下的黏滑卵囊，内部有一只正在发育的幼虫。过一段时间便会孵化。</HiveQueenEggSac.description>
   <!--EN: hive queen egg sac-->
-  <HiveQueenEggSac.label>hive queen egg sac</HiveQueenEggSac.label>
+  <HiveQueenEggSac.label>虫巢女皇卵囊</HiveQueenEggSac.label>
   <!--EN: fissure-->
-  <HiveQueenFissure.label>fissure</HiveQueenFissure.label>
+  <HiveQueenFissure.label>地缝</HiveQueenFissure.label>
   <!--EN: A pulsing organ cut from the body of a hive queen. Implanted in a womb it begins to remake its host into a queen of the hive. The change is painful, disfiguring and cannot be undone.-->
-  <HiveQueenOrgan.description>A pulsing organ cut from the body of a hive queen. Implanted in a womb it begins to remake its host into a queen of the hive. The change is painful, disfiguring and cannot be undone.</HiveQueenOrgan.description>
+  <HiveQueenOrgan.description>从虫巢女皇体内切下的搏动器官。植入子宫后，它会开始将宿主重塑为虫巢的女皇。这一过程痛苦不堪、令人面目全非且不可逆转。</HiveQueenOrgan.description>
   <!--EN: hive queen organ-->
-  <HiveQueenOrgan.label>hive queen organ</HiveQueenOrgan.label>
+  <HiveQueenOrgan.label>虫巢女皇器官</HiveQueenOrgan.label>
   <!--EN: A pupa formed by a larva that is preparing to become a grown insect. It will open after a while.-->
-  <HiveQueenPupa.description>A pupa formed by a larva that is preparing to become a grown insect. It will open after a while.</HiveQueenPupa.description>
+  <HiveQueenPupa.description>由幼虫结成的虫蛹，正准备羽化为成年虫子。过一段时间便会破茧而出。</HiveQueenPupa.description>
   <!--EN: insect pupa-->
-  <HiveQueenPupa.label>insect pupa</HiveQueenPupa.label>
+  <HiveQueenPupa.label>虫蛹</HiveQueenPupa.label>
   <!--EN: A swollen egg sac that bursts into a frenzied larva as soon as an enemy gets close.-->
-  <HiveQueenVolatileSac.description>A swollen egg sac that bursts into a frenzied larva as soon as an enemy gets close.</HiveQueenVolatileSac.description>
+  <HiveQueenVolatileSac.description>一枚肿胀的卵囊，只要敌人靠近便会立刻爆裂并钻出一只狂乱幼虫。</HiveQueenVolatileSac.description>
   <!--EN: volatile egg sac-->
-  <HiveQueenVolatileSac.label>volatile egg sac</HiveQueenVolatileSac.label>
+  <HiveQueenVolatileSac.label>不稳定卵囊</HiveQueenVolatileSac.label>
   <!--EN: volatile egg sac-->
-  <HiveQueen_BombardSacProjectile.label>volatile egg sac</HiveQueen_BombardSacProjectile.label>
+  <HiveQueen_BombardSacProjectile.label>不稳定卵囊</HiveQueen_BombardSacProjectile.label>
   <!--EN: volatile egg sac-->
-  <HiveQueen_VolatileSacProjectile.label>volatile egg sac</HiveQueen_VolatileSacProjectile.label>
+  <HiveQueen_VolatileSacProjectile.label>不稳定卵囊</HiveQueen_VolatileSacProjectile.label>
 </LanguageData>

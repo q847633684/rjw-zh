@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Call a swarm out of the hive mind. After a short cast the queen channels, and fissures open one after the other at random places of the map, each bringing out three to five insects (about thirty in all). They are no one's: they leave the colony and its allies and neutrals alone, and go for its enemies. They take less damage, hit harder, run faster, feel no pain and need no food, but burn themselves out in three to four days and dissolve. Interrupting the channeling stops the fissures that have not opened yet, but not the insects of those that have.-->
-  <HiveQueen_CallForthSwarm.description>Call a swarm out of the hive mind. After a short cast the queen channels, and fissures open one after the other at random places of the map, each bringing out three to five insects (about thirty in all). They are no one's: they leave the colony and its allies and neutrals alone, and go for its enemies. They take less damage, hit harder, run faster, feel no pain and need no food, but burn themselves out in three to four days and dissolve. Interrupting the channeling stops the fissures that have not opened yet, but not the insects of those that have.</HiveQueen_CallForthSwarm.description>
+  <HiveQueen_CallForthSwarm.description>从虫巢意识中召唤虫群。短暂施法后，虫巢女皇将开始引导，地图上的随机位置会接连裂开地缝，每道地缝都会涌出三到五只虫子（总计约三十只）。它们不属于任何派系：不会攻击殖民地及其盟友和中立单位，只会扑向殖民地的敌人。它们承受的伤害更少、攻击更猛、跑得更快、不知疼痛且无需进食，但会在三到四天内燃尽生命并溶解。打断引导会阻止尚未裂开的地缝出现，但已经涌出的虫子不会受到影响。</HiveQueen_CallForthSwarm.description>
   <!--EN: call forth the swarm-->
-  <HiveQueen_CallForthSwarm.label>call forth the swarm</HiveQueen_CallForthSwarm.label>
+  <HiveQueen_CallForthSwarm.label>召唤虫群</HiveQueen_CallForthSwarm.label>
   <!--EN: Seal yourself into a large egg-sac-like chrysalis. Inside, bleeding stops, infections and failing organs stop progressing, wounds are tended and heal and immunity builds far faster, and you need no food or rest: the jelly in your crop is used up instead (3 pieces a day). A broodmother queen also heals chronic conditions and scars, and grows lost limbs and organs back as insectoid ones. It ends when you are healed, when the jelly runs out, or when the chrysalis is opened. Needs at least one piece of jelly.-->
-  <HiveQueen_Chrysalis.description>Seal yourself into a large egg-sac-like chrysalis. Inside, bleeding stops, infections and failing organs stop progressing, wounds are tended and heal and immunity builds far faster, and you need no food or rest: the jelly in your crop is used up instead (3 pieces a day). A broodmother queen also heals chronic conditions and scars, and grows lost limbs and organs back as insectoid ones. It ends when you are healed, when the jelly runs out, or when the chrysalis is opened. Needs at least one piece of jelly.</HiveQueen_Chrysalis.description>
+  <HiveQueen_Chrysalis.description>将自己封入一个巨大的卵囊状虫茧中。在茧内，出血会立即停止，感染与器官衰竭将停止恶化，伤口会自动包扎并大幅加快愈合与免疫速度，且无需进食或休息，改为消耗嗉囊中储存的虫胶（每天3份）。育母女皇还能在茧中治愈慢性病与疤痕，并将缺失的肢体和器官重新长成虫族形态。当完全痊愈、虫胶耗尽或虫茧被打开时，结茧状态便会结束。至少需要一份虫胶。</HiveQueen_Chrysalis.description>
   <!--EN: chrysalis-->
-  <HiveQueen_Chrysalis.label>chrysalis</HiveQueen_Chrysalis.label>
+  <HiveQueen_Chrysalis.label>虫茧</HiveQueen_Chrysalis.label>
   <!--EN: Take control of an insect with a thought. It leaves its hive and joins the colony, tame and trained to guard, attack, rescue and haul. Works on insects up to the size of a megaspider.-->
-  <HiveQueen_CommandInsect.description>Take control of an insect with a thought. It leaves its hive and joins the colony, tame and trained to guard, attack, rescue and haul. Works on insects up to the size of a megaspider.</HiveQueen_CommandInsect.description>
+  <HiveQueen_CommandInsect.description>以意念控制一只虫子。它会脱离原本的虫巢并加入殖民地，变为驯服状态，并已完成守卫、攻击、救援与搬运训练。对体型不超过巨型蜘蛛的虫子有效。</HiveQueen_CommandInsect.description>
   <!--EN: command insect-->
-  <HiveQueen_CommandInsect.label>command insect</HiveQueen_CommandInsect.label>
+  <HiveQueen_CommandInsect.label>支配虫子</HiveQueen_CommandInsect.label>
   <!--EN: Lob ten volatile egg sacs over an area, using ten eggs from the broodmother sack. Like a mortar, it needs no line of sight, but the queen must stand under the open sky and the sacs only land on open ground. The sacs lie where they land and burst into frenzied larvae when an enemy comes close. Needs at least ten eggs. High psychic sensitivity extends the range.-->
-  <HiveQueen_EggBombardment.description>Lob ten volatile egg sacs over an area, using ten eggs from the broodmother sack. Like a mortar, it needs no line of sight, but the queen must stand under the open sky and the sacs only land on open ground. The sacs lie where they land and burst into frenzied larvae when an enemy comes close. Needs at least ten eggs. High psychic sensitivity extends the range.</HiveQueen_EggBombardment.description>
+  <HiveQueen_EggBombardment.description>消耗育母卵囊中的十枚虫卵，向一片区域抛射十枚不稳定的卵囊。如同迫击炮一般无需视线，但虫巢女皇必须身处露天之下，且卵囊只能落在无屋顶的空地上。卵囊会留在落点，一旦敌人靠近便会爆裂并钻出狂乱幼虫。至少需要十枚虫卵。较高的心灵敏感度可延长射程。</HiveQueen_EggBombardment.description>
   <!--EN: egg bombardment-->
-  <HiveQueen_EggBombardment.label>egg bombardment</HiveQueen_EggBombardment.label>
+  <HiveQueen_EggBombardment.label>虫卵轰炸</HiveQueen_EggBombardment.label>
   <!--EN: Spit three volatile egg sacs at the target area, using three eggs from the broodmother sack. The sacs lie where they land and burst into frenzied larvae when an enemy comes close. The larvae run at enemies and force their way into their stomach, womb or balls, swell there for about half an hour and then come out as volatile locusts. Needs at least three eggs.-->
-  <HiveQueen_EggSpit.description>Spit three volatile egg sacs at the target area, using three eggs from the broodmother sack. The sacs lie where they land and burst into frenzied larvae when an enemy comes close. The larvae run at enemies and force their way into their stomach, womb or balls, swell there for about half an hour and then come out as volatile locusts. Needs at least three eggs.</HiveQueen_EggSpit.description>
+  <HiveQueen_EggSpit.description>消耗育母卵囊中的三枚虫卵，向目标区域喷吐三枚不稳定的卵囊。卵囊会留在落点，一旦敌人靠近便会爆裂并钻出狂乱幼虫。幼虫会冲向敌人，强行钻入其胃部、子宫或睾丸中，在体内膨胀约半小时后化作自爆飞蝗破体而出。至少需要三枚虫卵。</HiveQueen_EggSpit.description>
   <!--EN: egg spit-->
-  <HiveQueen_EggSpit.label>egg spit</HiveQueen_EggSpit.label>
+  <HiveQueen_EggSpit.label>喷吐虫卵</HiveQueen_EggSpit.label>
   <!--EN: Tear a fissure open at a spot nearby and call an entourage out of the hive mind: six locusts, five megascarabs, four spelopedes and three megaspiders. They are tame, trained to guard, attack, rescue and haul, and follow the queen. They take less damage, hit harder, run faster, feel no pain and need no food, but burn themselves out in three days and dissolve. High psychic sensitivity extends the range.-->
-  <HiveQueen_Entourage.description>Tear a fissure open at a spot nearby and call an entourage out of the hive mind: six locusts, five megascarabs, four spelopedes and three megaspiders. They are tame, trained to guard, attack, rescue and haul, and follow the queen. They take less damage, hit harder, run faster, feel no pain and need no food, but burn themselves out in three days and dissolve. High psychic sensitivity extends the range.</HiveQueen_Entourage.description>
+  <HiveQueen_Entourage.description>在附近撕开一道地缝，从虫巢意识中召唤一支护卫虫群：六只飞蝗、五只巨型甲虫、四只洞穴爬虫与三只巨型蜘蛛。它们处于驯服状态，已完成守卫、攻击、救援与搬运训练，并会跟随虫巢女皇。它们承受的伤害更少、攻击更猛、跑得更快、不知疼痛且无需进食，但会在三天后燃尽生命并溶解。较高的心灵敏感度可延长射程。</HiveQueen_Entourage.description>
   <!--EN: summon entourage-->
-  <HiveQueen_Entourage.label>summon entourage</HiveQueen_Entourage.label>
+  <HiveQueen_Entourage.label>召唤亲卫</HiveQueen_Entourage.label>
   <!--EN: Tear a small fissure open at a spot nearby and call two locusts, three megascarabs, two spelopedes and a megaspider out of the hive mind. They are tame, trained to guard, attack, rescue and haul, and follow the queen. They take less damage, hit harder, run faster, feel no pain and need no food, but burn themselves out in three days and dissolve. High psychic sensitivity extends the range.-->
-  <HiveQueen_Summon.description>Tear a small fissure open at a spot nearby and call two locusts, three megascarabs, two spelopedes and a megaspider out of the hive mind. They are tame, trained to guard, attack, rescue and haul, and follow the queen. They take less damage, hit harder, run faster, feel no pain and need no food, but burn themselves out in three days and dissolve. High psychic sensitivity extends the range.</HiveQueen_Summon.description>
+  <HiveQueen_Summon.description>在附近撕开一道小地缝，从虫巢意识中召唤两只飞蝗、三只巨型甲虫、两只洞穴爬虫与一只巨型蜘蛛。它们处于驯服状态，已完成守卫、攻击、救援与搬运训练，并会跟随虫巢女皇。它们承受的伤害更少、攻击更猛、跑得更快、不知疼痛且无需进食，但会在三天后燃尽生命并溶解。较高的心灵敏感度可延长射程。</HiveQueen_Summon.description>
   <!--EN: summon guards-->
-  <HiveQueen_Summon.label>summon guards</HiveQueen_Summon.label>
+  <HiveQueen_Summon.label>召唤守卫</HiveQueen_Summon.label>
 </LanguageData>

@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: brain slug communion-->
-  <SlugCommunion.label>brain slug communion</SlugCommunion.label>
+  <SlugCommunion.label>脑蛞蝓共融</SlugCommunion.label>
   <!--EN: forcing the worms-->
-  <WormForcing.label>forcing the worms</WormForcing.label>
+  <WormForcing.label>强行灌虫</WormForcing.label>
   <!--EN: feeding the worms-->
-  <WormGluttony.label>feeding the worms</WormGluttony.label>
+  <WormGluttony.label>喂虫仪式</WormGluttony.label>
   <!--EN: worm hosting-->
-  <WormHosting.label>worm hosting</WormHosting.label>
+  <WormHosting.label>寄生蠕虫</WormHosting.label>
   <!--EN: resurrecting seedbeds-->
-  <WormResurrection.label>resurrecting seedbeds</WormResurrection.label>
+  <WormResurrection.label>复活温床</WormResurrection.label>
   <!--EN: spreading worms by sex-->
-  <WormSexSpread.label>spreading worms by sex</WormSexSpread.label>
+  <WormSexSpread.label>通过性交传播蠕虫</WormSexSpread.label>
   <!--EN: talk of worms-->
-  <WormTalk.label>talk of worms</WormTalk.label>
+  <WormTalk.label>谈论蠕虫</WormTalk.label>
   <!--EN: treating worms-->
-  <WormTreatment.label>treating worms</WormTreatment.label>
+  <WormTreatment.label>治疗蠕虫</WormTreatment.label>
 </LanguageData>

@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: speaker-->
-  <WormFeeding.roles.0.label>speaker</WormFeeding.roles.0.label>
+  <WormFeeding.roles.0.label>演说者</WormFeeding.roles.0.label>
   <!--EN: speaker-->
-  <WormSeeding.roles.0.label>speaker</WormSeeding.roles.0.label>
+  <WormSeeding.roles.0.label>演说者</WormSeeding.roles.0.label>
   <!--EN: subject-->
-  <WormSeeding.roles.1.label>subject</WormSeeding.roles.1.label>
+  <WormSeeding.roles.1.label>受礼者</WormSeeding.roles.1.label>
   <!--EN: the believer to seed-->
-  <WormSeeding.roles.1.missingDesc>the believer to seed</WormSeeding.roles.1.missingDesc>
+  <WormSeeding.roles.1.missingDesc>待播种的信徒</WormSeeding.roles.1.missingDesc>
 </LanguageData>

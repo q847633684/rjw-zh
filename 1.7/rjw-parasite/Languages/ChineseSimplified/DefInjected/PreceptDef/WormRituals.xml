@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: After a believer dies the faithful gather at the body and eat it, so that nothing is lost: the worms take the rest. Those who were not hosts yet get worms in the core. It takes the place of a funeral.-->
-  <WormFeeding.description>After a believer dies the faithful gather at the body and eat it, so that nothing is lost: the worms take the rest. Those who were not hosts yet get worms in the core. It takes the place of a funeral.</WormFeeding.description>
+  <WormFeeding.description>一名信徒死后，教徒们会聚集在遗体旁将其分食，令万物不致浪费，其余部分则交由蠕虫享用。尚未成为宿主的人会在核心中染上蠕虫。此仪式将取代葬礼。</WormFeeding.description>
   <!--EN: feeding the worms-->
-  <WormFeeding.label>feeding the worms</WormFeeding.label>
+  <WormFeeding.label>喂虫仪式</WormFeeding.label>
   <!--EN: The believers gather and knead their bellies together, one rhythm, one belly. A leader will give an encouraging speech, then everyone kneads for a while.-->
-  <WormKneading.description>The believers gather and knead their bellies together, one rhythm, one belly. A leader will give an encouraging speech, then everyone kneads for a while.</WormKneading.description>
+  <WormKneading.description>信徒们聚在一起共同揉捏腹部，同一个节拍，同一个肚腹。领袖会发表鼓舞人心的演说，随后众人一同揉腹片刻。</WormKneading.description>
   <!--EN: communal kneading-->
-  <WormKneading.label>communal kneading</WormKneading.label>
+  <WormKneading.label>集体揉腹</WormKneading.label>
   <!--EN: A believer is given to the worms. The speaker praises them, and when it is over the subject hosts them everywhere, to the end: a seedbed.-->
-  <WormSeeding.description>A believer is given to the worms. The speaker praises them, and when it is over the subject hosts them everywhere, to the end: a seedbed.</WormSeeding.description>
+  <WormSeeding.description>将一名信徒献给蠕虫。演说者会对其加以赞美，仪式结束后，受礼者全身上下都将彻底沦为蠕虫的宿主——化作一座温床。</WormSeeding.description>
   <!--EN: rite of seeding-->
-  <WormSeeding.label>rite of seeding</WormSeeding.label>
+  <WormSeeding.label>播种仪式</WormSeeding.label>
 </LanguageData>

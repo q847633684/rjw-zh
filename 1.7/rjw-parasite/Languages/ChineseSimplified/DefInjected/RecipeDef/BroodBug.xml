@@ -7,9 +7,9 @@
   <!--EN: remove brood bug-->
   <RemoveBroodBug.label>移除育卵虫</RemoveBroodBug.label>
   <!--EN: Surgically remove a brood bug from an ovary.-->
-  <RemoveBroodBugOvary.description>Surgically remove a brood bug from an ovary.</RemoveBroodBugOvary.description>
+  <RemoveBroodBugOvary.description>通过手术从卵巢中移除一只育卵虫。</RemoveBroodBugOvary.description>
   <!--EN: Removing brood bug.-->
-  <RemoveBroodBugOvary.jobString>Removing brood bug.</RemoveBroodBugOvary.jobString>
+  <RemoveBroodBugOvary.jobString>正在移除育卵虫。</RemoveBroodBugOvary.jobString>
   <!--EN: remove brood bug (ovary)-->
-  <RemoveBroodBugOvary.label>remove brood bug (ovary)</RemoveBroodBugOvary.label>
+  <RemoveBroodBugOvary.label>移除育卵虫（卵巢）</RemoveBroodBugOvary.label>
 </LanguageData>

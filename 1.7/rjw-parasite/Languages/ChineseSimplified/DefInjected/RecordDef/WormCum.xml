@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The amount of worm-infested cum that I consumed.-->
-  <Parasite_AmountConsumedWormCum.description>The amount of worm-infested cum that I consumed.</Parasite_AmountConsumedWormCum.description>
+  <Parasite_AmountConsumedWormCum.description>我喝下的蠕虫精液总量。</Parasite_AmountConsumedWormCum.description>
   <!--EN: consumed worm-infested cum(mL)-->
-  <Parasite_AmountConsumedWormCum.label>consumed worm-infested cum(mL)</Parasite_AmountConsumedWormCum.label>
+  <Parasite_AmountConsumedWormCum.label>饮用蠕虫精液量（mL）</Parasite_AmountConsumedWormCum.label>
   <!--EN: The number of times that I consumed worm-infested cum.-->
-  <Parasite_NumOfConsumedWormCum.description>The number of times that I consumed worm-infested cum.</Parasite_NumOfConsumedWormCum.description>
+  <Parasite_NumOfConsumedWormCum.description>我喝下蠕虫精液的次数。</Parasite_NumOfConsumedWormCum.description>
   <!--EN: consumed worm-infested cum-->
-  <Parasite_NumOfConsumedWormCum.label>consumed worm-infested cum</Parasite_NumOfConsumedWormCum.label>
+  <Parasite_NumOfConsumedWormCum.label>饮用蠕虫精液次数</Parasite_NumOfConsumedWormCum.label>
 </LanguageData>

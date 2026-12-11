@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Worms that have spread from their nest into the whole core of the body. They make the host feed them and tend them, more and more, until nothing else matters.-->
-  <WormCoreInfestation.description>Worms that have spread from their nest into the whole core of the body. They make the host feed them and tend them, more and more, until nothing else matters.</WormCoreInfestation.description>
+  <WormCoreInfestation.description>从巢穴蔓延至整个身体核心的蠕虫。它们会驱使宿主越来越多地喂养与照料自己，直到世间再无他物重要。</WormCoreInfestation.description>
   <!--EN: worms in the core-->
-  <WormCoreInfestation.label>worms in the core</WormCoreInfestation.label>
+  <WormCoreInfestation.label>核心里有蠕虫</WormCoreInfestation.label>
   <!--EN: taking hold-->
-  <WormCoreInfestation.stages.0.label>taking hold</WormCoreInfestation.stages.0.label>
+  <WormCoreInfestation.stages.0.label>扎根</WormCoreInfestation.stages.0.label>
   <!--EN: hungering-->
-  <WormCoreInfestation.stages.1.label>hungering</WormCoreInfestation.stages.1.label>
+  <WormCoreInfestation.stages.1.label>饥渴</WormCoreInfestation.stages.1.label>
   <!--EN: kneading-->
-  <WormCoreInfestation.stages.2.label>kneading</WormCoreInfestation.stages.2.label>
+  <WormCoreInfestation.stages.2.label>揉腹</WormCoreInfestation.stages.2.label>
   <!--EN: worm-minded-->
-  <WormCoreInfestation.stages.3.label>worm-minded</WormCoreInfestation.stages.3.label>
+  <WormCoreInfestation.stages.3.label>虫脑</WormCoreInfestation.stages.3.label>
   <!--EN: possessed-->
-  <WormCoreInfestation.stages.4.label>possessed</WormCoreInfestation.stages.4.label>
+  <WormCoreInfestation.stages.4.label>着魔</WormCoreInfestation.stages.4.label>
   <!--EN: The worms have the whole body and the whole mind. They keep it alive without its organs and mend it fast, because it is their nest, and the host loves them for it. What was a person is a husk that feeds and tends them. A brain slug that is integrated for good gives the mind back: a symbiosis. Only a resurrection gets the worms out.-->
-  <WormSeedbed.description>The worms have the whole body and the whole mind. They keep it alive without its organs and mend it fast, because it is their nest, and the host loves them for it. What was a person is a husk that feeds and tends them. A brain slug that is integrated for good gives the mind back: a symbiosis. Only a resurrection gets the worms out.</WormSeedbed.description>
+  <WormSeedbed.description>蠕虫已经占据了整具躯体与整个心智。因为这是它们的巢穴，它们即便在没有器官的情况下也会维系其生命并飞速修复伤势，而宿主也因此深爱着它们。曾经的活人如今只剩一具喂养并照料它们的空壳。一只永久融合的脑蛞蝓能还回心智，达成共生。唯有复活才能将蠕虫彻底清除。</WormSeedbed.description>
   <!--EN: worm seedbed-->
-  <WormSeedbed.label>worm seedbed</WormSeedbed.label>
+  <WormSeedbed.label>蠕虫温床</WormSeedbed.label>
   <!--EN: symbiosis-->
-  <WormSeedbed.stages.1.label>symbiosis</WormSeedbed.stages.1.label>
+  <WormSeedbed.stages.1.label>共生</WormSeedbed.stages.1.label>
 </LanguageData>

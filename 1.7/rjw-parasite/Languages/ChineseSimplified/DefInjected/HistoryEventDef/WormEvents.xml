@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: fed the worms-->
-  <WormFed.label>fed the worms</WormFed.label>
+  <WormFed.label>喂养了蠕虫</WormFed.label>
   <!--EN: forced worms on someone-->
-  <WormForced.label>forced worms on someone</WormForced.label>
+  <WormForced.label>强行给人植入蠕虫</WormForced.label>
   <!--EN: resurrected a seedbed-->
-  <WormResurrected.label>resurrected a seedbed</WormResurrected.label>
+  <WormResurrected.label>复活了温床</WormResurrected.label>
   <!--EN: caught worms by sex-->
-  <WormSexSpread.label>caught worms by sex</WormSexSpread.label>
+  <WormSexSpread.label>因性交染上蠕虫</WormSexSpread.label>
   <!--EN: talked of worms-->
-  <WormTalk.label>talked of worms</WormTalk.label>
+  <WormTalk.label>谈论了蠕虫</WormTalk.label>
   <!--EN: treated worms-->
-  <WormTreated.label>treated worms</WormTreated.label>
+  <WormTreated.label>清除了蠕虫</WormTreated.label>
 </LanguageData>

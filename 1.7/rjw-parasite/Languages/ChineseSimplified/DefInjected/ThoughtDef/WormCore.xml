@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The worms are inside me, and they are all there is. I have never been so happy.-->
-  <WormSeedbed.stages.0.description>The worms are inside me, and they are all there is. I have never been so happy.</WormSeedbed.stages.0.description>
+  <WormSeedbed.stages.0.description>蠕虫就在我体内，它们就是一切。我从未如此幸福。</WormSeedbed.stages.0.description>
   <!--EN: the worms are everything-->
-  <WormSeedbed.stages.0.label>the worms are everything</WormSeedbed.stages.0.label>
+  <WormSeedbed.stages.0.label>蠕虫即是一切</WormSeedbed.stages.0.label>
   <!--EN: The worms and the slug and I: we are one body, and we look after each other. I have never been so happy.-->
-  <WormSeedbed.stages.1.description>The worms and the slug and I: we are one body, and we look after each other. I have never been so happy.</WormSeedbed.stages.1.description>
+  <WormSeedbed.stages.1.description>蠕虫、蛞蝓与我：我们是一副躯体，彼此照料。我从未如此幸福。</WormSeedbed.stages.1.description>
   <!--EN: the worms and I-->
-  <WormSeedbed.stages.1.label>the worms and I</WormSeedbed.stages.1.label>
+  <WormSeedbed.stages.1.label>蠕虫与我</WormSeedbed.stages.1.label>
   <!--EN: Someone stood there muttering to nobody. What a weirdo.-->
-  <WormSelfTalk_Seen.stages.0.description>Someone stood there muttering to nobody. What a weirdo.</WormSelfTalk_Seen.stages.0.description>
+  <WormSelfTalk_Seen.stages.0.description>有人站在那儿对着空气自言自语。真是个怪人。</WormSelfTalk_Seen.stages.0.description>
   <!--EN: saw someone talking to themselves-->
-  <WormSelfTalk_Seen.stages.0.label>saw someone talking to themselves</WormSelfTalk_Seen.stages.0.label>
+  <WormSelfTalk_Seen.stages.0.label>看见有人自言自语</WormSelfTalk_Seen.stages.0.label>
   <!--EN: They would not talk about anything but worms. It is unsettling.-->
-  <WormTalk_Heard.stages.0.description>They would not talk about anything but worms. It is unsettling.</WormTalk_Heard.stages.0.description>
+  <WormTalk_Heard.stages.0.description>他们满嘴除了蠕虫什么都不谈。真让人心里发毛。</WormTalk_Heard.stages.0.description>
   <!--EN: went on about worms-->
-  <WormTalk_Heard.stages.0.label>went on about worms</WormTalk_Heard.stages.0.label>
+  <WormTalk_Heard.stages.0.label>喋喋不休地谈论蠕虫</WormTalk_Heard.stages.0.label>
 </LanguageData>

@@ -15,21 +15,21 @@
   <!--EN: brutal sadist-->
   <RJW_Traits_Brutal_Sadist.degreeDatas.0.label>残暴施虐狂</RJW_Traits_Brutal_Sadist.degreeDatas.0.label>
   <!--EN: [PAWN_nameDef] thrives on being looked down upon. Insults and humiliation do not wound {PAWN_objective} - they leave {PAWN_objective} strangely delighted, and {PAWN_pronoun} grows fond of whoever degrades {PAWN_objective}.-->
-  <RJW_Traits_Degradee.degreeDatas.0.description>[PAWN_nameDef] thrives on being looked down upon. Insults and humiliation do not wound {PAWN_objective} - they leave {PAWN_objective} strangely delighted, and {PAWN_pronoun} grows fond of whoever degrades {PAWN_objective}.</RJW_Traits_Degradee.degreeDatas.0.description>
+  <RJW_Traits_Degradee.degreeDatas.0.description>[PAWN_nameDef]沉醉于被人轻视。辱骂与羞辱不会伤害{PAWN_objective}——反而会让{PAWN_objective}产生奇异的愉悦感，并且{PAWN_pronoun}会对任何羞辱{PAWN_objective}的人心生好感。</RJW_Traits_Degradee.degreeDatas.0.description>
   <!--EN: degradee-->
-  <RJW_Traits_Degradee.degreeDatas.0.label>degradee</RJW_Traits_Degradee.degreeDatas.0.label>
+  <RJW_Traits_Degradee.degreeDatas.0.label>受辱癖</RJW_Traits_Degradee.degreeDatas.0.label>
   <!--EN: [PAWN_nameDef] gets a thrill out of belittling and humiliating those {PAWN_pronoun} secretly desires. {PAWN_pronoun} is likely to lash out with cruel insults at {PAWN_possessive} love interests.-->
-  <RJW_Traits_Degrader.degreeDatas.0.description>[PAWN_nameDef] gets a thrill out of belittling and humiliating those {PAWN_pronoun} secretly desires. {PAWN_pronoun} is likely to lash out with cruel insults at {PAWN_possessive} love interests.</RJW_Traits_Degrader.degreeDatas.0.description>
+  <RJW_Traits_Degrader.degreeDatas.0.description>[PAWN_nameDef]热衷于从贬低和羞辱自己暗中渴望的对象中获得快感。{PAWN_pronoun}很可能会对心仪之人恶语相向。</RJW_Traits_Degrader.degreeDatas.0.description>
   <!--EN: degrader-->
-  <RJW_Traits_Degrader.degreeDatas.0.label>degrader</RJW_Traits_Degrader.degreeDatas.0.label>
+  <RJW_Traits_Degrader.degreeDatas.0.label>施辱癖</RJW_Traits_Degrader.degreeDatas.0.label>
   <!--EN: [PAWN_nameDef] has quite femine apperance, as well as mentality, despite being a male. He doesn't mind dressing in traditionally feminine attire and adopting mannerisms that are stereotypically feminine.-->
   <RJW_Traits_Femboy.degreeDatas.0.description>尽管是男性，[PAWN_nameDef]却有着相当女性化的外表和心态。他不介意穿着传统女性服装，并采取刻板印象中的女性举止。</RJW_Traits_Femboy.degreeDatas.0.description>
   <!--EN: femboy-->
   <RJW_Traits_Femboy.degreeDatas.0.label>伪娘</RJW_Traits_Femboy.degreeDatas.0.label>
   <!--EN: [PAWN_nameDef] is utterly unbothered by existing relationships. The taken are the most tempting of all, and {PAWN_pronoun} stops at nothing to seduce them, never once feeling shame for {PAWN_possessive} advances or the mess left behind. [PAWN_nameDef] doesn't care if {PAWN_pronoun} fails an attempt, and will keep trying until {PAWN_pronoun} gets what {PAWN_pronoun} wants.-->
-  <RJW_Traits_Homewrecker.degreeDatas.0.description>[PAWN_nameDef] is utterly unbothered by existing relationships. The taken are the most tempting of all, and {PAWN_pronoun} stops at nothing to seduce them, never once feeling shame for {PAWN_possessive} advances or the mess left behind. [PAWN_nameDef] doesn't care if {PAWN_pronoun} fails an attempt, and will keep trying until {PAWN_pronoun} gets what {PAWN_pronoun} wants.</RJW_Traits_Homewrecker.degreeDatas.0.description>
+  <RJW_Traits_Homewrecker.degreeDatas.0.description>[PAWN_nameDef]根本不在乎对方是否已有伴侣。名花有主的人反而最具诱惑力，{PAWN_pronoun}会不择手段地去勾引他们，对自己的越界举动和留下的烂摊子毫无羞耻之心。[PAWN_nameDef]也不在乎一时受挫，会一次次尝试直到如愿以偿。</RJW_Traits_Homewrecker.degreeDatas.0.description>
   <!--EN: homewrecker-->
-  <RJW_Traits_Homewrecker.degreeDatas.0.label>homewrecker</RJW_Traits_Homewrecker.degreeDatas.0.label>
+  <RJW_Traits_Homewrecker.degreeDatas.0.label>拆家者</RJW_Traits_Homewrecker.degreeDatas.0.label>
   <!--EN: insatiable-->
   <RJW_Traits_Insatiable.degreeDatas.0.label>欲壑难填</RJW_Traits_Insatiable.degreeDatas.0.label>
   <!--EN: {PAWN_nameDef} is a bit sadistic. Inflicting pain, letting blood, and other forms of violent work turn {PAWN_pronoun} on. If unsatisfied, {PAWN_nameDef} will not think twice about abusing the vulnerable.-->
@@ -45,9 +45,9 @@
   <!--EN: rapetoy-->
   <RJW_Traits_Rapetoy.degreeDatas.0.label>强奸玩具</RJW_Traits_Rapetoy.degreeDatas.0.label>
   <!--EN: [PAWN_nameDef] is a rapist waiting to happen. The more pent-up {PAWN_pronoun} becomes, the sharper PAWN_pronoun} senses grow and the more likely it is that {PAWN_possessive} urges drown out every other thought and [PAWN_nameDef] will try to take what {PAWN_pronoun} wants, without regard for the feelings of others. {PAWN_possessive} ability to spot vulnerabilities, however, makes {PAWN_objective} better at applying force in combat.-->
-  <RJW_Traits_Sexual_Predator.degreeDatas.0.description>[PAWN_nameDef] is a rapist waiting to happen. The more pent-up {PAWN_pronoun} becomes, the sharper PAWN_pronoun} senses grow and the more likely it is that {PAWN_possessive} urges drown out every other thought and [PAWN_nameDef] will try to take what {PAWN_pronoun} wants, without regard for the feelings of others. {PAWN_possessive} ability to spot vulnerabilities, however, makes {PAWN_objective} better at applying force in combat.</RJW_Traits_Sexual_Predator.degreeDatas.0.description>
+  <RJW_Traits_Sexual_Predator.degreeDatas.0.description>[PAWN_nameDef]是一个随时可能爆发的潜在施暴者。{PAWN_pronoun}压抑得越久，{PAWN_possessive}感官就越敏锐，{PAWN_possessive}冲动也越容易淹没其他一切理智，驱使[PAWN_nameDef]不顾他人感受强行夺取所欲。不过，{PAWN_possessive}洞察弱点的能力也让{PAWN_objective}在战斗中更擅长施展暴力。</RJW_Traits_Sexual_Predator.degreeDatas.0.description>
   <!--EN: sexual predator-->
-  <RJW_Traits_Sexual_Predator.degreeDatas.0.label>sexual predator</RJW_Traits_Sexual_Predator.degreeDatas.0.label>
+  <RJW_Traits_Sexual_Predator.degreeDatas.0.label>性掠食者</RJW_Traits_Sexual_Predator.degreeDatas.0.label>
   <!--EN: [PAWN_nameDef] neither likes nor dislikes any type of sex. {PAWN_pronoun} does not need it, does not feel it, and will not care if someone exploits {PAWN_objective}.-->
   <RJW_Traits_Sexually_Numb.degreeDatas.0.description>[PAWN_nameDef]既不喜爱也不厌恶任何类型的性行为。[PAWN_pronoun]不需要它，感受不到它，也不会在意是否有人利用[PAWN_objective]。</RJW_Traits_Sexually_Numb.degreeDatas.0.description>
   <!--EN: sexually indifferent-->

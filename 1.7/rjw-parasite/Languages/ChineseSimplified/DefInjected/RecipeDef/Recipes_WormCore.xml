@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A thorough medical examination of the whole body, for parasites that have not shown themselves yet.-->
-  <ExamineForWorms.description>A thorough medical examination of the whole body, for parasites that have not shown themselves yet.</ExamineForWorms.description>
+  <ExamineForWorms.description>对全身进行彻底的医学检查，排查尚未显现迹象的寄生虫。</ExamineForWorms.description>
   <!--EN: Examining.-->
-  <ExamineForWorms.jobString>Examining.</ExamineForWorms.jobString>
+  <ExamineForWorms.jobString>正在检查。</ExamineForWorms.jobString>
   <!--EN: examine for hidden parasites-->
-  <ExamineForWorms.label>examine for hidden parasites</ExamineForWorms.label>
+  <ExamineForWorms.label>排查隐匿寄生虫</ExamineForWorms.label>
   <!--EN: Remove the worms from the core of the body with a long medical operation using medicine.-->
-  <RemoveWormCoreInfestation.description>Remove the worms from the core of the body with a long medical operation using medicine.</RemoveWormCoreInfestation.description>
+  <RemoveWormCoreInfestation.description>使用医药进行漫长的外科手术，清除身体核心中的蠕虫。</RemoveWormCoreInfestation.description>
   <!--EN: Treating worms in the core.-->
-  <RemoveWormCoreInfestation.jobString>Treating worms in the core.</RemoveWormCoreInfestation.jobString>
+  <RemoveWormCoreInfestation.jobString>正在治疗核心蠕虫。</RemoveWormCoreInfestation.jobString>
   <!--EN: treat worms in the core-->
-  <RemoveWormCoreInfestation.label>treat worms in the core</RemoveWormCoreInfestation.label>
+  <RemoveWormCoreInfestation.label>治疗核心蠕虫</RemoveWormCoreInfestation.label>
 </LanguageData>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Keeps count of the parasites of this pawn, for the thoughts about them.-->
-  <ParasiteTracker.description>Keeps count of the parasites of this pawn, for the thoughts about them.</ParasiteTracker.description>
+  <ParasiteTracker.description>记录该角色身上的寄生虫数量，以触发相关的想法。</ParasiteTracker.description>
   <!--EN: parasite tally-->
-  <ParasiteTracker.label>parasite tally</ParasiteTracker.label>
+  <ParasiteTracker.label>寄生虫计数</ParasiteTracker.label>
 </LanguageData>

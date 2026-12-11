@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: calling forth the swarm.-->
-  <HiveQueen_ChannelSwarm.reportString>calling forth the swarm.</HiveQueen_ChannelSwarm.reportString>
+  <HiveQueen_ChannelSwarm.reportString>正在召唤虫群。</HiveQueen_ChannelSwarm.reportString>
   <!--EN: letting TargetA embrace her.-->
-  <HiveQueen_Embrace.reportString>letting TargetA embrace her.</HiveQueen_Embrace.reportString>
+  <HiveQueen_Embrace.reportString>正在让TargetA拥抱自己。</HiveQueen_Embrace.reportString>
   <!--EN: laying an egg sac.-->
-  <HiveQueen_LayEggSac.reportString>laying an egg sac.</HiveQueen_LayEggSac.reportString>
+  <HiveQueen_LayEggSac.reportString>正在产下卵囊。</HiveQueen_LayEggSac.reportString>
   <!--EN: eating TargetA, for the worms.-->
-  <WormEat.reportString>eating TargetA, for the worms.</WormEat.reportString>
+  <WormEat.reportString>正在为了蠕虫吃掉TargetA。</WormEat.reportString>
   <!--EN: kneading the belly.-->
-  <WormMassage.reportString>kneading the belly.</WormMassage.reportString>
+  <WormMassage.reportString>正在揉捏腹部。</WormMassage.reportString>
   <!--EN: muttering to itself.-->
-  <WormSelfTalk.reportString>muttering to itself.</WormSelfTalk.reportString>
+  <WormSelfTalk.reportString>正在自言自语。</WormSelfTalk.reportString>
 </LanguageData>

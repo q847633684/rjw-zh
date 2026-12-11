@@ -1,59 +1,59 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Looks after the seedbeds, who cannot look after themselves: tends them, feeds them and sees that the worms are happy. Has to be a seedbed like the rest, but the cult gives back the wits the worms and the cult take (somebody has to keep them to tend the others), and does better the more seedbeds there are in the ideoligion.-->
-  <IdeoRole_NestTender.description>Looks after the seedbeds, who cannot look after themselves: tends them, feeds them and sees that the worms are happy. Has to be a seedbed like the rest, but the cult gives back the wits the worms and the cult take (somebody has to keep them to tend the others), and does better the more seedbeds there are in the ideoligion.</IdeoRole_NestTender.description>
+  <IdeoRole_NestTender.description>负责照料无法自理的温床：包扎他们、喂食他们，并确保蠕虫们心满意足。担任者本人也必须像其他人一样是温床，但教派会还回被蠕虫与教派夺走的神智（总得有人保持清醒来照料其他人），且文化中的温床越多，其表现就越出色。</IdeoRole_NestTender.description>
   <!--EN: nest tender-->
-  <IdeoRole_NestTender.label>nest tender</IdeoRole_NestTender.label>
+  <IdeoRole_NestTender.label>巢穴看护者</IdeoRole_NestTender.label>
   <!--EN: A brain slug that has joined a mind for good makes it whole, and the worms and the slug together make a perfect host.-->
-  <SlugCommunion_Holy.description>A brain slug that has joined a mind for good makes it whole, and the worms and the slug together make a perfect host.</SlugCommunion_Holy.description>
+  <SlugCommunion_Holy.description>与心智永久融合的脑蛞蝓能让灵魂趋于完整，而蠕虫与蛞蝓的结合更能造就完美的宿主。</SlugCommunion_Holy.description>
   <!--EN: holy-->
-  <SlugCommunion_Holy.label>holy</SlugCommunion_Holy.label>
+  <SlugCommunion_Holy.label>神圣</SlugCommunion_Holy.label>
   <!--EN: To spread the worms to others, even by force, is the highest duty of a host.-->
-  <WormForcing_Holy.description>To spread the worms to others, even by force, is the highest duty of a host.</WormForcing_Holy.description>
+  <WormForcing_Holy.description>将蠕虫传播给他人——哪怕是强行灌入——是宿主的最高职责。</WormForcing_Holy.description>
   <!--EN: holy-->
-  <WormForcing_Holy.label>holy</WormForcing_Holy.label>
+  <WormForcing_Holy.label>神圣</WormForcing_Holy.label>
   <!--EN: To force anything on a person is a sin, and to force worms on one is the worst of it.-->
-  <WormForcing_Sacrilege.description>To force anything on a person is a sin, and to force worms on one is the worst of it.</WormForcing_Sacrilege.description>
+  <WormForcing_Sacrilege.description>将任何事物强加于人都是罪孽，而强行灌入蠕虫更是罪大恶极。</WormForcing_Sacrilege.description>
   <!--EN: sacrilege-->
-  <WormForcing_Sacrilege.label>sacrilege</WormForcing_Sacrilege.label>
+  <WormForcing_Sacrilege.label>亵渎</WormForcing_Sacrilege.label>
   <!--EN: Feeding the worms is the first duty of a host. To eat more than you need is to give them what they need.-->
-  <WormGluttony_Sacred.description>Feeding the worms is the first duty of a host. To eat more than you need is to give them what they need.</WormGluttony_Sacred.description>
+  <WormGluttony_Sacred.description>喂养蠕虫是宿主的首要职责。吃得超出自身所需，正是为了满足它们的需求。</WormGluttony_Sacred.description>
   <!--EN: sacred-->
-  <WormGluttony_Sacred.label>sacred</WormGluttony_Sacred.label>
+  <WormGluttony_Sacred.label>神圣</WormGluttony_Sacred.label>
   <!--EN: To host worms is a flagrant violation of everything holy.-->
-  <WormHosting_Abhorrent.description>To host worms is a flagrant violation of everything holy.</WormHosting_Abhorrent.description>
+  <WormHosting_Abhorrent.description>寄生蠕虫是对一切神圣事物的公然亵渎。</WormHosting_Abhorrent.description>
   <!--EN: abhorrent-->
-  <WormHosting_Abhorrent.label>abhorrent</WormHosting_Abhorrent.label>
+  <WormHosting_Abhorrent.label>厌恶</WormHosting_Abhorrent.label>
   <!--EN: To let worms live in a person is dirty and shameful.-->
-  <WormHosting_Disapproved.description>To let worms live in a person is dirty and shameful.</WormHosting_Disapproved.description>
+  <WormHosting_Disapproved.description>让蠕虫寄生在体内既肮脏又可耻。</WormHosting_Disapproved.description>
   <!--EN: disapproved-->
-  <WormHosting_Disapproved.label>disapproved</WormHosting_Disapproved.label>
+  <WormHosting_Disapproved.label>反感</WormHosting_Disapproved.label>
   <!--EN: The worms are sacred. To host them is to be blessed, and every believer should be a host.-->
-  <WormHosting_Holy.description>The worms are sacred. To host them is to be blessed, and every believer should be a host.</WormHosting_Holy.description>
+  <WormHosting_Holy.description>蠕虫是神圣的。成为宿主即是蒙受赐福，每一名信徒都应当成为宿主。</WormHosting_Holy.description>
   <!--EN: holy-->
-  <WormHosting_Holy.label>holy</WormHosting_Holy.label>
+  <WormHosting_Holy.label>神圣</WormHosting_Holy.label>
   <!--EN: Worms are a fine thing to host, and nothing to be ashamed of.-->
-  <WormHosting_Welcomed.description>Worms are a fine thing to host, and nothing to be ashamed of.</WormHosting_Welcomed.description>
+  <WormHosting_Welcomed.description>寄生蠕虫是件好事，完全没什么可羞耻的。</WormHosting_Welcomed.description>
   <!--EN: welcomed-->
-  <WormHosting_Welcomed.label>welcomed</WormHosting_Welcomed.label>
+  <WormHosting_Welcomed.label>欢迎</WormHosting_Welcomed.label>
   <!--EN: To bring a seedbed back from the dead with a serum tears the worms out of it. It is forbidden.-->
-  <WormResurrection_Taboo.description>To bring a seedbed back from the dead with a serum tears the worms out of it. It is forbidden.</WormResurrection_Taboo.description>
+  <WormResurrection_Taboo.description>用血清将温床起死回生会把蠕虫从其体内硬生生剥离。这是绝对禁止的。</WormResurrection_Taboo.description>
   <!--EN: taboo-->
-  <WormResurrection_Taboo.label>taboo</WormResurrection_Taboo.label>
+  <WormResurrection_Taboo.label>禁忌</WormResurrection_Taboo.label>
   <!--EN: The worms are passed on in the act of love. To catch them that way is a blessing.-->
-  <WormSexSpread_Sacrament.description>The worms are passed on in the act of love. To catch them that way is a blessing.</WormSexSpread_Sacrament.description>
+  <WormSexSpread_Sacrament.description>蠕虫在爱欲之行中传递。借此染上蠕虫是一种赐福。</WormSexSpread_Sacrament.description>
   <!--EN: sacrament-->
-  <WormSexSpread_Sacrament.label>sacrament</WormSexSpread_Sacrament.label>
+  <WormSexSpread_Sacrament.label>圣礼</WormSexSpread_Sacrament.label>
   <!--EN: To catch worms from a lover is the shame of a careless life.-->
-  <WormSexSpread_Shameful.description>To catch worms from a lover is the shame of a careless life.</WormSexSpread_Shameful.description>
+  <WormSexSpread_Shameful.description>从伴侣身上染上蠕虫是生活放荡不检的耻辱。</WormSexSpread_Shameful.description>
   <!--EN: shameful-->
-  <WormSexSpread_Shameful.label>shameful</WormSexSpread_Shameful.label>
+  <WormSexSpread_Shameful.label>可耻</WormSexSpread_Shameful.label>
   <!--EN: There is nothing better to talk about than the worms. Go on about them as much as you like.-->
-  <WormTalk_Beloved.description>There is nothing better to talk about than the worms. Go on about them as much as you like.</WormTalk_Beloved.description>
+  <WormTalk_Beloved.description>世上没有比蠕虫更好的话题了。想怎么聊就怎么聊吧。</WormTalk_Beloved.description>
   <!--EN: beloved-->
-  <WormTalk_Beloved.label>beloved</WormTalk_Beloved.label>
+  <WormTalk_Beloved.label>挚爱</WormTalk_Beloved.label>
   <!--EN: To take the worms out of a person is a sin against them and against the faith.-->
-  <WormTreatment_Sacrilege.description>To take the worms out of a person is a sin against them and against the faith.</WormTreatment_Sacrilege.description>
+  <WormTreatment_Sacrilege.description>将蠕虫从人体内取出是对宿主与信仰的双重罪孽。</WormTreatment_Sacrilege.description>
   <!--EN: sacrilege-->
-  <WormTreatment_Sacrilege.label>sacrilege</WormTreatment_Sacrilege.label>
+  <WormTreatment_Sacrilege.label>亵渎</WormTreatment_Sacrilege.label>
 </LanguageData>
