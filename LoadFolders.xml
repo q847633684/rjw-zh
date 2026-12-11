@@ -5,14 +5,6 @@
 		<li IfModActive="rim.job.world">1.6/RJW</li>
 		<!-- 02RJW 妓院床 -->
 		<li IfModActive="ed86.rjw.whorebeds">1.6/rjw-whorebeds</li>
-		<!-- 03浪漫关系调整 -->
-		<li IfModActive="nugerumon.romancetweaksmoreoptions">1.6/romance-tweaks-more-options/Base</li>
-		<li IfModActive="nugerumon.romancetweaksmoreoptions,Ludeon.RimWorld.Biotech">1.6/romance-tweaks-more-options/Biotech</li>
-		<!-- RJW 精液汇编 -->
-		<li IfModActive="vegapnk.cumpilation">1.6/Cumpilation</li>
-		<li IfModActive="Ludeon.rimworld.Biotech">1.6/Cumpilation/1.6/Mods/Biotech</li>
-		<li IfModActive="Ludeon.rimworld.Ideology">1.6/Cumpilation/1.6/Mods/Ideology</li>
-		<li IfModActive="vegapnk.cumpilation" IfModNotActive="winderig.processor">1.6/Cumpilation/1.6/Mods/Not-Semen-Processor</li>
 		<!-- RJW 拉伸 -->
 		<li IfModActive="eltoro.stretching">1.6/rjw-elt-stretching</li>
 		<!-- RJW FB -->
@@ -43,7 +35,6 @@
 		<li IfModActive="rjw.quirks">1.6/privacy-please/1.6/ModCompatibility/Quirks</li>
 		<!-- RJW Genes -->
 		<li IfModActive="vegapnk.rjw.genes">1.6/rjw-genes</li>
-		<li IfModActive="vegapnk.cumpilation">1.6/rjw-genes/1.6/Mods/Cumpilation</li>
 		<li IfModActive="vanillaracesexpanded.genie">1.6/rjw-genes/1.6/Mods/Genie</li>
 		<li IfModActive="vanillaracesexpanded.android">1.6/rjw-genes/1.6/Mods/Android</li>
 		<li IfModActive="ASMR.RJW.RaceSupport">1.6/rjw-genes/1.6/Mods/RaceSupport</li>
@@ -56,7 +47,6 @@
 		<li IfModActive="rjw.quirks">1.6/rjw-menstruation/1.6/Quirks</li>
 		<li IfModActive="eltoro.rjw.menstruation.resources">1.6/rjw-menstruation-resources</li>
 		<li IfModActive="eltoro.rjw.menstruation.fluids">1.6/rjw-menstruation-fluids</li>
-		<li IfModActive="eltoro.rjw.menstruation.fluids,vegapnk.cumpilation">1.6/rjw-menstruation-fluids/Mod Support/Cumpilation_Integration</li>
 		<!-- Sized Apparel for Slaves -->
 		<li IfModActive="hehehew.sizedapparelforslaves">1.6/sized-apparel-for-slaves</li>
 		<!-- UAP -->
@@ -84,12 +74,6 @@
 		<!-- 与 v1.6 相同内容槽；RimWorld 1.7 使用本表 -->
 		<li IfModActive="rim.job.world">1.6/RJW</li>
 		<li IfModActive="ed86.rjw.whorebeds">1.6/rjw-whorebeds</li>
-		<li IfModActive="nugerumon.romancetweaksmoreoptions">1.6/romance-tweaks-more-options/Base</li>
-		<li IfModActive="nugerumon.romancetweaksmoreoptions,Ludeon.RimWorld.Biotech">1.6/romance-tweaks-more-options/Biotech</li>
-		<li IfModActive="vegapnk.cumpilation">1.6/Cumpilation</li>
-		<li IfModActive="Ludeon.rimworld.Biotech">1.6/Cumpilation/1.6/Mods/Biotech</li>
-		<li IfModActive="Ludeon.rimworld.Ideology">1.6/Cumpilation/1.6/Mods/Ideology</li>
-		<li IfModActive="vegapnk.cumpilation" IfModNotActive="winderig.processor">1.6/Cumpilation/1.6/Mods/Not-Semen-Processor</li>
 		<li IfModActive="eltoro.stretching">1.6/rjw-elt-stretching</li>
 		<li IfModActive="rjw.fb">1.6/rjw-fb</li>
 		<li IfModActive="rjw.fc">1.6/rjw-fc</li>
@@ -106,7 +90,6 @@
 		<li IfModActive="abscon.privacy.please">1.6/privacy-please</li>
 		<li IfModActive="rjw.quirks">1.6/privacy-please/1.6/ModCompatibility/Quirks</li>
 		<li IfModActive="vegapnk.rjw.genes">1.6/rjw-genes</li>
-		<li IfModActive="vegapnk.cumpilation">1.6/rjw-genes/1.6/Mods/Cumpilation</li>
 		<li IfModActive="vanillaracesexpanded.genie">1.6/rjw-genes/1.6/Mods/Genie</li>
 		<li IfModActive="vanillaracesexpanded.android">1.6/rjw-genes/1.6/Mods/Android</li>
 		<li IfModActive="ASMR.RJW.RaceSupport">1.6/rjw-genes/1.6/Mods/RaceSupport</li>
@@ -117,7 +100,6 @@
 		<li IfModActive="rjw.quirks">1.6/rjw-menstruation/1.6/Quirks</li>
 		<li IfModActive="eltoro.rjw.menstruation.resources">1.6/rjw-menstruation-resources</li>
 		<li IfModActive="eltoro.rjw.menstruation.fluids">1.6/rjw-menstruation-fluids</li>
-		<li IfModActive="eltoro.rjw.menstruation.fluids,vegapnk.cumpilation">1.6/rjw-menstruation-fluids/Mod Support/Cumpilation_Integration</li>
 		<li IfModActive="hehehew.sizedapparelforslaves">1.6/sized-apparel-for-slaves</li>
 		<li IfModActive="teacher.uap">1.6/uap</li>
 		<li IfModActive="rim.job.world.onahole.ext">1.6/rimjobworld-onahole-extension</li>

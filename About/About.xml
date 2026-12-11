@@ -18,8 +18,6 @@
 	<loadAfter>
 		<li>rim.job.world</li>
 		<li>ed86.rjw.whorebeds</li>
-		<li>nugerumon.romancetweaksmoreoptions</li>
-		<li>vegapnk.cumpilation</li>
 		<li>eltoro.stretching</li>
 		<li>rjw.fb</li>
 		<li>rjw.fc</li>
@@ -59,7 +57,7 @@ RimJob World (RJW) 及相关同人模组的简体中文汉化整合包。按已�
 - RimJob World（rim.job.world）
 
 【已覆盖（对应模组启用时加载）】
-RJW 本体、Whore Beds、Romance Tweaks More Options、Cumpilation、Stretching、
+RJW 本体、Whore Beds、Stretching、
 RJW FB / FC / Insects / STD、Animations、Quirks、Events、
 Sex Reactions / SI、Sized Apparel / Extended、Dirty Talk、Privacy Please、
 Genes、Sexperience / Ideology、Menstruation / Resources / Fluids、
