@@ -1,0 +1,1395 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <BestialityConstants.rulePack.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_alienRace==Human, priority=2)-&gt;[human_breed]-->
+    <li>r_logentry(INITIATOR_alienRace==Human, priority=2)-&gt;[human_breed]</li>
+    <!--EN: human_breed(INITIATOR_gender==Male)-&gt;[human_breed_m]-->
+    <li>human_breed(INITIATOR_gender==Male)-&gt;[human_breed_m]</li>
+    <!--EN: human_breed(INITIATOR_gender==Female)-&gt;[human_breed_f]-->
+    <li>human_breed(INITIATOR_gender==Female)-&gt;[human_breed_f]</li>
+    <!--EN: human_breed_m(INITIATOR_trait==zoophile, priority=2)-&gt;[zoophile_m]-->
+    <li>human_breed_m(INITIATOR_trait==zoophile, priority=2)-&gt;[zoophile_m]</li>
+    <!--EN: human_breed_f(INITIATOR_trait==zoophile, priority=2)-&gt;[zoophile_f]-->
+    <li>human_breed_f(INITIATOR_trait==zoophile, priority=2)-&gt;[zoophile_f]</li>
+    <!--EN: zoophile_f-&gt;[zoophile_n]-->
+    <li>zoophile_f-&gt;[zoophile_n]</li>
+    <!--EN: zoophile_m-&gt;[zoophile_n]-->
+    <li>zoophile_m-&gt;[zoophile_n]</li>
+    <!--EN: human_breed_m-&gt;[human_breed_n]-->
+    <li>human_breed_m-&gt;[human_breed_n]</li>
+    <!--EN: human_breed_f-&gt;[human_breed_n]-->
+    <li>human_breed_f-&gt;[human_breed_n]</li>
+    <!--EN: r_logentry(INITIATOR_alienRace!=Human, RECIPIENT_alienRace==Human, priority=1)-&gt;[animal_breed_with_reply]-->
+    <li>r_logentry(INITIATOR_alienRace!=Human, RECIPIENT_alienRace==Human, priority=1)-&gt;[animal_breed_with_reply]</li>
+    <!--EN: r_logentry(INITIATOR_alienRace!=Human, priority=0.5)-&gt;[animal_breed]-->
+    <li>r_logentry(INITIATOR_alienRace!=Human, priority=0.5)-&gt;[animal_breed]</li>
+    <!--EN: animal_breed(INITIATOR_gender==Male)-&gt;[animal_breed_m]-->
+    <li>animal_breed(INITIATOR_gender==Male)-&gt;[animal_breed_m]</li>
+    <!--EN: animal_breed(INITIATOR_gender==Female)-&gt;[animal_breed_f]-->
+    <li>animal_breed(INITIATOR_gender==Female)-&gt;[animal_breed_f]</li>
+    <!--EN: animal_breed_m-&gt;[animal_breed_n]-->
+    <li>animal_breed_m-&gt;[animal_breed_n]</li>
+    <!--EN: animal_breed_f-&gt;[animal_breed_n]-->
+    <li>animal_breed_f-&gt;[animal_breed_n]</li>
+    <!--EN: fuck-&gt;breed-->
+    <li>fuck-&gt;配种</li>
+    <!--EN: animal_noun-&gt;[RECIPIENT_nameDef]-->
+    <li>animal_noun-&gt;[RECIPIENT_nameDef]</li>
+    <!--EN: animal_noun(RECIPIENT_gender==Male)-&gt;boy-->
+    <li>animal_noun(RECIPIENT_gender==Male)-&gt;公家伙</li>
+    <!--EN: animal_noun(RECIPIENT_gender==Female)-&gt;girl-->
+    <li>animal_noun(RECIPIENT_gender==Female)-&gt;母家伙</li>
+    <!--EN: animal_noun(RECIPIENT_gender==Female)-&gt;lady-->
+    <li>animal_noun(RECIPIENT_gender==Female)-&gt;小母兽</li>
+    <!--EN: animal_genitals_initiator(INITIATOR_gender==Male, priority=5)-&gt;[animal_penis_initiator]-->
+    <li>animal_genitals_initiator(INITIATOR_gender==Male, priority=5)-&gt;[animal_penis_initiator]</li>
+    <!--EN: animal_genitals_initiator(INITIATOR_gender==Female, priority=5)-&gt;[animal_vagina_initiator]-->
+    <li>animal_genitals_initiator(INITIATOR_gender==Female, priority=5)-&gt;[animal_vagina_initiator]</li>
+    <!--EN: animal_genitals_recipient(RECIPIENT_gender==Male, priority=5)-&gt;[animal_penis_recipient]-->
+    <li>animal_genitals_recipient(RECIPIENT_gender==Male, priority=5)-&gt;[animal_penis_recipient]</li>
+    <!--EN: animal_genitals_recipient(RECIPIENT_gender==Female, priority=5)-&gt;[animal_vagina_recipient]-->
+    <li>animal_genitals_recipient(RECIPIENT_gender==Female, priority=5)-&gt;[animal_vagina_recipient]</li>
+    <!--EN: animal_penis_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[penis]-->
+    <li>animal_penis_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[penis]</li>
+    <!--EN: animal_penis_initiator-&gt;[penis]-->
+    <li>animal_penis_initiator-&gt;[penis]</li>
+    <!--EN: animal_penis_initiator-&gt;[INITIATOR_kind] [penis]-->
+    <li>animal_penis_initiator-&gt;[INITIATOR_kind]的[penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[penis]-->
+    <li>animal_penis_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[penis]</li>
+    <!--EN: animal_penis_recipient-&gt;[penis]-->
+    <li>animal_penis_recipient-&gt;[penis]</li>
+    <!--EN: animal_penis_recipient-&gt;[RECIPIENT_kind] [penis]-->
+    <li>animal_penis_recipient-&gt;[RECIPIENT_kind]的[penis]</li>
+    <!--EN: animal_vagina_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[vagina]-->
+    <li>animal_vagina_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[vagina]</li>
+    <!--EN: animal_vagina_initiator-&gt;[vagina]-->
+    <li>animal_vagina_initiator-&gt;[vagina]</li>
+    <!--EN: animal_vagina_initiator-&gt;[INITIATOR_kind] [vagina]-->
+    <li>animal_vagina_initiator-&gt;[INITIATOR_kind]的[vagina]</li>
+    <!--EN: animal_vagina_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[vagina]-->
+    <li>animal_vagina_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[vagina]</li>
+    <!--EN: animal_vagina_recipient-&gt;[vagina]-->
+    <li>animal_vagina_recipient-&gt;[vagina]</li>
+    <!--EN: animal_vagina_recipient-&gt;[RECIPIENT_kind] [vagina]-->
+    <li>animal_vagina_recipient-&gt;[RECIPIENT_kind]的[vagina]</li>
+    <!--EN: animal_ass_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[ass]-->
+    <li>animal_ass_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[ass]</li>
+    <!--EN: animal_ass_initiator-&gt;[ass]-->
+    <li>animal_ass_initiator-&gt;[ass]</li>
+    <!--EN: animal_ass_initiator-&gt;[INITIATOR_kind] [ass]-->
+    <li>animal_ass_initiator-&gt;[INITIATOR_kind]的[ass]</li>
+    <!--EN: animal_ass_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[ass]-->
+    <li>animal_ass_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[ass]</li>
+    <!--EN: animal_ass_recipient-&gt;[ass]-->
+    <li>animal_ass_recipient-&gt;[ass]</li>
+    <!--EN: animal_ass_recipient-&gt;[RECIPIENT_kind] [ass]-->
+    <li>animal_ass_recipient-&gt;[RECIPIENT_kind]的[ass]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==husky, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==husky, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==labrador retriever, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==labrador retriever, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==yorkshire terrier, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==yorkshire terrier, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==warg, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==warg, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==timber wolf, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==timber wolf, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==arctic wolf, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==arctic wolf, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==fennec fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==fennec fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==red fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==red fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==arctic fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==arctic fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==husky, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==husky, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==labrador retriever, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==labrador retriever, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==yorkshire terrier, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==yorkshire terrier, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==warg, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==warg, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==timber wolf, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==timber wolf, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==arctic wolf, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==arctic wolf, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==fennec fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==fennec fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==red fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==red fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==arctic fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==arctic fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: canine_penis-&gt;red rocket-->
+    <li>canine_penis-&gt;红火箭</li>
+    <!--EN: canine_penis-&gt;knot-->
+    <li>canine_penis-&gt;肉结</li>
+    <!--EN: canine_penis-&gt;[penis]-->
+    <li>canine_penis-&gt;[penis]</li>
+  </BestialityConstants.rulePack.rulesStrings>
+  <BestialityReplyConstants.rulePack.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_alienRace==Human, priority=2)-&gt;[human_react]-->
+    <li>r_logentry(INITIATOR_alienRace==Human, priority=2)-&gt;[human_react]</li>
+    <!--EN: human_react(RECIPIENT_gender==Male)-&gt;[human_react_m]-->
+    <li>human_react(RECIPIENT_gender==Male)-&gt;[human_react_m]</li>
+    <!--EN: human_react_m(INITIATOR_trait==zoophile, priority=2)-&gt;[zoophile_m]-->
+    <li>human_react_m(INITIATOR_trait==zoophile, priority=2)-&gt;[zoophile_m]</li>
+    <!--EN: human_react(RECIPIENT_gender==Female)-&gt;[human_react_f]-->
+    <li>human_react(RECIPIENT_gender==Female)-&gt;[human_react_f]</li>
+    <!--EN: human_react_f(INITIATOR_trait==zoophile, priority=2)-&gt;[zoophile_f]-->
+    <li>human_react_f(INITIATOR_trait==zoophile, priority=2)-&gt;[zoophile_f]</li>
+    <!--EN: r_logentry(INITIATOR_alienRace!=Human, priority=1)-&gt;...-->
+    <li>r_logentry(INITIATOR_alienRace!=Human, priority=1)-&gt;...</li>
+    <!--EN: zoophile_f-&gt;[zoophile_n]-->
+    <li>zoophile_f-&gt;[zoophile_n]</li>
+    <!--EN: zoophile_m-&gt;[zoophile_n]-->
+    <li>zoophile_m-&gt;[zoophile_n]</li>
+    <!--EN: human_react_m-&gt;[human_react_n]-->
+    <li>human_react_m-&gt;[human_react_n]</li>
+    <!--EN: human_react_f-&gt;[human_react_n]-->
+    <li>human_react_f-&gt;[human_react_n]</li>
+    <!--EN: fuck-&gt;breed-->
+    <li>fuck-&gt;配种</li>
+    <!--EN: animal_noun-&gt;[RECIPIENT_nameDef]-->
+    <li>animal_noun-&gt;[RECIPIENT_nameDef]</li>
+    <!--EN: animal_noun(RECIPIENT_gender==Male)-&gt;boy-->
+    <li>animal_noun(RECIPIENT_gender==Male)-&gt;公家伙</li>
+    <!--EN: animal_noun(RECIPIENT_gender==Female)-&gt;girl-->
+    <li>animal_noun(RECIPIENT_gender==Female)-&gt;母家伙</li>
+    <!--EN: animal_noun(RECIPIENT_gender==Female)-&gt;lady-->
+    <li>animal_noun(RECIPIENT_gender==Female)-&gt;小母兽</li>
+    <!--EN: animal_genitals_initiator(INITIATOR_gender==Male, priority=5)-&gt;[animal_penis_initiator]-->
+    <li>animal_genitals_initiator(INITIATOR_gender==Male, priority=5)-&gt;[animal_penis_initiator]</li>
+    <!--EN: animal_genitals_initiator(INITIATOR_gender==Female, priority=5)-&gt;[animal_vagina_initiator]-->
+    <li>animal_genitals_initiator(INITIATOR_gender==Female, priority=5)-&gt;[animal_vagina_initiator]</li>
+    <!--EN: animal_genitals_recipient(RECIPIENT_gender==Male, priority=5)-&gt;[animal_penis_recipient]-->
+    <li>animal_genitals_recipient(RECIPIENT_gender==Male, priority=5)-&gt;[animal_penis_recipient]</li>
+    <!--EN: animal_genitals_recipient(RECIPIENT_gender==Female, priority=5)-&gt;[animal_vagina_recipient]-->
+    <li>animal_genitals_recipient(RECIPIENT_gender==Female, priority=5)-&gt;[animal_vagina_recipient]</li>
+    <!--EN: animal_penis_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[penis]-->
+    <li>animal_penis_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[penis]</li>
+    <!--EN: animal_penis_initiator-&gt;[penis]-->
+    <li>animal_penis_initiator-&gt;[penis]</li>
+    <!--EN: animal_penis_initiator-&gt;[INITIATOR_kind] [penis]-->
+    <li>animal_penis_initiator-&gt;[INITIATOR_kind]的[penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[penis]-->
+    <li>animal_penis_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[penis]</li>
+    <!--EN: animal_penis_recipient-&gt;[penis]-->
+    <li>animal_penis_recipient-&gt;[penis]</li>
+    <!--EN: animal_penis_recipient-&gt;[RECIPIENT_kind] [penis]-->
+    <li>animal_penis_recipient-&gt;[RECIPIENT_kind]的[penis]</li>
+    <!--EN: animal_vagina_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[vagina]-->
+    <li>animal_vagina_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[vagina]</li>
+    <!--EN: animal_vagina_initiator-&gt;[vagina]-->
+    <li>animal_vagina_initiator-&gt;[vagina]</li>
+    <!--EN: animal_vagina_initiator-&gt;[INITIATOR_kind] [vagina]-->
+    <li>animal_vagina_initiator-&gt;[INITIATOR_kind]的[vagina]</li>
+    <!--EN: animal_vagina_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[vagina]-->
+    <li>animal_vagina_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[vagina]</li>
+    <!--EN: animal_vagina_recipient-&gt;[vagina]-->
+    <li>animal_vagina_recipient-&gt;[vagina]</li>
+    <!--EN: animal_vagina_recipient-&gt;[RECIPIENT_kind] [vagina]-->
+    <li>animal_vagina_recipient-&gt;[RECIPIENT_kind]的[vagina]</li>
+    <!--EN: animal_ass_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[ass]-->
+    <li>animal_ass_initiator(INITIATOR_alienRace==Human, priority=5)-&gt;[ass]</li>
+    <!--EN: animal_ass_initiator-&gt;[ass]-->
+    <li>animal_ass_initiator-&gt;[ass]</li>
+    <!--EN: animal_ass_initiator-&gt;[INITIATOR_kind] [ass]-->
+    <li>animal_ass_initiator-&gt;[INITIATOR_kind]的[ass]</li>
+    <!--EN: animal_ass_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[ass]-->
+    <li>animal_ass_recipient(RECIPIENT_alienRace==Human, priority=5)-&gt;[ass]</li>
+    <!--EN: animal_ass_recipient-&gt;[ass]-->
+    <li>animal_ass_recipient-&gt;[ass]</li>
+    <!--EN: animal_ass_recipient-&gt;[RECIPIENT_kind] [ass]-->
+    <li>animal_ass_recipient-&gt;[RECIPIENT_kind]的[ass]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==husky, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==husky, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==labrador retriever, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==labrador retriever, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==yorkshire terrier, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==yorkshire terrier, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==warg, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==warg, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==timber wolf, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==timber wolf, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==arctic wolf, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==arctic wolf, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==fennec fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==fennec fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==red fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==red fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_recipient(RECIPIENT_kind==arctic fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_recipient(RECIPIENT_kind==arctic fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==husky, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==husky, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==labrador retriever, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==labrador retriever, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==yorkshire terrier, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==yorkshire terrier, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==warg, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==warg, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==timber wolf, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==timber wolf, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==arctic wolf, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==arctic wolf, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==fennec fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==fennec fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==red fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==red fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: animal_penis_initiator(RECIPIENT_kind==arctic fox, priority=1)-&gt;[canine_penis]-->
+    <li>animal_penis_initiator(RECIPIENT_kind==arctic fox, priority=1)-&gt;[canine_penis]</li>
+    <!--EN: canine_penis-&gt;red rocket-->
+    <li>canine_penis-&gt;红火箭</li>
+    <!--EN: canine_penis-&gt;knot-->
+    <li>canine_penis-&gt;肉结</li>
+    <!--EN: canine_penis-&gt;[penis]-->
+    <li>canine_penis-&gt;[penis]</li>
+  </BestialityReplyConstants.rulePack.rulesStrings>
+  <RapeConstants.rulePack.rulesStrings>
+    <!--EN: rape(INITIATOR_gender==Male, priority=1)-&gt;[rape_m]-->
+    <li>rape(INITIATOR_gender==Male, priority=1)-&gt;[rape_m]</li>
+    <!--EN: rape(INITIATOR_gender==Female, priority=1)-&gt;[rape_f]-->
+    <li>rape(INITIATOR_gender==Female, priority=1)-&gt;[rape_f]</li>
+    <!--EN: rape_m-&gt;[rape_n]-->
+    <li>rape_m-&gt;[rape_n]</li>
+    <!--EN: rape_f-&gt;[rape_n]-->
+    <li>rape_f-&gt;[rape_n]</li>
+    <!--EN: victim-&gt;[RECIPIENT_nameDef]-->
+    <li>victim-&gt;[RECIPIENT_nameDef]</li>
+    <!--EN: victim(RECIPIENT_gender==Female)-&gt;[victim_f]-->
+    <li>victim(RECIPIENT_gender==Female)-&gt;[victim_f]</li>
+    <!--EN: victim(RECIPIENT_gender==Male)-&gt;[victim_m]-->
+    <li>victim(RECIPIENT_gender==Male)-&gt;[victim_m]</li>
+    <!--EN: victim_f(INITIATOR_opinion&gt;=25, priority=1)-&gt;[RECIPIENT_nameDef]-->
+    <li>victim_f(INITIATOR_opinion&gt;=25,  priority=1)-&gt;[RECIPIENT_nameDef]</li>
+    <!--EN: victim_f-&gt;bitch-->
+    <li>victim_f-&gt;贱货</li>
+    <!--EN: victim_f-&gt;slut-->
+    <li>victim_f-&gt;荡妇</li>
+    <!--EN: victim_f-&gt;whore-->
+    <li>victim_f-&gt;骚货</li>
+    <!--EN: victim_m(INITIATOR_opinion&gt;=25, priority=1)-&gt;[RECIPIENT_nameDef]-->
+    <li>victim_m(INITIATOR_opinion&gt;=25,  priority=1)-&gt;[RECIPIENT_nameDef]</li>
+    <!--EN: victim_m-&gt;bitch-->
+    <li>victim_m-&gt;贱狗</li>
+    <!--EN: victim_m-&gt;pussy-->
+    <li>victim_m-&gt;怂包</li>
+    <!--EN: victim_m-&gt;weakling-->
+    <li>victim_m-&gt;废物</li>
+  </RapeConstants.rulePack.rulesStrings>
+  <RapeReplyConstants.rulePack.rulesStrings>
+    <!--EN: r_logentry-&gt;[rape_react]-->
+    <li>r_logentry-&gt;[rape_react]</li>
+    <!--EN: rape_react(RECIPIENT_gender==Female, priority=1)-&gt;[rape_react_f]-->
+    <li>rape_react(RECIPIENT_gender==Female, priority=1)-&gt;[rape_react_f]</li>
+    <!--EN: rape_react_f(INITIATOR_trait==masochist, priority=2)-&gt;[masochist_f]-->
+    <li>rape_react_f(INITIATOR_trait==masochist, priority=2)-&gt;[masochist_f]</li>
+    <!--EN: rape_react_f(INITIATOR_thoughtLabel==begging for more, priority=1)-&gt;[masochist_f]-->
+    <li>rape_react_f(INITIATOR_thoughtLabel==begging for more, priority=1)-&gt;[masochist_f]</li>
+    <!--EN: rape_react_f(INITIATOR_thoughtLabel==my body feels broken, priority=1)-&gt;[broken2_f]-->
+    <li>rape_react_f(INITIATOR_thoughtLabel==my body feels broken, priority=1)-&gt;[broken2_f]</li>
+    <!--EN: rape_react_f(INITIATOR_thoughtLabel==dizzy, priority=1)-&gt;[broken1_f]-->
+    <li>rape_react_f(INITIATOR_thoughtLabel==dizzy, priority=1)-&gt;[broken1_f]</li>
+    <!--EN: rape_react(RECIPIENT_gender==Male, priority=1)-&gt;[rape_react_m]-->
+    <li>rape_react(RECIPIENT_gender==Male, priority=1)-&gt;[rape_react_m]</li>
+    <!--EN: rape_react_m(INITIATOR_trait==masochist, priority=2)-&gt;[masochist_m]-->
+    <li>rape_react_m(INITIATOR_trait==masochist, priority=2)-&gt;[masochist_m]</li>
+    <!--EN: rape_react_m(INITIATOR_thoughtLabel==begging for more, priority=1)-&gt;[masochist_m]-->
+    <li>rape_react_m(INITIATOR_thoughtLabel==begging for more, priority=1)-&gt;[masochist_m]</li>
+    <!--EN: rape_react_m(INITIATOR_thoughtLabel==my body feels broken, priority=1)-&gt;[broken2_m]-->
+    <li>rape_react_m(INITIATOR_thoughtLabel==my body feels broken, priority=1)-&gt;[broken2_m]</li>
+    <!--EN: rape_react_m(INITIATOR_thoughtLabel==dizzy, priority=1)-&gt;[broken1_m]-->
+    <li>rape_react_m(INITIATOR_thoughtLabel==dizzy, priority=1)-&gt;[broken1_m]</li>
+    <!--EN: rape_react_m-&gt;[rape_react_n]-->
+    <li>rape_react_m-&gt;[rape_react_n]</li>
+    <!--EN: rape_react_f-&gt;[rape_react_n]-->
+    <li>rape_react_f-&gt;[rape_react_n]</li>
+    <!--EN: masochist_m-&gt;[masochist_n]-->
+    <li>masochist_m-&gt;[masochist_n]</li>
+    <!--EN: masochist_f-&gt;[masochist_n]-->
+    <li>masochist_f-&gt;[masochist_n]</li>
+    <!--EN: broken2_m-&gt;[broken2_n]-->
+    <li>broken2_m-&gt;[broken2_n]</li>
+    <!--EN: broken2_f-&gt;[broken2_n]-->
+    <li>broken2_f-&gt;[broken2_n]</li>
+    <!--EN: broken1_m-&gt;[broken2_n]-->
+    <li>broken1_m-&gt;[broken2_n]</li>
+    <!--EN: broken1_f-&gt;[broken2_n]-->
+    <li>broken1_f-&gt;[broken2_n]</li>
+    <!--EN: rapist(INITIATOR_opinion&gt;=25, priority=1)-&gt;[RECIPIENT_nameDef]-->
+    <li>rapist(INITIATOR_opinion&gt;=25, priority=1)-&gt;[RECIPIENT_nameDef]</li>
+    <!--EN: rapist(INITIATOR_trait==masochist, priority=2)-&gt;[master]-->
+    <li>rapist(INITIATOR_trait==masochist, priority=2)-&gt;[master]</li>
+    <!--EN: master-&gt;master-->
+    <li>master-&gt;主人</li>
+    <!--EN: master(RECIPIENT_gender==Male)-&gt;daddy-->
+    <li>master(RECIPIENT_gender==Male)-&gt;爸爸</li>
+    <!--EN: master-&gt;[RECIPIENT_nameDef]-->
+    <li>master-&gt;[RECIPIENT_nameDef]</li>
+    <!--EN: rapist-&gt;[rapist_bad_opinion]-->
+    <li>rapist-&gt;[rapist_bad_opinion]</li>
+    <!--EN: rapist_bad_opinion(RECIPIENT_gender==Female)-&gt;bitch-->
+    <li>rapist_bad_opinion(RECIPIENT_gender==Female)-&gt;臭婊子</li>
+    <!--EN: rapist_bad_opinion(RECIPIENT_gender==Male)-&gt;creep-->
+    <li>rapist_bad_opinion(RECIPIENT_gender==Male)-&gt;变态</li>
+    <!--EN: rapist_bad_opinion-&gt;you fuck-->
+    <li>rapist_bad_opinion-&gt;你这混蛋</li>
+    <!--EN: rapist_bad_opinion-&gt;fucker-->
+    <li>rapist_bad_opinion-&gt;王八蛋</li>
+    <!--EN: rapist_bad_opinion-&gt;you piece of shit-->
+    <li>rapist_bad_opinion-&gt;你这坨屎</li>
+    <!--EN: rapist_bad_opinion-&gt;freak-->
+    <li>rapist_bad_opinion-&gt;死变态</li>
+  </RapeReplyConstants.rulePack.rulesStrings>
+  <SexConstants.rulePack.rulesStrings>
+    <!--EN: sex(INITIATOR_gender==Male, priority=1)-&gt;[sex_m]-->
+    <li>sex(INITIATOR_gender==Male, priority=1)-&gt;[sex_m]</li>
+    <!--EN: sex(INITIATOR_gender==Female, priority=1)-&gt;[sex_f]-->
+    <li>sex(INITIATOR_gender==Female, priority=1)-&gt;[sex_f]</li>
+    <!--EN: sex_m-&gt;[sex_n]-->
+    <li>sex_m-&gt;[sex_n]</li>
+    <!--EN: sex_f-&gt;[sex_n]-->
+    <li>sex_f-&gt;[sex_n]</li>
+    <!--EN: lover(INITIATOR_opinion&gt;=85)-&gt;[best]-->
+    <li>lover(INITIATOR_opinion&gt;=85)-&gt;[best]</li>
+    <!--EN: best-&gt;babe-->
+    <li>best-&gt;宝贝</li>
+    <!--EN: best-&gt;sweetheart-->
+    <li>best-&gt;甜心</li>
+    <!--EN: best-&gt;love-->
+    <li>best-&gt;亲爱的</li>
+    <!--EN: best-&gt;sweetie-->
+    <li>best-&gt;小甜心</li>
+    <!--EN: lover(INITIATOR_opinion&gt;=25)-&gt;[friend]-->
+    <li>lover(INITIATOR_opinion&gt;=25)-&gt;[friend]</li>
+    <!--EN: friend-&gt;cutie-->
+    <li>friend-&gt;小可爱</li>
+    <!--EN: friend-&gt;sweetcheeks-->
+    <li>friend-&gt;小甜心</li>
+    <!--EN: friend-&gt;hun-->
+    <li>friend-&gt;亲爱的</li>
+    <!--EN: friend(RECIPIENT_gender==Female)-&gt;beautiful-->
+    <li>friend(RECIPIENT_gender==Female)-&gt;大美人</li>
+    <!--EN: friend(RECIPIENT_gender==Male)-&gt;handsome-->
+    <li>friend(RECIPIENT_gender==Male)-&gt;大帅哥</li>
+    <!--EN: lover-&gt;[neutral]-->
+    <li>lover-&gt;[neutral]</li>
+    <!--EN: neutral-&gt;[RECIPIENT_nameDef]-->
+    <li>neutral-&gt;[RECIPIENT_nameDef]</li>
+    <!--EN: lover(INITIATOR_opinion&lt;=-25)-&gt;[rival]-->
+    <li>lover(INITIATOR_opinion&lt;=-25)-&gt;[rival]</li>
+    <!--EN: rival(RECIPIENT_gender==Female)-&gt;skank-->
+    <li>rival(RECIPIENT_gender==Female)-&gt;烂货</li>
+    <!--EN: rival(RECIPIENT_gender==Female)-&gt;slut-->
+    <li>rival(RECIPIENT_gender==Female)-&gt;荡妇</li>
+    <!--EN: rival(RECIPIENT_gender==Male)-&gt;fuckboy-->
+    <li>rival(RECIPIENT_gender==Male)-&gt;渣男</li>
+    <!--EN: rival(RECIPIENT_gender==Male)-&gt;sleaze-->
+    <li>rival(RECIPIENT_gender==Male)-&gt;下流胚</li>
+    <!--EN: lover(INITIATOR_opinion&lt;=-85)-&gt;[worst]-->
+    <li>lover(INITIATOR_opinion&lt;=-85)-&gt;[worst]</li>
+    <!--EN: worst(RECIPIENT_gender==Female)-&gt;whore-->
+    <li>worst(RECIPIENT_gender==Female)-&gt;骚婊子</li>
+    <!--EN: worst(RECIPIENT_gender==Female)-&gt;bitch-->
+    <li>worst(RECIPIENT_gender==Female)-&gt;贱人</li>
+    <!--EN: worst(RECIPIENT_gender==Male)-&gt;scumbag-->
+    <li>worst(RECIPIENT_gender==Male)-&gt;人渣</li>
+  </SexConstants.rulePack.rulesStrings>
+  <SexReplyConstants.rulePack.rulesStrings>
+    <!--EN: r_logentry-&gt;[sex_react]-->
+    <li>r_logentry-&gt;[sex_react]</li>
+    <!--EN: sex_react(RECIPIENT_gender==Female, priority=1)-&gt;[sex_react_f]-->
+    <li>sex_react(RECIPIENT_gender==Female, priority=1)-&gt;[sex_react_f]</li>
+    <!--EN: sex_react(RECIPIENT_gender==Male, priority=1)-&gt;[sex_react_m]-->
+    <li>sex_react(RECIPIENT_gender==Male, priority=1)-&gt;[sex_react_m]</li>
+    <!--EN: sex_react_f-&gt;[sex_react_n]-->
+    <li>sex_react_f-&gt;[sex_react_n]</li>
+    <!--EN: sex_react_m-&gt;[sex_react_n]-->
+    <li>sex_react_m-&gt;[sex_react_n]</li>
+    <!--EN: lover(INITIATOR_opinion&gt;=85)-&gt;[best]-->
+    <li>lover(INITIATOR_opinion&gt;=85)-&gt;[best]</li>
+    <!--EN: best-&gt;babe-->
+    <li>best-&gt;宝贝</li>
+    <!--EN: best-&gt;sweetheart-->
+    <li>best-&gt;甜心</li>
+    <!--EN: best-&gt;love-->
+    <li>best-&gt;亲爱的</li>
+    <!--EN: best-&gt;sweetie-->
+    <li>best-&gt;小甜心</li>
+    <!--EN: lover(INITIATOR_opinion&gt;=25)-&gt;[friend]-->
+    <li>lover(INITIATOR_opinion&gt;=25)-&gt;[friend]</li>
+    <!--EN: friend-&gt;cutie-->
+    <li>friend-&gt;小可爱</li>
+    <!--EN: friend-&gt;sweetcheeks-->
+    <li>friend-&gt;小甜心</li>
+    <!--EN: friend-&gt;hun-->
+    <li>friend-&gt;亲爱的</li>
+    <!--EN: friend(RECIPIENT_gender==Female)-&gt;beautiful-->
+    <li>friend(RECIPIENT_gender==Female)-&gt;大美人</li>
+    <!--EN: friend(RECIPIENT_gender==Male)-&gt;handsome-->
+    <li>friend(RECIPIENT_gender==Male)-&gt;大帅哥</li>
+    <!--EN: lover-&gt;[neutral]-->
+    <li>lover-&gt;[neutral]</li>
+    <!--EN: neutral-&gt;[RECIPIENT_nameDef]-->
+    <li>neutral-&gt;[RECIPIENT_nameDef]</li>
+    <!--EN: lover(INITIATOR_opinion&lt;=-25)-&gt;[rival]-->
+    <li>lover(INITIATOR_opinion&lt;=-25)-&gt;[rival]</li>
+    <!--EN: rival(RECIPIENT_gender==Female)-&gt;skank-->
+    <li>rival(RECIPIENT_gender==Female)-&gt;烂货</li>
+    <!--EN: rival(RECIPIENT_gender==Female)-&gt;slut-->
+    <li>rival(RECIPIENT_gender==Female)-&gt;荡妇</li>
+    <!--EN: rival(RECIPIENT_gender==Male)-&gt;fuckboy-->
+    <li>rival(RECIPIENT_gender==Male)-&gt;渣男</li>
+    <!--EN: rival(RECIPIENT_gender==Male)-&gt;sleaze-->
+    <li>rival(RECIPIENT_gender==Male)-&gt;下流胚</li>
+    <!--EN: lover(INITIATOR_opinion&lt;=-85)-&gt;[worst]-->
+    <li>lover(INITIATOR_opinion&lt;=-85)-&gt;[worst]</li>
+    <!--EN: worst(RECIPIENT_gender==Female)-&gt;whore-->
+    <li>worst(RECIPIENT_gender==Female)-&gt;骚婊子</li>
+    <!--EN: worst(RECIPIENT_gender==Female)-&gt;bitch-->
+    <li>worst(RECIPIENT_gender==Female)-&gt;贱人</li>
+    <!--EN: worst(RECIPIENT_gender==Male)-&gt;scumbag-->
+    <li>worst(RECIPIENT_gender==Male)-&gt;人渣</li>
+  </SexReplyConstants.rulePack.rulesStrings>
+  <SexualChitchatConstants.rulePack.rulesStrings>
+    <!--EN: normal_sex_reaction-&gt;wow-->
+    <li>normal_sex_reaction-&gt;哇哦</li>
+    <!--EN: normal_sex_reaction-&gt;oh my-->
+    <li>normal_sex_reaction-&gt;天哪</li>
+    <!--EN: normal_sex_reaction-&gt;*gasp*-->
+    <li>normal_sex_reaction-&gt;*倒吸一口凉气*</li>
+    <!--EN: normal_sex_reaction-&gt;ah-->
+    <li>normal_sex_reaction-&gt;啊</li>
+    <!--EN: horny_sex_reaction-&gt;wow-->
+    <li>horny_sex_reaction-&gt;哇哦</li>
+    <!--EN: horny_sex_reaction-&gt;ooh-->
+    <li>horny_sex_reaction-&gt;哦豁</li>
+    <!--EN: horny_sex_reaction-&gt;hot-->
+    <li>horny_sex_reaction-&gt;好色啊</li>
+    <!--EN: gross_sex_reaction-&gt;ew-->
+    <li>gross_sex_reaction-&gt;呕</li>
+    <!--EN: gross_sex_reaction-&gt;ugh-->
+    <li>gross_sex_reaction-&gt;呃</li>
+    <!--EN: gross_sex_reaction-&gt;gross-->
+    <li>gross_sex_reaction-&gt;真恶心</li>
+    <!--EN: gross_sex_reaction-&gt;yuck-->
+    <li>gross_sex_reaction-&gt;好恶心</li>
+    <!--EN: cheer_sex_reaction-&gt;woo-->
+    <li>cheer_sex_reaction-&gt;嗷呜</li>
+    <!--EN: cheer_sex_reaction-&gt;nice-->
+    <li>cheer_sex_reaction-&gt;不错嘛</li>
+    <!--EN: leaving_sex_reaction-&gt;i'll get out of here-->
+    <li>leaving_sex_reaction-&gt;我先闪了</li>
+    <!--EN: leaving_sex_reaction-&gt;i'll go-->
+    <li>leaving_sex_reaction-&gt;我先走了</li>
+    <!--EN: leaving_sex_reaction-&gt;i'll leave you to it-->
+    <li>leaving_sex_reaction-&gt;那我不打扰了</li>
+    <!--EN: expletive_adj-&gt;fucking-->
+    <li>expletive_adj-&gt;他妈的</li>
+    <!--EN: expletive_adj-&gt;goddamn-->
+    <li>expletive_adj-&gt;该死的</li>
+    <!--EN: expletive-&gt;god-->
+    <li>expletive-&gt;天哪</li>
+    <!--EN: expletive-&gt;goddamn-->
+    <li>expletive-&gt;该死</li>
+    <!--EN: expletive-&gt;fuck-->
+    <li>expletive-&gt;操</li>
+    <!--EN: fuck-&gt;fuck-->
+    <li>fuck-&gt;操</li>
+    <!--EN: fuck-&gt;breed-->
+    <li>fuck-&gt;配种</li>
+    <!--EN: fuck-&gt;pound-->
+    <li>fuck-&gt;狠狠抽插</li>
+    <!--EN: fuck-&gt;bang-->
+    <li>fuck-&gt;猛干</li>
+    <!--EN: fuck-&gt;screw-->
+    <li>fuck-&gt;狂操</li>
+    <!--EN: fuck-&gt;peg-->
+    <li>fuck-&gt;顶弄</li>
+    <!--EN: fuck-&gt;bone-->
+    <li>fuck-&gt;硬干</li>
+    <!--EN: fuck-&gt;boink-->
+    <li>fuck-&gt;噗嗤噗嗤干</li>
+    <!--EN: fuck-&gt;bonk-->
+    <li>fuck-&gt;猛撞</li>
+    <!--EN: fuck-&gt;nail-->
+    <li>fuck-&gt;钉死</li>
+    <!--EN: fuck-&gt;shag-->
+    <li>fuck-&gt;大干特干</li>
+    <!--EN: fuck-&gt;tap-->
+    <li>fuck-&gt;捅进</li>
+    <!--EN: fuck-&gt;pork-->
+    <li>fuck-&gt;拱弄</li>
+    <!--EN: fuck-&gt;shag-->
+    <li>fuck-&gt;大干特干</li>
+    <!--EN: fuck-&gt;hump-->
+    <li>fuck-&gt;挺腰猛撞</li>
+    <!--EN: fuck-&gt;root-->
+    <li>fuck-&gt;顶入</li>
+    <!--EN: fuck-&gt;ride-->
+    <li>fuck-&gt;骑弄</li>
+    <!--EN: fuck-&gt;clap-->
+    <li>fuck-&gt;啪啪猛撞</li>
+    <!--EN: fuck-&gt;smash-->
+    <li>fuck-&gt;撞烂</li>
+    <!--EN: fuck-&gt;mash-->
+    <li>fuck-&gt;碾弄</li>
+    <!--EN: fuck-&gt;bump-->
+    <li>fuck-&gt;顶撞</li>
+    <!--EN: fuck-&gt;poke-->
+    <li>fuck-&gt;戳弄</li>
+    <!--EN: fuck-&gt;dock-->
+    <li>fuck-&gt;对接</li>
+    <!--EN: fuck-&gt;doink-->
+    <li>fuck-&gt;猛戳</li>
+    <!--EN: fuck-&gt;dunk-->
+    <li>fuck-&gt;狠灌</li>
+    <!--EN: fuck-&gt;slam-dunk-->
+    <li>fuck-&gt;猛贯</li>
+    <!--EN: fuck-&gt;fork-->
+    <li>fuck-&gt;叉入</li>
+    <!--EN: fuck-&gt;pile-drive-->
+    <li>fuck-&gt;打桩</li>
+    <!--EN: fuck-&gt;tombstone-->
+    <li>fuck-&gt;压死</li>
+    <!--EN: fuck-&gt;pogo-->
+    <li>fuck-&gt;上下猛顶</li>
+    <!--EN: fuck-&gt;pump-->
+    <li>fuck-&gt;猛抽</li>
+    <!--EN: fuck-&gt;rut-->
+    <li>fuck-&gt;发情狂顶</li>
+    <!--EN: fuck-&gt;shuck-->
+    <li>fuck-&gt;猛捅</li>
+    <!--EN: fuck-&gt;throttle-->
+    <li>fuck-&gt;玩命干</li>
+    <!--EN: fuck-&gt;thump-->
+    <li>fuck-&gt;咚咚撞击</li>
+    <!--EN: fuck-&gt;drill-->
+    <li>fuck-&gt;深钻</li>
+    <!--EN: fuck-&gt;hammer-->
+    <li>fuck-&gt;重锤</li>
+    <!--EN: insult-&gt;fucker-->
+    <li>insult-&gt;混蛋</li>
+    <!--EN: insult-&gt;shitlord-->
+    <li>insult-&gt;狗屎玩意</li>
+    <!--EN: insult-&gt;bastard-->
+    <li>insult-&gt;杂种</li>
+    <!--EN: insult-&gt;motherfucker-->
+    <li>insult-&gt;操蛋玩意</li>
+    <!--EN: insult-&gt;son of a bitch-->
+    <li>insult-&gt;狗娘养的</li>
+    <!--EN: insult-&gt;piece of shit-->
+    <li>insult-&gt;一坨屎</li>
+    <!--EN: insult-&gt;fucker-->
+    <li>insult-&gt;混蛋</li>
+    <!--EN: laughs-&gt;AHAHAHA-->
+    <li>laughs-&gt;啊哈哈哈哈</li>
+    <!--EN: laughs-&gt;HA HA-->
+    <li>laughs-&gt;哈哈</li>
+    <!--EN: counterpart(INITIATOR_opinion&gt;=25)-&gt;[friend]-->
+    <li>counterpart(INITIATOR_opinion&gt;=25)-&gt;[friend]</li>
+    <!--EN: friend-&gt;friend-->
+    <li>friend-&gt;朋友</li>
+    <!--EN: friend-&gt;pal-->
+    <li>friend-&gt;老铁</li>
+    <!--EN: friend(RECIPIENT_gender==Female)-&gt;gal-->
+    <li>friend(RECIPIENT_gender==Female)-&gt;姐妹</li>
+    <!--EN: friend(RECIPIENT_gender==Male)-&gt;dude-->
+    <li>friend(RECIPIENT_gender==Male)-&gt;老兄</li>
+    <!--EN: friend(RECIPIENT_gender==Male)-&gt;bud-->
+    <li>friend(RECIPIENT_gender==Male)-&gt;哥们</li>
+    <!--EN: friend(RECIPIENT_gender==Male, INITIATOR_gender==Male)-&gt;bro-->
+    <li>friend(RECIPIENT_gender==Male, INITIATOR_gender==Male)-&gt;兄弟</li>
+    <!--EN: friend(RECIPIENT_gender==Male, INITIATOR_gender==Male)-&gt;man-->
+    <li>friend(RECIPIENT_gender==Male, INITIATOR_gender==Male)-&gt;老哥</li>
+    <!--EN: friend(RECIPIENT_gender==Female, INITIATOR_gender==Female)-&gt;gurl-->
+    <li>friend(RECIPIENT_gender==Female, INITIATOR_gender==Female)-&gt;集美</li>
+    <!--EN: friend(RECIPIENT_gender==Female, INITIATOR_gender==Female)-&gt;girlfriend-->
+    <li>friend(RECIPIENT_gender==Female, INITIATOR_gender==Female)-&gt;闺蜜</li>
+    <!--EN: counterpart-&gt;[neutral]-->
+    <li>counterpart-&gt;[neutral]</li>
+    <!--EN: neutral-&gt;[RECIPIENT_nameDef]-->
+    <li>neutral-&gt;[RECIPIENT_nameDef]</li>
+    <!--EN: counterpart(INITIATOR_opinion&lt;=-25)-&gt;[rival]-->
+    <li>counterpart(INITIATOR_opinion&lt;=-25)-&gt;[rival]</li>
+    <!--EN: rival(RECIPIENT_trait==masochist, INITIATOR_trait!=masochist, priority=1)-&gt;[disapprove]-->
+    <li>rival(RECIPIENT_trait==masochist, INITIATOR_trait!=masochist, priority=1)-&gt;[disapprove]</li>
+    <!--EN: disapprove(RECIPIENT_trait==zoophile, INITIATOR_trait!=zoophile)-&gt;animal fucker-->
+    <li>disapprove(RECIPIENT_trait==zoophile, INITIATOR_trait!=zoophile)-&gt;操畜生的变态</li>
+    <!--EN: disapprove(RECIPIENT_trait==rapist, INITIATOR_trait!=rapist)-&gt;rapist-->
+    <li>disapprove(RECIPIENT_trait==rapist, INITIATOR_trait!=rapist)-&gt;强奸犯</li>
+    <!--EN: disapprove-&gt;degenerate-->
+    <li>disapprove-&gt;堕落分子</li>
+    <!--EN: disapprove-&gt;freak-->
+    <li>disapprove-&gt;变态</li>
+    <!--EN: disapprove(INITIATOR_intellectual_level&gt;=10)-&gt;profligate-->
+    <li>disapprove(INITIATOR_intellectual_level&gt;=10)-&gt;淫乱之徒</li>
+    <!--EN: rival-&gt;punk-->
+    <li>rival-&gt;小混混</li>
+    <!--EN: rival(RECIPIENT_gender==Male)-&gt;asshole-->
+    <li>rival(RECIPIENT_gender==Male)-&gt;混蛋</li>
+    <!--EN: rival(RECIPIENT_gender==Female)-&gt;bitch-->
+    <li>rival(RECIPIENT_gender==Female)-&gt;贱人</li>
+  </SexualChitchatConstants.rulePack.rulesStrings>
+  <SexualInteractionConstants.rulePack.rulesStrings>
+    <!--EN: exclaim_low-&gt;ngh-->
+    <li>exclaim_low-&gt;唔</li>
+    <!--EN: exclaim_low-&gt;mph-->
+    <li>exclaim_low-&gt;嗯</li>
+    <!--EN: exclaim_low-&gt;ah-->
+    <li>exclaim_low-&gt;啊</li>
+    <!--EN: exclaim_low-&gt;aah-->
+    <li>exclaim_low-&gt;啊啊</li>
+    <!--EN: exclaim_low-&gt;ooh-->
+    <li>exclaim_low-&gt;哦</li>
+    <!--EN: exclaim_high-&gt;ARGH-->
+    <li>exclaim_high-&gt;啊啊啊</li>
+    <!--EN: exclaim_high-&gt;AAH-->
+    <li>exclaim_high-&gt;啊啊</li>
+    <!--EN: exclaim_high-&gt;OH-->
+    <li>exclaim_high-&gt;哦啊</li>
+    <!--EN: exclaim_high-&gt;OGH-->
+    <li>exclaim_high-&gt;呃啊</li>
+    <!--EN: exclaim_high-&gt;EEK-->
+    <li>exclaim_high-&gt;呀</li>
+    <!--EN: exclaim_high-&gt;ERGH-->
+    <li>exclaim_high-&gt;唔啊</li>
+    <!--EN: exclaim_high-&gt;OOF-->
+    <li>exclaim_high-&gt;呜</li>
+    <!--EN: exclaim_high-&gt;UNG-->
+    <li>exclaim_high-&gt;嗯啊</li>
+    <!--EN: exclaim_oral-&gt;ngh-->
+    <li>exclaim_oral-&gt;唔嗯</li>
+    <!--EN: exclaim_oral-&gt;mph-->
+    <li>exclaim_oral-&gt;唔</li>
+    <!--EN: exclaim_oral-&gt;slurp-->
+    <li>exclaim_oral-&gt;滋溜</li>
+    <!--EN: exclaim_oral-&gt;ung-->
+    <li>exclaim_oral-&gt;呜嗯</li>
+    <!--EN: exclaim_oral-&gt;slorp-->
+    <li>exclaim_oral-&gt;吸溜</li>
+    <!--EN: suck-&gt;lick-->
+    <li>suck-&gt;舔</li>
+    <!--EN: suck-&gt;suck-->
+    <li>suck-&gt;吮吸</li>
+    <!--EN: forces-&gt;forces-->
+    <li>forces-&gt;强行塞入</li>
+    <!--EN: forces-&gt;slides-->
+    <li>forces-&gt;滑入</li>
+    <!--EN: forces-&gt;presses-->
+    <li>forces-&gt;紧压进</li>
+    <!--EN: forces-&gt;inserts-->
+    <li>forces-&gt;插入</li>
+    <!--EN: forces-&gt;pushes-->
+    <li>forces-&gt;推进</li>
+    <!--EN: forces-&gt;shoves-->
+    <li>forces-&gt;猛塞进</li>
+    <!--EN: forces-&gt;jams-->
+    <li>forces-&gt;硬塞进</li>
+    <!--EN: forces-&gt;stuffs-->
+    <li>forces-&gt;塞满</li>
+    <!--EN: forces-&gt;rams-->
+    <li>forces-&gt;狠撞进</li>
+    <!--EN: forces-&gt;thrusts-->
+    <li>forces-&gt;猛顶进</li>
+    <!--EN: forces-&gt;sticks-->
+    <li>forces-&gt;捅进</li>
+    <!--EN: forces-&gt;crams-->
+    <li>forces-&gt;挤进</li>
+    <!--EN: forces-&gt;squeezes-->
+    <li>forces-&gt;挤入</li>
+    <!--EN: forces-&gt;shoehorns-->
+    <li>forces-&gt;硬挤进</li>
+    <!--EN: licks-&gt;licks-->
+    <li>licks-&gt;舔弄</li>
+    <!--EN: licks-&gt;tongues-->
+    <li>licks-&gt;用舌头挑逗</li>
+    <!--EN: fuck-&gt;fuck-->
+    <li>fuck-&gt;操</li>
+    <!--EN: fuck-&gt;pound-->
+    <li>fuck-&gt;狠狠抽插</li>
+    <!--EN: fuck-&gt;fuck-->
+    <li>fuck-&gt;操</li>
+    <!--EN: fuck-&gt;breed-->
+    <li>fuck-&gt;配种</li>
+    <!--EN: fuck-&gt;pound-->
+    <li>fuck-&gt;狠狠抽插</li>
+    <!--EN: fuck-&gt;bang-->
+    <li>fuck-&gt;猛干</li>
+    <!--EN: fuck-&gt;screw-->
+    <li>fuck-&gt;狂操</li>
+    <!--EN: fuck-&gt;peg-->
+    <li>fuck-&gt;顶弄</li>
+    <!--EN: fuck-&gt;bone-->
+    <li>fuck-&gt;硬干</li>
+    <!--EN: fuck-&gt;boink-->
+    <li>fuck-&gt;噗嗤噗嗤干</li>
+    <!--EN: fuck-&gt;bonk-->
+    <li>fuck-&gt;猛撞</li>
+    <!--EN: fuck-&gt;nail-->
+    <li>fuck-&gt;钉死</li>
+    <!--EN: fuck-&gt;shag-->
+    <li>fuck-&gt;大干特干</li>
+    <!--EN: fuck-&gt;tap-->
+    <li>fuck-&gt;捅进</li>
+    <!--EN: fuck-&gt;pork-->
+    <li>fuck-&gt;拱弄</li>
+    <!--EN: fuck-&gt;shag-->
+    <li>fuck-&gt;大干特干</li>
+    <!--EN: fuck-&gt;hump-->
+    <li>fuck-&gt;挺腰猛撞</li>
+    <!--EN: fuck-&gt;root-->
+    <li>fuck-&gt;顶入</li>
+    <!--EN: fuck-&gt;ride-->
+    <li>fuck-&gt;骑弄</li>
+    <!--EN: fuck-&gt;clap-->
+    <li>fuck-&gt;啪啪猛撞</li>
+    <!--EN: fuck-&gt;smash-->
+    <li>fuck-&gt;撞烂</li>
+    <!--EN: fuck-&gt;mash-->
+    <li>fuck-&gt;碾弄</li>
+    <!--EN: fuck-&gt;bump-->
+    <li>fuck-&gt;顶撞</li>
+    <!--EN: fuck-&gt;poke-->
+    <li>fuck-&gt;戳弄</li>
+    <!--EN: fuck-&gt;dock-->
+    <li>fuck-&gt;对接</li>
+    <!--EN: fuck-&gt;doink-->
+    <li>fuck-&gt;猛戳</li>
+    <!--EN: fuck-&gt;dunk-->
+    <li>fuck-&gt;狠灌</li>
+    <!--EN: fuck-&gt;slam-dunk-->
+    <li>fuck-&gt;猛贯</li>
+    <!--EN: fuck-&gt;fork-->
+    <li>fuck-&gt;叉入</li>
+    <!--EN: fuck-&gt;pile-drive-->
+    <li>fuck-&gt;打桩</li>
+    <!--EN: fuck-&gt;tombstone-->
+    <li>fuck-&gt;压死</li>
+    <!--EN: fuck-&gt;pogo-->
+    <li>fuck-&gt;上下猛顶</li>
+    <!--EN: fuck-&gt;pump-->
+    <li>fuck-&gt;猛抽</li>
+    <!--EN: fuck-&gt;rut-->
+    <li>fuck-&gt;发情狂顶</li>
+    <!--EN: fuck-&gt;shuck-->
+    <li>fuck-&gt;猛捅</li>
+    <!--EN: fuck-&gt;throttle-->
+    <li>fuck-&gt;玩命干</li>
+    <!--EN: fuck-&gt;thump-->
+    <li>fuck-&gt;咚咚撞击</li>
+    <!--EN: fuck-&gt;drill-->
+    <li>fuck-&gt;深钻</li>
+    <!--EN: fuck-&gt;hammer-->
+    <li>fuck-&gt;重锤</li>
+    <!--EN: desire-&gt;need-->
+    <li>desire-&gt;需要</li>
+    <!--EN: desire-&gt;want-->
+    <li>desire-&gt;想要</li>
+    <!--EN: desire-&gt;crave-->
+    <li>desire-&gt;渴望</li>
+    <!--EN: penis_adj_good-&gt;big-->
+    <li>penis_adj_good-&gt;粗大的</li>
+    <!--EN: penis_adj_good-&gt;fat-->
+    <li>penis_adj_good-&gt;肥硕的</li>
+    <!--EN: penis_adj_good-&gt;hard-->
+    <li>penis_adj_good-&gt;坚硬的</li>
+    <!--EN: penis_adj_good-&gt;-->
+    <li>penis_adj_good-&gt;</li>
+    <!--EN: boobs_adj_good-&gt;milky-->
+    <li>boobs_adj_good-&gt;奶香四溢的</li>
+    <!--EN: boobs_adj_good-&gt;creamy-->
+    <li>boobs_adj_good-&gt;乳白嫩滑的</li>
+    <!--EN: boobs_adj_good-&gt;perky-->
+    <li>boobs_adj_good-&gt;挺翘的</li>
+    <!--EN: boobs_adj_good-&gt;little-->
+    <li>boobs_adj_good-&gt;小巧的</li>
+    <!--EN: boobs_adj_good-&gt;fat-->
+    <li>boobs_adj_good-&gt;丰满的</li>
+    <!--EN: boobs_adj_good-&gt;giant-->
+    <li>boobs_adj_good-&gt;硕大的</li>
+    <!--EN: boobs_adj_good-&gt;big-ass-->
+    <li>boobs_adj_good-&gt;超大号的</li>
+    <!--EN: boobs_adj_good-&gt;soft-->
+    <li>boobs_adj_good-&gt;柔软的</li>
+    <!--EN: boobs_adj_good-&gt;-->
+    <li>boobs_adj_good-&gt;</li>
+    <!--EN: vagina_adj_good-&gt;hot-->
+    <li>vagina_adj_good-&gt;滚烫的</li>
+    <!--EN: vagina_adj_good-&gt;tight-->
+    <li>vagina_adj_good-&gt;紧致的</li>
+    <!--EN: vagina_adj_good-&gt;wet-->
+    <li>vagina_adj_good-&gt;湿润的</li>
+    <!--EN: vagina_adj_good-&gt;-->
+    <li>vagina_adj_good-&gt;</li>
+    <!--EN: ass_adj_good-&gt;big-->
+    <li>ass_adj_good-&gt;硕大的</li>
+    <!--EN: ass_adj_good-&gt;fat-->
+    <li>ass_adj_good-&gt;肥美的</li>
+    <!--EN: ass_adj_good-&gt;firm-->
+    <li>ass_adj_good-&gt;紧实的</li>
+    <!--EN: ass_adj_good-&gt;round-->
+    <li>ass_adj_good-&gt;浑圆的</li>
+    <!--EN: ass_adj_good-&gt;cute-->
+    <li>ass_adj_good-&gt;可爱的</li>
+    <!--EN: ass_adj_good-&gt;-->
+    <li>ass_adj_good-&gt;</li>
+    <!--EN: asshole_adj_good-&gt;little-->
+    <li>asshole_adj_good-&gt;小小的</li>
+    <!--EN: asshole_adj_good-&gt;tight-->
+    <li>asshole_adj_good-&gt;紧致的</li>
+    <!--EN: asshole_adj_good-&gt;-->
+    <li>asshole_adj_good-&gt;</li>
+    <!--EN: penis_adj_bad-&gt;filthy-->
+    <li>penis_adj_bad-&gt;肮脏的</li>
+    <!--EN: penis_adj_bad-&gt;dirty-->
+    <li>penis_adj_bad-&gt;龌龊的</li>
+    <!--EN: penis_adj_bad-&gt;hard-->
+    <li>penis_adj_bad-&gt;硬邦邦的</li>
+    <!--EN: penis_adj_bad-&gt;fat-->
+    <li>penis_adj_bad-&gt;粗胖的</li>
+    <!--EN: penis_adj_bad-&gt;big-->
+    <li>penis_adj_bad-&gt;硕大的</li>
+    <!--EN: penis_adj_bad-&gt;-->
+    <li>penis_adj_bad-&gt;</li>
+    <!--EN: vagina_adj_bad-&gt;hot-->
+    <li>vagina_adj_bad-&gt;滚烫的</li>
+    <!--EN: vagina_adj_bad-&gt;tight-->
+    <li>vagina_adj_bad-&gt;紧窒的</li>
+    <!--EN: vagina_adj_bad-&gt;wet-->
+    <li>vagina_adj_bad-&gt;湿漉漉的</li>
+    <!--EN: vagina_adj_bad-&gt;filthy-->
+    <li>vagina_adj_bad-&gt;下流的</li>
+    <!--EN: vagina_adj_bad-&gt;dirty-->
+    <li>vagina_adj_bad-&gt;淫靡的</li>
+    <!--EN: participant_adj_good-&gt;bad-->
+    <li>participant_adj_good-&gt;坏坏的</li>
+    <!--EN: participant_adj_good-&gt;good-->
+    <li>participant_adj_good-&gt;乖巧的</li>
+    <!--EN: participant_adj_good-&gt;horny-->
+    <li>participant_adj_good-&gt;发情的</li>
+    <!--EN: participant_adj_good-&gt;dirty-->
+    <li>participant_adj_good-&gt;淫荡的</li>
+    <!--EN: participant_adj_good-&gt;naughty-->
+    <li>participant_adj_good-&gt;淘气的</li>
+    <!--EN: participant_adj_bad-&gt;bad-->
+    <li>participant_adj_bad-&gt;可恶的</li>
+    <!--EN: participant_adj_bad-&gt;horny-->
+    <li>participant_adj_bad-&gt;精虫上脑的</li>
+    <!--EN: participant_adj_bad-&gt;dirty-->
+    <li>participant_adj_bad-&gt;下流的</li>
+    <!--EN: participant_adj_bad-&gt;naughty-->
+    <li>participant_adj_bad-&gt;下作的</li>
+    <!--EN: participant_adj_bad-&gt;nasty-->
+    <li>participant_adj_bad-&gt;恶心的</li>
+    <!--EN: counterpart_adj_age(RECIPIENT_age&gt;=INITIATOR_age)-&gt;big-->
+    <li>counterpart_adj_age(RECIPIENT_age&gt;=INITIATOR_age)-&gt;大</li>
+    <!--EN: counterpart_adj_age(INITIATOR_age&gt;=RECIPIENT_age)-&gt;little-->
+    <li>counterpart_adj_age(INITIATOR_age&gt;=RECIPIENT_age)-&gt;小</li>
+    <!--EN: counterpart_adj_age-&gt;-->
+    <li>counterpart_adj_age-&gt;</li>
+    <!--EN: derogadj-&gt;nasty-->
+    <li>derogadj-&gt;恶心的</li>
+    <!--EN: derogadj-&gt;gross-->
+    <li>derogadj-&gt;令人作呕的</li>
+    <!--EN: derogadj-&gt;disgusting-->
+    <li>derogadj-&gt;肮脏的</li>
+    <!--EN: penis-&gt;dick-->
+    <li>penis-&gt;鸡巴</li>
+    <!--EN: penis-&gt;cock-->
+    <li>penis-&gt;肉棒</li>
+    <!--EN: penis-&gt;prick-->
+    <li>penis-&gt;龟头</li>
+    <!--EN: penis-&gt;member-->
+    <li>penis-&gt;阳具</li>
+    <!--EN: penis-&gt;weenie-->
+    <li>penis-&gt;小鸡鸡</li>
+    <!--EN: penis-&gt;pecker-->
+    <li>penis-&gt;小鸟</li>
+    <!--EN: penis-&gt;peter-->
+    <li>penis-&gt;老二</li>
+    <!--EN: penis-&gt;shaft-->
+    <li>penis-&gt;肉柱</li>
+    <!--EN: penis-&gt;tool-->
+    <li>penis-&gt;家伙</li>
+    <!--EN: penis-&gt;putz-->
+    <li>penis-&gt;肉棍</li>
+    <!--EN: penis-&gt;dong-->
+    <li>penis-&gt;大屌</li>
+    <!--EN: penis-&gt;knob-->
+    <li>penis-&gt;肉棒头</li>
+    <!--EN: penis-&gt;joystick-->
+    <li>penis-&gt;操纵杆</li>
+    <!--EN: penis-&gt;whang-->
+    <li>penis-&gt;巨根</li>
+    <!--EN: penis-&gt;tadger-->
+    <li>penis-&gt;小弟弟</li>
+    <!--EN: penis-&gt;willie-->
+    <li>penis-&gt;小雀雀</li>
+    <!--EN: penis-&gt;wang-->
+    <li>penis-&gt;肉棒</li>
+    <!--EN: penis-&gt;chopper-->
+    <li>penis-&gt;大肉棒</li>
+    <!--EN: penis-&gt;plonker-->
+    <li>penis-&gt;笨屌</li>
+    <!--EN: penis-&gt;organ-->
+    <li>penis-&gt;生殖器</li>
+    <!--EN: penis-&gt;johnson-->
+    <li>penis-&gt;命根子</li>
+    <!--EN: penis-&gt;manhood-->
+    <li>penis-&gt;男根</li>
+    <!--EN: penis-&gt;schlong-->
+    <li>penis-&gt;长屌</li>
+    <!--EN: penis-&gt;willy-->
+    <li>penis-&gt;小鸡儿</li>
+    <!--EN: penis-&gt;wood-->
+    <li>penis-&gt;硬棒</li>
+    <!--EN: penis-&gt;winkle-->
+    <li>penis-&gt;小弟</li>
+    <!--EN: penis-&gt;pizzle-->
+    <li>penis-&gt;兽鞭</li>
+    <!--EN: penis-&gt;pecker-->
+    <li>penis-&gt;小鸟</li>
+    <!--EN: penis-&gt;trouser snake-->
+    <li>penis-&gt;裤裆巨蟒</li>
+    <!--EN: penis-&gt;worm-->
+    <li>penis-&gt;肉虫</li>
+    <!--EN: penis-&gt;balogny-pony-->
+    <li>penis-&gt;肉肠小马</li>
+    <!--EN: penis-&gt;appendage-->
+    <li>penis-&gt;凸起物</li>
+    <!--EN: penis-&gt;eggplant-->
+    <li>penis-&gt;大茄子</li>
+    <!--EN: penis-&gt;third leg-->
+    <li>penis-&gt;第三条腿</li>
+    <!--EN: penis-&gt;custard thruster-->
+    <li>penis-&gt;射精推进器</li>
+    <!--EN: penis-&gt;sausage-->
+    <li>penis-&gt;大香肠</li>
+    <!--EN: penis-&gt;furless ferret-->
+    <li>penis-&gt;无毛雪貂</li>
+    <!--EN: penis-&gt;one-eyed willy-->
+    <li>penis-&gt;独眼小弟</li>
+    <!--EN: penis-&gt;one-eyed willie-->
+    <li>penis-&gt;独眼小鸡</li>
+    <!--EN: penis-&gt;babymaker-->
+    <li>penis-&gt;造人枪</li>
+    <!--EN: penis-&gt;banana-->
+    <li>penis-&gt;大香蕉</li>
+    <!--EN: penis-&gt;beef whistle-->
+    <li>penis-&gt;肉笛</li>
+    <!--EN: penis-&gt;bald-headed giggle stick-->
+    <li>penis-&gt;光头快乐棒</li>
+    <!--EN: penis-&gt;chub-->
+    <li>penis-&gt;粗棒</li>
+    <!--EN: penis-&gt;corndog-->
+    <li>penis-&gt;热狗棒</li>
+    <!--EN: penis-&gt;creamer-->
+    <li>penis-&gt;灌浆器</li>
+    <!--EN: penis-&gt;cucumber-->
+    <li>penis-&gt;大黄瓜</li>
+    <!--EN: penis-&gt;disco stick-->
+    <li>penis-&gt;霓虹棒</li>
+    <!--EN: penis-&gt;hose-->
+    <li>penis-&gt;水管</li>
+    <!--EN: penis-&gt;boner-->
+    <li>penis-&gt;硬邦邦的家伙</li>
+    <!--EN: penis-&gt;magic beanstalk-->
+    <li>penis-&gt;魔法豆茎</li>
+    <!--EN: penis-&gt;jawbreaker-->
+    <li>penis-&gt;撑嘴大棒</li>
+    <!--EN: penis-&gt;jizz launcher-->
+    <li>penis-&gt;射精发射器</li>
+    <!--EN: penis-&gt;John Handcock-->
+    <li>penis-&gt;手握大屌</li>
+    <!--EN: penis-&gt;jizz injector-->
+    <li>penis-&gt;精液注射器</li>
+    <!--EN: penis-&gt;leg of lamb-->
+    <li>penis-&gt;羊腿大棒</li>
+    <!--EN: penis-&gt;cumspitter-->
+    <li>penis-&gt;喷精器</li>
+    <!--EN: penis-&gt;commitment stick-->
+    <li>penis-&gt;传宗棒</li>
+    <!--EN: penis-&gt;meat scepter-->
+    <li>penis-&gt;肉权杖</li>
+    <!--EN: penis-&gt;mushroom-->
+    <li>penis-&gt;大蘑菇</li>
+    <!--EN: penis-&gt;one-eyed wonder weasel-->
+    <li>penis-&gt;独眼神奇鼬</li>
+    <!--EN: penis-&gt;one-eyed pete-->
+    <li>penis-&gt;独眼老弟</li>
+    <!--EN: penis-&gt;one-eyed snake-->
+    <li>penis-&gt;独眼肉蛇</li>
+    <!--EN: penis-&gt;one-eyed trouser snake-->
+    <li>penis-&gt;裤裆独眼蛇</li>
+    <!--EN: penis-&gt;package-->
+    <li>penis-&gt;那话儿</li>
+    <!--EN: penis-&gt;flesh oboe-->
+    <li>penis-&gt;肉双簧管</li>
+    <!--EN: penis-&gt;flesh flute-->
+    <li>penis-&gt;肉长笛</li>
+    <!--EN: penis-&gt;pole-->
+    <li>penis-&gt;肉杆</li>
+    <!--EN: penis-&gt;rod-->
+    <li>penis-&gt;铁棒</li>
+    <!--EN: penis-&gt;spigot-->
+    <li>penis-&gt;精液龙头</li>
+    <!--EN: penis-&gt;semen spigot-->
+    <li>penis-&gt;泄精阀门</li>
+    <!--EN: penis-&gt;love spigot-->
+    <li>penis-&gt;爱液龙头</li>
+    <!--EN: penis-&gt;spear-->
+    <li>penis-&gt;肉矛</li>
+    <!--EN: penis-&gt;spunk gun-->
+    <li>penis-&gt;射精枪</li>
+    <!--EN: penis-&gt;spurtgun-->
+    <li>penis-&gt;喷射枪</li>
+    <!--EN: penis-&gt;stiffy-->
+    <li>penis-&gt;硬棍</li>
+    <!--EN: penis-&gt;sweetmeat-->
+    <li>penis-&gt;嫩肉</li>
+    <!--EN: penis-&gt;tallywhacker-->
+    <li>penis-&gt;大棒槌</li>
+    <!--EN: penis-&gt;yogurt gun-->
+    <li>penis-&gt;酸奶枪</li>
+    <!--EN: penis-&gt;yogurt cannon-->
+    <li>penis-&gt;酸奶大炮</li>
+    <!--EN: penis-&gt;yogurt pistol-->
+    <li>penis-&gt;酸奶手枪</li>
+    <!--EN: penis-&gt;yogurt hose-->
+    <li>penis-&gt;酸奶喷管</li>
+    <!--EN: penis-&gt;yogurt slinger-->
+    <li>penis-&gt;酸奶发射器</li>
+    <!--EN: penis-&gt;yogurt thrower-->
+    <li>penis-&gt;酸奶投射器</li>
+    <!--EN: penis-&gt;semen slinger-->
+    <li>penis-&gt;喷精管</li>
+    <!--EN: penis-&gt;beanstalk-->
+    <li>penis-&gt;粗茎</li>
+    <!--EN: penis-&gt;babyblaster-->
+    <li>penis-&gt;射种炮</li>
+    <!--EN: penis-&gt;fleshneedle-->
+    <li>penis-&gt;肉针</li>
+    <!--EN: penis-&gt;baby shotgun-->
+    <li>penis-&gt;造人霰弹枪</li>
+    <!--EN: penis-&gt;babytube-->
+    <li>penis-&gt;送子管</li>
+    <!--EN: penis-&gt;babyfiller-->
+    <li>penis-&gt;灌种器</li>
+    <!--EN: penis-&gt;tube steak-->
+    <li>penis-&gt;管状肉棒</li>
+    <!--EN: ass-&gt;ass-->
+    <li>ass-&gt;屁股</li>
+    <!--EN: ass-&gt;booty-->
+    <li>ass-&gt;翘臀</li>
+    <!--EN: ass-&gt;bootie-->
+    <li>ass-&gt;小翘臀</li>
+    <!--EN: ass-&gt;butt-->
+    <li>ass-&gt;屁屁</li>
+    <!--EN: ass-&gt;bum-->
+    <li>ass-&gt;臀部</li>
+    <!--EN: ass-&gt;backside-->
+    <li>ass-&gt;后臀</li>
+    <!--EN: ass-&gt;behind-->
+    <li>ass-&gt;屁股蛋</li>
+    <!--EN: ass-&gt;bottom-->
+    <li>ass-&gt;下臀</li>
+    <!--EN: ass-&gt;derriere-->
+    <li>ass-&gt;美臀</li>
+    <!--EN: ass-&gt;tush-->
+    <li>ass-&gt;小屁股</li>
+    <!--EN: ass-&gt;posterior-->
+    <li>ass-&gt;后庭</li>
+    <!--EN: ass-&gt;gluteus maximus-->
+    <li>ass-&gt;臀大肌</li>
+    <!--EN: ass-&gt;keister-->
+    <li>ass-&gt;后臀</li>
+    <!--EN: ass-&gt;rear-->
+    <li>ass-&gt;后部</li>
+    <!--EN: ass-&gt;rearend-->
+    <li>ass-&gt;臀瓣</li>
+    <!--EN: ass-&gt;tail-->
+    <li>ass-&gt;屁股</li>
+    <!--EN: ass-&gt;tushie-->
+    <li>ass-&gt;嫩臀</li>
+    <!--EN: ass-&gt;hindquarters-->
+    <li>ass-&gt;后胯</li>
+    <!--EN: ass-&gt;arse-->
+    <li>ass-&gt;屁眼</li>
+    <!--EN: ass-&gt;buns-->
+    <li>ass-&gt;肉臀</li>
+    <!--EN: ass-&gt;patootie-->
+    <li>ass-&gt;蜜桃臀</li>
+    <!--EN: ass-&gt;dumptruck-->
+    <li>ass-&gt;大肥臀</li>
+    <!--EN: ass-&gt;caboose-->
+    <li>ass-&gt;圆臀</li>
+    <!--EN: ass-&gt;bunghole-->
+    <li>ass-&gt;后穴</li>
+    <!--EN: ass-&gt;tukkus-->
+    <li>ass-&gt;屁股瓣</li>
+    <!--EN: ass-&gt;badonkadonk-->
+    <li>ass-&gt;巨臀</li>
+    <!--EN: ass-&gt;rump-->
+    <li>ass-&gt;丰臀</li>
+    <!--EN: ass-&gt;haunches-->
+    <li>ass-&gt;肥臀</li>
+    <!--EN: ass-&gt;hams-->
+    <li>ass-&gt;臀肉</li>
+    <!--EN: ass-&gt;can-->
+    <li>ass-&gt;大屁股</li>
+    <!--EN: vagina-&gt;pussy-->
+    <li>vagina-&gt;嫩逼</li>
+    <!--EN: vagina-&gt;cunt-->
+    <li>vagina-&gt;淫逼</li>
+    <!--EN: vagina-&gt;coochie-->
+    <li>vagina-&gt;小穴</li>
+    <!--EN: vagina-&gt;beaver-->
+    <li>vagina-&gt;毛穴</li>
+    <!--EN: vagina-&gt;muff-->
+    <li>vagina-&gt;花穴</li>
+    <!--EN: vagina-&gt;beef curtains-->
+    <li>vagina-&gt;肉唇</li>
+    <!--EN: vagina-&gt;fanny-->
+    <li>vagina-&gt;蜜穴</li>
+    <!--EN: vagina-&gt;box-->
+    <li>vagina-&gt;小鲍鱼</li>
+    <!--EN: vagina-&gt;hooha-->
+    <li>vagina-&gt;私处</li>
+    <!--EN: vagina-&gt;lady bits-->
+    <li>vagina-&gt;女儿身</li>
+    <!--EN: vagina-&gt;twat-->
+    <li>vagina-&gt;骚穴</li>
+    <!--EN: vagina-&gt;minge-->
+    <li>vagina-&gt;阴户</li>
+    <!--EN: vagina-&gt;flower-->
+    <li>vagina-&gt;花心</li>
+    <!--EN: vagina-&gt;bits-->
+    <li>vagina-&gt;私密处</li>
+    <!--EN: vagina-&gt;cookie-->
+    <li>vagina-&gt;小饼干</li>
+    <!--EN: vagina-&gt;clam-->
+    <li>vagina-&gt;小蚌壳</li>
+    <!--EN: vagina-&gt;vajayjay-->
+    <li>vagina-&gt;小妹妹</li>
+    <!--EN: vagina-&gt;foof-->
+    <li>vagina-&gt;嫩缝</li>
+    <!--EN: vagina-&gt;furburger-->
+    <li>vagina-&gt;毛汉堡</li>
+    <!--EN: vagina-&gt;clunge-->
+    <li>vagina-&gt;淫穴</li>
+    <!--EN: vagina-&gt;nunny-->
+    <li>vagina-&gt;幽谷</li>
+    <!--EN: vagina-&gt;tuppence-->
+    <li>vagina-&gt;花径</li>
+    <!--EN: vagina-&gt;vagina-->
+    <li>vagina-&gt;阴道</li>
+    <!--EN: vagina-&gt;scabbard-->
+    <li>vagina-&gt;肉鞘</li>
+    <!--EN: vagina-&gt;sheath-->
+    <li>vagina-&gt;软鞘</li>
+    <!--EN: vagina-&gt;meat sheath-->
+    <li>vagina-&gt;肉套</li>
+    <!--EN: vagina-&gt;otter pocket-->
+    <li>vagina-&gt;水獭口袋</li>
+    <!--EN: vagina-&gt;whisker biscuit-->
+    <li>vagina-&gt;毛绒酥饼</li>
+    <!--EN: vagina-&gt;squish mitten-->
+    <li>vagina-&gt;湿软肉垫</li>
+    <!--EN: vagina-&gt;slit-->
+    <li>vagina-&gt;肉缝</li>
+    <!--EN: vagina-&gt;vagoo-->
+    <li>vagina-&gt;小穴穴</li>
+    <!--EN: vagina-&gt;taco-->
+    <li>vagina-&gt;肉卷饼</li>
+    <!--EN: vagina-&gt;cooter-->
+    <li>vagina-&gt;肉缝儿</li>
+    <!--EN: vagina-&gt;bone hole-->
+    <li>vagina-&gt;肉洞</li>
+    <!--EN: vagina-&gt;vertical smile-->
+    <li>vagina-&gt;竖起的微笑</li>
+    <!--EN: vagina-&gt;poontang-->
+    <li>vagina-&gt;骚逼</li>
+    <!--EN: vagina-&gt;meat wallet-->
+    <li>vagina-&gt;肉夹子</li>
+    <!--EN: vagina-&gt;baby maker-->
+    <li>vagina-&gt;孕宫</li>
+    <!--EN: vagina-&gt;fuckhole-->
+    <li>vagina-&gt;操穴</li>
+    <!--EN: vagina-&gt;ferret hole-->
+    <li>vagina-&gt;雪貂洞</li>
+    <!--EN: vagina-&gt;cocksleeve-->
+    <li>vagina-&gt;肉棒套</li>
+    <!--EN: vagina-&gt;cockpit-->
+    <li>vagina-&gt;肉棒驾驶舱</li>
+    <!--EN: vagina-&gt;coochie-->
+    <li>vagina-&gt;小穴</li>
+    <!--EN: vagina-&gt;bearded clam-->
+    <li>vagina-&gt;毛蚌壳</li>
+    <!--EN: vagina-&gt;cameltoe-->
+    <li>vagina-&gt;骆驼趾</li>
+    <!--EN: vagina-&gt;cock socket-->
+    <li>vagina-&gt;肉棒插座</li>
+    <!--EN: vagina-&gt;hot pocket-->
+    <li>vagina-&gt;热口袋</li>
+    <!--EN: vagina-&gt;Hot Pocket™-->
+    <li>vagina-&gt;热腾腾的肉派™</li>
+    <!--EN: vagina-&gt;snatch-->
+    <li>vagina-&gt;肉穴</li>
+    <!--EN: vagina-&gt;south mouth-->
+    <li>vagina-&gt;下面那张嘴</li>
+    <!--EN: vagina-&gt;baby room-->
+    <li>vagina-&gt;育婴室</li>
+    <!--EN: vagina-&gt;squeezebox-->
+    <li>vagina-&gt;紧致肉盒</li>
+    <!--EN: vagina-&gt;vajingo-->
+    <li>vagina-&gt;小花穴</li>
+    <!--EN: vagina-&gt;lady garden-->
+    <li>vagina-&gt;秘密花园</li>
+    <!--EN: vagina-&gt;queef tunnel-->
+    <li>vagina-&gt;潮吹隧道</li>
+    <!--EN: boobs-&gt;tits-->
+    <li>boobs-&gt;奶子</li>
+    <!--EN: boobs-&gt;jugs-->
+    <li>boobs-&gt;大奶</li>
+    <!--EN: boobs-&gt;milkers-->
+    <li>boobs-&gt;奶罐</li>
+    <!--EN: boobs-&gt;boobs-->
+    <li>boobs-&gt;胸部</li>
+    <!--EN: boobs-&gt;boobs-->
+    <li>boobs-&gt;胸部</li>
+    <!--EN: boobs-&gt;melons-->
+    <li>boobs-&gt;大西瓜</li>
+    <!--EN: boobs-&gt;funbags-->
+    <li>boobs-&gt;肉球</li>
+    <!--EN: boobs-&gt;hooters-->
+    <li>boobs-&gt;一对大奶</li>
+    <!--EN: boobs-&gt;knockers-->
+    <li>boobs-&gt;大波</li>
+    <!--EN: boobs-&gt;mommy milkers-->
+    <li>boobs-&gt;妈妈奶罐</li>
+    <!--EN: boobs-&gt;bosom-->
+    <li>boobs-&gt;酥胸</li>
+    <!--EN: boobs-&gt;teats-->
+    <li>boobs-&gt;奶头</li>
+    <!--EN: boobs-&gt;cans-->
+    <li>boobs-&gt;大肉罐</li>
+    <!--EN: boobs-&gt;breasts-->
+    <li>boobs-&gt;乳房</li>
+    <!--EN: boobs-&gt;titties-->
+    <li>boobs-&gt;小奶子</li>
+    <!--EN: boobs-&gt;bongos-->
+    <li>boobs-&gt;双乳</li>
+    <!--EN: boobs-&gt;tatas-->
+    <li>boobs-&gt;乳肉</li>
+    <!--EN: boobs-&gt;chesticles-->
+    <li>boobs-&gt;胸前双球</li>
+    <!--EN: boobs-&gt;gazongas-->
+    <li>boobs-&gt;巨乳</li>
+    <!--EN: boobs-&gt;kahunas-->
+    <li>boobs-&gt;大波波</li>
+    <!--EN: boobs-&gt;golden globes-->
+    <li>boobs-&gt;黄金双球</li>
+    <!--EN: boobs-&gt;honkers-->
+    <li>boobs-&gt;大奶子</li>
+    <!--EN: boobs-&gt;headlamps-->
+    <li>boobs-&gt;胸前大灯</li>
+    <!--EN: boobs-&gt;titays-->
+    <li>boobs-&gt;美乳</li>
+    <!--EN: boobs-&gt;lady bubbles-->
+    <li>boobs-&gt;玉乳</li>
+    <!--EN: boobs-&gt;mankillers-->
+    <li>boobs-&gt;迷魂双峰</li>
+    <!--EN: boobs-&gt;sweater stretchers-->
+    <li>boobs-&gt;撑衣双峰</li>
+    <!--EN: boobs-&gt;sweater puppies-->
+    <li>boobs-&gt;胸前一对小白兔</li>
+    <!--EN: boobs-&gt;marshmallows-->
+    <li>boobs-&gt;棉花糖</li>
+    <!--EN: boobs-&gt;twin peaks-->
+    <li>boobs-&gt;双峰</li>
+    <!--EN: boobs-&gt;titter tots-->
+    <li>boobs-&gt;娇乳</li>
+    <!--EN: boobs-&gt;shoulder boulders-->
+    <li>boobs-&gt;胸前巨石</li>
+    <!--EN: boobs-&gt;party pillows-->
+    <li>boobs-&gt;软枕</li>
+    <!--EN: boobs-&gt;built-in stress balls-->
+    <li>boobs-&gt;自带解压球</li>
+    <!--EN: boobs-&gt;dumplings-->
+    <li>boobs-&gt;大白馒头</li>
+    <!--EN: cum-&gt;cum-->
+    <li>cum-&gt;精液</li>
+    <!--EN: cum-&gt;seed-->
+    <li>cum-&gt;子孙</li>
+    <!--EN: cum-&gt;splooge-->
+    <li>cum-&gt;浓精</li>
+    <!--EN: cum-&gt;jizz-->
+    <li>cum-&gt;白浊</li>
+    <!--EN: cum-&gt;jizz-->
+    <li>cum-&gt;白浊</li>
+    <!--EN: cum-&gt;baby batter-->
+    <li>cum-&gt;造人浆液</li>
+    <!--EN: cum-&gt;little soldiers-->
+    <li>cum-&gt;小蝌蚪</li>
+    <!--EN: cum-&gt;lil' soldiers-->
+    <li>cum-&gt;小精兵</li>
+    <!--EN: cum-&gt;semen-->
+    <li>cum-&gt;精浆</li>
+    <!--EN: cum-&gt;sperm-->
+    <li>cum-&gt;精子</li>
+    <!--EN: cum-&gt;spunk-->
+    <li>cum-&gt;浓浆</li>
+    <!--EN: cum-&gt;custard-->
+    <li>cum-&gt;蛋奶浆</li>
+    <!--EN: cum-&gt;cream-->
+    <li>cum-&gt;浓奶油</li>
+    <!--EN: cum-&gt;yogurt-->
+    <li>cum-&gt;热酸奶</li>
+    <!--EN: cum-&gt;GoGurt™-->
+    <li>cum-&gt;挤挤酸奶™</li>
+    <!--EN: cum-&gt;commitment cream-->
+    <li>cum-&gt;浓情奶浆</li>
+    <!--EN: cum-&gt;cream filling-->
+    <li>cum-&gt;奶油夹心</li>
+    <!--EN: cum-&gt;essence-->
+    <li>cum-&gt;精华</li>
+    <!--EN: cum-&gt;thigh cream-->
+    <li>cum-&gt;股间乳液</li>
+    <!--EN: cum-&gt;gene juice-->
+    <li>cum-&gt;基因原液</li>
+    <!--EN: cum-&gt;gene jam-->
+    <li>cum-&gt;基因果酱</li>
+    <!--EN: cum-&gt;gene jello-->
+    <li>cum-&gt;基因果冻</li>
+    <!--EN: cum-&gt;swimmers-->
+    <li>cum-&gt;小游侠</li>
+    <!--EN: cum-&gt;future kids-->
+    <li>cum-&gt;未来的孩子</li>
+    <!--EN: cum-&gt;trouser snake venom-->
+    <li>cum-&gt;巨蟒毒液</li>
+    <!--EN: cum-&gt;CoolWhip™-->
+    <li>cum-&gt;鲜奶油™</li>
+    <!--EN: cum-&gt;whipped cream-->
+    <li>cum-&gt;打发奶油</li>
+    <!--EN: cum-&gt;nut-->
+    <li>cum-&gt;浓汁</li>
+    <!--EN: cum-&gt;nut butter-->
+    <li>cum-&gt;坚果浓酱</li>
+    <!--EN: cum-&gt;cottage cheese-->
+    <li>cum-&gt;白干酪</li>
+    <!--EN: cum-&gt;babyfilling-->
+    <li>cum-&gt;受精馅料</li>
+    <!--EN: cum-&gt;egg infiltrators-->
+    <li>cum-&gt;卵子渗透兵</li>
+    <!--EN: cum-&gt;egg invaders-->
+    <li>cum-&gt;卵子入侵者</li>
+    <!--EN: cum-&gt;filthy fertilizer-->
+    <li>cum-&gt;淫靡肥料</li>
+    <!--EN: cum-&gt;mommy makers-->
+    <li>cum-&gt;造妈精华</li>
+    <!--EN: cum-&gt;schlong juice-->
+    <li>cum-&gt;肉棒汁</li>
+  </SexualInteractionConstants.rulePack.rulesStrings>
+</LanguageData>

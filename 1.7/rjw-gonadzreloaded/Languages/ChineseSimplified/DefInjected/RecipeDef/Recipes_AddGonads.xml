@@ -1,0 +1,309 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Add archotech ovaries to the patient without taking out their current ovaries.-->
+  <AddArchotechOvaries.description>向患者添加超凡卵巢，不移除其现有卵巢。</AddArchotechOvaries.description>
+  <!--EN: Adding archotech ovaries.-->
+  <AddArchotechOvaries.jobString>正在添加超凡卵巢。</AddArchotechOvaries.jobString>
+  <!--EN: add archotech ovaries-->
+  <AddArchotechOvaries.label>添加超凡卵巢</AddArchotechOvaries.label>
+  <!--EN: Add archotech testicles to the patient without taking out their current testicles.-->
+  <AddArchotechTesticles.description>向患者添加超凡睾丸，不移除其现有睾丸。</AddArchotechTesticles.description>
+  <!--EN: Adding archotech testicles.-->
+  <AddArchotechTesticles.jobString>正在添加超凡睾丸。</AddArchotechTesticles.jobString>
+  <!--EN: add archotech testicles-->
+  <AddArchotechTesticles.label>添加超凡睾丸</AddArchotechTesticles.label>
+  <!--EN: Add an avian ovary to the patient without taking out any organ they have.-->
+  <AddAvianOvaries.description>向患者添加一个禽类卵巢，不移除其任何现有器官。</AddAvianOvaries.description>
+  <!--EN: Adding an avian ovary.-->
+  <AddAvianOvaries.jobString>正在添加禽类卵巢。</AddAvianOvaries.jobString>
+  <!--EN: add an avian ovary-->
+  <AddAvianOvaries.label>添加禽类卵巢</AddAvianOvaries.label>
+  <!--EN: Add a bovine ovary to the patient without taking out any organ they have.-->
+  <AddBovineOvaries.description>向患者添加一个牛类卵巢，不移除其任何现有器官。</AddBovineOvaries.description>
+  <!--EN: Adding a bovine ovary.-->
+  <AddBovineOvaries.jobString>正在添加牛类卵巢。</AddBovineOvaries.jobString>
+  <!--EN: add a bovine ovary-->
+  <AddBovineOvaries.label>添加牛类卵巢</AddBovineOvaries.label>
+  <!--EN: Add a bovine testicle to the patient without taking out any organ they have.-->
+  <AddBovineTesticles.description>向患者添加一个牛类睾丸，不移除其任何现有器官。</AddBovineTesticles.description>
+  <!--EN: Adding a bovine testicle.-->
+  <AddBovineTesticles.jobString>正在添加牛类睾丸。</AddBovineTesticles.jobString>
+  <!--EN: add a bovine testicle-->
+  <AddBovineTesticles.label>添加牛类睾丸</AddBovineTesticles.label>
+  <!--EN: Add a canine ovary to the patient without taking out any organ they have.-->
+  <AddCanineOvaries.description>向患者添加一个犬类卵巢，不移除其任何现有器官。</AddCanineOvaries.description>
+  <!--EN: Adding a canine ovary.-->
+  <AddCanineOvaries.jobString>正在添加犬类卵巢。</AddCanineOvaries.jobString>
+  <!--EN: add a canine ovary-->
+  <AddCanineOvaries.label>添加犬类卵巢</AddCanineOvaries.label>
+  <!--EN: Add a canine testicle to the patient without taking out any organ they have.-->
+  <AddCanineTesticles.description>向患者添加一个犬类睾丸，不移除其任何现有器官。</AddCanineTesticles.description>
+  <!--EN: Adding a canine testicle.-->
+  <AddCanineTesticles.jobString>正在添加犬类睾丸。</AddCanineTesticles.jobString>
+  <!--EN: add a canine testicle-->
+  <AddCanineTesticles.label>添加犬类睾丸</AddCanineTesticles.label>
+  <!--EN: Add a crocodilian ovary to the patient without taking out any organ they have.-->
+  <AddCrocodilusOvaries.description>向患者添加一个鳄类卵巢，不移除其任何现有器官。</AddCrocodilusOvaries.description>
+  <!--EN: Adding a crocodilian ovary.-->
+  <AddCrocodilusOvaries.jobString>正在添加鳄类卵巢。</AddCrocodilusOvaries.jobString>
+  <!--EN: add a crocodilian ovary-->
+  <AddCrocodilusOvaries.label>添加鳄类卵巢</AddCrocodilusOvaries.label>
+  <!--EN: Add a crocodilian testicle to the patient without taking out any organ they have.-->
+  <AddCrocodilusTesticles.description>向患者添加一个鳄类睾丸，不移除其任何现有器官。</AddCrocodilusTesticles.description>
+  <!--EN: Adding a crocodilian testicle.-->
+  <AddCrocodilusTesticles.jobString>正在添加鳄类睾丸。</AddCrocodilusTesticles.jobString>
+  <!--EN: add a crocodilian testicle-->
+  <AddCrocodilusTesticles.label>添加鳄类睾丸</AddCrocodilusTesticles.label>
+  <!--EN: Add a dragon ovary to the patient without taking out any organ they have.-->
+  <AddDragonOvaries.description>向患者添加一个龙类卵巢，不移除其任何现有器官。</AddDragonOvaries.description>
+  <!--EN: Adding a dragon ovary.-->
+  <AddDragonOvaries.jobString>正在添加龙类卵巢。</AddDragonOvaries.jobString>
+  <!--EN: add a dragon ovary-->
+  <AddDragonOvaries.label>添加龙类卵巢</AddDragonOvaries.label>
+  <!--EN: Add a dragon testicle to the patient without taking out any organ they have.-->
+  <AddDragonTesticles.description>向患者添加一个龙类睾丸，不移除其任何现有器官。</AddDragonTesticles.description>
+  <!--EN: Adding a dragon testicle.-->
+  <AddDragonTesticles.jobString>正在添加龙类睾丸。</AddDragonTesticles.jobString>
+  <!--EN: add a dragon testicle-->
+  <AddDragonTesticles.label>添加龙类睾丸</AddDragonTesticles.label>
+  <!--EN: Add an elephant ovary to the patient without taking out any organ they have.-->
+  <AddElephantOvaries.description>向患者添加一个象类卵巢，不移除其任何现有器官。</AddElephantOvaries.description>
+  <!--EN: Adding an elephant ovary.-->
+  <AddElephantOvaries.jobString>正在添加象类卵巢。</AddElephantOvaries.jobString>
+  <!--EN: add an elephant ovary-->
+  <AddElephantOvaries.label>添加象类卵巢</AddElephantOvaries.label>
+  <!--EN: Add an equine ovary to the patient without taking out any organ they have.-->
+  <AddEquineOvaries.description>向患者添加一个马类卵巢，不移除其任何现有器官。</AddEquineOvaries.description>
+  <!--EN: Adding an equine ovary.-->
+  <AddEquineOvaries.jobString>正在添加马类卵巢。</AddEquineOvaries.jobString>
+  <!--EN: add an equine ovary-->
+  <AddEquineOvaries.label>添加马类卵巢</AddEquineOvaries.label>
+  <!--EN: Add an equine testicle to the patient without taking out any organ they have.-->
+  <AddEquineTesticles.description>向患者添加一个马类睾丸，不移除其任何现有器官。</AddEquineTesticles.description>
+  <!--EN: Adding an equine testicle.-->
+  <AddEquineTesticles.jobString>正在添加马类睾丸。</AddEquineTesticles.jobString>
+  <!--EN: add an equine testicle-->
+  <AddEquineTesticles.label>添加马类睾丸</AddEquineTesticles.label>
+  <!--EN: Add a feline ovary to the patient without taking out any organ they have.-->
+  <AddFelineOvaries.description>向患者添加一个猫类卵巢，不移除其任何现有器官。</AddFelineOvaries.description>
+  <!--EN: Adding a feline ovary.-->
+  <AddFelineOvaries.jobString>正在添加猫类卵巢。</AddFelineOvaries.jobString>
+  <!--EN: add a feline ovary-->
+  <AddFelineOvaries.label>添加猫类卵巢</AddFelineOvaries.label>
+  <!--EN: Add a feline testicle to the patient without taking out any organ they have.-->
+  <AddFelineTesticles.description>向患者添加一个猫类睾丸，不移除其任何现有器官。</AddFelineTesticles.description>
+  <!--EN: Adding a feline testicle.-->
+  <AddFelineTesticles.jobString>正在添加猫类睾丸。</AddFelineTesticles.jobString>
+  <!--EN: add a feline testicle-->
+  <AddFelineTesticles.label>添加猫类睾丸</AddFelineTesticles.label>
+  <!--EN: Add an ovary to the patient without taking out any organ they have.-->
+  <AddGenericOvaries.description>向患者添加卵巢，不移除其任何现有器官。</AddGenericOvaries.description>
+  <!--EN: Adding an ovary.-->
+  <AddGenericOvaries.jobString>正在添加卵巢。</AddGenericOvaries.jobString>
+  <!--EN: add an ovary-->
+  <AddGenericOvaries.label>添加卵巢</AddGenericOvaries.label>
+  <!--EN: Add insect ovarioles to the patient without taking out their current ovarioles.-->
+  <AddGenericOvarioles.description>向患者添加虫类产卵器卵巢管，不移除其现有卵巢管。</AddGenericOvarioles.description>
+  <!--EN: Adding insect ovarioles.-->
+  <AddGenericOvarioles.jobString>正在添加虫类产卵器卵巢管。</AddGenericOvarioles.jobString>
+  <!--EN: add insect ovarioles-->
+  <AddGenericOvarioles.label>添加虫类产卵器卵巢管</AddGenericOvarioles.label>
+  <!--EN: Add a testicle to the patient without taking out any organ they have.-->
+  <AddGenericTesticles.description>向患者添加睾丸，不移除其任何现有器官。</AddGenericTesticles.description>
+  <!--EN: Adding a testicle.-->
+  <AddGenericTesticles.jobString>正在添加睾丸。</AddGenericTesticles.jobString>
+  <!--EN: add a testicle-->
+  <AddGenericTesticles.label>添加睾丸</AddGenericTesticles.label>
+  <!--EN: Add insect testioles to the patient without taking out their current testioles.-->
+  <AddGenericTestioles.description>向患者添加虫类产卵器精巢管，不移除其现有精巢管。</AddGenericTestioles.description>
+  <!--EN: Adding insect testioles.-->
+  <AddGenericTestioles.jobString>正在添加虫类产卵器精巢管。</AddGenericTestioles.jobString>
+  <!--EN: add insect testioles-->
+  <AddGenericTestioles.label>添加虫类产卵器精巢管</AddGenericTestioles.label>
+  <!--EN: Add a gooey ovary to the patient without taking out any organ they have.-->
+  <AddGooeyOvaries.description>向患者添加一个黏液卵巢，不移除其任何现有器官。</AddGooeyOvaries.description>
+  <!--EN: Adding a gooey ovary.-->
+  <AddGooeyOvaries.jobString>正在添加黏液卵巢。</AddGooeyOvaries.jobString>
+  <!--EN: add a gooey ovary-->
+  <AddGooeyOvaries.label>添加黏液卵巢</AddGooeyOvaries.label>
+  <!--EN: Add a gooey testicle to the patient without taking out any organ they have.-->
+  <AddGooeyTesticles.description>向患者添加一个黏液睾丸，不移除其任何现有器官。</AddGooeyTesticles.description>
+  <!--EN: Adding a gooey testicle.-->
+  <AddGooeyTesticles.jobString>正在添加黏液睾丸。</AddGooeyTesticles.jobString>
+  <!--EN: add a gooey testicle-->
+  <AddGooeyTesticles.label>添加黏液睾丸</AddGooeyTesticles.label>
+  <!--EN: Add hive queen ovarioles to the patient without taking out their current ovarioles.-->
+  <AddHiveQueenOvarioles.description>向患者添加虫后产卵器卵巢管，不移除其现有卵巢管。</AddHiveQueenOvarioles.description>
+  <!--EN: Adding hive queen ovarioles.-->
+  <AddHiveQueenOvarioles.jobString>正在添加虫后产卵器卵巢管。</AddHiveQueenOvarioles.jobString>
+  <!--EN: add hive queen ovarioles-->
+  <AddHiveQueenOvarioles.label>添加虫后产卵器卵巢管</AddHiveQueenOvarioles.label>
+  <!--EN: Add a humanoid ovary to the patient without taking out any organ they have.-->
+  <AddHumanoidOvaries.description>向患者添加一个类人卵巢，不移除其任何现有器官。</AddHumanoidOvaries.description>
+  <!--EN: Adding a humanoid ovary.-->
+  <AddHumanoidOvaries.jobString>正在添加类人卵巢。</AddHumanoidOvaries.jobString>
+  <!--EN: add a humanoid ovary-->
+  <AddHumanoidOvaries.label>添加类人卵巢</AddHumanoidOvaries.label>
+  <!--EN: Add a humanoid testicle to the patient without taking out any organ they have.-->
+  <AddHumanoidTesticles.description>向患者添加一个类人睾丸，不移除其任何现有器官。</AddHumanoidTesticles.description>
+  <!--EN: Adding a humanoid testicle.-->
+  <AddHumanoidTesticles.jobString>正在添加类人睾丸。</AddHumanoidTesticles.jobString>
+  <!--EN: add a humanoid testicle-->
+  <AddHumanoidTesticles.label>添加类人睾丸</AddHumanoidTesticles.label>
+  <!--EN: Add an insect egg sac to the patient without taking out any organ they have. It does the job of a womb (the eggs of the patient are kept in it).-->
+  <AddInsectEggSac.description>在不摘除患者任何现有器官的情况下为其植入一个昆虫育卵囊。它能承担子宫的功能（用于存放患者的卵）。</AddInsectEggSac.description>
+  <!--EN: Adding an insect egg sac.-->
+  <AddInsectEggSac.jobString>正在添加虫卵囊。</AddInsectEggSac.jobString>
+  <!--EN: add an insect egg sac-->
+  <AddInsectEggSac.label>添加虫卵囊</AddInsectEggSac.label>
+  <!--EN: Add locust ovarioles to the patient without taking out their current ovarioles.-->
+  <AddLocustOvarioles.description>向患者添加蝗虫产卵器卵巢管，不移除其现有卵巢管。</AddLocustOvarioles.description>
+  <!--EN: Adding locust ovarioles.-->
+  <AddLocustOvarioles.jobString>正在添加蝗虫产卵器卵巢管。</AddLocustOvarioles.jobString>
+  <!--EN: add locust ovarioles-->
+  <AddLocustOvarioles.label>添加蝗虫产卵器卵巢管</AddLocustOvarioles.label>
+  <!--EN: Add locust testioles to the patient without taking out their current testioles.-->
+  <AddLocustTestioles.description>向患者添加蝗虫产卵器精巢管，不移除其现有精巢管。</AddLocustTestioles.description>
+  <!--EN: Adding locust testioles.-->
+  <AddLocustTestioles.jobString>正在添加蝗虫产卵器精巢管。</AddLocustTestioles.jobString>
+  <!--EN: add locust testioles-->
+  <AddLocustTestioles.label>添加蝗虫产卵器精巢管</AddLocustTestioles.label>
+  <!--EN: Add a marine mammal ovary to the patient without taking out any organ they have.-->
+  <AddMarineMammalOvaries.description>向患者添加一个海洋哺乳类卵巢，不移除其任何现有器官。</AddMarineMammalOvaries.description>
+  <!--EN: Adding a marine mammal ovary.-->
+  <AddMarineMammalOvaries.jobString>正在添加海洋哺乳类卵巢。</AddMarineMammalOvaries.jobString>
+  <!--EN: add a marine mammal ovary-->
+  <AddMarineMammalOvaries.label>添加海洋哺乳类卵巢</AddMarineMammalOvaries.label>
+  <!--EN: Add megascarab ovarioles to the patient without taking out their current ovarioles.-->
+  <AddMegascarabOvarioles.description>向患者添加巨型甲虫产卵器卵巢管，不移除其现有卵巢管。</AddMegascarabOvarioles.description>
+  <!--EN: Adding megascarab ovarioles.-->
+  <AddMegascarabOvarioles.jobString>正在添加巨型甲虫产卵器卵巢管。</AddMegascarabOvarioles.jobString>
+  <!--EN: add megascarab ovarioles-->
+  <AddMegascarabOvarioles.label>添加巨型甲虫产卵器卵巢管</AddMegascarabOvarioles.label>
+  <!--EN: Add megascarab testioles to the patient without taking out their current testioles.-->
+  <AddMegascarabTestioles.description>向患者添加巨型甲虫产卵器精巢管，不移除其现有精巢管。</AddMegascarabTestioles.description>
+  <!--EN: Adding megascarab testioles.-->
+  <AddMegascarabTestioles.jobString>正在添加巨型甲虫产卵器精巢管。</AddMegascarabTestioles.jobString>
+  <!--EN: add megascarab testioles-->
+  <AddMegascarabTestioles.label>添加巨型甲虫产卵器精巢管</AddMegascarabTestioles.label>
+  <!--EN: Add megaspider ovarioles to the patient without taking out their current ovarioles.-->
+  <AddMegaspiderOvarioles.description>向患者添加巨蛛产卵器卵巢管，不移除其现有卵巢管。</AddMegaspiderOvarioles.description>
+  <!--EN: Adding megaspider ovarioles.-->
+  <AddMegaspiderOvarioles.jobString>正在添加巨蛛产卵器卵巢管。</AddMegaspiderOvarioles.jobString>
+  <!--EN: add megaspider ovarioles-->
+  <AddMegaspiderOvarioles.label>添加巨蛛产卵器卵巢管</AddMegaspiderOvarioles.label>
+  <!--EN: Add megaspider testioles to the patient without taking out their current testioles.-->
+  <AddMegaspiderTestioles.description>向患者添加巨蛛产卵器精巢管，不移除其现有精巢管。</AddMegaspiderTestioles.description>
+  <!--EN: Adding megaspider testioles.-->
+  <AddMegaspiderTestioles.jobString>正在添加巨蛛产卵器精巢管。</AddMegaspiderTestioles.jobString>
+  <!--EN: add megaspider testioles-->
+  <AddMegaspiderTestioles.label>添加巨蛛产卵器精巢管</AddMegaspiderTestioles.label>
+  <!--EN: Add a plant ovary to the patient without taking out any organ they have.-->
+  <AddPlantOvaries.description>向患者添加一个植物卵巢，不移除其任何现有器官。</AddPlantOvaries.description>
+  <!--EN: Adding a plant ovary.-->
+  <AddPlantOvaries.jobString>正在添加植物卵巢。</AddPlantOvaries.jobString>
+  <!--EN: add a plant ovary-->
+  <AddPlantOvaries.label>添加植物卵巢</AddPlantOvaries.label>
+  <!--EN: Add a plant testicle to the patient without taking out any organ they have.-->
+  <AddPlantTesticles.description>向患者添加一个植物睾丸，不移除其任何现有器官。</AddPlantTesticles.description>
+  <!--EN: Adding a plant testicle.-->
+  <AddPlantTesticles.jobString>正在添加植物睾丸。</AddPlantTesticles.jobString>
+  <!--EN: add a plant testicle-->
+  <AddPlantTesticles.label>添加植物睾丸</AddPlantTesticles.label>
+  <!--EN: Add a procyonine ovary to the patient without taking out any organ they have.-->
+  <AddProcyonineOvaries.description>向患者添加一个浣熊类卵巢，不移除其任何现有器官。</AddProcyonineOvaries.description>
+  <!--EN: Adding a procyonine ovary.-->
+  <AddProcyonineOvaries.jobString>正在添加浣熊类卵巢。</AddProcyonineOvaries.jobString>
+  <!--EN: add a procyonine ovary-->
+  <AddProcyonineOvaries.label>添加浣熊类卵巢</AddProcyonineOvaries.label>
+  <!--EN: Add a procyonine testicle to the patient without taking out any organ they have.-->
+  <AddProcyonineTesticles.description>向患者添加一个浣熊类睾丸，不移除其任何现有器官。</AddProcyonineTesticles.description>
+  <!--EN: Adding a procyonine testicle.-->
+  <AddProcyonineTesticles.jobString>正在添加浣熊类睾丸。</AddProcyonineTesticles.jobString>
+  <!--EN: add a procyonine testicle-->
+  <AddProcyonineTesticles.label>添加浣熊类睾丸</AddProcyonineTesticles.label>
+  <!--EN: Add a reptile ovary to the patient without taking out any organ they have.-->
+  <AddReptileOvaries.description>向患者添加一个爬行类卵巢，不移除其任何现有器官。</AddReptileOvaries.description>
+  <!--EN: Adding a reptile ovary.-->
+  <AddReptileOvaries.jobString>正在添加爬行类卵巢。</AddReptileOvaries.jobString>
+  <!--EN: add a reptile ovary-->
+  <AddReptileOvaries.label>添加爬行类卵巢</AddReptileOvaries.label>
+  <!--EN: Add a rodent ovary to the patient without taking out any organ they have.-->
+  <AddRodentOvaries.description>向患者添加一个啮齿类卵巢，不移除其任何现有器官。</AddRodentOvaries.description>
+  <!--EN: Adding a rodent ovary.-->
+  <AddRodentOvaries.jobString>正在添加啮齿类卵巢。</AddRodentOvaries.jobString>
+  <!--EN: add a rodent ovary-->
+  <AddRodentOvaries.label>添加啮齿类卵巢</AddRodentOvaries.label>
+  <!--EN: Add a rodent testicle to the patient without taking out any organ they have.-->
+  <AddRodentTesticles.description>向患者添加一个啮齿类睾丸，不移除其任何现有器官。</AddRodentTesticles.description>
+  <!--EN: Adding a rodent testicle.-->
+  <AddRodentTesticles.jobString>正在添加啮齿类睾丸。</AddRodentTesticles.jobString>
+  <!--EN: add a rodent testicle-->
+  <AddRodentTesticles.label>添加啮齿类睾丸</AddRodentTesticles.label>
+  <!--EN: Add spelopede ovarioles to the patient without taking out their current ovarioles.-->
+  <AddSpelopedeOvarioles.description>向患者添加洞穴甲虫产卵器卵巢管，不移除其现有卵巢管。</AddSpelopedeOvarioles.description>
+  <!--EN: Adding spelopede ovarioles.-->
+  <AddSpelopedeOvarioles.jobString>正在添加洞穴甲虫产卵器卵巢管。</AddSpelopedeOvarioles.jobString>
+  <!--EN: add spelopede ovarioles-->
+  <AddSpelopedeOvarioles.label>添加洞穴甲虫产卵器卵巢管</AddSpelopedeOvarioles.label>
+  <!--EN: Add spelopede testioles to the patient without taking out their current testioles.-->
+  <AddSpelopedeTestioles.description>向患者添加洞穴甲虫产卵器精巢管，不移除其现有精巢管。</AddSpelopedeTestioles.description>
+  <!--EN: Adding spelopede testioles.-->
+  <AddSpelopedeTestioles.jobString>正在添加洞穴甲虫产卵器精巢管。</AddSpelopedeTestioles.jobString>
+  <!--EN: add spelopede testioles-->
+  <AddSpelopedeTestioles.label>添加洞穴甲虫产卵器精巢管</AddSpelopedeTestioles.label>
+  <!--EN: Add steel testicles to the patient without taking out their current testicles.-->
+  <AddSteelTesticles.description>向患者添加钢制睾丸，不移除其现有睾丸。</AddSteelTesticles.description>
+  <!--EN: Adding steel testicles.-->
+  <AddSteelTesticles.jobString>正在添加钢制睾丸。</AddSteelTesticles.jobString>
+  <!--EN: add steel testicles-->
+  <AddSteelTesticles.label>添加钢制睾丸</AddSteelTesticles.label>
+  <!--EN: Add a thrumbo ovary to the patient without taking out any organ they have.-->
+  <AddThrumboOvaries.description>向患者添加一个敲击兽卵巢，不移除其任何现有器官。</AddThrumboOvaries.description>
+  <!--EN: Adding a thrumbo ovary.-->
+  <AddThrumboOvaries.jobString>正在添加敲击兽卵巢。</AddThrumboOvaries.jobString>
+  <!--EN: add a thrumbo ovary-->
+  <AddThrumboOvaries.label>添加敲击兽卵巢</AddThrumboOvaries.label>
+  <!--EN: Add a thrumbo testicle to the patient without taking out any organ they have.-->
+  <AddThrumboTesticles.description>向患者添加一个敲击兽睾丸，不移除其任何现有器官。</AddThrumboTesticles.description>
+  <!--EN: Adding a thrumbo testicle.-->
+  <AddThrumboTesticles.jobString>正在添加敲击兽睾丸。</AddThrumboTesticles.jobString>
+  <!--EN: add a thrumbo testicle-->
+  <AddThrumboTesticles.label>添加敲击兽睾丸</AddThrumboTesticles.label>
+  <!--EN: Add an ursine ovary to the patient without taking out any organ they have.-->
+  <AddUrsineOvaries.description>向患者添加一个熊类卵巢，不移除其任何现有器官。</AddUrsineOvaries.description>
+  <!--EN: Adding an ursine ovary.-->
+  <AddUrsineOvaries.jobString>正在添加熊类卵巢。</AddUrsineOvaries.jobString>
+  <!--EN: add an ursine ovary-->
+  <AddUrsineOvaries.label>添加熊类卵巢</AddUrsineOvaries.label>
+  <!--EN: Add an ursine testicle to the patient without taking out any organ they have.-->
+  <AddUrsineTesticles.description>向患者添加一个熊类睾丸，不移除其任何现有器官。</AddUrsineTesticles.description>
+  <!--EN: Adding an ursine testicle.-->
+  <AddUrsineTesticles.jobString>正在添加熊类睾丸。</AddUrsineTesticles.jobString>
+  <!--EN: add an ursine testicle-->
+  <AddUrsineTesticles.label>添加熊类睾丸</AddUrsineTesticles.label>
+  <!--EN: Add a vulpine ovary to the patient without taking out any organ they have.-->
+  <AddVulpesOvaries.description>向患者添加一个狐类卵巢，不移除其任何现有器官。</AddVulpesOvaries.description>
+  <!--EN: Adding a vulpine ovary.-->
+  <AddVulpesOvaries.jobString>正在添加狐类卵巢。</AddVulpesOvaries.jobString>
+  <!--EN: add a vulpine ovary-->
+  <AddVulpesOvaries.label>添加狐类卵巢</AddVulpesOvaries.label>
+  <!--EN: Add a vulpine testicle to the patient without taking out any organ they have.-->
+  <AddVulpesTesticles.description>向患者添加一个狐类睾丸，不移除其任何现有器官。</AddVulpesTesticles.description>
+  <!--EN: Adding a vulpine testicle.-->
+  <AddVulpesTesticles.jobString>正在添加狐类睾丸。</AddVulpesTesticles.jobString>
+  <!--EN: add a vulpine testicle-->
+  <AddVulpesTesticles.label>添加狐类睾丸</AddVulpesTesticles.label>
+  <!--EN: Add a womb to the patient without taking out any organ they have. A pawn needs at least one to carry a pregnancy.-->
+  <AddWomb.description>向患者添加一个子宫，不移除其任何现有器官。角色至少需要一个子宫才能怀孕。</AddWomb.description>
+  <!--EN: Adding a womb.-->
+  <AddWomb.jobString>正在添加子宫。</AddWomb.jobString>
+  <!--EN: add a womb-->
+  <AddWomb.label>添加子宫</AddWomb.label>
+  <!--EN: Add wooden testicles to the patient without taking out their current testicles.-->
+  <AddWoodTesticles.description>向患者添加木制睾丸，不移除其现有睾丸。</AddWoodTesticles.description>
+  <!--EN: Adding wooden testicles.-->
+  <AddWoodTesticles.jobString>正在添加木制睾丸。</AddWoodTesticles.jobString>
+  <!--EN: add wooden testicles-->
+  <AddWoodTesticles.label>添加木制睾丸</AddWoodTesticles.label>
+</LanguageData>

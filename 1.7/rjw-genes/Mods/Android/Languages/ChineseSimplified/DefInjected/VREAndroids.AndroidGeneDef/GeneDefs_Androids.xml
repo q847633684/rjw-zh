@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Androids do not feel satisfaction from sex, and have no need to feel it.-->
+  <rjw_genes_SexDisabled.description>安卓人无法从性爱中获得满足，也不需要这种感觉。</rjw_genes_SexDisabled.description>
+  <!--EN: sex disabled-->
+  <rjw_genes_SexDisabled.label>无性欲</rjw_genes_SexDisabled.label>
+  <!--EN: This piece of hardware is a set of bionic genitals of high quality-->
+  <rjw_genes_bionic_genitalia.description>这套硬件是高质量的仿生生殖器。</rjw_genes_bionic_genitalia.description>
+  <!--EN: bionic genitalia-->
+  <rjw_genes_bionic_genitalia.label>仿生生殖器</rjw_genes_bionic_genitalia.label>
+  <!--EN: This piece of hardware is a set of crude hydrolic genitals, at least it come with a suspension system-->
+  <rjw_genes_hydrolic_genitalia.description>这套硬件是粗糙的液压生殖器，至少还带有减震系统。</rjw_genes_hydrolic_genitalia.description>
+  <!--EN: hydrolic genitalia-->
+  <rjw_genes_hydrolic_genitalia.label>液压生殖器</rjw_genes_hydrolic_genitalia.label>
+</LanguageData>

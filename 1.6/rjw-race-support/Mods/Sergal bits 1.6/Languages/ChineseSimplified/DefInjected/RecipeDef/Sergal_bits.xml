@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Adds a sergal vagina-->
+  <MultiVaginaSergalVagina.description>Adds a sergal vagina</MultiVaginaSergalVagina.description>
+  <!--EN: Adding a sergal vagina-->
+  <MultiVaginaSergalVagina.jobString>Adding a sergal vagina</MultiVaginaSergalVagina.jobString>
+  <!--EN: add sergal vagina-->
+  <MultiVaginaSergalVagina.label>add sergal vagina</MultiVaginaSergalVagina.label>
+  <!--EN: Attaches a sergal vagina-->
+  <SexReassignmentVSergalVagina.description>Attaches a sergal vagina</SexReassignmentVSergalVagina.description>
+  <!--EN: Attaching a sergal vagina-->
+  <SexReassignmentVSergalVagina.jobString>Attaching a sergal vagina</SexReassignmentVSergalVagina.jobString>
+  <!--EN: attach sergal vagina-->
+  <SexReassignmentVSergalVagina.label>attach sergal vagina</SexReassignmentVSergalVagina.label>
+</LanguageData>

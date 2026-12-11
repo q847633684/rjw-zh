@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Effects from estrogen levels.-->
+  <EstrogenEffect.description>雌激素水平的影响。</EstrogenEffect.description>
+  <!--EN: estrogen-->
+  <EstrogenEffect.label>雌激素</EstrogenEffect.label>
+  <!--EN: very low-->
+  <EstrogenEffect.stages.0.label>很低</EstrogenEffect.stages.0.label>
+  <!--EN: low-->
+  <EstrogenEffect.stages.1.label>低</EstrogenEffect.stages.1.label>
+  <!--EN: normal-->
+  <EstrogenEffect.stages.2.label>正常</EstrogenEffect.stages.2.label>
+  <!--EN: high-->
+  <EstrogenEffect.stages.3.label>高</EstrogenEffect.stages.3.label>
+  <!--EN: very high-->
+  <EstrogenEffect.stages.4.label>很高</EstrogenEffect.stages.4.label>
+  <!--EN: extreme-->
+  <EstrogenEffect.stages.5.label>极端</EstrogenEffect.stages.5.label>
+  <!--EN: Effects from testosterone levels.-->
+  <TestosteroneEffect.description>睾酮水平的影响。</TestosteroneEffect.description>
+  <!--EN: testosterone-->
+  <TestosteroneEffect.label>睾酮</TestosteroneEffect.label>
+  <!--EN: very low-->
+  <TestosteroneEffect.stages.0.label>很低</TestosteroneEffect.stages.0.label>
+  <!--EN: low-->
+  <TestosteroneEffect.stages.1.label>低</TestosteroneEffect.stages.1.label>
+  <!--EN: normal-->
+  <TestosteroneEffect.stages.2.label>正常</TestosteroneEffect.stages.2.label>
+  <!--EN: high-->
+  <TestosteroneEffect.stages.3.label>高</TestosteroneEffect.stages.3.label>
+  <!--EN: very high-->
+  <TestosteroneEffect.stages.4.label>很高</TestosteroneEffect.stages.4.label>
+  <!--EN: extreme-->
+  <TestosteroneEffect.stages.5.label>极端</TestosteroneEffect.stages.5.label>
+</LanguageData>

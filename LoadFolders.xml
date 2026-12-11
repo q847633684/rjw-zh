@@ -3,10 +3,6 @@
 	<v1.6>
 		<!-- 01RJW 本体 -->
 		<li IfModActive="rim.job.world">1.6/RJW</li>
-		<!-- 02RJW 妓院床 -->
-		<li IfModActive="ed86.rjw.whorebeds">1.6/rjw-whorebeds</li>
-		<!-- RJW 拉伸 -->
-		<li IfModActive="eltoro.stretching">1.6/rjw-elt-stretching</li>
 		<!-- RJW FB -->
 		<li IfModActive="rjw.fb">1.6/rjw-fb</li>
 		<!-- RJW FC -->
@@ -21,11 +17,7 @@
 		<li IfModActive="rjw.quirks">1.6/rjw-quirks</li>
 		<!-- RJW 事件 -->
 		<li IfModActive="c0ffee.rjw.events">1.6/rjw-events</li>
-		<!-- Sex Reactions -->
-		<li IfModActive="eltoro.sexreaction">1.6/rjw-sexreaction</li>
-		<li IfModActive="eltoro.sexreaction.si">1.6/rjw-sexreaction-si</li>
-		<!-- Sized Apparel -->
-		<li IfModActive="otyoty.sizedapparel">1.6/sized-apparel-zero</li>
+		<!-- Sized Apparel Extended -->
 		<li IfModActive="otyoty.sizedapparel.extended">1.6/sized-apparel-extended</li>
 		<!-- 缺少译文目录：1.6/RJWAnimAddons-SeXtra2 -->
 		<!-- RJW 脏话 -->
@@ -33,11 +25,6 @@
 		<!-- Privacy Please -->
 		<li IfModActive="abscon.privacy.please">1.6/privacy-please</li>
 		<li IfModActive="rjw.quirks">1.6/privacy-please/1.6/ModCompatibility/Quirks</li>
-		<!-- RJW Genes -->
-		<li IfModActive="vegapnk.rjw.genes">1.6/rjw-genes</li>
-		<li IfModActive="vanillaracesexpanded.genie">1.6/rjw-genes/1.6/Mods/Genie</li>
-		<li IfModActive="vanillaracesexpanded.android">1.6/rjw-genes/1.6/Mods/Android</li>
-		<li IfModActive="ASMR.RJW.RaceSupport">1.6/rjw-genes/1.6/Mods/RaceSupport</li>
 		<!-- RJW Sexperience -->
 		<li IfModActive="rjw.sexperience">1.6/rjw-sexperience</li>
 		<li IfModActive="vanillaexpanded.skills">1.6/rjw-sexperience/Mod Compatibility/Vanilla Skills Expanded</li>
@@ -45,14 +32,8 @@
 		<!-- RJW 月经 -->
 		<li IfModActive="rjw.menstruation">1.6/rjw-menstruation</li>
 		<li IfModActive="rjw.quirks">1.6/rjw-menstruation/1.6/Quirks</li>
-		<li IfModActive="eltoro.rjw.menstruation.resources">1.6/rjw-menstruation-resources</li>
-		<li IfModActive="eltoro.rjw.menstruation.fluids">1.6/rjw-menstruation-fluids</li>
-		<!-- Sized Apparel for Slaves -->
-		<li IfModActive="hehehew.sizedapparelforslaves">1.6/sized-apparel-for-slaves</li>
 		<!-- UAP -->
 		<li IfModActive="teacher.uap">1.6/uap</li>
-		<!-- Onahole Extension -->
-		<li IfModActive="rim.job.world.onahole.ext">1.6/rimjobworld-onahole-extension</li>
 		<!-- RJW PE -->
 		<li IfModActive="rim.job.world.pe">1.6/RJWPE</li>
 		<li IfModActive="Ludeon.RimWorld.Ideology">1.6/RJWPE/1.6/Ideology</li>
@@ -61,20 +42,14 @@
 		<li IfModActive="c0ffee.rimworld.animations">1.6/RJWPE/1.6/Voice Patch</li>
 		<!-- Flavor Text -->
 		<li IfModActive="moth.rjw.flavor">1.6/rjw-flavor-text</li>
-		<!-- Traits -->
-		<li IfModActive="archersaiter.rjw.traits">1.6/rjw-traits</li>
 		<!-- Race Support（机器翻译，需校对）-->
 		<li IfModActive="asmr.rjw.racesupport">1.6/rjw-race-support/1.6 Content</li>
-		<!-- Gonadz / Parasite / LifeAndDeath -->
-		<li IfModActive="rjw.gonadzreloaded">1.6/rjw-gonadzreloaded</li>
-		<li IfModActive="rjw.parasite">1.6/rjw-parasite</li>
-		<li IfModActive="rjw.lifeanddeath.animations">1.6/rjw-lifeanddeath-animations</li>
 	</v1.6>
 	<v1.7>
-		<!-- 与 v1.6 相同内容槽；RimWorld 1.7 使用本表 -->
+		<!-- RimWorld 1.7 使用本表；已支持 1.7 的模组指向 1.7/，其余沿用 1.6/ -->
 		<li IfModActive="rim.job.world">1.6/RJW</li>
-		<li IfModActive="ed86.rjw.whorebeds">1.6/rjw-whorebeds</li>
-		<li IfModActive="eltoro.stretching">1.6/rjw-elt-stretching</li>
+		<li IfModActive="ed86.rjw.whorebeds">1.7/rjw-whorebeds</li>
+		<li IfModActive="eltoro.stretching">1.7/rjw-elt-stretching</li>
 		<li IfModActive="dord.nuditymattersmore">1.7/nudity-matters-more-combined-edition</li>
 		<li IfModActive="rjw.fb">1.6/rjw-fb</li>
 		<li IfModActive="rjw.fc">1.6/rjw-fc</li>
@@ -83,36 +58,36 @@
 		<li IfModActive="c0ffee.rimworld.animations">1.6/Rimworld-Animations</li>
 		<li IfModActive="rjw.quirks">1.6/rjw-quirks</li>
 		<li IfModActive="c0ffee.rjw.events">1.6/rjw-events</li>
-		<li IfModActive="eltoro.sexreaction">1.6/rjw-sexreaction</li>
-		<li IfModActive="eltoro.sexreaction.si">1.6/rjw-sexreaction-si</li>
-		<li IfModActive="otyoty.sizedapparel">1.6/sized-apparel-zero</li>
+		<li IfModActive="eltoro.sexreaction">1.7/rjw-sexreaction</li>
+		<li IfModActive="eltoro.sexreaction.si">1.7/rjw-sexreaction-si</li>
+		<li IfModActive="otyoty.sizedapparel">1.7/sized-apparel-zero</li>
 		<li IfModActive="otyoty.sizedapparel.extended">1.6/sized-apparel-extended</li>
 		<li IfModActive="rjw.dirtytalk">1.6/dirty-talk</li>
 		<li IfModActive="abscon.privacy.please">1.6/privacy-please</li>
 		<li IfModActive="rjw.quirks">1.6/privacy-please/1.6/ModCompatibility/Quirks</li>
-		<li IfModActive="vegapnk.rjw.genes">1.6/rjw-genes</li>
-		<li IfModActive="vanillaracesexpanded.genie">1.6/rjw-genes/1.6/Mods/Genie</li>
-		<li IfModActive="vanillaracesexpanded.android">1.6/rjw-genes/1.6/Mods/Android</li>
-		<li IfModActive="ASMR.RJW.RaceSupport">1.6/rjw-genes/1.6/Mods/RaceSupport</li>
+		<li IfModActive="vegapnk.rjw.genes">1.7/rjw-genes</li>
+		<li IfModActive="vanillaracesexpanded.genie">1.7/rjw-genes/1.6/Mods/Genie</li>
+		<li IfModActive="vanillaracesexpanded.android">1.7/rjw-genes/1.6/Mods/Android</li>
+		<li IfModActive="ASMR.RJW.RaceSupport">1.7/rjw-genes/1.6/Mods/RaceSupport</li>
 		<li IfModActive="rjw.sexperience">1.6/rjw-sexperience</li>
 		<li IfModActive="vanillaexpanded.skills">1.6/rjw-sexperience/Mod Compatibility/Vanilla Skills Expanded</li>
 		<li IfModActive="rjw.sexperience.ideology">1.6/rjw-sexperience-ideology</li>
 		<li IfModActive="rjw.menstruation">1.6/rjw-menstruation</li>
 		<li IfModActive="rjw.quirks">1.6/rjw-menstruation/1.6/Quirks</li>
-		<li IfModActive="eltoro.rjw.menstruation.resources">1.6/rjw-menstruation-resources</li>
-		<li IfModActive="eltoro.rjw.menstruation.fluids">1.6/rjw-menstruation-fluids</li>
-		<li IfModActive="hehehew.sizedapparelforslaves">1.6/sized-apparel-for-slaves</li>
+		<li IfModActive="eltoro.rjw.menstruation.resources">1.7/rjw-menstruation-resources</li>
+		<li IfModActive="eltoro.rjw.menstruation.fluids">1.7/rjw-menstruation-fluids</li>
+		<li IfModActive="hehehew.sizedapparelforslaves">1.7/sized-apparel-for-slaves</li>
 		<li IfModActive="teacher.uap">1.6/uap</li>
-		<li IfModActive="rim.job.world.onahole.ext">1.6/rimjobworld-onahole-extension</li>
+		<li IfModActive="rim.job.world.onahole.ext">1.7/rimjobworld-onahole-extension</li>
 		<li IfModActive="rim.job.world.pe">1.6/RJWPE</li>
 		<li IfModActive="Ludeon.RimWorld.Ideology">1.6/RJWPE/1.6/Ideology</li>
 		<li IfModActive="Vegapnk.rjw.genes">1.6/RJWPE/1.6/Genes</li>
 		<li IfModActive="c0ffee.rimworld.animations">1.6/RJWPE/1.6/Voice Patch</li>
 		<li IfModActive="moth.rjw.flavor">1.6/rjw-flavor-text</li>
-		<li IfModActive="archersaiter.rjw.traits">1.6/rjw-traits</li>
+		<li IfModActive="archersaiter.rjw.traits">1.7/rjw-traits</li>
 		<li IfModActive="asmr.rjw.racesupport">1.6/rjw-race-support/1.6 Content</li>
-		<li IfModActive="rjw.gonadzreloaded">1.6/rjw-gonadzreloaded</li>
-		<li IfModActive="rjw.parasite">1.6/rjw-parasite</li>
-		<li IfModActive="rjw.lifeanddeath.animations">1.6/rjw-lifeanddeath-animations</li>
+		<li IfModActive="rjw.gonadzreloaded">1.7/rjw-gonadzreloaded</li>
+		<li IfModActive="rjw.parasite">1.7/rjw-parasite</li>
+		<li IfModActive="rjw.lifeanddeath.animations">1.7/rjw-lifeanddeath-animations</li>
 	</v1.7>
 </loadFolders>

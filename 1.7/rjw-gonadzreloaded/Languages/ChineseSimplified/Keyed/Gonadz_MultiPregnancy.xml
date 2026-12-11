@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Pregnancies give birth together-->
+  <gonadz_birth_together>多胎同时分娩</gonadz_birth_together>
+  <!--EN: Window for birth together-->
+  <gonadz_birth_together_days>同时分娩时间窗</gonadz_birth_together_days>
+  <!--EN: Pregnancies due within this many days of the one that gives birth give birth with it. 3 days by default.-->
+  <gonadz_birth_together_days_desc>预产期落在先分娩者前后此天数内的妊娠一并分娩。默认 3 天。</gonadz_birth_together_days_desc>
+  <!--EN: When one pregnancy gives birth, the other pregnancies of the pawn that are due within the window below give birth with it. Off by default. A gene or effect can turn it on (or off) for a pawn through the API, and change the window.-->
+  <gonadz_birth_together_desc>任一妊娠分娩时，该小人在下方时间窗内到期的其他妊娠一并分娩。默认关闭。基因或效果可通过 API 为单个小人开关并调整时间窗。</gonadz_birth_together_desc>
+  <!--EN: Egg Mechanics-->
+  <gonadz_cat_eggs>卵子机制</gonadz_cat_eggs>
+  <!--EN: Impregnation options-->
+  <gonadz_cat_impregnation>受孕选项</gonadz_cat_impregnation>
+  <!--EN: Wombs and Multi-Pregnancy-->
+  <gonadz_cat_multi>子宫与多胎妊娠</gonadz_cat_multi>
+  <!--EN: Most moving the eggs can take away-->
+  <gonadz_egg_cap_moving>卵子合计最多削减移动</gonadz_egg_cap_moving>
+  <!--EN: The most of her moving that all the eggs of a pawn take away together when they share the load. At 60% a pawn full of eggs still moves at 40% (before other things). The total only approaches it.-->
+  <gonadz_egg_cap_moving_desc>分担负载时，该小人全部卵子合计最多削减的移动比例。60% 时满卵仍保留 40% 移动（未计其他因素）。总量仅趋近该值。</gonadz_egg_cap_moving_desc>
+  <!--EN: Laying eggs does not make a pawn helpless-->
+  <gonadz_egg_laying_not_helpless>产卵不会使小人瘫软无力</gonadz_egg_laying_not_helpless>
+  <!--EN: When an egg is about to be laid RJW gives a pawn that has no female ovipositor the hediff "Prostrating self": it cannot move for an hour or two and is much more vulnerable. With this on that hediff is not given at egg laying (the laying itself, the hour of contractions and the eggs are as before). The same hediff given for other reasons, such as being raped by an enemy, is not touched. Works for any eggs, wherever they were put (womb or anus), and for the eggs of the invader tentacle too. Does not depend on the impregnation mode.-->
+  <gonadz_egg_laying_not_helpless_desc>即将产卵时 RJW 会给无雌性产卵器的小人「匍匐」健康状态：一至两小时无法移动且更易受伤。开启后产卵时不给予该状态（产卵过程、一小时宫缩与卵子照旧）。因其他原因（如遭强奸）给予的同状态不受影响。适用于任何位置的卵（子宫或肛门）及入侵触手卵。与受孕模式无关。</gonadz_egg_laying_not_helpless_desc>
+  <!--EN: Eggs share the load-->
+  <gonadz_egg_load_enabled>卵子分担负载</gonadz_egg_load_enabled>
+  <!--EN: Every egg takes away moving by its own size and they add up, so a pawn with many eggs cannot move at all (20 small eggs take about 40%). With this on, what all the eggs of a pawn take away together is eased towards the most below, the way the load of several pregnancies is: the first eggs take what RJW says, and the more eggs there are the less each takes, so the total approaches the most and never passes it. Off: as RJW has it.-->
+  <gonadz_egg_load_enabled_desc>每颗卵按自身大小削减移动并累加，卵多可能完全无法移动（20 小卵约 40%）。开启后全部卵子合计削减量向下方上限缓和，类似多胎妊娠：先出的卵按 RJW 原值，越多则每个分担越少，总量趋近上限且不超过。关闭：与 RJW 相同。</gonadz_egg_load_enabled_desc>
+  <!--EN: Eggs do not end pregnancies (experimental)-->
+  <gonadz_eggs_keep_pregnancies>卵子不终止妊娠（实验性）</gonadz_eggs_keep_pregnancies>
+  <!--EN: RJW kills every pregnancy of a pawn when an egg is put in it (by an insect's ovipositor, or planted). With this on the pregnancies are kept: each egg goes into the womb with the most room left (a womb without a pregnancy first), so a pawn can carry eggs in one womb and a pregnancy in another. Needs Multi-Pregnancy. Eggs put into the anus or the stomach are not in a womb and are RJW's as before.-->
+  <gonadz_eggs_keep_pregnancies_desc>RJW 在植入卵子（虫类产卵器或种植）时会终止小人全部妊娠。开启后保留妊娠：每颗卵进入余量最大的子宫（优先无妊娠子宫），故可一宫怀卵另一宫怀孕。需多胎妊娠。肛门或胃内卵不在子宫，仍按 RJW 原逻辑。</gonadz_eggs_keep_pregnancies_desc>
+  <!--EN: These features are disabled due to the current Impregnation Rules setting.-->
+  <gonadz_feature_off>因当前受孕规则设置，下列功能已禁用。</gonadz_feature_off>
+  <!--EN: Impregnation Rules Setting-->
+  <gonadz_impregnation_mode>受孕规则设置</gonadz_impregnation_mode>
+  <!--EN: What the impregnation rules of Gonadz do. Nothing: RJW decides pregnancies as it always did, whatever organs a pawn has. The other settings turn on only the features of their name, and Enable All turns on everything on this tab.-->
+  <gonadz_impregnation_mode_desc>Gonadz 受孕规则的作用。无：无论器官如何，妊娠仍全由 RJW 决定。其他选项仅开启对应功能，「全部启用」开启本分页一切。</gonadz_impregnation_mode_desc>
+  <!--EN: The impregnation rules are off: the options below do nothing.-->
+  <gonadz_impregnation_off>受孕规则已关闭：下方选项无效。</gonadz_impregnation_off>
+  <!--EN: Most babies the multipliers can make-->
+  <gonadz_litter_cap>倍率可产生的最多婴儿数</gonadz_litter_cap>
+  <!--EN: A litter that the multipliers (or a gene or mod) make bigger than RJW rolled is never bigger than this. A litter RJW rolled itself that is bigger than this (some animals) is left as it is. 6 by default, up to 10; the DANGEROUS category can raise it past 10.-->
+  <gonadz_litter_cap_desc>倍率（或基因、模组）使窝产大于 RJW 掷骰结果时不超过此值。RJW 自掷更大窝（部分动物）则保留。默认 6，最高 10；「危险」分类可提高至 10 以上。</gonadz_litter_cap_desc>
+  <!--EN: Litter size multiplier-->
+  <gonadz_litter_multiplier>窝产尺寸倍率</gonadz_litter_multiplier>
+  <!--EN: Litter size multiplier for animals-->
+  <gonadz_litter_multiplier_animals>动物窝产尺寸倍率</gonadz_litter_multiplier_animals>
+  <!--EN: Another multiplier for pregnancies of animals only, on top of the one above.-->
+  <gonadz_litter_multiplier_animals_desc>仅动物妊娠的额外倍率，叠加上方倍率。</gonadz_litter_multiplier_animals_desc>
+  <!--EN: The number of babies RJW rolls for a pregnancy is multiplied by this, for every pawn (2 makes litters twice as big, 0.5 half). Genes and mods can change it further. A litter that this makes bigger is held to the cap below. Every baby is a real pawn that has to be made, so big litters can make the game hitch. Needs the impregnation rules to include Multi-Pregnancy.-->
+  <gonadz_litter_multiplier_desc>RJW 为每次妊娠掷出的婴儿数乘以此值（2 为两倍，0.5 为一半），适用于所有小人。基因与模组可再改。由此扩大的窝受下方上限限制。每名婴儿均为需生成的真实小人，大窝可能造成卡顿。受孕规则需包含多胎妊娠。</gonadz_litter_multiplier_desc>
+  <!--EN: Enable All-->
+  <gonadz_mode_all>全部启用</gonadz_mode_all>
+  <!--EN: Every feature of the impregnation rules.-->
+  <gonadz_mode_all_desc>受孕规则的全部功能。</gonadz_mode_all_desc>
+  <!--EN: Multi-Pregnancy (Experimental)-->
+  <gonadz_mode_multi>多胎妊娠（实验性）</gonadz_mode_multi>
+  <!--EN: The features about wombs: a womb is needed to get pregnant, and (experimental, and only with its own switch below) a pawn with several wombs can have a pregnancy in each.-->
+  <gonadz_mode_multi_desc>子宫相关功能：怀孕需要子宫，且（实验性，需下方独立开关）多子宫小人可在每宫各怀一胎。</gonadz_mode_multi_desc>
+  <!--EN: Nothing-->
+  <gonadz_mode_nothing>无</gonadz_mode_nothing>
+  <!--EN: Gonadz does not touch pregnancies at all.-->
+  <gonadz_mode_nothing_desc>Gonadz 完全不干预妊娠。</gonadz_mode_nothing_desc>
+  <!--EN: Organs Dictate Baby's Species-->
+  <gonadz_mode_species>器官决定婴儿种族</gonadz_mode_species>
+  <!--EN: Only the features about what the organs of the parents decide: the species of a baby, and the fertility the organs give.-->
+  <gonadz_mode_species_desc>仅父母器官决定的功能：婴儿种族与器官提供的生育力。</gonadz_mode_species_desc>
+  <!--EN: Chance of each further womb-->
+  <gonadz_multi_fill_chance>额外子宫填充几率</gonadz_multi_fill_chance>
+  <!--EN: The chance that a conception fills another free womb, again for the next one after that (two more is the chance squared).-->
+  <gonadz_multi_fill_chance_desc>受孕后再填充另一空闲子宫的几率，可连续触发（再填两个为几率平方）。</gonadz_multi_fill_chance_desc>
+  <!--EN: A sex act can fill several wombs-->
+  <gonadz_multi_fill_several>一次性交可填充多个子宫</gonadz_multi_fill_several>
+  <!--EN: Off (the default): one conception fills one womb. On: after a conception there is a chance that another free womb is filled too, and another after that, each with the chance below. Each pregnancy has its own babies.-->
+  <gonadz_multi_fill_several_desc>关闭（默认）：一次受孕填一宫。开启：受孕后有机会再填空闲子宫，可连锁，各次用下方几率。每次妊娠有各自婴儿。</gonadz_multi_fill_several_desc>
+  <!--EN: RJW Menstruation is active: its cycle decides when a humanlike pawn conceives, and only one pregnancy at a time per cycle, so a second pregnancy from sex will not start for pawns that cycle (animals do not cycle unless Menstruation says so). Multi-Pregnancy works with RJW's own pregnancy roll, the debug tools and other mods that start pregnancies.-->
+  <gonadz_multi_menstruation_cycle>RJW 月经周期已启用：其周期决定人形何时受孕，且每周期仅一胎，故周期内小人不会因性交再怀第二胎（动物除非 Menstruation 设定否则不周期）。多胎妊娠仍与 RJW 掷骰、调试工具及其他模组启动的妊娠配合。</gonadz_multi_menstruation_cycle>
+  <!--EN: RJW Menstruation is active and its pregnancies are not set to RJW's (base RJW): compatibility with Menstruation's pregnancy system will most certainly not work yet. In Menstruation's options set the pregnancy source to base RJW.-->
+  <gonadz_multi_menstruation_warning>RJW 月经周期已启用但妊娠源未设为 RJW（base RJW）：与 Menstruation 妊娠系统多半尚不兼容。请在 Menstruation 选项将妊娠源设为基础 RJW。</gonadz_multi_menstruation_warning>
+  <!--EN: Multi-Pregnancy needs RJW's own pregnancies. In RJW's options turn on "Enable humanlike pregnancies" and turn off "Biotech DLC pregnancy"; then this switch can be used.-->
+  <gonadz_multi_needs_rjw>多胎妊娠需要 RJW 自有妊娠。请在 RJW 选项开启「启用人形妊娠」并关闭「生物科技 DLC 妊娠」，方可使用此项。</gonadz_multi_needs_rjw>
+  <!--EN: The features about wombs. With Multi-Pregnancy a pawn with several wombs can have a pregnancy in each of them at once, each with its own father, species and timeline, and each giving birth on its own.-->
+  <gonadz_multi_note>子宫相关功能。多胎妊娠下多子宫小人可同时每宫一胎，各自父亲、种族与时间线，并分别分娩。</gonadz_multi_note>
+  <!--EN: Enable Multi-Pregnancy-->
+  <gonadz_multi_pregnancy>启用多胎妊娠</gonadz_multi_pregnancy>
+  <!--EN: Each womb of a pawn can carry a pregnancy of its own: a pawn that is pregnant can be impregnated again as long as she has a free womb, by any partner, and the baby can be of another species. Each pregnancy runs on its own timeline and gives birth on its own; the pawn counts as pregnant while any womb is. The pregnancies show in the womb (on its card and tooltip). Only RJW's own live-birth pregnancies (humanlike and bestial) are used, not the vanilla ones, eggs or mechanoid ones. Experimental: it is new, and it may not work with other mods that deal with pregnancies. The pain, the moving and the hunger of several pregnancies are eased (see the options below).-->
+  <gonadz_multi_pregnancy_desc>每个子宫可独立妊娠：已孕小人若有空闲子宫可再次被任何伴侣受孕，婴儿可为异种。每胎独立计时并分娩；任一子宫有胎即视为怀孕。妊娠显示于子宫（卡片与提示）。仅用 RJW 活产妊娠（人形与兽交），不含原版、卵子或机械体妊娠。实验性：较新，可能与妊娠类模组不兼容。多胎的疼痛、移动与饥饿会缓和（见下方选项）。</gonadz_multi_pregnancy_desc>
+  <!--EN: An egg may use another womb when its own is busy-->
+  <gonadz_ovary_womb_busy_other>所属子宫忙碌时卵可用他宫</gonadz_ovary_womb_busy_other>
+  <!--EN: When the womb an ovary is joined to already carries a pregnancy, the egg is lost. With this on it goes to another free womb instead. Ovaries joined to any womb are not affected. Only with Multi-Pregnancy.-->
+  <gonadz_ovary_womb_busy_other_desc>卵巢所连子宫已有妊娠时卵会丢失。开启后改入其他空闲子宫。连接「任意子宫」的卵巢不受影响。仅多胎妊娠。</gonadz_ovary_womb_busy_other_desc>
+  <!--EN: Joining an ovary to a womb needs no surgery-->
+  <gonadz_ovary_womb_instant>卵巢连接子宫无需手术</gonadz_ovary_womb_instant>
+  <!--EN: Each ovary can be set to a womb (click an ovary on the womb page of the reproduction window), and the eggs of an ovary implant in the womb it is joined to. By default the joining is done by the surgery "re-align ovaries". With this on, the ovary is joined as soon as it is set.-->
+  <gonadz_ovary_womb_instant_desc>每个卵巢可指定子宫（生殖窗口子宫页点击卵巢），其卵着床于所连子宫。默认由「重新对齐卵巢」手术完成连接。开启后设定即连接。</gonadz_ovary_womb_instant_desc>
+  <!--EN: Most extra hunger from pregnancies-->
+  <gonadz_preg_cap_hunger>多胎合计最多额外饥饿</gonadz_preg_cap_hunger>
+  <!--EN: The most hunger all the pregnancies together can add (one adds about 30%). +150% by default.-->
+  <gonadz_preg_cap_hunger_desc>全部妊娠合计最多增加的饥饿（单胎约 +30%）。默认 +150%。</gonadz_preg_cap_hunger_desc>
+  <!--EN: Most moving lost to pregnancies-->
+  <gonadz_preg_cap_moving>多胎合计最多损失移动</gonadz_preg_cap_moving>
+  <!--EN: The most moving all the pregnancies together can take away (one late pregnancy takes 30%). 60% by default. Labour still stops a pawn from moving while it lasts.-->
+  <gonadz_preg_cap_moving_desc>全部妊娠合计最多削减的移动（单胎晚期约 30%）。默认 60%。分娩期间仍会无法移动。</gonadz_preg_cap_moving_desc>
+  <!--EN: Most pain from labour-->
+  <gonadz_preg_cap_pain>多胎分娩合计最多疼痛</gonadz_preg_cap_pain>
+  <!--EN: The most pain all the labours together can cause (one labour is 0.5). 0.75 by default, under the pain a pawn can take before it goes into shock (0.8).-->
+  <gonadz_preg_cap_pain_desc>全部分娩合计最多疼痛（单次 0.5）。默认 0.75，低于休克阈值（0.8）。</gonadz_preg_cap_pain_desc>
+  <!--EN: Pregnancies share the load-->
+  <gonadz_preg_load>多胎分担负载</gonadz_preg_load>
+  <!--EN: With several pregnancies at once, the pain of the labours, the loss of moving and the hunger are not added up without limit (eight pregnancies would starve her and send her into shock): what one pregnancy does is left as it is, and what more of them add is eased towards the caps below. Off: every pregnancy applies its own effects, and they add up. Genes and mods can make a pawn resist or suffer more (the API). The belly is not changed: Sized Apparel adds up the pregnancies on its own.-->
+  <gonadz_preg_load_desc>同时多胎时，分娩痛、移动损失与饥饿不会无限相加（八胎可能饿昏休克）：首胎效果不变，后续向下方上限缓和。关闭：每胎效果相加。基因与模组可通过 API 增减承受。腹部不变：Sized Apparel 自行合并多胎显示。</gonadz_preg_load_desc>
+  <!--EN: Each pregnancy takes its share of what is left-->
+  <gonadz_preg_moving_relative>每胎按剩余移动分担</gonadz_preg_moving_relative>
+  <!--EN: Instead of adding up what the pregnancies take from moving (two that take 40% each would take 80%), each takes its share of the moving that is left (the second takes 40% of the 60% the first left: 64% in all). More pregnancies slow the pawn down more and more gently and never stop it. The cap below still holds the total. Needs the pregnancy load option.-->
+  <gonadz_preg_moving_relative_desc>非将各胎移动削减相加（两胎各 40% 会得 80%），每胎按剩余移动比例分担（第二胎取剩余 60% 的 40%，合计 64%）。胎越多减速越缓和且不会完全停下。下方上限仍约束总量。需多胎负载选项。</gonadz_preg_moving_relative_desc>
+  <!--EN: Movement penalty of pregnancies-->
+  <gonadz_preg_moving_scale>妊娠移动惩罚</gonadz_preg_moving_scale>
+  <!--EN: Multiplies the moving that pregnancies in wombs take away, after the cap below: 100% as it is, 50% half as much, 0% none, 200% twice as much. Labour still stops a pawn from moving while it lasts. Needs the pregnancy load option.-->
+  <gonadz_preg_moving_scale_desc>在下限之上，对子宫妊娠削减移动的倍率：100% 原样，50% 减半，0% 无，200% 双倍。分娩期间仍无法移动。需多胎负载选项。</gonadz_preg_moving_scale_desc>
+  <!--EN: Pregnancy speed-->
+  <gonadz_preg_speed>妊娠速度</gonadz_preg_speed>
+  <!--EN: How fast pregnancies in wombs run: 2 is twice as fast, 0.5 half as fast (on top of RJW's own pregnancy length setting, and of genes and mods through the API). Applies to the pregnancies Multi-Pregnancy hosts in wombs.-->
+  <gonadz_preg_speed_desc>子宫内妊娠推进速度：2 为两倍，0.5 为一半（叠于 RJW 妊娠长度及 API 基因/模组）。适用于多胎妊娠托管于子宫的妊娠。</gonadz_preg_speed_desc>
+  <!--EN: Pregnancies make the pawn vomit-->
+  <gonadz_preg_vomiting>妊娠导致呕吐</gonadz_preg_vomiting>
+  <!--EN: RJW's pregnancies (humanlike and bestial) make a pawn vomit now and then, morning sickness, more with each stage. Off: they do not. It does not need Multi-Pregnancy, and it does not change the other effects of a pregnancy.-->
+  <gonadz_preg_vomiting_desc>RJW 妊娠（人形与兽交）会不时呕吐（孕吐），阶段越后越频繁。关闭：不呕吐。无需多胎妊娠，不改变妊娠其他效果。</gonadz_preg_vomiting_desc>
+  <!--EN: A pawn needs a womb to get pregnant-->
+  <gonadz_require_womb>小人需有子宫才能怀孕</gonadz_require_womb>
+  <!--EN: A pawn with a vagina but no womb (it was taken out) cannot get pregnant. Pawns of races without gonads, machines, and hive queens with a broodsac are not affected. Insect eggs are not pregnancies and are not affected.-->
+  <gonadz_require_womb_desc>有阴道但无子宫（已切除）者无法怀孕。无性腺种族、机械体、具育囊虫后不受影响。虫卵非妊娠，不受影响。</gonadz_require_womb_desc>
+</LanguageData>

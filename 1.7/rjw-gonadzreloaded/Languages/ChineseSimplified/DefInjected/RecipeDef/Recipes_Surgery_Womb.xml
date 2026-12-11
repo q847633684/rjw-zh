@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Do every operation planned in the reproduction window together: organs added, taken out or replaced, and organs grafted onto others (the patient's own, and organs from storage that were chosen). The organs used from storage are used up, and the ones taken out are handed back.-->
+  <DoPlannedGrafts.description>一次性执行在生殖窗口中规划的全部手术：包括器官的添加、摘除或替换，以及器官嫁接（涵盖患者自身器官及从仓库选定的器官）。仓库取出的器官将被消耗，摘除下来的器官则会作为物品交还。</DoPlannedGrafts.description>
+  <!--EN: Carrying out the planned operations.-->
+  <DoPlannedGrafts.jobString>正在执行计划手术。</DoPlannedGrafts.jobString>
+  <!--EN: carry out planned operations (Reproductive Organs)-->
+  <DoPlannedGrafts.label>执行计划手术（生殖器官）</DoPlannedGrafts.label>
+  <!--EN: The operations on the reproductive organs are not done one by one from this list. They are planned on the Surgeries page of the reproduction window: put an organ from storage in, take one out, replace one, graft one onto another, add or take off the ballsack. Everything planned is carried out together by one operation, "carry out planned operations" (it appears in this list once something is planned, and the organs it needs from storage are fetched first). Opening this does not make an operation: it opens that page for this patient.-->
+  <Gonadz_OpenSurgeries.description>生殖器官相关手术并非在此列表中逐项单独安排，而是在生殖窗口的“手术”页面中统一规划：可从仓库植入器官、摘除、替换、嫁接至其他器官，或添加/移除阴囊。所有规划好的项目会通过一项“执行已规划手术”操作一并完成（一旦有规划项目，该选项就会出现在此列表中，且会先取来仓库中所需的器官）。点开此项不会直接创建手术，而是为该患者打开对应的手术规划页面。</Gonadz_OpenSurgeries.description>
+  <!--EN: Opening the reproductive surgeries.-->
+  <Gonadz_OpenSurgeries.jobString>正在打开生殖手术。</Gonadz_OpenSurgeries.jobString>
+  <!--EN: open the reproductive surgeries-->
+  <Gonadz_OpenSurgeries.label>打开生殖手术</Gonadz_OpenSurgeries.label>
+  <!--EN: Graft an ovary onto one of the patient's ovaries (the one with the fewest grafts). It does not become an organ of its own: it is one more ovary in the cycle, of the species it came from, with its own eggs, size and genes. What lived in the item is lost.-->
+  <GraftOvary.description>将一个卵巢嫁接到患者现有的某个卵巢上（优先选择嫁接数最少的一侧）。它不会成为独立器官，而是作为其所属物种的又一个卵巢参与排卵周期，保留自身的卵子、尺寸与基因。原有器官物品中寄宿的特殊状态将会丢失。</GraftOvary.description>
+  <!--EN: Grafting an ovary.-->
+  <GraftOvary.jobString>正在嫁接卵巢。</GraftOvary.jobString>
+  <!--EN: graft an ovary onto an ovary-->
+  <GraftOvary.label>将卵巢嫁接到卵巢上</GraftOvary.label>
+  <!--EN: Graft a womb onto the patient's main womb. It does not become a womb of its own: its room is added to the main womb's, both for volume and for a litter, by the species it came from. A pregnancy the grafted womb carried is lost.-->
+  <GraftWomb.description>将一个子宫嫁接到患者的主子宫上。它不会成为独立子宫，而是按其所属物种的规格将容积与可容纳胎数上限叠加至主子宫。嫁接子宫原本怀有的妊娠将会丢失。</GraftWomb.description>
+  <!--EN: Grafting a womb.-->
+  <GraftWomb.jobString>正在嫁接子宫。</GraftWomb.jobString>
+  <!--EN: graft a womb onto the main womb-->
+  <GraftWomb.label>将子宫嫁接到主子宫上</GraftWomb.label>
+  <!--EN: Join each ovary to the womb it was set to in the reproduction window, so its eggs implant there.-->
+  <RealignOvaries.description>将每侧卵巢接到生殖窗口指定的子宫，使其卵子在此着床。</RealignOvaries.description>
+  <!--EN: Re-aligning the ovaries.-->
+  <RealignOvaries.jobString>正在重新对齐卵巢。</RealignOvaries.jobString>
+  <!--EN: re-align the ovaries (Reproductive Organs)-->
+  <RealignOvaries.label>重新对齐卵巢（生殖器官）</RealignOvaries.label>
+</LanguageData>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Makes the child belong to the colony.-->
   <claimChild.description>使孩子归属殖民地。</claimChild.description>

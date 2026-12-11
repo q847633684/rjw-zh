@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: General after-effects of giving birth. This mother needs some time to physically recover.-->
+  <PostpartumExhaustionAnimalRJWMR.description>分娩的一般后遗症。这位母亲需要一段时间身体恢复。</PostpartumExhaustionAnimalRJWMR.description>
+  <!--EN: postpartum exhaustion-->
+  <PostpartumExhaustionAnimalRJWMR.label>产后衰竭</PostpartumExhaustionAnimalRJWMR.label>
+  <!--EN: General after-effects of giving birth. This mother needs some time to physically recover.-->
+  <PostpartumExhaustionRJWMR.description>分娩的一般后遗症。这位母亲需要一段时间身体恢复。</PostpartumExhaustionRJWMR.description>
+  <!--EN: postpartum exhaustion-->
+  <PostpartumExhaustionRJWMR.label>产后衰竭</PostpartumExhaustionRJWMR.label>
+  <!--EN: A troubling and taxing shift in the pregnancy, hinting at something distinct from typical gestation.-->
+  <PregnancyRJWMR.description>妊娠令人不安而耗神的转变，暗示与寻常妊娠不同。</PregnancyRJWMR.description>
+  <!--EN: unusually pregnant-->
+  <PregnancyRJWMR.label>异常妊娠</PregnancyRJWMR.label>
+  <!--EN: unusual pregnancy-->
+  <PregnancyRJWMR.labelNoun>异常妊娠</PregnancyRJWMR.labelNoun>
+  <!--EN: Initial strain-->
+  <PregnancyRJWMR.stages.0.label>初始负荷</PregnancyRJWMR.stages.0.label>
+  <!--EN: Increased strain-->
+  <PregnancyRJWMR.stages.1.label>负荷增加</PregnancyRJWMR.stages.1.label>
+  <!--EN: Heightened strain-->
+  <PregnancyRJWMR.stages.2.label>负荷加剧</PregnancyRJWMR.stages.2.label>
+  <!--EN: Severe strain-->
+  <PregnancyRJWMR.stages.3.label>严重负荷</PregnancyRJWMR.stages.3.label>
+</LanguageData>

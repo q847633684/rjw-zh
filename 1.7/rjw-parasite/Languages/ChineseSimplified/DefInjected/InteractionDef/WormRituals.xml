@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: feeding speech-->
+  <Speech_WormFeeding.label>feeding speech</Speech_WormFeeding.label>
+  <Speech_WormFeeding.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <!--EN: speechtopic->nothing being lost-->
+    <li>speechtopic-&gt;nothing being lost</li>
+    <!--EN: speechtopic->the dead feeding the living-->
+    <li>speechtopic-&gt;the dead feeding the living</li>
+    <!--EN: speechtopic->the worms taking everyone in the end-->
+    <li>speechtopic-&gt;the worms taking everyone in the end</li>
+    <!--EN: speechtopic->the brood that remembers-->
+    <li>speechtopic-&gt;the brood that remembers</li>
+    <!--EN: speechtopic->a place in the swarm-->
+    <li>speechtopic-&gt;a place in the swarm</li>
+    <!--EN: speechtopic->the dead as a gift-->
+    <li>speechtopic-&gt;the dead as a gift</li>
+  </Speech_WormFeeding.logRulesInitiator.rulesStrings>
+  <!--EN: seeding speech-->
+  <Speech_WormSeeding.label>seeding speech</Speech_WormSeeding.label>
+  <Speech_WormSeeding.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <!--EN: speechtopic->the worms taking a new host-->
+    <li>speechtopic-&gt;the worms taking a new host</li>
+    <!--EN: speechtopic->the joy of being a nest-->
+    <li>speechtopic-&gt;the joy of being a nest</li>
+    <!--EN: speechtopic->giving oneself to the brood-->
+    <li>speechtopic-&gt;giving oneself to the brood</li>
+    <!--EN: speechtopic->what the worms give in return-->
+    <li>speechtopic-&gt;what the worms give in return</li>
+    <!--EN: speechtopic->the end of fear-->
+    <li>speechtopic-&gt;the end of fear</li>
+    <!--EN: speechtopic->becoming one belly-->
+    <li>speechtopic-&gt;becoming one belly</li>
+  </Speech_WormSeeding.logRulesInitiator.rulesStrings>
+</LanguageData>

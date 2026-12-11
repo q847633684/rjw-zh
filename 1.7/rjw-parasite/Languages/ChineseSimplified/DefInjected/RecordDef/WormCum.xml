@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The amount of worm-infested cum that I consumed.-->
+  <Parasite_AmountConsumedWormCum.description>The amount of worm-infested cum that I consumed.</Parasite_AmountConsumedWormCum.description>
+  <!--EN: consumed worm-infested cum(mL)-->
+  <Parasite_AmountConsumedWormCum.label>consumed worm-infested cum(mL)</Parasite_AmountConsumedWormCum.label>
+  <!--EN: The number of times that I consumed worm-infested cum.-->
+  <Parasite_NumOfConsumedWormCum.description>The number of times that I consumed worm-infested cum.</Parasite_NumOfConsumedWormCum.description>
+  <!--EN: consumed worm-infested cum-->
+  <Parasite_NumOfConsumedWormCum.label>consumed worm-infested cum</Parasite_NumOfConsumedWormCum.label>
+</LanguageData>

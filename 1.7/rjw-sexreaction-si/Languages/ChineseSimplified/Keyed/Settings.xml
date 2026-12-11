@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Abhorrent reactions stop sex-->
+  <ELT_SexReaction_SI_Settings_AbhorrentStopsSex>厌恶反应会中止性行为</ELT_SexReaction_SI_Settings_AbhorrentStopsSex>
+  <!--EN: Stop the encounter when SI selects an abhorrent reaction.-->
+  <ELT_SexReaction_SI_Settings_AbhorrentStopsSexTooltip>当 SI 选择厌恶反应时中止遭遇。</ELT_SexReaction_SI_Settings_AbhorrentStopsSexTooltip>
+  <!--EN: ElToro's Sex Reactions - SI-->
+  <ELT_SexReaction_SI_Settings_Category>ElToro 的性反应 - SI</ELT_SexReaction_SI_Settings_Category>
+  <!--EN: Caught pawns care about being observed-->
+  <ELT_SexReaction_SI_Settings_DebugCaughtPawnsCare>被撞见的小人在意被观望</ELT_SexReaction_SI_Settings_DebugCaughtPawnsCare>
+  <!--EN: When enabled, eligible participants care about being caught and can receive a caught mood memory. Enabled by default.-->
+  <ELT_SexReaction_SI_Settings_DebugCaughtPawnsCareTooltip>启用后，符合条件的参与者会在意被撞见，并可能获得“被撞见”的心情记忆。默认启用。</ELT_SexReaction_SI_Settings_DebugCaughtPawnsCareTooltip>
+  <!--EN: Check bestiality for physical loving-->
+  <ELT_SexReaction_SI_Settings_DebugCheckBestialityForPhysicalLoving>体格之爱戒律也检定兽交</ELT_SexReaction_SI_Settings_DebugCheckBestialityForPhysicalLoving>
+  <!--EN: Include bestiality encounters when evaluating Physical Loving precepts. Enabled by default.-->
+  <ELT_SexReaction_SI_Settings_DebugCheckBestialityForPhysicalLovingTooltip>评估“体格之爱”戒律时纳入兽交遭遇。默认启用。</ELT_SexReaction_SI_Settings_DebugCheckBestialityForPhysicalLovingTooltip>
+  <!--EN: Disliked reactions stop sex-->
+  <ELT_SexReaction_SI_Settings_DislikedStopsSex>反感反应会中止性行为</ELT_SexReaction_SI_Settings_DislikedStopsSex>
+  <!--EN: Stop the encounter when SI selects a disliked reaction.-->
+  <ELT_SexReaction_SI_Settings_DislikedStopsSexTooltip>当 SI 选择反感反应时中止遭遇。</ELT_SexReaction_SI_Settings_DislikedStopsSexTooltip>
+  <!--EN: Base chance to keep a secret: {0}-->
+  <ELT_SexReaction_SI_Settings_KeepSecretChance>保守秘密的基础几率：{0}</ELT_SexReaction_SI_Settings_KeepSecretChance>
+  <!--EN: Base chance that a witness keeps an encounter secret. Default: 50%.-->
+  <ELT_SexReaction_SI_Settings_KeepSecretChanceTooltip>目击者为遭遇保密的基础几率。默认：50%。</ELT_SexReaction_SI_Settings_KeepSecretChanceTooltip>
+</LanguageData>

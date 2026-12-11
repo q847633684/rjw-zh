@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Surgically remove a brood bug from the womb.-->
+  <RemoveBroodBug.description>通过外科手术从子宫中移除一只育卵虫。</RemoveBroodBug.description>
+  <!--EN: Removing brood bug.-->
+  <RemoveBroodBug.jobString>正在移除育卵虫。</RemoveBroodBug.jobString>
+  <!--EN: remove brood bug-->
+  <RemoveBroodBug.label>移除育卵虫</RemoveBroodBug.label>
+  <!--EN: Surgically remove a brood bug from an ovary.-->
+  <RemoveBroodBugOvary.description>Surgically remove a brood bug from an ovary.</RemoveBroodBugOvary.description>
+  <!--EN: Removing brood bug.-->
+  <RemoveBroodBugOvary.jobString>Removing brood bug.</RemoveBroodBugOvary.jobString>
+  <!--EN: remove brood bug (ovary)-->
+  <RemoveBroodBugOvary.label>remove brood bug (ovary)</RemoveBroodBugOvary.label>
+</LanguageData>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The worms are holy, and the faithful are their hosts. The leader is the one all the other hosts feed, and grows with each of them.-->
+  <WormCult.description>The worms are holy, and the faithful are their hosts. The leader is the one all the other hosts feed, and grows with each of them.</WormCult.description>
+  <WormCult.generalRules.rulesStrings>
+    <!--EN: memeAdjective->worm-->
+    <li>memeAdjective-&gt;worm</li>
+    <!--EN: memeAdjective->wriggling-->
+    <li>memeAdjective-&gt;wriggling</li>
+    <!--EN: memeAdjective->hosting-->
+    <li>memeAdjective-&gt;hosting</li>
+    <!--EN: memeCreed->nest-->
+    <li>memeCreed-&gt;nest</li>
+    <!--EN: memeCreed->brood-->
+    <li>memeCreed-&gt;brood</li>
+    <!--EN: memeCreed->swarm-->
+    <li>memeCreed-&gt;swarm</li>
+    <!--EN: memeHyphenPrefix->worm-->
+    <li>memeHyphenPrefix-&gt;worm</li>
+    <!--EN: memeHyphenPrefix->host-->
+    <li>memeHyphenPrefix-&gt;host</li>
+    <!--EN: memeConcept->worms-->
+    <li>memeConcept-&gt;worms</li>
+    <!--EN: memeConcept->the brood-->
+    <li>memeConcept-&gt;the brood</li>
+    <!--EN: memeConcept->hosting-->
+    <li>memeConcept-&gt;hosting</li>
+    <!--EN: memeLeaderNoun->host-->
+    <li>memeLeaderNoun-&gt;host</li>
+    <!--EN: memeLeaderNoun->nest-mother-->
+    <li>memeLeaderNoun-&gt;nest-mother</li>
+    <!--EN: memeLeaderNoun->seedbed-->
+    <li>memeLeaderNoun-&gt;seedbed</li>
+    <!--EN: memeLeaderAdjective->wriggling-->
+    <li>memeLeaderAdjective-&gt;wriggling</li>
+    <!--EN: memeLeaderAdjective->brooding-->
+    <li>memeLeaderAdjective-&gt;brooding</li>
+  </WormCult.generalRules.rulesStrings>
+  <!--EN: worm cult-->
+  <WormCult.label>worm cult</WormCult.label>
+</LanguageData>

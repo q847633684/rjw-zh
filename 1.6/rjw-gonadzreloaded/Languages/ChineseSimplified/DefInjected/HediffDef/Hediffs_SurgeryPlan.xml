@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!--EN: Operations on the organs planned in the reproduction window, done together by one surgery.-->
-  <Gonadz_SurgeryPlan.description>生殖窗口中计划的器官手术，一次手术一并完成。</Gonadz_SurgeryPlan.description>
-  <!--EN: planned operations-->
-  <Gonadz_SurgeryPlan.label>计划手术</Gonadz_SurgeryPlan.label>
-</LanguageData>

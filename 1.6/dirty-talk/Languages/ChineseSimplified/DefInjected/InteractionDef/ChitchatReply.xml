@@ -1,0 +1,399 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: colonist-horny-->
+  <Colonist_Horny.label>殖民者发情闲聊</Colonist_Horny.label>
+  <Colonist_Horny.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;-25, priority=1)-&gt;[bad_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;-25, priority=1)-&gt;[bad_opinion]</li>
+    <!--EN: bad_opinion-&gt;...gross-->
+    <li>bad_opinion-&gt;……真恶心</li>
+    <!--EN: bad_opinion-&gt;...ew...-->
+    <li>bad_opinion-&gt;……呕……</li>
+    <!--EN: bad_opinion-&gt;...ugh...-->
+    <li>bad_opinion-&gt;……呃……</li>
+    <!--EN: bad_opinion-&gt;Not my problem, [counterpart].-->
+    <li>bad_opinion-&gt;关我屁事，[counterpart]。</li>
+    <!--EN: r_logentry-&gt;[neutral_opinion]-->
+    <li>r_logentry-&gt;[neutral_opinion]</li>
+    <!--EN: neutral_opinion-&gt;Didn't need to know that, [counterpart].-->
+    <li>neutral_opinion-&gt;我并不想知道这些，[counterpart]。</li>
+    <!--EN: neutral_opinion-&gt;Can't help you with that, [counterpart].-->
+    <li>neutral_opinion-&gt;这事我可帮不上忙，[counterpart]。</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=25, priority=1)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&gt;=25, priority=1)-&gt;[good_opinion]</li>
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==sexually frustrated, priority=1)-&gt;[good_opinion_horny]-->
+    <li>good_opinion(INITIATOR_thoughtLabel==sexually frustrated, priority=1)-&gt;[good_opinion_horny]</li>
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==horny, priority=1)-&gt;[good_opinion_horny]-->
+    <li>good_opinion(INITIATOR_thoughtLabel==horny, priority=1)-&gt;[good_opinion_horny]</li>
+    <!--EN: good_opinion_horny(INITIATOR_gender==Male, RECIPIENT_gender==Male, INITIATOR_opinion&gt;=50, INITIATOR_trait==gay)-&gt;Maybe we can figure something out...*winks*-->
+    <li>good_opinion_horny(INITIATOR_gender==Male, RECIPIENT_gender==Male, INITIATOR_opinion&gt;=50, INITIATOR_trait==gay)-&gt;或许我们可以一起解决一下……*眨眼*</li>
+    <!--EN: good_opinion_horny(INITIATOR_gender==Female, RECIPIENT_gender==Female, INITIATOR_opinion&gt;=50, INITIATOR_trait==gay)-&gt;Maybe we can figure something out...*winks*-->
+    <li>good_opinion_horny(INITIATOR_gender==Female, RECIPIENT_gender==Female, INITIATOR_opinion&gt;=50, INITIATOR_trait==gay)-&gt;或许我们可以一起解决一下……*眨眼*</li>
+    <!--EN: good_opinion_horny(INITIATOR_gender==Female, RECIPIENT_gender==Male, INITIATOR_opinion&gt;=50, INITIATOR_trait!=gay)-&gt;Maybe we can figure something out...*winks*-->
+    <li>good_opinion_horny(INITIATOR_gender==Female, RECIPIENT_gender==Male, INITIATOR_opinion&gt;=50, INITIATOR_trait!=gay)-&gt;或许我们可以一起解决一下……*眨眼*</li>
+    <!--EN: good_opinion_horny(INITIATOR_gender==Male, RECIPIENT_gender==Female, INITIATOR_opinion&gt;=50, INITIATOR_trait!=gay)-&gt;Maybe we can figure something out...*winks*-->
+    <li>good_opinion_horny(INITIATOR_gender==Male, RECIPIENT_gender==Female, INITIATOR_opinion&gt;=50, INITIATOR_trait!=gay)-&gt;或许我们可以一起解决一下……*眨眼*</li>
+    <!--EN: good_opinion_horny-&gt;I'm right there with you, [counterpart].-->
+    <li>good_opinion_horny-&gt;我跟你一样想要呢，[counterpart]。</li>
+    <!--EN: good_opinion(RECIPIENT_gender==Male)-&gt;Just go jack off or something, [counterpart].-->
+    <li>good_opinion(RECIPIENT_gender==Male)-&gt;去撸一发什么的吧，[counterpart]。</li>
+    <!--EN: good_opinion-&gt;I'm sure you'll figure it out, [counterpart].-->
+    <li>good_opinion-&gt;我相信你自己能解决的，[counterpart]。</li>
+  </Colonist_Horny.logRulesInitiator.rulesStrings>
+  <!--EN: getting-raped-react-->
+  <Getting_Raped_React.label>被强奸 — 回应</Getting_Raped_React.label>
+  <Getting_Raped_React.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==masochist, priority=3)-&gt;[masochist]-->
+    <li>r_logentry(INITIATOR_trait==masochist, priority=3)-&gt;[masochist]</li>
+    <!--EN: masochist-&gt;[exclaim]! I love when master treats me like this! [exclaim]!-->
+    <li>masochist-&gt;[exclaim]！我好喜欢主人这样对待我！[exclaim]！</li>
+    <!--EN: r_logentry(RECIPIENT_trait==rapist, priority=2)-&gt;[rapist]-->
+    <li>r_logentry(RECIPIENT_trait==rapist, priority=2)-&gt;[rapist]</li>
+    <!--EN: rapist(INITIATOR_opinion&gt;=25)-&gt;How could you, [RECIPIENT_nameDef]!?-->
+    <li>rapist(INITIATOR_opinion&gt;=25)-&gt;你怎么能这样，[RECIPIENT_nameDef]！？</li>
+    <!--EN: rapist-&gt;Fuck you, [RECIPIENT_nameDef]!-->
+    <li>rapist-&gt;去你妈的，[RECIPIENT_nameDef]！</li>
+    <!--EN: r_logentry(RECIPIENT_moving==Yes)-&gt;Don't just walk away! Help me!-->
+    <li>r_logentry(RECIPIENT_moving==Yes)-&gt;别就这么走开啊！救命！</li>
+    <!--EN: r_logentry-&gt;Don't just stand there! Do something!-->
+    <li>r_logentry-&gt;别傻站在那儿！做点什么啊！</li>
+  </Getting_Raped_React.logRulesInitiator.rulesStrings>
+  <!--EN: new-colony-masochist-->
+  <New_Colony_Masochist.label>新殖民地受虐狂对话</New_Colony_Masochist.label>
+  <New_Colony_Masochist.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==masochist, priority=1)-&gt;Just thinking about it gets me weak in the knees!-->
+    <li>r_logentry(INITIATOR_trait==masochist, priority=1)-&gt;光是想想我就腿软了！</li>
+    <!--EN: r_logentry(INITIATOR_trait==masochist, priority=1)-&gt;Yeah...hehe...that would be "terrible!"-->
+    <li>r_logentry(INITIATOR_trait==masochist, priority=1)-&gt;是啊……嘿嘿……那可真是“太可怕了”！</li>
+    <!--EN: r_logentry(INITIATOR_trait==abrasive, tag=New_Colony_Masochistb)-&gt;Why do you say it like that? Are you some kind of pervert?-->
+    <li>r_logentry(INITIATOR_trait==abrasive, tag=New_Colony_Masochistb)-&gt;你干嘛用这种语气说？你是什么变态吗？</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;-25, tag=New_Colony_Masochistb)-&gt;Why do you say it like that? Are you some kind of pervert?-->
+    <li>r_logentry(INITIATOR_opinion&lt;-25, tag=New_Colony_Masochistb)-&gt;你干嘛用这种语气说？你是什么变态吗？</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&lt;3, priority=0.5)-&gt;Yeah, that wouldn't be good!-->
+    <li>r_logentry(INITIATOR_intellectual_level&lt;3, priority=0.5)-&gt;是啊，那可不好！</li>
+    <!--EN: r_logentry-&gt;Um...yeah...-->
+    <li>r_logentry-&gt;嗯……是啊……</li>
+    <!--EN: r_logentry-&gt;...yeah...-->
+    <li>r_logentry-&gt;……是啊……</li>
+  </New_Colony_Masochist.logRulesInitiator.rulesStrings>
+  <!--EN: new-colony-masochist-->
+  <New_Colony_Masochistb.label>新殖民地受虐狂对话</New_Colony_Masochistb.label>
+  <New_Colony_Masochistb.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry-&gt;Why? Are you gonna *blushes* do something about it?-->
+    <li>r_logentry-&gt;干嘛？难道你要*脸红*对我做些什么吗？</li>
+    <!--EN: r_logentry-&gt;*shivers* You're right, I am a pervert. Punish me!-->
+    <li>r_logentry-&gt;*颤抖* 你说得对，我就是个变态。惩罚我吧！</li>
+    <!--EN: r_logentry-&gt;*blushes* What would you do to me if I was?-->
+    <li>r_logentry-&gt;*脸红* 如果我真是的话，你会对我做什么？</li>
+  </New_Colony_Masochistb.logRulesInitiator.rulesStrings>
+  <!--EN: new-colony-zoophile-->
+  <New_Colony_Zoophile.label>新殖民地恋兽癖对话</New_Colony_Zoophile.label>
+  <New_Colony_Zoophile.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==zoophile, priority=1)-&gt;Me too!-->
+    <li>r_logentry(INITIATOR_trait==zoophile, priority=1)-&gt;我也是！</li>
+    <!--EN: r_logentry(INITIATOR_trait==zoophile, priority=1)-&gt;Same!-->
+    <li>r_logentry(INITIATOR_trait==zoophile, priority=1)-&gt;同感！</li>
+    <!--EN: r_logentry-&gt;...excuse me?-->
+    <li>r_logentry-&gt;……你说什么？</li>
+    <!--EN: r_logentry-&gt;...what was that?-->
+    <li>r_logentry-&gt;……你刚才说什么？</li>
+    <!--EN: r_logentry-&gt;...did I just hear that right?-->
+    <li>r_logentry-&gt;……我刚才没听错吧？</li>
+  </New_Colony_Zoophile.logRulesInitiator.rulesStrings>
+  <!--EN: sexlife-generic-good-->
+  <Sexlife_Generic_Good.label>性生活闲聊</Sexlife_Generic_Good.label>
+  <Sexlife_Generic_Good.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;-25, priority=1)-&gt;[bad_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;-25, priority=1)-&gt;[bad_opinion]</li>
+    <!--EN: bad_opinion(INITIATOR_thoughtDefName==GotRaped, RECIPIENT_trait==rapist, priority=2)-&gt;[bad_opinion_rapist]-->
+    <li>bad_opinion(INITIATOR_thoughtDefName==GotRaped, RECIPIENT_trait==rapist, priority=2)-&gt;[bad_opinion_rapist]</li>
+    <!--EN: bad_opinion(INITIATOR_thoughtDefName==GotRaped, RECIPIENT_thoughtLabel==stole some lovin’, priority=2)-&gt;[bad_opinion_rapist]-->
+    <li>bad_opinion(INITIATOR_thoughtDefName==GotRaped, RECIPIENT_thoughtLabel==stole some lovin’, priority=2)-&gt;[bad_opinion_rapist]</li>
+    <!--EN: bad_opinion_rapist(INITIATOR_trait==masochist, priority=1)-&gt;[bad_opinion2]-->
+    <li>bad_opinion_rapist(INITIATOR_trait==masochist, priority=1)-&gt;[bad_opinion2]</li>
+    <!--EN: bad_opinion_rapist(INITIATOR_trait==rapist, priority=1)-&gt;[bad_opinion2]-->
+    <li>bad_opinion_rapist(INITIATOR_trait==rapist, priority=1)-&gt;[bad_opinion2]</li>
+    <!--EN: bad_opinion_rapist-&gt;Fuck off, rapist!-->
+    <li>bad_opinion_rapist-&gt;滚开，强奸犯！</li>
+    <!--EN: bad_opinion_rapist-&gt;Leave me alone, rapist!-->
+    <li>bad_opinion_rapist-&gt;离我远点，强奸犯！</li>
+    <!--EN: bad_opinion_rapist-&gt;Fuck off, you raping cunt!-->
+    <li>bad_opinion_rapist-&gt;滚蛋，你个强奸犯贱货！</li>
+    <!--EN: bad_opinion_rapist-&gt;You make me sick, [RECIPIENT_nameDef]!-->
+    <li>bad_opinion_rapist-&gt;你真让我恶心，[RECIPIENT_nameDef]！</li>
+    <!--EN: bad_opinion-&gt;None of your business, [counterpart].-->
+    <li>bad_opinion-&gt;不关你的事，[counterpart]。</li>
+    <!--EN: bad_opinion-&gt;Fuck off, [counterpart].-->
+    <li>bad_opinion-&gt;滚开，[counterpart]。</li>
+    <!--EN: bad_opinion-&gt;...ugh...-->
+    <li>bad_opinion-&gt;……呃……</li>
+    <!--EN: bad_opinion2-&gt;None of your business, [counterpart].-->
+    <li>bad_opinion2-&gt;不关你的事，[counterpart]。</li>
+    <!--EN: bad_opinion2-&gt;Fuck off, [counterpart].-->
+    <li>bad_opinion2-&gt;滚开，[counterpart]。</li>
+    <!--EN: bad_opinion2-&gt;...ugh...-->
+    <li>bad_opinion2-&gt;……呃……</li>
+    <!--EN: r_logentry-&gt;[neutral_opinion]-->
+    <li>r_logentry-&gt;[neutral_opinion]</li>
+    <!--EN: neutral_opinion-&gt;I don't really feel comfortable talking about that.-->
+    <li>neutral_opinion-&gt;我不太想聊这个话题。</li>
+    <!--EN: neutral_opinion-&gt;I'd rather not talk to you about it.-->
+    <li>neutral_opinion-&gt;我宁愿不跟你谈这个。</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=25, priority=1)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&gt;=25, priority=1)-&gt;[good_opinion]</li>
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==sexually frustrated, tag=Colonist_Horny, priority=1)-&gt;[good_opinion_frustrated]-->
+    <li>good_opinion(INITIATOR_thoughtLabel==sexually frustrated, tag=Colonist_Horny, priority=1)-&gt;[good_opinion_frustrated]</li>
+    <!--EN: good_opinion_frustrated-&gt;Nonexistent, unfortunately!-->
+    <li>good_opinion_frustrated-&gt;不幸的是，根本没有！</li>
+    <!--EN: good_opinion_frustrated-&gt;I'm so [expletive_adj] horny!-->
+    <li>good_opinion_frustrated-&gt;我真是[expletive_adj]欲火焚身！</li>
+    <!--EN: good_opinion_frustrated(INITIATOR_gender==Male)-&gt;My [expletive_adj] balls are gonna explode!-->
+    <li>good_opinion_frustrated(INITIATOR_gender==Male)-&gt;我那[expletive_adj]蛋蛋都要憋炸了！</li>
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==horny, tag=Colonist_Horny, priority=1)-&gt;[good_opinion_horny]-->
+    <li>good_opinion(INITIATOR_thoughtLabel==horny, tag=Colonist_Horny, priority=1)-&gt;[good_opinion_horny]</li>
+    <!--EN: good_opinion_horny-&gt;Not much going on lately...-->
+    <li>good_opinion_horny-&gt;最近没怎么开张呢……</li>
+    <!--EN: good_opinion_horny-&gt;Could be better...-->
+    <li>good_opinion_horny-&gt;还能更好点吧……</li>
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==sexually satisfied, priority=1)-&gt;[good_opinion_satisfied]-->
+    <li>good_opinion(INITIATOR_thoughtLabel==sexually satisfied, priority=1)-&gt;[good_opinion_satisfied]</li>
+    <!--EN: good_opinion_satisfied-&gt;I'm doing pretty well for myself.-->
+    <li>good_opinion_satisfied-&gt;我过得还挺滋润的。</li>
+    <!--EN: good_opinion_satisfied-&gt;No complaints!-->
+    <li>good_opinion_satisfied-&gt;没啥可抱怨的！</li>
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==ahegao, priority=1)-&gt;[good_opinion_ahegao]-->
+    <li>good_opinion(INITIATOR_thoughtLabel==ahegao, priority=1)-&gt;[good_opinion_ahegao]</li>
+    <!--EN: good_opinion_ahegao-&gt;Phenomenal!-->
+    <li>good_opinion_ahegao-&gt;简直爽飞了！</li>
+    <!--EN: good_opinion_ahegao-&gt;Hehe...I feel numb all over...-->
+    <li>good_opinion_ahegao-&gt;嘿嘿……我浑身都酥麻了……</li>
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==got some lovin', priority=0.5)-&gt;[good_opinion_loved]-->
+    <li>good_opinion(INITIATOR_thoughtLabel==got some lovin', priority=0.5)-&gt;[good_opinion_loved]</li>
+    <!--EN: good_opinion_loved-&gt;I'm doing pretty well for myself.-->
+    <li>good_opinion_loved-&gt;我过得还挺滋润的。</li>
+    <!--EN: good_opinion_loved-&gt;Not bad.-->
+    <li>good_opinion_loved-&gt;还不错。</li>
+    <!--EN: good_opinion-&gt;Meh...-->
+    <li>good_opinion-&gt;马马虎虎吧……</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Raped, INITIATOR_thoughtDefName==GotAnalRaped, INITIATOR_trait!=masochist, INITIATOR_thoughtLabel!=begging for more, priority=2)-&gt;[good_opinion_analraped]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Raped, INITIATOR_thoughtDefName==GotAnalRaped, INITIATOR_trait!=masochist, INITIATOR_thoughtLabel!=begging for more, priority=2)-&gt;[good_opinion_analraped]</li>
+    <!--EN: good_opinion_analraped-&gt;[RECIPIENT_nameDef], I...was raped...in the ass...*sobs*-->
+    <li>good_opinion_analraped-&gt;[RECIPIENT_nameDef]，我……被人……强奸了后面……*抽泣*</li>
+    <!--EN: good_opinion_analraped-&gt;My asshole...*sniffles*...was violated...-->
+    <li>good_opinion_analraped-&gt;我的屁眼……*抽鼻子*……被人玷污了……</li>
+    <!--EN: good_opinion_analraped-&gt;I've been raped in the ass...I feel so dirty...*sobs*-->
+    <li>good_opinion_analraped-&gt;我被人强奸了后面……我觉得自己好脏……*抽泣*</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Raped, INITIATOR_thoughtDefName==GotAnalRapedByFemale, INITIATOR_trait!=masochist, INITIATOR_thoughtLabel!=begging for more, priority=2)-&gt;[good_opinion_analraped]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Raped, INITIATOR_thoughtDefName==GotAnalRapedByFemale, INITIATOR_trait!=masochist, INITIATOR_thoughtLabel!=begging for more, priority=2)-&gt;[good_opinion_analraped]</li>
+    <!--EN: good_opinion_analraped-&gt;[RECIPIENT_nameDef], I was raped...in the ass...by a girl...*sobs*-->
+    <li>good_opinion_analraped-&gt;[RECIPIENT_nameDef]，我被一个女的……强奸了后面……*抽泣*</li>
+    <!--EN: good_opinion_analraped-&gt;My asshole...*sniffles*...was violated...-->
+    <li>good_opinion_analraped-&gt;我的屁眼……*抽鼻子*……被人玷污了……</li>
+    <!--EN: good_opinion_analraped-&gt;I've been raped in the ass...I feel so dirty...*sobs*-->
+    <li>good_opinion_analraped-&gt;我被人强奸了后面……我觉得自己好脏……*抽泣*</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Raped, INITIATOR_thoughtDefName==GotRaped, INITIATOR_trait!=masochist, INITIATOR_thoughtLabel!=begging for more, priority=2)-&gt;[good_opinion_raped]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Raped, INITIATOR_thoughtDefName==GotRaped, INITIATOR_trait!=masochist, INITIATOR_thoughtLabel!=begging for more, priority=2)-&gt;[good_opinion_raped]</li>
+    <!--EN: good_opinion_raped-&gt;[RECIPIENT_nameDef], I...I was raped...*sobs*-->
+    <li>good_opinion_raped-&gt;[RECIPIENT_nameDef]，我……我被强奸了……*抽泣*</li>
+    <!--EN: good_opinion_raped-&gt;I...*sniffles*...was taken advantage of...-->
+    <li>good_opinion_raped-&gt;我……*抽鼻子*……被人趁虚而入了……</li>
+    <!--EN: good_opinion_raped-&gt;I've been raped...I feel so helpless and used...*sobs*-->
+    <li>good_opinion_raped-&gt;我被强奸了……我感觉好无助，像个用完就扔的工具……*抽泣*</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Raped, INITIATOR_thoughtDefName==GotRapedUnconscious, INITIATOR_trait!=masochist, INITIATOR_thoughtLabel!=begging for more, priority=2)-&gt;[good_opinion_ucraped]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Raped, INITIATOR_thoughtDefName==GotRapedUnconscious, INITIATOR_trait!=masochist, INITIATOR_thoughtLabel!=begging for more, priority=2)-&gt;[good_opinion_ucraped]</li>
+    <!--EN: good_opinion_ucraped-&gt;[RECIPIENT_nameDef], I...I was raped...*sobs*-->
+    <li>good_opinion_ucraped-&gt;[RECIPIENT_nameDef]，我……我被强奸了……*抽泣*</li>
+    <!--EN: good_opinion_ucraped-&gt;I...was taken advantage of...while I was unconscious...*sobs*-->
+    <li>good_opinion_ucraped-&gt;我……在失去意识的时候……被人侵犯了……*抽泣*</li>
+    <!--EN: good_opinion_ucraped-&gt;I was raped...and I didn't even have a chance to defend myself...*sobs*-->
+    <li>good_opinion_ucraped-&gt;我被强奸了……我甚至连反抗的机会都没有……*抽泣*</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Raped_Masochist, INITIATOR_thoughtDefName==MasochistGotAnalRaped, INITIATOR_trait==masochist, priority=2)-&gt;[good_opinion_analraped_masochist]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Raped_Masochist, INITIATOR_thoughtDefName==MasochistGotAnalRaped, INITIATOR_trait==masochist, priority=2)-&gt;[good_opinion_analraped_masochist]</li>
+    <!--EN: good_opinion_analraped_masochist-&gt;[RECIPIENT_nameDef], I was raped...in the ass...it was [masochist_amazing]!-->
+    <li>good_opinion_analraped_masochist-&gt;[RECIPIENT_nameDef]，我被人……强奸了后面……感觉[masochist_amazing]！</li>
+    <!--EN: good_opinion_analraped_masochist-&gt;My asshole...*sniffles*...was violated...-->
+    <li>good_opinion_analraped_masochist-&gt;我的屁眼……*抽鼻子*……被人玷污了……</li>
+    <!--EN: good_opinion_analraped_masochist-&gt;I've been raped in the ass...I feel so dirty...it was [masochist_amazing]!-->
+    <li>good_opinion_analraped_masochist-&gt;我被人强奸了后面……感觉好淫荡……真是[masochist_amazing]！</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Raped_Masochist, INITIATOR_thoughtDefName==MasochistGotAnalRapedByFemale, INITIATOR_trait==masochist, priority=2)-&gt;[good_opinion_analraped_masochist]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Raped_Masochist, INITIATOR_thoughtDefName==MasochistGotAnalRapedByFemale, INITIATOR_trait==masochist, priority=2)-&gt;[good_opinion_analraped_masochist]</li>
+    <!--EN: good_opinion_analraped_masochist-&gt;[RECIPIENT_nameDef], I was raped...in the ass...by a girl...it was [masochist_amazing]!-->
+    <li>good_opinion_analraped_masochist-&gt;[RECIPIENT_nameDef]，我被一个女的……强奸了后面……感觉[masochist_amazing]！</li>
+    <!--EN: good_opinion_analraped_masochist-&gt;My asshole...*sniffles*...was violated...-->
+    <li>good_opinion_analraped_masochist-&gt;我的屁眼……*抽鼻子*……被人玷污了……</li>
+    <!--EN: good_opinion_analraped_masochist-&gt;I've been raped in the ass...I feel so dirty...it was [masochist_amazing]!-->
+    <li>good_opinion_analraped_masochist-&gt;我被人强奸了后面……感觉好淫荡……真是[masochist_amazing]！</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Raped_Masochist, INITIATOR_thoughtDefName==MasochistGotRaped, INITIATOR_trait==masochist, priority=2)-&gt;[good_opinion_raped_masochist]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Raped_Masochist, INITIATOR_thoughtDefName==MasochistGotRaped, INITIATOR_trait==masochist, priority=2)-&gt;[good_opinion_raped_masochist]</li>
+    <!--EN: good_opinion_raped_masochist-&gt;[RECIPIENT_nameDef], I was raped...it was [masochist_amazing]!-->
+    <li>good_opinion_raped_masochist-&gt;[RECIPIENT_nameDef]，我被强奸了……感觉[masochist_amazing]！</li>
+    <!--EN: good_opinion_raped_masochist-&gt;I got raped. They just pinned me down and used me...[masochist_amazing]!-->
+    <li>good_opinion_raped_masochist-&gt;我被强奸了。他们直接把我按倒狠狠发泄了一通……[masochist_amazing]！</li>
+    <!--EN: good_opinion_raped_masochist-&gt;I got thrown around like a piece of meat. Loved it!-->
+    <li>good_opinion_raped_masochist-&gt;我像一块肉一样被扔来扔去地折腾。爱死了！</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Raped_Masochist, INITIATOR_thoughtDefName==MasochistGotRapedUnconscious, INITIATOR_trait==masochist, priority=2)-&gt;[good_opinion_ucraped_masochist]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Raped_Masochist, INITIATOR_thoughtDefName==MasochistGotRapedUnconscious, INITIATOR_trait==masochist, priority=2)-&gt;[good_opinion_ucraped_masochist]</li>
+    <!--EN: good_opinion_ucraped_masochist-&gt;[RECIPIENT_nameDef], I was raped...it's kinda hot but I didn't get to feel anything.-->
+    <li>good_opinion_ucraped_masochist-&gt;[RECIPIENT_nameDef]，我被强奸了……听起来挺带感的，可惜我当时没知觉，啥也没感受到。</li>
+    <!--EN: good_opinion_ucraped_masochist-&gt;I...was taken advantage of while I was unconscious...too bad I missed the fun.-->
+    <li>good_opinion_ucraped_masochist-&gt;我……在昏迷的时候被人侵犯了……真可惜错过了乐子。</li>
+    <!--EN: good_opinion_ucraped_masochist-&gt;I was raped...and I didn't even get to enjoy it...-->
+    <li>good_opinion_ucraped_masochist-&gt;我被强奸了……结果连享受都没享受到……</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Rapist, INITIATOR_thoughtLabel==stole some lovin', priority=2)-&gt;[good_opinion_rapist]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Rapist, INITIATOR_thoughtLabel==stole some lovin', priority=2)-&gt;[good_opinion_rapist]</li>
+    <!--EN: good_opinion_rapist-&gt;Well, I forced myself on some bitch...-->
+    <li>good_opinion_rapist-&gt;嗯，我刚强上了一个贱货……</li>
+    <!--EN: good_opinion_rapist-&gt;I've raped when I needed to.-->
+    <li>good_opinion_rapist-&gt;我有需要的时候就会直接强上。</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Zoophile, INITIATOR_trait==zoophile, INITIATOR_thoughtLabel==sexually satisfied, priority=1)-&gt;[good_opinion_zoophile]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Zoophile, INITIATOR_trait==zoophile, INITIATOR_thoughtLabel==sexually satisfied, priority=1)-&gt;[good_opinion_zoophile]</li>
+    <!--EN: good_opinion(tag=Sexlife_Generic_Good_Zoophile, INITIATOR_trait==zoophile, INITIATOR_thoughtLabel==horny, priority=1)-&gt;[good_opinion_zoophile]-->
+    <li>good_opinion(tag=Sexlife_Generic_Good_Zoophile, INITIATOR_trait==zoophile, INITIATOR_thoughtLabel==horny, priority=1)-&gt;[good_opinion_zoophile]</li>
+    <!--EN: good_opinion_zoophile-&gt;I've been having a good time with the animals!-->
+    <li>good_opinion_zoophile-&gt;我跟动物们玩得可开心了！</li>
+    <!--EN: good_opinion_zoophile-&gt;The animals have been treating me well!-->
+    <li>good_opinion_zoophile-&gt;动物们把我伺候得挺舒服的！</li>
+    <!--EN: masochist_amazing-&gt;amazing-->
+    <li>masochist_amazing-&gt;太棒了</li>
+    <!--EN: masochist_amazing-&gt;so hot-->
+    <li>masochist_amazing-&gt;色爆了</li>
+    <!--EN: masochist_amazing-&gt;great-->
+    <li>masochist_amazing-&gt;爽极了</li>
+    <!--EN: masochist_amazing-&gt;fantastic-->
+    <li>masochist_amazing-&gt;绝了</li>
+  </Sexlife_Generic_Good.logRulesInitiator.rulesStrings>
+  <!--EN: sexlife-generic-good-raped-->
+  <Sexlife_Generic_Good_Raped.label>性生活闲聊（提及被强奸）</Sexlife_Generic_Good_Raped.label>
+  <Sexlife_Generic_Good_Raped.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait!=rapist, priority=1)-&gt;[not_rapist]-->
+    <li>r_logentry(INITIATOR_trait!=rapist, priority=1)-&gt;[not_rapist]</li>
+    <!--EN: r_logentry(INITIATOR_thoughtLabel!=stole some lovin’, priority=1)-&gt;[not_rapist]-->
+    <li>r_logentry(INITIATOR_thoughtLabel!=stole some lovin’, priority=1)-&gt;[not_rapist]</li>
+    <!--EN: not_rapist(INITIATOR_thoughtDefName==GotRaped, INITIATOR_trait!=masochist, priority=2)-&gt;[also_raped]-->
+    <li>not_rapist(INITIATOR_thoughtDefName==GotRaped, INITIATOR_trait!=masochist, priority=2)-&gt;[also_raped]</li>
+    <!--EN: also_raped-&gt;I know what you're going through...-->
+    <li>also_raped-&gt;我明白你正在经历什么……</li>
+    <!--EN: also_raped-&gt;I know how it feels...how terrible...-->
+    <li>also_raped-&gt;我知道那是什么滋味……太可怕了……</li>
+    <!--EN: also_raped-&gt;We'll get through it together, [RECIPIENT_nameDef]...-->
+    <li>also_raped-&gt;我们会一起挺过去的，[RECIPIENT_nameDef]……</li>
+    <!--EN: not_rapist(INITIATOR_shooting_passion!=None, priority=1)-&gt;[violent_reaction]-->
+    <li>not_rapist(INITIATOR_shooting_passion!=None, priority=1)-&gt;[violent_reaction]</li>
+    <!--EN: not_rapist(INITIATOR_melee_passion!=None, priority=1)-&gt;[violent_reaction]-->
+    <li>not_rapist(INITIATOR_melee_passion!=None, priority=1)-&gt;[violent_reaction]</li>
+    <!--EN: violent_reaction-&gt;What!? Where is the [insult]!?-->
+    <li>violent_reaction-&gt;什么！？那个[insult]在哪儿！？</li>
+    <!--EN: violent_reaction-&gt;What!? I'll kill the [insult]!-->
+    <li>violent_reaction-&gt;什么！？我要宰了那个[insult]！</li>
+    <!--EN: not_rapist(INITIATOR_trait==masochist, priority=2)-&gt;[masochist_reaction]-->
+    <li>not_rapist(INITIATOR_trait==masochist, priority=2)-&gt;[masochist_reaction]</li>
+    <!--EN: not_rapist(INITIATOR_thoughtLabel==begging for more, priority=2)-&gt;[masochist_reaction]-->
+    <li>not_rapist(INITIATOR_thoughtLabel==begging for more, priority=2)-&gt;[masochist_reaction]</li>
+    <!--EN: masochist_reaction(INITIATOR_thoughtLabel!=sexually satisfied, INITIATOR_thoughtLabel!=ahegao)-&gt;Lucky!-->
+    <li>masochist_reaction(INITIATOR_thoughtLabel!=sexually satisfied, INITIATOR_thoughtLabel!=ahegao)-&gt;真走运！</li>
+    <!--EN: masochist_reaction-&gt;Sounds hot!-->
+    <li>masochist_reaction-&gt;听起来好色！</li>
+    <!--EN: masochist_reaction-&gt;Wow...any chance I could get their name?-->
+    <li>masochist_reaction-&gt;哇……能告诉我那人叫什么名字吗？</li>
+    <!--EN: not_rapist-&gt;Oh, you poor thing!-->
+    <li>not_rapist-&gt;哦，你这可怜的家伙！</li>
+    <!--EN: not_rapist-&gt;I can't believe it! Are you okay?-->
+    <li>not_rapist-&gt;真不敢相信！你还好吗？</li>
+    <!--EN: not_rapist-&gt;Oh my...Are you alright?-->
+    <li>not_rapist-&gt;天哪……你没事吧？</li>
+    <!--EN: r_logentry-&gt;[rapist]-->
+    <li>r_logentry-&gt;[rapist]</li>
+    <!--EN: rapist-&gt;...-->
+    <li>rapist-&gt;...</li>
+    <!--EN: rapist-&gt;Oh...-->
+    <li>rapist-&gt;哦……</li>
+  </Sexlife_Generic_Good_Raped.logRulesInitiator.rulesStrings>
+  <!--EN: sexlife-generic-good-raped-masochist-->
+  <Sexlife_Generic_Good_Raped_Masochist.label>性生活闲聊（受虐狂提及被强奸）</Sexlife_Generic_Good_Raped_Masochist.label>
+  <Sexlife_Generic_Good_Raped_Masochist.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry-&gt;[masochist_react]-->
+    <li>r_logentry-&gt;[masochist_react]</li>
+    <!--EN: masochist_react(INITIATOR_trait!=masochist, priority=2)-&gt;[also_masochist]-->
+    <li>masochist_react(INITIATOR_trait!=masochist, priority=2)-&gt;[also_masochist]</li>
+    <!--EN: also_masochist(INITIATOR_thoughtLabel=horny, priority=1)-&gt;Lucky!-->
+    <li>also_masochist(INITIATOR_thoughtLabel=horny, priority=1)-&gt;真走运！</li>
+    <!--EN: also_masochist(INITIATOR_thoughtLabel=horny, priority=1)-&gt;[expletive], I wish that were me...-->
+    <li>also_masochist(INITIATOR_thoughtLabel=horny, priority=1)-&gt;[expletive]，真希望被这么弄的是我……</li>
+    <!--EN: also_masochist(INITIATOR_thoughtLabel=sexually frustrated, priority=1)-&gt;Lucky!-->
+    <li>also_masochist(INITIATOR_thoughtLabel=sexually frustrated, priority=1)-&gt;真走运！</li>
+    <!--EN: also_masochist(INITIATOR_thoughtLabel=sexually frustrated, priority=1)-&gt;[expletive], I wish that were me...-->
+    <li>also_masochist(INITIATOR_thoughtLabel=sexually frustrated, priority=1)-&gt;[expletive]，真希望被这么弄的是我……</li>
+    <!--EN: also_masochist-&gt;[expletive], I love getting used like that!-->
+    <li>also_masochist-&gt;[expletive]，我就喜欢被人那样当工具使唤！</li>
+    <!--EN: also_masochist-&gt;[expletive], I love when that happens!-->
+    <li>also_masochist-&gt;[expletive]，我最喜欢发生这种事了！</li>
+    <!--EN: also_masochist-&gt;That sounds so [expletive_adj] hot!-->
+    <li>also_masochist-&gt;那听起来真是[expletive_adj]色爆了！</li>
+    <!--EN: masochist_react(INITIATOR_trait==kind, priority=1)-&gt;You shouldn't be okay with people treating you like that!-->
+    <li>masochist_react(INITIATOR_trait==kind, priority=1)-&gt;你不该容忍别人那样对待你的！</li>
+    <!--EN: masochist_react(INITIATOR_trait==kind, priority=1)-&gt;That's not okay!-->
+    <li>masochist_react(INITIATOR_trait==kind, priority=1)-&gt;那样是不对的！</li>
+    <!--EN: masochist_react-&gt;...Good for you.-->
+    <li>masochist_react-&gt;……你开心就好。</li>
+    <!--EN: masochist_react-&gt;Oh, geez...-->
+    <li>masochist_react-&gt;哦，天哪……</li>
+    <!--EN: masochist_react(INITIATOR_trait==rapist, priority=2)-&gt;[rapist]-->
+    <li>masochist_react(INITIATOR_trait==rapist, priority=2)-&gt;[rapist]</li>
+    <!--EN: rapist-&gt;Maybe I'll use you later...-->
+    <li>rapist-&gt;说不定待会儿我也会用用你……</li>
+    <!--EN: rapist-&gt;Maybe I'll take a turn in a bit...-->
+    <li>rapist-&gt;说不定过会儿我也来上一发……</li>
+  </Sexlife_Generic_Good_Raped_Masochist.logRulesInitiator.rulesStrings>
+  <!--EN: sexlife-generic-good-rapist-->
+  <Sexlife_Generic_Good_Rapist.label>性生活闲聊（强奸犯炫耀）</Sexlife_Generic_Good_Rapist.label>
+  <Sexlife_Generic_Good_Rapist.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==rapist, priority=2)-&gt;[also_rapist]-->
+    <li>r_logentry(INITIATOR_trait==rapist, priority=2)-&gt;[also_rapist]</li>
+    <!--EN: also_rapist-&gt;Nice!-->
+    <li>also_rapist-&gt;干得漂亮！</li>
+    <!--EN: r_logentry(INITIATOR_trait==masochist, priority=2)-&gt;[masochist]-->
+    <li>r_logentry(INITIATOR_trait==masochist, priority=2)-&gt;[masochist]</li>
+    <!--EN: masochist-&gt;Hot!-->
+    <li>masochist-&gt;好色！</li>
+    <!--EN: masochist-&gt;Sounds hot!-->
+    <li>masochist-&gt;听起来好色！</li>
+    <!--EN: masochist-&gt;Do me next!-->
+    <li>masochist-&gt;下个轮到我吧！</li>
+    <!--EN: r_logentry(tag=Sexlife_Generic_Good_Rapistb)-&gt;That is not okay, [RECIPIENT_nameDef]!-->
+    <li>r_logentry(tag=Sexlife_Generic_Good_Rapistb)-&gt;那样做是不对的，[RECIPIENT_nameDef]！</li>
+  </Sexlife_Generic_Good_Rapist.logRulesInitiator.rulesStrings>
+  <!--EN: sexlife-generic-good-rapistb-->
+  <Sexlife_Generic_Good_Rapistb.label>性生活闲聊（斥责强奸犯）</Sexlife_Generic_Good_Rapistb.label>
+  <Sexlife_Generic_Good_Rapistb.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==rapist, priority=2)-&gt;[rapist]-->
+    <li>r_logentry(INITIATOR_trait==rapist, priority=2)-&gt;[rapist]</li>
+    <!--EN: rapist-&gt;Deal with it!-->
+    <li>rapist-&gt;少管闲事，受着吧！</li>
+    <!--EN: r_logentry-&gt;I know...-->
+    <li>r_logentry-&gt;我知道……</li>
+  </Sexlife_Generic_Good_Rapistb.logRulesInitiator.rulesStrings>
+  <!--EN: sexlife-generic-good-zoophile-->
+  <Sexlife_Generic_Good_Zoophile.label>性生活闲聊（恋兽癖话题）</Sexlife_Generic_Good_Zoophile.label>
+  <Sexlife_Generic_Good_Zoophile.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==zoophile, priority=2)-&gt;[also_zoophile]-->
+    <li>r_logentry(INITIATOR_trait==zoophile, priority=2)-&gt;[also_zoophile]</li>
+    <!--EN: also_zoophile-&gt;Nice!-->
+    <li>also_zoophile-&gt;真不错！</li>
+    <!--EN: also_zoophile-&gt;Hot!-->
+    <li>also_zoophile-&gt;好色！</li>
+    <!--EN: also_zoophile-&gt;Sounds hot!-->
+    <li>also_zoophile-&gt;听起来好色！</li>
+    <!--EN: r_logentry(tag=Sexlife_Generic_Good_Zoophileb)-&gt;That is not okay, [RECIPIENT_nameDef]!-->
+    <li>r_logentry(tag=Sexlife_Generic_Good_Zoophileb)-&gt;那样做是不对的，[RECIPIENT_nameDef]！</li>
+  </Sexlife_Generic_Good_Zoophile.logRulesInitiator.rulesStrings>
+  <!--EN: sexlife-generic-good-zoophile-->
+  <Sexlife_Generic_Good_Zoophileb.label>性生活闲聊（恋兽癖话题）</Sexlife_Generic_Good_Zoophileb.label>
+  <Sexlife_Generic_Good_Zoophileb.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==zoophile, priority=2)-&gt;[also_zoophile]-->
+    <li>r_logentry(INITIATOR_trait==zoophile, priority=2)-&gt;[also_zoophile]</li>
+    <!--EN: also_zoophile-&gt;Why not?-->
+    <li>also_zoophile-&gt;为什么不行？</li>
+    <!--EN: also_zoophile-&gt;The animal had a good time too!-->
+    <li>also_zoophile-&gt;动物也爽到了啊！</li>
+  </Sexlife_Generic_Good_Zoophileb.logRulesInitiator.rulesStrings>
+</LanguageData>

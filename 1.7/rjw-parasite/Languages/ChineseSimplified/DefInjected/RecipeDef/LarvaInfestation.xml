@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Remove the larvae from the womb.-->
+  <RemoveLarvaInfestation.description>从子宫中移除幼虫。</RemoveLarvaInfestation.description>
+  <!--EN: Removing larva infestation.-->
+  <RemoveLarvaInfestation.jobString>正在移除幼虫寄生。</RemoveLarvaInfestation.jobString>
+  <!--EN: remove larva infestation-->
+  <RemoveLarvaInfestation.label>移除幼虫寄生</RemoveLarvaInfestation.label>
+</LanguageData>

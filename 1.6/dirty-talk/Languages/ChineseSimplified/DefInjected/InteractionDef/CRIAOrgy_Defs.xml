@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: orgy-chat-->
+  <OrgyChat.label>群交闲聊</OrgyChat.label>
+  <OrgyChat.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;-25, priority=1)-&gt;[bad_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;-25, priority=1)-&gt;[bad_opinion]</li>
+    <!--EN: bad_opinion(RECIPIENT_gender==Male)-&gt;It would've been much better without your nasty [penis] involved.-->
+    <li>bad_opinion(RECIPIENT_gender==Male)-&gt;要是没有你那根恶心的[penis]掺和进来，本来会爽得多。</li>
+    <!--EN: bad_opinion(RECIPIENT_gender==Female)-&gt;It would've been much better without your nasty [vagina] involved.-->
+    <li>bad_opinion(RECIPIENT_gender==Female)-&gt;要是没有你那个恶心的[vagina]掺和进来，本来会爽得多。</li>
+    <!--EN: bad_opinion-&gt;It would've been much better without your nasty ass involved.-->
+    <li>bad_opinion-&gt;要是没有你那恶心的混蛋掺和进来，本来会爽得多。</li>
+    <!--EN: r_logentry-&gt;[neutral_opinion]-->
+    <li>r_logentry-&gt;[neutral_opinion]</li>
+    <!--EN: neutral_opinion-&gt;Yeah, I had a good time, [counterpart].-->
+    <li>neutral_opinion-&gt;嗯，我玩得挺尽兴的，[counterpart]。</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=25, priority=1)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&gt;=25, priority=1)-&gt;[good_opinion]</li>
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==sexually frustrated, priority=1)-&gt;[good_opinion_horny]-->
+    <li>good_opinion(INITIATOR_thoughtLabel==sexually frustrated, priority=1)-&gt;[good_opinion_horny]</li>
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==horny, priority=1)-&gt;[good_opinion_horny]-->
+    <li>good_opinion(INITIATOR_thoughtLabel==horny, priority=1)-&gt;[good_opinion_horny]</li>
+    <!--EN: good_opinion_horny(INITIATOR_gender==Male, RECIPIENT_gender==Male, INITIATOR_opinion&gt;=50, INITIATOR_trait==gay)-&gt;It was even better with you involved, [counterpart]!-->
+    <li>good_opinion_horny(INITIATOR_gender==Male, RECIPIENT_gender==Male, INITIATOR_opinion&gt;=50, INITIATOR_trait==gay)-&gt;有你一起加入简直爽翻了，[counterpart]！</li>
+    <!--EN: good_opinion_horny(INITIATOR_gender==Female, RECIPIENT_gender==Female, INITIATOR_opinion&gt;=50, INITIATOR_trait==gay)-&gt;It was even better with you involved, [counterpart]!-->
+    <li>good_opinion_horny(INITIATOR_gender==Female, RECIPIENT_gender==Female, INITIATOR_opinion&gt;=50, INITIATOR_trait==gay)-&gt;有你一起加入简直爽翻了，[counterpart]！</li>
+    <!--EN: good_opinion_horny(INITIATOR_gender==Female, RECIPIENT_gender==Male, INITIATOR_opinion&gt;=50, INITIATOR_trait!=gay)-&gt;It was even better with you involved, [counterpart]!-->
+    <li>good_opinion_horny(INITIATOR_gender==Female, RECIPIENT_gender==Male, INITIATOR_opinion&gt;=50, INITIATOR_trait!=gay)-&gt;有你一起加入简直爽翻了，[counterpart]！</li>
+    <!--EN: good_opinion_horny(INITIATOR_gender==Male, RECIPIENT_gender==Female, INITIATOR_opinion&gt;=50, INITIATOR_trait!=gay)-&gt;It was even better with you involved, [counterpart]!-->
+    <li>good_opinion_horny(INITIATOR_gender==Male, RECIPIENT_gender==Female, INITIATOR_opinion&gt;=50, INITIATOR_trait!=gay)-&gt;有你一起加入简直爽翻了，[counterpart]！</li>
+    <!--EN: good_opinion_horny-&gt;Just thinking about it makes me want to touch myself...-->
+    <li>good_opinion_horny-&gt;光是想想就让我忍不住想自慰了……</li>
+    <!--EN: good_opinion-&gt;Yeah, we should do it again sometime!-->
+    <li>good_opinion-&gt;是啊，改天我们一定要再来一次！</li>
+  </OrgyChat.logRulesInitiator.rulesStrings>
+</LanguageData>

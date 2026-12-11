@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Age:-->
   <AgeImpactor>年龄：</AgeImpactor>
@@ -49,10 +49,18 @@
 - 工作期间尽量不自慰，可能会感到挫败。</ForServiceDesc>
   <!--EN: Won't agree to be a whore-->
   <ForServiceRefuseDesc>不会同意做妓女</ForServiceRefuseDesc>
+  <!--EN: A powerful sexual experience has caused {PAWN} to gain the following quirks or traits:-->
+  <GainedMultipleFromSex>一次强烈的性经历使{PAWN}获得了以下怪癖或特性：</GainedMultipleFromSex>
+  <!--EN: - {0}-->
+  <GainedMultipleFromSexListItem>- {0}</GainedMultipleFromSexListItem>
   <!--EN: A powerful sexual experience has caused {PAWN} to gain the following traits:-->
   <GainedMultipleTraitsFromSex>强烈的性体验使{PAWN}获得了以下特性：</GainedMultipleTraitsFromSex>
   <!--EN: - {0}-->
   <GainedMultipleTraitsFromSexListItem>· {0}</GainedMultipleTraitsFromSexListItem>
+  <!--EN: A sexual experience has caused {PAWN} to gain the {QUIRK} quirk.-->
+  <GainedQuirkFromSex>一次性的经历使{PAWN}获得了“{QUIRK}”怪癖。</GainedQuirkFromSex>
+  <!--EN: Aphrodisiac-assisted overstimulation has permanently rewired {PAWN}'s brain. {PAWN_pronoun} has gained the {QUIRK} quirk.-->
+  <GainedQuirkFromSexRJW_Nymphomaniac>春药带来的过度刺激永久改变了{PAWN}的大脑。{PAWN_pronoun}获得了“{QUIRK}”怪癖。</GainedQuirkFromSexRJW_Nymphomaniac>
   <!--EN: A sexual experience has caused {PAWN} to gain the {TRAIT} trait.-->
   <GainedTraitFromSex>一次性体验使{PAWN}获得了{TRAIT}特性。</GainedTraitFromSex>
   <!--EN: The feat of feasting on the feel of feet is feeding a fiendish new fetish in {PAWN}. {PAWN} is now a {TRAIT}-->
@@ -61,8 +69,12 @@
   <GainedTraitFromSexNymphomaniac>在催情药物辅助下的过度刺激已永久改变了{PAWN}的大脑。{PAWN_pronoun}获得了{TRAIT}特性。</GainedTraitFromSexNymphomaniac>
   <!--EN: This space is reserved for optional RJW features that are either turned off or unavailable for the selected pawn/animal.\nCheck the fucking mod options and stop asking if THIS is normal.-->
   <GoToModSettings>此区域预留给已关闭或对当前选中小人/动物不可用的 RJW 可选功能。\n去看一下模组选项，别再问这样是不是正常的。</GoToModSettings>
+  <!--EN: Quirks and traits gained: {PAWN}-->
+  <LetterLabelGainedMultipleFromSex>获得怪癖与特性：{PAWN}</LetterLabelGainedMultipleFromSex>
   <!--EN: Traits gained: {PAWN}-->
   <LetterLabelGainedMultipleTraitsFromSex>获得特性：{PAWN}</LetterLabelGainedMultipleTraitsFromSex>
+  <!--EN: Quirk gained : {PAWN}-->
+  <LetterLabelGainedQuirkFromSex>获得怪癖：{PAWN}</LetterLabelGainedQuirkFromSex>
   <!--EN: Trait gained : {PAWN}-->
   <LetterLabelGainedTraitFromSex>获得特性：{PAWN}</LetterLabelGainedTraitFromSex>
   <!--EN: The target isn't healthy enough or is in a forbidden location.-->
@@ -157,13 +169,13 @@
   <RJW_Hero_AlreadyExistsTip>已有其他小人被指定为主角。</RJW_Hero_AlreadyExistsTip>
   <!--EN: {PAWN_labelShort} is already designated as Hero. A new pawn can be designated when {PAWN_pronoun} dies.-->
   <RJW_Hero_AlreadyHeroTip>{PAWN_labelShort}已被指定为主角。待{PAWN_pronoun}死亡后可指定新小人。</RJW_Hero_AlreadyHeroTip>
-  <!--EN: Designating a pawn as &lt;color=yellow&gt;Hero&lt;/color&gt; gives direct control over their sexual choices.-->
+  <!--EN: Designating a pawn as &amp;lt;color=yellow&amp;gt;Hero&amp;lt;/color&amp;gt; gives direct control over their sexual choices.-->
   <RJW_Hero_DesignateDialog_Desc>将小人指定为&lt;color=yellow&gt;主角&lt;/color&gt;后，可直接控制其性行为选择。</RJW_Hero_DesignateDialog_Desc>
-  <!--EN: The &lt;color=yellow&gt;Hero&lt;/color&gt; can only be designated once per game, because &lt;color=yellow&gt;Hero&lt;/color&gt; Ironman mode is enabled.-->
+  <!--EN: The &amp;lt;color=yellow&amp;gt;Hero&amp;lt;/color&amp;gt; can only be designated once per game, because &amp;lt;color=yellow&amp;gt;Hero&amp;lt;/color&amp;gt; Ironman mode is enabled.-->
   <RJW_Hero_DesignateDialog_Text_Ironman>因已启用&lt;color=yellow&gt;主角&lt;/color&gt;永久死亡模式，每局游戏只能指定一次&lt;color=yellow&gt;主角&lt;/color&gt;。</RJW_Hero_DesignateDialog_Text_Ironman>
-  <!--EN: A new &lt;color=yellow&gt;Hero&lt;/color&gt; can only be designated after this pawn dies.-->
+  <!--EN: A new &amp;lt;color=yellow&amp;gt;Hero&amp;lt;/color&amp;gt; can only be designated after this pawn dies.-->
   <RJW_Hero_DesignateDialog_Text_Normal>只有在此小人死亡后才能指定新的&lt;color=yellow&gt;主角&lt;/color&gt;。</RJW_Hero_DesignateDialog_Text_Normal>
-  <!--EN: Designate as &lt;color=yellow&gt;Hero&lt;/color&gt;-->
+  <!--EN: Designate as &amp;lt;color=yellow&amp;gt;Hero&amp;lt;/color&amp;gt;-->
   <RJW_Hero_DesignateDialog_Title>指定为&lt;color=yellow&gt;主角&lt;/color&gt;</RJW_Hero_DesignateDialog_Title>
   <!--EN: Designate {PAWN_labelShort} as Hero.-->
   <RJW_Hero_DesignateTip>将{PAWN_labelShort}指定为主角。</RJW_Hero_DesignateTip>
@@ -206,7 +218,7 @@
   <!--EN: Fluid Multiplier: {0}-->
   <RJW_PartInfo_fluidMultiplier>体液乘率：{0}</RJW_PartInfo_fluidMultiplier>
   <!--EN: {0}: {1}-->
-  <RJW_PartInfo_fluidTypeFluidAmount>{0}：{1}</RJW_PartInfo_fluidTypeFluidAmount>
+  <RJW_PartInfo_fluidTypeFluidAmount>{0}: {1}</RJW_PartInfo_fluidTypeFluidAmount>
   <!--EN: Fluid: {0} ({1}ml)-->
   <RJW_PartInfo_fluidTypeFluidAmountHeading>体液：{0}（{1}ml）</RJW_PartInfo_fluidTypeFluidAmountHeading>
   <!--EN: Girth: {0}-->
@@ -287,16 +299,4 @@
   <VaginalWeight>阴道性交几率</VaginalWeight>
   <!--EN: Fertility stat: {VALUE}%-->
   <VanillaFertilityImpactor>生育力属性：{VALUE}%</VanillaFertilityImpactor>
-  <!--EN: Quirk gained : {PAWN}-->
-  <LetterLabelGainedQuirkFromSex>获得怪癖：{PAWN}</LetterLabelGainedQuirkFromSex>
-  <!--EN: A sexual experience has caused {PAWN} to gain the {QUIRK} quirk.-->
-  <GainedQuirkFromSex>一次性的经历使{PAWN}获得了“{QUIRK}”怪癖。</GainedQuirkFromSex>
-  <!--EN: Aphrodisiac-assisted overstimulation has permanently rewired {PAWN}'s brain. {PAWN_pronoun} has gained the {QUIRK} quirk.-->
-  <GainedQuirkFromSexRJW_Nymphomaniac>春药带来的过度刺激永久改变了{PAWN}的大脑。{PAWN_pronoun}获得了“{QUIRK}”怪癖。</GainedQuirkFromSexRJW_Nymphomaniac>
-  <!--EN: Quirks and traits gained: {PAWN}-->
-  <LetterLabelGainedMultipleFromSex>获得怪癖与特性：{PAWN}</LetterLabelGainedMultipleFromSex>
-  <!--EN: A powerful sexual experience has caused {PAWN} to gain the following quirks or traits:-->
-  <GainedMultipleFromSex>一次强烈的性经历使{PAWN}获得了以下怪癖或特性：</GainedMultipleFromSex>
-  <!--EN:   - {0}-->
-  <GainedMultipleFromSexListItem>  - {0}</GainedMultipleFromSexListItem>
 </LanguageData>

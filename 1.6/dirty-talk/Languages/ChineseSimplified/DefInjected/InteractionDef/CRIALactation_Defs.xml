@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: milking-question-->
+  <Milking_Question.label>挤奶闲聊</Milking_Question.label>
+  <Milking_Question.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_thoughtLabel==producing milk, tag=Milking_Questiona, priority=1)-&gt;[is_milkproducing]-->
+    <li>r_logentry(INITIATOR_thoughtLabel==producing milk, tag=Milking_Questiona, priority=1)-&gt;[is_milkproducing]</li>
+    <!--EN: r_logentry(INITIATOR_thoughtLabel==producing milk, tag=Milking_Questiona, priority=1)-&gt;[is_milkproducing]-->
+    <li>r_logentry(INITIATOR_thoughtLabel==producing milk, tag=Milking_Questiona, priority=1)-&gt;[is_milkproducing]</li>
+    <!--EN: is_milkproducing(INITIATOR_opinion&gt;=25)-&gt;They're [milkproducing] wonderfully, [counterpart]!-->
+    <li>is_milkproducing(INITIATOR_opinion&gt;=25)-&gt;它们[milkproducing]得特别好呢，[counterpart]！</li>
+    <!--EN: is_milkproducing(INITIATOR_opinion&gt;=25)-&gt;They're [milkproducing] wonderfully, thank you!-->
+    <li>is_milkproducing(INITIATOR_opinion&gt;=25)-&gt;它们[milkproducing]得特别好，谢谢关心！</li>
+    <!--EN: is_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;They're [milkproducing] more than your [boobs] possibly could, [counterpart]!-->
+    <li>is_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;我这儿[milkproducing]可比你的[boobs]多多了，[counterpart]！</li>
+    <!--EN: is_milkproducing-&gt;They're [milkproducing] well, [counterpart].-->
+    <li>is_milkproducing-&gt;它们[milkproducing]得还不错，[counterpart]。</li>
+    <!--EN: is_milkproducing-&gt;These [boobs] are [milkproducing] well, it feels great!-->
+    <li>is_milkproducing-&gt;这对[boobs][milkproducing]得很顺畅，感觉好极了！</li>
+    <!--EN: is_milkproducing-&gt;The [milkproduction] is coming along nicely, [counterpart].-->
+    <li>is_milkproducing-&gt;[milkproduction]情况挺不错的，[counterpart]。</li>
+    <!--EN: r_logentry(INITIATOR_thoughtLabel==not producing milk, tag=Milking_Questionb, priority=1)-&gt;[not_milkproducing]-->
+    <li>r_logentry(INITIATOR_thoughtLabel==not producing milk, tag=Milking_Questionb, priority=1)-&gt;[not_milkproducing]</li>
+    <!--EN: not_milkproducing(INITIATOR_opinion&gt;=25)-&gt;They're not [milkproducing] at all, [counterpart]! It's [milkterrible]!-->
+    <li>not_milkproducing(INITIATOR_opinion&gt;=25)-&gt;它们完全没有在[milkproducing]，[counterpart]！真是[milkterrible]！</li>
+    <!--EN: not_milkproducing(INITIATOR_opinion&gt;=25)-&gt;My [boobs] just can't compare to your [breastcompliment] [boobs]!-->
+    <li>not_milkproducing(INITIATOR_opinion&gt;=25)-&gt;我的[boobs]根本没法跟你那[breastcompliment][boobs]相比！</li>
+    <!--EN: not_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;They aren't [milkproducing] at all and you know it, [counterpart]!-->
+    <li>not_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;它们根本没在[milkproducing]，你心里清楚得很，[counterpart]！</li>
+    <!--EN: not_milkproducing-&gt;They're not [milkproducing] at all, [counterpart]! It's [milkterrible]!-->
+    <li>not_milkproducing-&gt;它们完全没有在[milkproducing]，[counterpart]！真是[milkterrible]！</li>
+    <!--EN: not_milkproducing-&gt;There's no milk coming out at all! It's [milkterrible]!-->
+    <li>not_milkproducing-&gt;一滴奶都挤不出来！真是[milkterrible]！</li>
+    <!--EN: r_logentry-&gt;...-->
+    <li>r_logentry-&gt;...</li>
+  </Milking_Question.logRulesInitiator.rulesStrings>
+  <!--EN: milking-question-->
+  <Milking_Questiona.label>挤奶闲聊</Milking_Questiona.label>
+  <Milking_Questiona.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_thoughtLabel==producing milk, priority=1)-&gt;[is_milkproducing]-->
+    <li>r_logentry(INITIATOR_thoughtLabel==producing milk, priority=1)-&gt;[is_milkproducing]</li>
+    <!--EN: is_milkproducing(INITIATOR_opinion&gt;=25)-&gt;That's great! My [boobs] are [milkproducing] nicely too!-->
+    <li>is_milkproducing(INITIATOR_opinion&gt;=25)-&gt;太好了！我的[boobs]也[milkproducing]得挺好的！</li>
+    <!--EN: is_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;I should hope so...-->
+    <li>is_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;但愿如此吧……</li>
+    <!--EN: is_milkproducing-&gt;That's good, [counterpart]. Mine are too.-->
+    <li>is_milkproducing-&gt;那挺好的，[counterpart]。我这边也一样。</li>
+    <!--EN: is_milkproducing-&gt;My [boobs] are [milkproducing] well too, doesn't it feel nice?-->
+    <li>is_milkproducing-&gt;我的[boobs]也[milkproducing]得很顺畅，这种感觉是不是很棒？</li>
+    <!--EN: r_logentry(INITIATOR_thoughtLabel==not producing milk, priority=1)-&gt;[not_milkproducing]-->
+    <li>r_logentry(INITIATOR_thoughtLabel==not producing milk, priority=1)-&gt;[not_milkproducing]</li>
+    <!--EN: not_milkproducing(INITIATOR_opinion&gt;=25)-&gt;My [boobs] just can't compare to your [breastcompliment] [boobs]!-->
+    <li>not_milkproducing(INITIATOR_opinion&gt;=25)-&gt;我的[boobs]根本没法跟你那[breastcompliment][boobs]相比！</li>
+    <!--EN: not_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;Your [boobs] are [milkproducing] better than mine? [milkterrible]!-->
+    <li>not_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;你的[boobs][milkproducing]得比我还好？真是[milkterrible]！</li>
+    <!--EN: not_milkproducing-&gt;I'm jealous!-->
+    <li>not_milkproducing-&gt;我好羡慕啊！</li>
+    <!--EN: r_logentry-&gt;...-->
+    <li>r_logentry-&gt;...</li>
+  </Milking_Questiona.logRulesInitiator.rulesStrings>
+  <!--EN: milking-question-->
+  <Milking_Questionb.label>挤奶闲聊</Milking_Questionb.label>
+  <Milking_Questionb.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_thoughtLabel==producing milk, priority=1)-&gt;[is_milkproducing]-->
+    <li>r_logentry(INITIATOR_thoughtLabel==producing milk, priority=1)-&gt;[is_milkproducing]</li>
+    <!--EN: is_milkproducing(INITIATOR_opinion&gt;=25)-&gt;Your [breastcompliment] [boobs] will give us plenty of tasty milk soon enough, [counterpart]!-->
+    <li>is_milkproducing(INITIATOR_opinion&gt;=25)-&gt;你那[breastcompliment][boobs]很快就能给我们产下大把香甜的奶水了，[counterpart]！</li>
+    <!--EN: is_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;You should be ashamed, [counterpart]!-->
+    <li>is_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;你真该感到羞耻，[counterpart]！</li>
+    <!--EN: is_milkproducing-&gt;I'm sure your [boobs] will get there, [counterpart].-->
+    <li>is_milkproducing-&gt;我相信你的[boobs]迟早也会行的，[counterpart]。</li>
+    <!--EN: r_logentry(INITIATOR_thoughtLabel==not producing milk, priority=1)-&gt;[not_milkproducing]-->
+    <li>r_logentry(INITIATOR_thoughtLabel==not producing milk, priority=1)-&gt;[not_milkproducing]</li>
+    <!--EN: not_milkproducing(INITIATOR_opinion&gt;=25)-&gt;My [boobs] are dry too, [counterpart]! It is [milkterrible]!-->
+    <li>not_milkproducing(INITIATOR_opinion&gt;=25)-&gt;我的[boobs]也是干瘪瘪的，[counterpart]！真是[milkterrible]！</li>
+    <!--EN: not_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;At least you're not [milkproducing] better than me...-->
+    <li>not_milkproducing(INITIATOR_opinion&lt;=-25)-&gt;至少你也没有[milkproducing]得比我好……</li>
+    <!--EN: not_milkproducing-&gt;I'm in the same boat, [counterpart]!-->
+    <li>not_milkproducing-&gt;我也跟你一样呢，[counterpart]！</li>
+    <!--EN: r_logentry-&gt;...-->
+    <li>r_logentry-&gt;...</li>
+  </Milking_Questionb.logRulesInitiator.rulesStrings>
+</LanguageData>

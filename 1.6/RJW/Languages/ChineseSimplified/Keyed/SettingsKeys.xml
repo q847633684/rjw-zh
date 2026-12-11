@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Gain Masochist trait-->
   <AddTrait_Masocist>获得受虐狂特性</AddTrait_Masocist>
@@ -6,7 +6,7 @@
   <AddTrait_Masocist_desc>被强奸后有几率获得受虐狂特性，处于精神崩溃（严重崩坏）阶段后概率为 5%。\n\n作弊是小狗！</AddTrait_Masocist_desc>
   <!--EN: Gain Necrophiliac trait-->
   <AddTrait_Necrophiliac>获得恋尸癖特性</AddTrait_Necrophiliac>
-  <!--EN: Chance to gain necrophiliac trait after 10 sex acts, &gt;50% of which with corpses.-->
+  <!--EN: Chance to gain necrophiliac trait after 10 sex acts, &amp;gt;50% of which with corpses.-->
   <AddTrait_Necrophiliac_desc>累计进行 10 次性行为且其中超过 50% 的对象为尸体后，有几率获得恋尸癖特性。\n\n作弊是小狗！</AddTrait_Necrophiliac_desc>
   <!--EN: Gain Nerves trait-->
   <AddTrait_Nerves>获得意志动荡特性</AddTrait_Nerves>
@@ -18,12 +18,14 @@
   <AddTrait_Nymphomaniac_desc>在驼峰菇成瘾状态下累计进行 10 次性行为后，有几率获得性瘾（色情狂）特性。\n\n作弊是小狗！</AddTrait_Nymphomaniac_desc>
   <!--EN: Gain Rapist trait-->
   <AddTrait_Rapist>获得强奸犯特性</AddTrait_Rapist>
-  <!--EN: Chance to gain rapist trait after 10 sex acts, &gt;12% of which are rapes.-->
+  <!--EN: Chance to gain rapist trait after 10 sex acts, &amp;gt;12% of which are rapes.-->
   <AddTrait_Rapist_desc>累计进行 10 次性行为且其中超过 12% 为强奸后，有几率获得强奸犯特性。\n\n作弊是小狗！</AddTrait_Rapist_desc>
   <!--EN: Gain Zoophiliac trait-->
   <AddTrait_Zoophiliac>获得恋兽癖特性</AddTrait_Zoophiliac>
-  <!--EN: Chance to gain zoophiliac trait after 10 sex acts, &gt;50% of which with animals.-->
+  <!--EN: Chance to gain zoophiliac trait after 10 sex acts, &amp;gt;50% of which with animals.-->
   <AddTrait_Zoophiliac_desc>累计进行 10 次性行为且其中超过 50% 的对象为动物后，有几率获得恋兽癖特性。\n\n作弊是小狗！</AddTrait_Zoophiliac_desc>
+  <!--EN: All loaded Quirks-->
+  <AllLoadedQuirks>所有已加载的怪癖</AllLoadedQuirks>
   <!--EN: Allow youth sex-->
   <AllowYouthSex>允许青春期性行为</AllowYouthSex>
   <!--EN: Allow sex between humanlikes that are in reproductive lifestage but their growth havent reached 100%.-->
@@ -46,6 +48,10 @@
   <AlwaysHumanlike>一直随类人种族。</AlwaysHumanlike>
   <!--EN: Always mother's species.-->
   <AlwaysMother>总是母亲的种族。</AlwaysMother>
+  <!--EN: Probability for animals: {0} %-->
+  <AnimalQuirksProbability>动物出现怪癖的概率：{0} %</AnimalQuirksProbability>
+  <!--EN: How likely it is for an animal to appear with a quirk-->
+  <AnimalQuirksProbability_desc>动物生成时带有怪癖的可能性。</AnimalQuirksProbability_desc>
   <!--EN: Animal mating cooldown-->
   <Animal_mating_cooldown>动物交配冷却时间</Animal_mating_cooldown>
   <!--EN: How many hours animal waits before mating/breeding.\n0 - based on sex drive-->
@@ -100,10 +106,18 @@
   <DebugNymph>记录流莺调试日志</DebugNymph>
   <!--EN: Verbose mode for the nymph module.-->
   <DebugNymph_desc>流莺模块的详细模式。</DebugNymph_desc>
+  <!--EN: Debug log performance-->
+  <DebugPerformance>记录性能调试日志</DebugPerformance>
+  <!--EN: Logs interaction capability cache hits and misses. Useful for diagnosing cache effectiveness during partner selection.-->
+  <DebugPerformance_desc>记录互动能力缓存的命中与未命中情况，用于诊断选择伴侣时的缓存效率。</DebugPerformance_desc>
   <!--EN: Debug log rape info-->
   <DebugRape>记录强奸调试日志</DebugRape>
   <!--EN: Enables some very spamming debug logs to help find bugs in rape operations.\nOnly devs (or someone helping them find a bug) should enable this.-->
   <DebugRape_desc>启用大量刷屏的调试日志，用于排查强奸逻辑中的错误。\n仅限开发者或协助排查漏洞的人员启用。</DebugRape_desc>
+  <!--EN: Debug log sex decision-->
+  <DebugSexDecision>记录性决策调试日志</DebugSexDecision>
+  <!--EN: Verbose trace for the unified sex-decision pipeline: option enumeration, scoring, and the chosen option. Very spammy — for developers only.-->
+  <DebugSexDecision_desc>详细追踪统一性决策流程：选项枚举、评分及最终选择。日志量极大——仅供开发者使用。</DebugSexDecision_desc>
   <!--EN: Detected-->
   <DebugSupportedModsDetected_name>已检测到</DebugSupportedModsDetected_name>
   <!--EN: Not found-->
@@ -168,6 +182,10 @@
   <Disable_egg_pregnancy_relations>禁用卵孕关系</Disable_egg_pregnancy_relations>
   <!--EN: Disable relations (mother/father/siblings) from egg pregnancy.-->
   <Disable_egg_pregnancy_relations_desc>禁用因卵孕而产生的关系（母亲/父亲/兄弟姐妹）。\n\n作弊是小狗！</Disable_egg_pregnancy_relations_desc>
+  <!--EN: Enable Quirks-->
+  <EnableQuirks>启用怪癖</EnableQuirks>
+  <!--EN: When disabled, optional quirks are still tracked for pawns but their effects are not applied. Core quirks such as Rapist, Necrophiliac, Zoophile and Nymphomaniac remain active.-->
+  <EnableQuirks_desc>禁用后，角色仍会记录可选怪癖，但不会生效。强奸犯、恋尸癖、恋兽癖和性爱成瘾等核心怪癖仍然生效。</EnableQuirks_desc>
   <!--EN: Masturbating everywhere-->
   <FapEverywhere>到处自慰</FapEverywhere>
   <!--EN: Pawn will masturbate where it wants.-->
@@ -224,13 +242,17 @@
   <MaleTrap_desc>雄性作为男娘出现（+胸部）</MaleTrap_desc>
   <!--EN: Allowed male sex:-->
   <Malesex>允许的男性性行为：</Malesex>
+  <!--EN: Max quirks: {0}-->
+  <MaxQuirks>最多怪癖：{0}</MaxQuirks>
+  <!--EN: Max quirks pawn can get when created.-->
+  <MaxQuirks_desc>角色创建时最多可获得的怪癖数量。</MaxQuirks_desc>
   <!--EN: Enable mechanoid implants-->
   <MechanoidImplanting>允许机械族性交</MechanoidImplanting>
   <!--EN: Allow probing and implanting by mechanoids.-->
   <MechanoidImplanting_desc>允许机械族爱抚。</MechanoidImplanting_desc>
   <!--EN: Female rapist threshold (%)-->
   <NonFutaWomenRaping_MaxVulnerability>允许女性强奸的最高脆弱度（%）</NonFutaWomenRaping_MaxVulnerability>
-  <!--EN: Only women with vulnerability lower than this will ever rape others. \nAnimals vulnerability is always 100%. \nTo check 'vulnerability' status, go to 'view information about this object' &gt; stats.\n\nValid range: 0 - 300%-->
+  <!--EN: Only women with vulnerability lower than this will ever rape others. \nAnimals vulnerability is always 100%. \nTo check 'vulnerability' status, go to 'view information about this object' &amp;gt; stats.\n\nValid range: 0 - 300%-->
   <NonFutaWomenRaping_MaxVulnerability_desc>只有脆弱值低于此值的女性才会强奸他人。动物的脆弱度总是100%。有效范围0%-300%。</NonFutaWomenRaping_MaxVulnerability_desc>
   <!--EN: Nypmhs rape when frustrated-->
   <NymphFrustratedRape>流莺在感到饥渴时强奸</NymphFrustratedRape>
@@ -288,6 +310,100 @@
   <PrisonersBeating>强奸伴随殴打</PrisonersBeating>
   <!--EN: Beat the hell out of victims while raping them.-->
   <PrisonersBeating_desc>小人会在强奸受害者的同时把他们打得死去活来。</PrisonersBeating_desc>
+  <!--EN: Quirk commonality: {0} %-->
+  <QuirkCommonalityScale>怪癖常见度：{0} %</QuirkCommonalityScale>
+  <!--EN: Multiplier for every quirk's chance to be eligible on a newly generated pawn. 100% uses the commonality values defined by the quirks.-->
+  <QuirkCommonalityScale_desc>每个怪癖在新生成角色身上满足条件的几率倍率。100% 表示使用怪癖自身定义的常见度。</QuirkCommonalityScale_desc>
+  <!--EN: Will have no effect due to your current settings-->
+  <QuirkDisabledBySettings>受当前设置影响，此怪癖不会生效</QuirkDisabledBySettings>
+  <!--EN: Average per pawn: ({0} + {1}) / 2 = {2}-->
+  <QuirkLikelihoodAverage>每名角色平均：({0} + {1}) / 2 = {2}</QuirkLikelihoodAverage>
+  <!--EN: Female: {0} base × {1} global scale × {2} spawn gate = {3}-->
+  <QuirkLikelihoodFemale>女性：{0} 基础 × {1} 全局倍率 × {2} 生成门槛 = {3}</QuirkLikelihoodFemale>
+  <!--EN: Male: {0} base × {1} global scale × {2} spawn gate = {3}-->
+  <QuirkLikelihoodMale>男性：{0} 基础 × {1} 全局倍率 × {2} 生成门槛 = {3}</QuirkLikelihoodMale>
+  <!--EN: Each quirk rolls independently. Requirements and incompatible traits can reduce this to 0; eligible quirks still compete for Max Quirks slots.-->
+  <QuirkLikelihoodNote>每个怪癖都会独立判定。前置条件和互斥特性可能将其降至 0；符合条件的怪癖仍需竞争最多怪癖数量槽位。</QuirkLikelihoodNote>
+  <!--EN: Setting checks: {0}-->
+  <QuirkLikelihoodSettingChecks>设置检查：{0}</QuirkLikelihoodSettingChecks>
+  <!--EN: Disabled quirks are not spawned, so the effective chance is 0%.-->
+  <QuirkLikelihoodSpawnDisabledOff>已禁用的怪癖不会生成，因此实际概率为 0%。</QuirkLikelihoodSpawnDisabledOff>
+  <!--EN: Disabled quirks are still spawned, but will have no effect.-->
+  <QuirkLikelihoodSpawnDisabledOn>已禁用的怪癖仍会生成，但不会生效。</QuirkLikelihoodSpawnDisabledOn>
+  <!--EN: Likelihood of appearing-->
+  <QuirkLikelihoodTitle>出现概率</QuirkLikelihoodTitle>
+  <!--EN: Selection weight: {0} male / {1} female-->
+  <QuirkLikelihoodWeight>抽取权重：男性 {0} / 女性 {1}</QuirkLikelihoodWeight>
+  <!--EN: Quirk amount distribution-->
+  <QuirksAmountDistribution>怪癖数量分布</QuirksAmountDistribution>
+  <!--EN: Centered normal-->
+  <QuirksAmountDistribution_CenteredNormal>居中正态分布</QuirksAmountDistribution_CenteredNormal>
+  <!--EN: Normal distribution centered on half of Max quirks. Only the standard deviation is configurable.-->
+  <QuirksAmountDistribution_CenteredNormal_desc>以最多怪癖数量的一半为中心的正态分布，仅可配置标准差。</QuirksAmountDistribution_CenteredNormal_desc>
+  <!--EN: Standard deviation-->
+  <QuirksAmountDistribution_CenteredNormal_stddev>标准差</QuirksAmountDistribution_CenteredNormal_stddev>
+  <!--EN: The standard deviation of the amount of quirks around the midpoint of Max quirks.-->
+  <QuirksAmountDistribution_CenteredNormal_stddev_desc>怪癖数量围绕最大怪癖数中值的标准差。</QuirksAmountDistribution_CenteredNormal_stddev_desc>
+  <!--EN: Exponential-->
+  <QuirksAmountDistribution_Exponential>指数分布</QuirksAmountDistribution_Exponential>
+  <!--EN: The chance of an additional quirk decays exponentially.-->
+  <QuirksAmountDistribution_Exponential_desc>获得额外怪癖的几率呈指数级衰减。</QuirksAmountDistribution_Exponential_desc>
+  <!--EN: Expected quirks-->
+  <QuirksAmountDistribution_Exponential_mean>期望怪癖数</QuirksAmountDistribution_Exponential_mean>
+  <!--EN: The average amount of quirks a pawn gets.-->
+  <QuirksAmountDistribution_Exponential_mean_desc>角色平均获得的怪癖数量。</QuirksAmountDistribution_Exponential_mean_desc>
+  <!--EN: Normal-->
+  <QuirksAmountDistribution_Normal>正态分布</QuirksAmountDistribution_Normal>
+  <!--EN: The amount of quirks follows a normal distribution.-->
+  <QuirksAmountDistribution_Normal_desc>怪癖数量服从正态分布。</QuirksAmountDistribution_Normal_desc>
+  <!--EN: Mean quirks-->
+  <QuirksAmountDistribution_Normal_mean>平均怪癖数</QuirksAmountDistribution_Normal_mean>
+  <!--EN: The mean amount of quirks.-->
+  <QuirksAmountDistribution_Normal_mean_desc>怪癖数量的平均值。</QuirksAmountDistribution_Normal_mean_desc>
+  <!--EN: Standard deviation-->
+  <QuirksAmountDistribution_Normal_stddev>标准差</QuirksAmountDistribution_Normal_stddev>
+  <!--EN: The standard deviation of the amount of quirks.-->
+  <QuirksAmountDistribution_Normal_stddev_desc>怪癖数量的标准差。</QuirksAmountDistribution_Normal_stddev_desc>
+  <!--EN: Reset to defaults-->
+  <QuirksAmountDistribution_Reset>重置为默认值</QuirksAmountDistribution_Reset>
+  <!--EN: Restores the quirk amount distribution and all of its parameters to their default values.-->
+  <QuirksAmountDistribution_Reset_desc>将怪癖数量分布及其所有参数恢复为默认值。</QuirksAmountDistribution_Reset_desc>
+  <!--EN: Step-->
+  <QuirksAmountDistribution_Step>阶梯衰减</QuirksAmountDistribution_Step>
+  <!--EN: Quirk decay-->
+  <QuirksAmountDistribution_Step_decay>怪癖衰减系数</QuirksAmountDistribution_Step_decay>
+  <!--EN: The chance that a pawn gets at least one more quirk decays by this factor per additional quirk.-->
+  <QuirksAmountDistribution_Step_decay_desc>每多获得一个怪癖，角色继续获得更多怪癖的概率将乘以此系数。</QuirksAmountDistribution_Step_decay_desc>
+  <!--EN: The chance of an additional quirk decays with each additional quirk.-->
+  <QuirksAmountDistribution_Step_desc>每增加一个怪癖，获得下一个怪癖的几率都会按比例衰减。</QuirksAmountDistribution_Step_desc>
+  <!--EN: Uniform-->
+  <QuirksAmountDistribution_Uniform>均匀分布</QuirksAmountDistribution_Uniform>
+  <!--EN: The amount of quirks is spread evenly across the allowed range.-->
+  <QuirksAmountDistribution_Uniform_desc>怪癖数量在允许范围内均匀分布。</QuirksAmountDistribution_Uniform_desc>
+  <!--EN: Min quirks-->
+  <QuirksAmountDistribution_Uniform_min>最少怪癖</QuirksAmountDistribution_Uniform_min>
+  <!--EN: The lowest amount of quirks a pawn can get.-->
+  <QuirksAmountDistribution_Uniform_min_desc>角色可获得的最少怪癖数量。</QuirksAmountDistribution_Uniform_min_desc>
+  <!--EN: {0} quirks: {1}-->
+  <QuirksAmountDistribution_chance>{0} 个怪癖：{1}</QuirksAmountDistribution_chance>
+  <!--EN: Probability distribution of the amount of quirks assigned to a pawn.-->
+  <QuirksAmountDistribution_desc>分配给角色的怪癖数量的概率分布。</QuirksAmountDistribution_desc>
+  <!--EN: Amount-->
+  <QuirksAmountDistribution_labelX>数量</QuirksAmountDistribution_labelX>
+  <!--EN: Probability distribution of assigned quirks-->
+  <QuirksAmountDistribution_title>怪癖数量分布</QuirksAmountDistribution_title>
+  <!--EN: Optional quirks are disabled. Core quirks such as the ported traits remain active.\nYou can reenable quirks in the Settings.-->
+  <QuirksDisabledMessage>可选怪癖已禁用。从特性移植的核心怪癖仍然生效。\n你可以在设置中重新启用怪癖。</QuirksDisabledMessage>
+  <!--EN: pawn-->
+  <QuirksDummyPawn>角色</QuirksDummyPawn>
+  <!--EN: them-->
+  <QuirksDummyPawnObjective>他们</QuirksDummyPawnObjective>
+  <!--EN: their-->
+  <QuirksDummyPawnPossessive>他们的</QuirksDummyPawnPossessive>
+  <!--EN: they-->
+  <QuirksDummyPawnPronoun>他们</QuirksDummyPawnPronoun>
+  <!--EN: Quirks are RJW's own trait system, in order to not unnecessarily clutter vanilla RimWorld's traits. Quirks are assigned to pawns on generation and can be changed from the sexuality card.-->
+  <QuirksExplanation>怪癖是 RJW 独立的特性系统，用于避免不必要地占用原版环世界的特性栏位。角色在生成时会被分配怪癖，也可以在性取向卡片中进行修改。</QuirksExplanation>
   <!--EN: Enable animal pregnancies-->
   <RJWA_pregnancy>启用RJW动物怀孕</RJWA_pregnancy>
   <!--EN: Use RJW pregnancy for animal-animal pregnancies.-->
@@ -317,7 +433,7 @@
   <!--EN: Use RJW pregnancy for ovipositor egg pregnancies.-->
   <RJWI_pregnancy_desc>使用RJW虫蛋妊娠。</RJWI_pregnancy_desc>
   <!--EN: RimJobWorld-->
-  <RJWSettingsCategory>RJW</RJWSettingsCategory>
+  <RJWSettingsCategory>RimJobWorld</RJWSettingsCategory>
   <!--EN: Debug-->
   <RJWSettingsDebug>调试</RJWSettingsDebug>
   <!--EN: Only for developers ;)-->
@@ -350,6 +466,10 @@
   <RJWSettingsPregnancyTitle_General>常规</RJWSettingsPregnancyTitle_General>
   <!--EN: Inheritance-->
   <RJWSettingsPregnancyTitle_Inheritance>遗传</RJWSettingsPregnancyTitle_Inheritance>
+  <!--EN: Quirks-->
+  <RJWSettingsQuirks>怪癖</RJWSettingsQuirks>
+  <!--EN: General-->
+  <RJWSettingsQuirksTitle_General>常规</RJWSettingsQuirksTitle_General>
   <!--EN: has hidden matches-->
   <RJWSettingsSearchHasHiddenMatch>有隐藏匹配项</RJWSettingsSearchHasHiddenMatch>
   <!--EN: Contains matching options that are hidden because this section is disabled. Enable this section to show them.-->
@@ -426,6 +546,10 @@
   <RPG_hero_control_desc>玩家允许设置一名小人当做自己的分身并无条件直接控制。</RPG_hero_control_desc>
   <!--EN: Hero mode-->
   <RPG_hero_control_name>主角模式</RPG_hero_control_name>
+  <!--EN: Enable debug logs-->
+  <RQ_DebugLogs>启用调试日志</RQ_DebugLogs>
+  <!--EN: Logging debug messages specific to quirks-->
+  <RQ_DebugLogs_desc>记录与怪癖相关的调试信息。</RQ_DebugLogs_desc>
   <!--EN: Rape alert:-->
   <RapeAlert>强奸中警报：</RapeAlert>
   <!--EN: Always enabled-->
@@ -460,11 +584,11 @@
   <RapeAttemptAlertSilent>只显示通知</RapeAttemptAlertSilent>
   <!--EN: Animals' to-be-raped vulnerability (%)-->
   <Rapee_MinVulnerability_animals>允许动物被强奸的最低脆弱值（%）</Rapee_MinVulnerability_animals>
-  <!--EN: Animals with vulnerability higher than this will be raping targets for zoophiles. \nTo check 'vulnerability' status, go to 'view information about this object' &gt; stats.\n\nValid range: 0 - 300%-->
+  <!--EN: Animals with vulnerability higher than this will be raping targets for zoophiles. \nTo check 'vulnerability' status, go to 'view information about this object' &amp;gt; stats.\n\nValid range: 0 - 300%-->
   <Rapee_MinVulnerability_animals_desc>脆弱度高于此值的动物会遭到恋兽癖的强奸。脆弱度可以在信息-属性中查看。有效范围0%-300%。</Rapee_MinVulnerability_animals_desc>
   <!--EN: 'To-be raped' vulnerability (%)-->
   <Rapee_MinVulnerability_human>允许人类被强奸的最低脆弱值（%）</Rapee_MinVulnerability_human>
-  <!--EN: Human pawns with vulnerability higher than this will be raping targets. \nTo check 'vulnerability' status, go to 'view information about this object' &gt; stats.\n\nValid range: 0 - 300%-->
+  <!--EN: Human pawns with vulnerability higher than this will be raping targets. \nTo check 'vulnerability' status, go to 'view information about this object' &amp;gt; stats.\n\nValid range: 0 - 300%-->
   <Rapee_MinVulnerability_human_desc>当人们的脆弱值高于这个数值的时候，他们就会成为他人强奸的目标。脆弱度可以在信息-属性中查看。有效范围0%-300%。</Rapee_MinVulnerability_human_desc>
   <!--EN: Safer mechanoid implants*-->
   <SaferMechanoidImplanting>安全的机械植入物</SaferMechanoidImplanting>
@@ -504,7 +628,7 @@
   <SettingHookupsEnabled_desc>控制单身小人是否可以与其他单身小人进行滥交。</SettingHookupsEnabled_desc>
   <!--EN: Hookup minimum attractiveness-->
   <SettingMinimumAttractivenessToHookup>爬床的最小吸引力</SettingMinimumAttractivenessToHookup>
-  <!--EN: Controls how attractive (Rimworld) pawns to each other to consider a hookup.\n Default is 50%.\n Nymphomaniac &gt; 0.-->
+  <!--EN: Controls how attractive (Rimworld) pawns to each other to consider a hookup.\n Default is 50%.\n Nymphomaniac &amp;gt; 0.-->
   <SettingMinimumAttractivenessToHookup_desc>控制（原版）爬床前考虑对方的吸引力。默认值为50%。流莺&gt;0。</SettingMinimumAttractivenessToHookup_desc>
   <!--EN: Hookup minimum attraction-->
   <SettingMinimumFuckabilityToHookup>爬床的最小性能力</SettingMinimumFuckabilityToHookup>
@@ -512,7 +636,7 @@
   <SettingMinimumFuckabilityToHookup_desc>控制双方在考虑约炮/滥交时，彼此必须达到的最低性吸引力（RJW）。\n默认值为 10%</SettingMinimumFuckabilityToHookup_desc>
   <!--EN: Hookup minimum opinion-->
   <SettingMinimumRelationshipToHookup>爬床的最低限度的好感</SettingMinimumRelationshipToHookup>
-  <!--EN: Controls minimum pawns opinion for each other to consider a hookup.\n Default is 20.\n Nymphomaniac &gt; 0.-->
+  <!--EN: Controls minimum pawns opinion for each other to consider a hookup.\n Default is 20.\n Nymphomaniac &amp;gt; 0.-->
   <SettingMinimumRelationshipToHookup_desc>控制小人爬床前为彼此考虑最小的好感。默认值为20。流莺&gt;0。</SettingMinimumRelationshipToHookup_desc>
   <!--EN: Disable hookups during work hours-->
   <SettingNoHookupsDuringWorkHours>工作时间禁止爬床</SettingNoHookupsDuringWorkHours>
@@ -620,6 +744,10 @@
   <SexualitySpreadVanilla>[从原版导入]</SexualitySpreadVanilla>
   <!--EN: Vanilla-->
   <SexualitySpreadVanillaDropdown>原版</SexualitySpreadVanillaDropdown>
+  <!--EN: Still spawn pawns with disabled quirks-->
+  <SpawnDisabledQuirks>仍为新角色生成已禁用的怪癖</SpawnDisabledQuirks>
+  <!--EN: When off, quirks whose required settings are disabled are not assigned to newly generated pawns. When on, they can still spawn but will have no effect.-->
+  <SpawnDisabledQuirks_desc>关闭时，依赖已禁用设置的怪癖不会分配给新生成的角色。开启时，仍可能生成这些怪癖，但不会产生效果。</SpawnDisabledQuirks_desc>
   <!--EN: Stack RJW parts in pawn health tab \n(Label x count)-->
   <StackRjwParts_desc>将RJW部件堆叠显示在小人“健康”选项卡中。（部件名x计数）</StackRjwParts_desc>
   <!--EN: RJW parts stacking-->
@@ -682,7 +810,7 @@
   <double_penetration_desc>调节双洞齐飞（同时插入肛门与阴道）的频率。需要多根阴茎（如半阴茎）。注意，实际频率受可用部位等因素影响。\n有效范围：1–200\n默认：60</double_penetration_desc>
   <!--EN: Egg pregnancy duration modifier.-->
   <egg_pregnancy_duration>虫卵妊娠持续时间调整</egg_pregnancy_duration>
-  <!--EN: Bigger -&gt; Longer.-->
+  <!--EN: Bigger -&amp;gt; Longer.-->
   <egg_pregnancy_duration_desc>更大-&gt;更长。</egg_pregnancy_duration_desc>
   <!--EN: Egg size modifier-->
   <egg_pregnancy_eggs_size>虫卵大小调整</egg_pregnancy_eggs_size>
@@ -744,10 +872,6 @@
   <handjob>手交频率</handjob>
   <!--EN: Frequency of handjobs. Requires working hands. Note that this frequency is further adjusted by factors such as whoring, etc.\n\nValid range: 1 - 300\nDefault: 80-->
   <handjob_desc>调节手交频率。前提你得有手。注意，此频率受其他因素影响，如：揽客等。有效范围：1-200。默认：80。</handjob_desc>
-  <!--EN: 69-->
-  <sixtynine>69式频率</sixtynine>
-  <!--EN: Frequency of 69 (mutual oral). Requires both partners to have genitalia. Note that this frequency is further adjusted by factors such as whoring, rape, etc.\n\nValid range: 1 - 300\nDefault: 69-->
-  <sixtynine_desc>69式（互相口交）频率。需要双方都有生殖器。注意，实际频率还会受卖淫、强奸等因素影响。\n有效范围：1 – 300\n默认：69</sixtynine_desc>
   <!--EN: Legacy parts Adder-->
   <legacy_PartsAdder>旧版部件添加器</legacy_PartsAdder>
   <!--EN: Built-in parts distributor, it tries to guess what parts Vanilla and HAR races get based on their name, maybe still useful if you dont have support patches for races.-->
@@ -794,7 +918,7 @@
   <necrophilia_enabled_desc>允许小人亵渎尸体。仅对恋尸癖或心理变态的小人有效。</necrophilia_enabled_desc>
   <!--EN: Pregnancy duration modifier.-->
   <normal_pregnancy_duration>妊娠持续时间调整</normal_pregnancy_duration>
-  <!--EN: Bigger -&gt; Longer-->
+  <!--EN: Bigger -&amp;gt; Longer-->
   <normal_pregnancy_duration_desc>更大-&gt;更长。</normal_pregnancy_duration_desc>
   <!--EN: Allows to set designations on all colonists ignoring conditions.-->
   <override_RJW_designation_checks_desc>可以忽略限制对所有殖民者设置三按钮。\n\n作弊是小狗！</override_RJW_designation_checks_desc>
@@ -820,6 +944,10 @@
   <rape_enabled>启用强奸</rape_enabled>
   <!--EN: See what you like? Take it by force, you can make a hat out of it later.-->
   <rape_enabled_desc>看到喜欢的东西了？那就去拿，之后你可以用它做顶帽子。\n\n禁止该项使得人类强奸无法实现，有可能造成部分小人心情低落。</rape_enabled_desc>
+  <!--EN: Rape damages faction relations-->
+  <rape_goodwill>强奸损害派系关系</rape_goodwill>
+  <!--EN: Rape reduces relationship between the 2 involved factions by 40-->
+  <rape_goodwill_desc>强奸会使涉事双方派系之间的关系降低 40 点。</rape_goodwill_desc>
   <!--EN: Strip victims-->
   <rape_stripping>扒光受害者的衣服</rape_stripping>
   <!--EN: Strip rape victims (Non comfort rape - bestiality, enemies, etc. will strip victims)-->
@@ -844,6 +972,10 @@
   <sexneed_fix_desc>修正不正确的性需求阈值，但会显著减少性交和强奸的触发条件。</sexneed_fix_desc>
   <!--EN: Sex need fix-->
   <sexneed_fix_name>性需求修复</sexneed_fix_name>
+  <!--EN: 69-->
+  <sixtynine>69式频率</sixtynine>
+  <!--EN: Frequency of 69 (mutual oral). Requires both partners to have genitalia. Note that this frequency is further adjusted by factors such as whoring, rape, etc.\n\nValid range: 1 - 300\nDefault: 69-->
+  <sixtynine_desc>69式（互相口交）频率。需要双方都有生殖器。注意，实际频率还会受卖淫、强奸等因素影响。\n有效范围：1 – 300\n默认：69</sixtynine_desc>
   <!--EN: Animal on animal volume modifier-->
   <sounds_animal_on_animal_volume>兽交音量</sounds_animal_on_animal_volume>
   <!--EN: Additional volume modifier for Animal on animal sex-->
@@ -880,136 +1012,4 @@
   <wild_mating_enabled>启用野生动物交配</wild_mating_enabled>
   <!--EN: Allows wild (non-colony) animals to mate with each other if animal-on-animal mating is enabled.\nDoes not affect designated interspecies sex between animals.-->
   <wild_mating_enabled_desc>如果启用了动物间交配，允许野生（非殖民地）动物之间进行交配。\n不影响指定的动物间跨物种性行为。</wild_mating_enabled_desc>
-  <!--EN: Rape damages faction relations-->
-  <rape_goodwill>强奸损害派系关系</rape_goodwill>
-  <!--EN: Rape reduces relationship between the 2 involved factions by 40-->
-  <rape_goodwill_desc>强奸会使涉事双方派系之间的关系降低 40 点。</rape_goodwill_desc>
-  <!--EN: Quirks-->
-  <RJWSettingsQuirks>怪癖</RJWSettingsQuirks>
-  <!--EN: General-->
-  <RJWSettingsQuirksTitle_General>常规</RJWSettingsQuirksTitle_General>
-  <!--EN: Optional quirks are disabled. Core quirks such as the ported traits remain active.\nYou can reenable quirks in the Settings.-->
-  <QuirksDisabledMessage>可选怪癖已禁用。从特性移植的核心怪癖仍然生效。\n你可以在设置中重新启用怪癖。</QuirksDisabledMessage>
-  <!--EN: Quirks are RJW's own trait system, in order to not unnecessarily clutter vanilla RimWorld's traits. Quirks are assigned to pawns on generation and can be changed from the sexuality card.-->
-  <QuirksExplanation>怪癖是 RJW 独立的特性系统，用于避免不必要地占用原版环世界的特性栏位。角色在生成时会被分配怪癖，也可以在性取向卡片中进行修改。</QuirksExplanation>
-  <!--EN: Enable Quirks-->
-  <EnableQuirks>启用怪癖</EnableQuirks>
-  <!--EN: When disabled, optional quirks are still tracked for pawns but their effects are not applied. Core quirks such as Rapist, Necrophiliac, Zoophile and Nymphomaniac remain active.-->
-  <EnableQuirks_desc>禁用后，角色仍会记录可选怪癖，但不会生效。强奸犯、恋尸癖、恋兽癖和性爱成瘾等核心怪癖仍然生效。</EnableQuirks_desc>
-  <!--EN: Still spawn pawns with disabled quirks-->
-  <SpawnDisabledQuirks>仍为新角色生成已禁用的怪癖</SpawnDisabledQuirks>
-  <!--EN: When off, quirks whose required settings are disabled are not assigned to newly generated pawns. When on, they can still spawn but will have no effect.-->
-  <SpawnDisabledQuirks_desc>关闭时，依赖已禁用设置的怪癖不会分配给新生成的角色。开启时，仍可能生成这些怪癖，但不会产生效果。</SpawnDisabledQuirks_desc>
-  <!--EN: Max quirks: {0}-->
-  <MaxQuirks>最多怪癖：{0}</MaxQuirks>
-  <!--EN: Max quirks pawn can get when created.-->
-  <MaxQuirks_desc>角色创建时最多可获得的怪癖数量。</MaxQuirks_desc>
-  <!--EN: Probability for animals: {0} %-->
-  <AnimalQuirksProbability>动物出现怪癖的概率：{0} %</AnimalQuirksProbability>
-  <!--EN: How likely it is for an animal to appear with a quirk-->
-  <AnimalQuirksProbability_desc>动物生成时带有怪癖的可能性。</AnimalQuirksProbability_desc>
-  <!--EN: Quirk commonality: {0} %-->
-  <QuirkCommonalityScale>怪癖常见度：{0} %</QuirkCommonalityScale>
-  <!--EN: Multiplier for every quirk's chance to be eligible on a newly generated pawn. 100% uses the commonality values defined by the quirks.-->
-  <QuirkCommonalityScale_desc>每个怪癖在新生成角色身上满足条件的几率倍率。100% 表示使用怪癖自身定义的常见度。</QuirkCommonalityScale_desc>
-  <!--EN: Enable debug logs-->
-  <RQ_DebugLogs>启用调试日志</RQ_DebugLogs>
-  <!--EN: Logging debug messages specific to quirks-->
-  <RQ_DebugLogs_desc>记录与怪癖相关的调试信息。</RQ_DebugLogs_desc>
-  <!--EN: Probability distribution of assigned quirks-->
-  <QuirksAmountDistribution_title>怪癖数量分布</QuirksAmountDistribution_title>
-  <!--EN: Amount-->
-  <QuirksAmountDistribution_labelX>数量</QuirksAmountDistribution_labelX>
-  <!--EN: {0} quirks: {1}-->
-  <QuirksAmountDistribution_chance>{0} 个怪癖：{1}</QuirksAmountDistribution_chance>
-  <!--EN: Quirk amount distribution-->
-  <QuirksAmountDistribution>怪癖数量分布</QuirksAmountDistribution>
-  <!--EN: Probability distribution of the amount of quirks assigned to a pawn.-->
-  <QuirksAmountDistribution_desc>分配给角色的怪癖数量的概率分布。</QuirksAmountDistribution_desc>
-  <!--EN: Step-->
-  <QuirksAmountDistribution_Step>阶梯衰减</QuirksAmountDistribution_Step>
-  <!--EN: The chance of an additional quirk decays with each additional quirk.-->
-  <QuirksAmountDistribution_Step_desc>每增加一个怪癖，获得下一个怪癖的几率都会按比例衰减。</QuirksAmountDistribution_Step_desc>
-  <!--EN: Quirk decay-->
-  <QuirksAmountDistribution_Step_decay>怪癖衰减系数</QuirksAmountDistribution_Step_decay>
-  <!--EN: The chance that a pawn gets at least one more quirk decays by this factor per additional quirk.-->
-  <QuirksAmountDistribution_Step_decay_desc>每多获得一个怪癖，角色继续获得更多怪癖的概率将乘以此系数。</QuirksAmountDistribution_Step_decay_desc>
-  <!--EN: Uniform-->
-  <QuirksAmountDistribution_Uniform>均匀分布</QuirksAmountDistribution_Uniform>
-  <!--EN: The amount of quirks is spread evenly across the allowed range.-->
-  <QuirksAmountDistribution_Uniform_desc>怪癖数量在允许范围内均匀分布。</QuirksAmountDistribution_Uniform_desc>
-  <!--EN: Min quirks-->
-  <QuirksAmountDistribution_Uniform_min>最少怪癖</QuirksAmountDistribution_Uniform_min>
-  <!--EN: The lowest amount of quirks a pawn can get.-->
-  <QuirksAmountDistribution_Uniform_min_desc>角色可获得的最少怪癖数量。</QuirksAmountDistribution_Uniform_min_desc>
-  <!--EN: Exponential-->
-  <QuirksAmountDistribution_Exponential>指数分布</QuirksAmountDistribution_Exponential>
-  <!--EN: The chance of an additional quirk decays exponentially.-->
-  <QuirksAmountDistribution_Exponential_desc>获得额外怪癖的几率呈指数级衰减。</QuirksAmountDistribution_Exponential_desc>
-  <!--EN: Expected quirks-->
-  <QuirksAmountDistribution_Exponential_mean>期望怪癖数</QuirksAmountDistribution_Exponential_mean>
-  <!--EN: The average amount of quirks a pawn gets.-->
-  <QuirksAmountDistribution_Exponential_mean_desc>角色平均获得的怪癖数量。</QuirksAmountDistribution_Exponential_mean_desc>
-  <!--EN: Normal-->
-  <QuirksAmountDistribution_Normal>正态分布</QuirksAmountDistribution_Normal>
-  <!--EN: The amount of quirks follows a normal distribution.-->
-  <QuirksAmountDistribution_Normal_desc>怪癖数量服从正态分布。</QuirksAmountDistribution_Normal_desc>
-  <!--EN: Mean quirks-->
-  <QuirksAmountDistribution_Normal_mean>平均怪癖数</QuirksAmountDistribution_Normal_mean>
-  <!--EN: The mean amount of quirks.-->
-  <QuirksAmountDistribution_Normal_mean_desc>怪癖数量的平均值。</QuirksAmountDistribution_Normal_mean_desc>
-  <!--EN: Standard deviation-->
-  <QuirksAmountDistribution_Normal_stddev>标准差</QuirksAmountDistribution_Normal_stddev>
-  <!--EN: The standard deviation of the amount of quirks.-->
-  <QuirksAmountDistribution_Normal_stddev_desc>怪癖数量的标准差。</QuirksAmountDistribution_Normal_stddev_desc>
-  <!--EN: Centered normal-->
-  <QuirksAmountDistribution_CenteredNormal>居中正态分布</QuirksAmountDistribution_CenteredNormal>
-  <!--EN: Normal distribution centered on half of Max quirks. Only the standard deviation is configurable.-->
-  <QuirksAmountDistribution_CenteredNormal_desc>以最多怪癖数量的一半为中心的正态分布，仅可配置标准差。</QuirksAmountDistribution_CenteredNormal_desc>
-  <!--EN: Standard deviation-->
-  <QuirksAmountDistribution_CenteredNormal_stddev>标准差</QuirksAmountDistribution_CenteredNormal_stddev>
-  <!--EN: The standard deviation of the amount of quirks around the midpoint of Max quirks.-->
-  <QuirksAmountDistribution_CenteredNormal_stddev_desc>怪癖数量围绕最大怪癖数中值的标准差。</QuirksAmountDistribution_CenteredNormal_stddev_desc>
-  <!--EN: Reset to defaults-->
-  <QuirksAmountDistribution_Reset>重置为默认值</QuirksAmountDistribution_Reset>
-  <!--EN: Restores the quirk amount distribution and all of its parameters to their default values.-->
-  <QuirksAmountDistribution_Reset_desc>将怪癖数量分布及其所有参数恢复为默认值。</QuirksAmountDistribution_Reset_desc>
-  <!--EN: All loaded Quirks-->
-  <AllLoadedQuirks>所有已加载的怪癖</AllLoadedQuirks>
-  <!--EN: Likelihood of appearing-->
-  <QuirkLikelihoodTitle>出现概率</QuirkLikelihoodTitle>
-  <!--EN: Male: {0} base × {1} global scale × {2} spawn gate = {3}-->
-  <QuirkLikelihoodMale>男性：{0} 基础 × {1} 全局倍率 × {2} 生成门槛 = {3}</QuirkLikelihoodMale>
-  <!--EN: Female: {0} base × {1} global scale × {2} spawn gate = {3}-->
-  <QuirkLikelihoodFemale>女性：{0} 基础 × {1} 全局倍率 × {2} 生成门槛 = {3}</QuirkLikelihoodFemale>
-  <!--EN: Average per pawn: ({0} + {1}) / 2 = {2}-->
-  <QuirkLikelihoodAverage>每名角色平均：({0} + {1}) / 2 = {2}</QuirkLikelihoodAverage>
-  <!--EN: Selection weight: {0} male / {1} female-->
-  <QuirkLikelihoodWeight>抽取权重：男性 {0} / 女性 {1}</QuirkLikelihoodWeight>
-  <!--EN: Setting checks: {0}-->
-  <QuirkLikelihoodSettingChecks>设置检查：{0}</QuirkLikelihoodSettingChecks>
-  <!--EN: Disabled quirks are still spawned, but will have no effect.-->
-  <QuirkLikelihoodSpawnDisabledOn>已禁用的怪癖仍会生成，但不会生效。</QuirkLikelihoodSpawnDisabledOn>
-  <!--EN: Disabled quirks are not spawned, so the effective chance is 0%.-->
-  <QuirkLikelihoodSpawnDisabledOff>已禁用的怪癖不会生成，因此实际概率为 0%。</QuirkLikelihoodSpawnDisabledOff>
-  <!--EN: Each quirk rolls independently. Requirements and incompatible traits can reduce this to 0; eligible quirks still compete for Max Quirks slots.-->
-  <QuirkLikelihoodNote>每个怪癖都会独立判定。前置条件和互斥特性可能将其降至 0；符合条件的怪癖仍需竞争最多怪癖数量槽位。</QuirkLikelihoodNote>
-  <!--EN: Will have no effect due to your current settings-->
-  <QuirkDisabledBySettings>受当前设置影响，此怪癖不会生效</QuirkDisabledBySettings>
-  <!--EN: pawn-->
-  <QuirksDummyPawn>角色</QuirksDummyPawn>
-  <!--EN: they-->
-  <QuirksDummyPawnPronoun>他们</QuirksDummyPawnPronoun>
-  <!--EN: their-->
-  <QuirksDummyPawnPossessive>他们的</QuirksDummyPawnPossessive>
-  <!--EN: them-->
-  <QuirksDummyPawnObjective>他们</QuirksDummyPawnObjective>
-  <!--EN: Debug log sex decision-->
-  <DebugSexDecision>记录性决策调试日志</DebugSexDecision>
-  <!--EN: Verbose trace for the unified sex-decision pipeline: option enumeration, scoring, and the chosen option. Very spammy — for developers only.-->
-  <DebugSexDecision_desc>详细追踪统一性决策流程：选项枚举、评分及最终选择。日志量极大——仅供开发者使用。</DebugSexDecision_desc>
-  <!--EN: Debug log performance-->
-  <DebugPerformance>记录性能调试日志</DebugPerformance>
-  <!--EN: Logs interaction capability cache hits and misses. Useful for diagnosing cache effectiveness during partner selection.-->
-  <DebugPerformance_desc>记录互动能力缓存的命中与未命中情况，用于诊断选择伴侣时的缓存效率。</DebugPerformance_desc>
 </LanguageData>

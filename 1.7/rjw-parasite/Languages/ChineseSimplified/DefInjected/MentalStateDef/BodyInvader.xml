@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Driven: Body invader-->
+  <BodyInvader.baseInspectLine>驱动：躯体入侵者</BodyInvader.baseInspectLine>
+  <!--EN: {0} is hunting for a body to invade!-->
+  <BodyInvader.beginLetter>{0} 正在寻找可入侵的身体！</BodyInvader.beginLetter>
+  <!--EN: body invader-->
+  <BodyInvader.label>躯体入侵者</BodyInvader.label>
+  <!--EN: {0} is no longer trying to invade bodies.-->
+  <BodyInvader.recoveryMessage>{0} 不再试图入侵身体。</BodyInvader.recoveryMessage>
+</LanguageData>

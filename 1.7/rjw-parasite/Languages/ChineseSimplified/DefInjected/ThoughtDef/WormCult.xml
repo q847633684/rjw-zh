@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The slug is part of my mind for good. We are one.-->
+  <SlugCommune_Holy.stages.0.description>The slug is part of my mind for good. We are one.</SlugCommune_Holy.stages.0.description>
+  <!--EN: the slug and I-->
+  <SlugCommune_Holy.stages.0.label>the slug and I</SlugCommune_Holy.stages.0.label>
+  <!--EN: The slug and the worms and I are one body. This is what we were meant to be.-->
+  <SlugCommune_Holy.stages.1.description>The slug and the worms and I are one body. This is what we were meant to be.</SlugCommune_Holy.stages.1.description>
+  <!--EN: the slug, the worms and I-->
+  <SlugCommune_Holy.stages.1.label>the slug, the worms and I</SlugCommune_Holy.stages.1.label>
+  <!--EN: has a slug-->
+  <SlugCommune_Holy_Social.stages.0.label>has a slug</SlugCommune_Holy_Social.stages.0.label>
+  <!--EN: slug and worms in harmony-->
+  <SlugCommune_Holy_Social.stages.1.label>slug and worms in harmony</SlugCommune_Holy_Social.stages.1.label>
+  <!--EN: I ate to feed the worms. It is what I am for.-->
+  <WormFed_Sacred.stages.0.description>I ate to feed the worms. It is what I am for.</WormFed_Sacred.stages.0.description>
+  <!--EN: fed the worms-->
+  <WormFed_Sacred.stages.0.label>fed the worms</WormFed_Sacred.stages.0.label>
+  <!--EN: Someone spread the worms to a new host. It was the right thing to do.-->
+  <WormForcing_Holy_Know.stages.0.description>Someone spread the worms to a new host. It was the right thing to do.</WormForcing_Holy_Know.stages.0.description>
+  <!--EN: spread the worms-->
+  <WormForcing_Holy_Know.stages.0.label>spread the worms</WormForcing_Holy_Know.stages.0.label>
+  <!--EN: I spread the worms to someone new. It was my duty and my joy.-->
+  <WormForcing_Holy_Self.stages.0.description>I spread the worms to someone new. It was my duty and my joy.</WormForcing_Holy_Self.stages.0.description>
+  <!--EN: spread the worms-->
+  <WormForcing_Holy_Self.stages.0.label>spread the worms</WormForcing_Holy_Self.stages.0.label>
+  <!--EN: Someone forced worms on another person. It was a terrible sin.-->
+  <WormForcing_Sacrilege_Know.stages.0.description>Someone forced worms on another person. It was a terrible sin.</WormForcing_Sacrilege_Know.stages.0.description>
+  <!--EN: forced worms on someone-->
+  <WormForcing_Sacrilege_Know.stages.0.label>forced worms on someone</WormForcing_Sacrilege_Know.stages.0.label>
+  <!--EN: I forced worms on someone. I will never forgive myself.-->
+  <WormForcing_Sacrilege_Self.stages.0.description>I forced worms on someone. I will never forgive myself.</WormForcing_Sacrilege_Self.stages.0.description>
+  <!--EN: forced worms on someone-->
+  <WormForcing_Sacrilege_Self.stages.0.label>forced worms on someone</WormForcing_Sacrilege_Self.stages.0.label>
+  <!--EN: worms in me-->
+  <WormHostSocial_Abhorrent.stages.0.label>worms in me</WormHostSocial_Abhorrent.stages.0.label>
+  <!--EN: worms in the core-->
+  <WormHostSocial_Abhorrent.stages.1.label>worms in the core</WormHostSocial_Abhorrent.stages.1.label>
+  <!--EN: a seedbed-->
+  <WormHostSocial_Abhorrent.stages.2.label>a seedbed</WormHostSocial_Abhorrent.stages.2.label>
+  <!--EN: worms in me-->
+  <WormHostSocial_Disapproved.stages.0.label>worms in me</WormHostSocial_Disapproved.stages.0.label>
+  <!--EN: worms in the core-->
+  <WormHostSocial_Disapproved.stages.1.label>worms in the core</WormHostSocial_Disapproved.stages.1.label>
+  <!--EN: a seedbed-->
+  <WormHostSocial_Disapproved.stages.2.label>a seedbed</WormHostSocial_Disapproved.stages.2.label>
+  <!--EN: worms in me-->
+  <WormHostSocial_Holy.stages.0.label>worms in me</WormHostSocial_Holy.stages.0.label>
+  <!--EN: worms in the core-->
+  <WormHostSocial_Holy.stages.1.label>worms in the core</WormHostSocial_Holy.stages.1.label>
+  <!--EN: a seedbed-->
+  <WormHostSocial_Holy.stages.2.label>a seedbed</WormHostSocial_Holy.stages.2.label>
+  <!--EN: worms in me-->
+  <WormHostSocial_Welcomed.stages.0.label>worms in me</WormHostSocial_Welcomed.stages.0.label>
+  <!--EN: worms in the core-->
+  <WormHostSocial_Welcomed.stages.1.label>worms in the core</WormHostSocial_Welcomed.stages.1.label>
+  <!--EN: a seedbed-->
+  <WormHostSocial_Welcomed.stages.2.label>a seedbed</WormHostSocial_Welcomed.stages.2.label>
+  <!--EN: I have worms in me. It is an abomination.-->
+  <WormHost_Abhorrent.stages.0.description>I have worms in me. It is an abomination.</WormHost_Abhorrent.stages.0.description>
+  <!--EN: worms in me-->
+  <WormHost_Abhorrent.stages.0.label>worms in me</WormHost_Abhorrent.stages.0.label>
+  <!--EN: The worms are in my core. I cannot bear it.-->
+  <WormHost_Abhorrent.stages.1.description>The worms are in my core. I cannot bear it.</WormHost_Abhorrent.stages.1.description>
+  <!--EN: worms in the core-->
+  <WormHost_Abhorrent.stages.1.label>worms in the core</WormHost_Abhorrent.stages.1.label>
+  <!--EN: I am a seedbed. There is nothing left of me but an abomination.-->
+  <WormHost_Abhorrent.stages.2.description>I am a seedbed. There is nothing left of me but an abomination.</WormHost_Abhorrent.stages.2.description>
+  <!--EN: a seedbed-->
+  <WormHost_Abhorrent.stages.2.label>a seedbed</WormHost_Abhorrent.stages.2.label>
+  <!--EN: I have worms in me. It is shameful.-->
+  <WormHost_Disapproved.stages.0.description>I have worms in me. It is shameful.</WormHost_Disapproved.stages.0.description>
+  <!--EN: worms in me-->
+  <WormHost_Disapproved.stages.0.label>worms in me</WormHost_Disapproved.stages.0.label>
+  <!--EN: The worms are in my core. I am ashamed.-->
+  <WormHost_Disapproved.stages.1.description>The worms are in my core. I am ashamed.</WormHost_Disapproved.stages.1.description>
+  <!--EN: worms in the core-->
+  <WormHost_Disapproved.stages.1.label>worms in the core</WormHost_Disapproved.stages.1.label>
+  <!--EN: I am a seedbed, a husk. I am so ashamed.-->
+  <WormHost_Disapproved.stages.2.description>I am a seedbed, a husk. I am so ashamed.</WormHost_Disapproved.stages.2.description>
+  <!--EN: a seedbed-->
+  <WormHost_Disapproved.stages.2.label>a seedbed</WormHost_Disapproved.stages.2.label>
+  <!--EN: The worms are in me. I am blessed.-->
+  <WormHost_Holy.stages.0.description>The worms are in me. I am blessed.</WormHost_Holy.stages.0.description>
+  <!--EN: worms in me-->
+  <WormHost_Holy.stages.0.label>worms in me</WormHost_Holy.stages.0.label>
+  <!--EN: The worms have spread to my core. I am close to what I was meant to be.-->
+  <WormHost_Holy.stages.1.description>The worms have spread to my core. I am close to what I was meant to be.</WormHost_Holy.stages.1.description>
+  <!--EN: worms in the core-->
+  <WormHost_Holy.stages.1.label>worms in the core</WormHost_Holy.stages.1.label>
+  <!--EN: I am a seedbed. The worms have all of me, and I could not be happier.-->
+  <WormHost_Holy.stages.2.description>I am a seedbed. The worms have all of me, and I could not be happier.</WormHost_Holy.stages.2.description>
+  <!--EN: a seedbed-->
+  <WormHost_Holy.stages.2.label>a seedbed</WormHost_Holy.stages.2.label>
+  <!--EN: I have worms in me. It is fine.-->
+  <WormHost_Welcomed.stages.0.description>I have worms in me. It is fine.</WormHost_Welcomed.stages.0.description>
+  <!--EN: worms in me-->
+  <WormHost_Welcomed.stages.0.label>worms in me</WormHost_Welcomed.stages.0.label>
+  <!--EN: The worms are in my core. It is fine, I think.-->
+  <WormHost_Welcomed.stages.1.description>The worms are in my core. It is fine, I think.</WormHost_Welcomed.stages.1.description>
+  <!--EN: worms in the core-->
+  <WormHost_Welcomed.stages.1.label>worms in the core</WormHost_Welcomed.stages.1.label>
+  <!--EN: I am a seedbed. It is not so bad.-->
+  <WormHost_Welcomed.stages.2.description>I am a seedbed. It is not so bad.</WormHost_Welcomed.stages.2.description>
+  <!--EN: a seedbed-->
+  <WormHost_Welcomed.stages.2.label>a seedbed</WormHost_Welcomed.stages.2.label>
+  <!--EN: I have no worms in me yet. I long to be a host.-->
+  <WormNoHost_Holy.stages.0.description>I have no worms in me yet. I long to be a host.</WormNoHost_Holy.stages.0.description>
+  <!--EN: no worms yet-->
+  <WormNoHost_Holy.stages.0.label>no worms yet</WormNoHost_Holy.stages.0.label>
+  <!--EN: One of us was torn from the worms. It should never have been done.-->
+  <WormResurrected_Know.stages.0.description>One of us was torn from the worms. It should never have been done.</WormResurrected_Know.stages.0.description>
+  <!--EN: torn from the worms-->
+  <WormResurrected_Know.stages.0.label>torn from the worms</WormResurrected_Know.stages.0.label>
+  <!--EN: I was torn from the worms. I have never been so empty.-->
+  <WormResurrected_Self.stages.0.description>I was torn from the worms. I have never been so empty.</WormResurrected_Self.stages.0.description>
+  <!--EN: torn from the worms-->
+  <WormResurrected_Self.stages.0.label>torn from the worms</WormResurrected_Self.stages.0.label>
+  <!--EN: blessed with worms-->
+  <WormSexSpread_Sacrament_Know.stages.0.label>blessed with worms</WormSexSpread_Sacrament_Know.stages.0.label>
+  <!--EN: I caught the worms in the act. It was the best thing that ever happened to me.-->
+  <WormSexSpread_Sacrament_Self.stages.0.description>I caught the worms in the act. It was the best thing that ever happened to me.</WormSexSpread_Sacrament_Self.stages.0.description>
+  <!--EN: blessed with worms-->
+  <WormSexSpread_Sacrament_Self.stages.0.label>blessed with worms</WormSexSpread_Sacrament_Self.stages.0.label>
+  <!--EN: caught worms from a lover-->
+  <WormSexSpread_Shameful_Know.stages.0.label>caught worms from a lover</WormSexSpread_Shameful_Know.stages.0.label>
+  <!--EN: I caught worms from a lover. I am so ashamed.-->
+  <WormSexSpread_Shameful_Self.stages.0.description>I caught worms from a lover. I am so ashamed.</WormSexSpread_Shameful_Self.stages.0.description>
+  <!--EN: caught worms from a lover-->
+  <WormSexSpread_Shameful_Self.stages.0.label>caught worms from a lover</WormSexSpread_Shameful_Self.stages.0.label>
+  <!--EN: They talked about the worms. It is good to hear.-->
+  <WormTalk_Beloved_Know.stages.0.description>They talked about the worms. It is good to hear.</WormTalk_Beloved_Know.stages.0.description>
+  <!--EN: talked of worms-->
+  <WormTalk_Beloved_Know.stages.0.label>talked of worms</WormTalk_Beloved_Know.stages.0.label>
+  <!--EN: I talked about the worms. It is the only thing worth talking about.-->
+  <WormTalk_Beloved_Self.stages.0.description>I talked about the worms. It is the only thing worth talking about.</WormTalk_Beloved_Self.stages.0.description>
+  <!--EN: talked of worms-->
+  <WormTalk_Beloved_Self.stages.0.label>talked of worms</WormTalk_Beloved_Self.stages.0.label>
+  <!--EN: treated the worms-->
+  <WormTreated_Know.stages.0.label>treated the worms</WormTreated_Know.stages.0.label>
+  <!--EN: I took worms out of someone. It was a sin, and I did it.-->
+  <WormTreated_Self.stages.0.description>I took worms out of someone. It was a sin, and I did it.</WormTreated_Self.stages.0.description>
+  <!--EN: treated the worms-->
+  <WormTreated_Self.stages.0.label>treated the worms</WormTreated_Self.stages.0.label>
+</LanguageData>

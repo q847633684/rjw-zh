@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A huge second stomach where the jelly of a broodmother queen is kept until it is full. It makes the body use food a good deal better than a plain hive queen's. The stomach takes only a quarter of the damage it is dealt.-->
+  <BroodmotherQueenCrop.description>A huge second stomach where the jelly of a broodmother queen is kept until it is full. It makes the body use food a good deal better than a plain hive queen's. The stomach takes only a quarter of the damage it is dealt.</BroodmotherQueenCrop.description>
+  <!--EN: broodmother crop-->
+  <BroodmotherQueenCrop.label>broodmother crop</BroodmotherQueenCrop.label>
+  <!--EN: a broodmother crop-->
+  <BroodmotherQueenCrop.labelNoun>a broodmother crop</BroodmotherQueenCrop.labelNoun>
+  <!--EN: Micro-->
+  <BroodmotherQueenCrop.stages.0.label>Micro</BroodmotherQueenCrop.stages.0.label>
+  <!--EN: Tiny-->
+  <BroodmotherQueenCrop.stages.1.label>Tiny</BroodmotherQueenCrop.stages.1.label>
+  <!--EN: Average-->
+  <BroodmotherQueenCrop.stages.2.label>Average</BroodmotherQueenCrop.stages.2.label>
+  <!--EN: Large-->
+  <BroodmotherQueenCrop.stages.3.label>Large</BroodmotherQueenCrop.stages.3.label>
+  <!--EN: Huge-->
+  <BroodmotherQueenCrop.stages.4.label>Huge</BroodmotherQueenCrop.stages.4.label>
+  <!--EN: Ginormous-->
+  <BroodmotherQueenCrop.stages.5.label>Ginormous</BroodmotherQueenCrop.stages.5.label>
+  <!--EN: Swollen glands in the jaw of a broodmother queen that make insect jelly. The bigger they are, the more jelly they make, and making it costs nutrition. The jaw takes only a quarter of the damage it is dealt.-->
+  <BroodmotherQueenJellyGlands.description>Swollen glands in the jaw of a broodmother queen that make insect jelly. The bigger they are, the more jelly they make, and making it costs nutrition. The jaw takes only a quarter of the damage it is dealt.</BroodmotherQueenJellyGlands.description>
+  <!--EN: broodmother royal jelly glands-->
+  <BroodmotherQueenJellyGlands.label>broodmother royal jelly glands</BroodmotherQueenJellyGlands.label>
+  <!--EN: a set of broodmother royal jelly glands-->
+  <BroodmotherQueenJellyGlands.labelNoun>a set of broodmother royal jelly glands</BroodmotherQueenJellyGlands.labelNoun>
+  <!--EN: Micro-->
+  <BroodmotherQueenJellyGlands.stages.0.label>Micro</BroodmotherQueenJellyGlands.stages.0.label>
+  <!--EN: Tiny-->
+  <BroodmotherQueenJellyGlands.stages.1.label>Tiny</BroodmotherQueenJellyGlands.stages.1.label>
+  <!--EN: Average-->
+  <BroodmotherQueenJellyGlands.stages.2.label>Average</BroodmotherQueenJellyGlands.stages.2.label>
+  <!--EN: Large-->
+  <BroodmotherQueenJellyGlands.stages.3.label>Large</BroodmotherQueenJellyGlands.stages.3.label>
+  <!--EN: Huge-->
+  <BroodmotherQueenJellyGlands.stages.4.label>Huge</BroodmotherQueenJellyGlands.stages.4.label>
+  <!--EN: Ginormous-->
+  <BroodmotherQueenJellyGlands.stages.5.label>Ginormous</BroodmotherQueenJellyGlands.stages.5.label>
+  <!--EN: A second stomach where the jelly of a hive queen is kept until it is full. Having two stomachs makes the body use food better. The stomach takes only a third of the damage it is dealt.-->
+  <HiveQueenCrop.description>A second stomach where the jelly of a hive queen is kept until it is full. Having two stomachs makes the body use food better. The stomach takes only a third of the damage it is dealt.</HiveQueenCrop.description>
+  <!--EN: crop-->
+  <HiveQueenCrop.label>crop</HiveQueenCrop.label>
+  <!--EN: a crop-->
+  <HiveQueenCrop.labelNoun>a crop</HiveQueenCrop.labelNoun>
+  <!--EN: Micro-->
+  <HiveQueenCrop.stages.0.label>Micro</HiveQueenCrop.stages.0.label>
+  <!--EN: Tiny-->
+  <HiveQueenCrop.stages.1.label>Tiny</HiveQueenCrop.stages.1.label>
+  <!--EN: Average-->
+  <HiveQueenCrop.stages.2.label>Average</HiveQueenCrop.stages.2.label>
+  <!--EN: Large-->
+  <HiveQueenCrop.stages.3.label>Large</HiveQueenCrop.stages.3.label>
+  <!--EN: Huge-->
+  <HiveQueenCrop.stages.4.label>Huge</HiveQueenCrop.stages.4.label>
+  <!--EN: Ginormous-->
+  <HiveQueenCrop.stages.5.label>Ginormous</HiveQueenCrop.stages.5.label>
+  <!--EN: Glands in the jaw of a hive queen that make insect jelly. The bigger they are, the more jelly they make, and making it costs nutrition. The jaw takes only a third of the damage it is dealt.-->
+  <HiveQueenJellyGlands.description>Glands in the jaw of a hive queen that make insect jelly. The bigger they are, the more jelly they make, and making it costs nutrition. The jaw takes only a third of the damage it is dealt.</HiveQueenJellyGlands.description>
+  <!--EN: royal jelly glands-->
+  <HiveQueenJellyGlands.label>royal jelly glands</HiveQueenJellyGlands.label>
+  <!--EN: a set of royal jelly glands-->
+  <HiveQueenJellyGlands.labelNoun>a set of royal jelly glands</HiveQueenJellyGlands.labelNoun>
+  <!--EN: Micro-->
+  <HiveQueenJellyGlands.stages.0.label>Micro</HiveQueenJellyGlands.stages.0.label>
+  <!--EN: Tiny-->
+  <HiveQueenJellyGlands.stages.1.label>Tiny</HiveQueenJellyGlands.stages.1.label>
+  <!--EN: Average-->
+  <HiveQueenJellyGlands.stages.2.label>Average</HiveQueenJellyGlands.stages.2.label>
+  <!--EN: Large-->
+  <HiveQueenJellyGlands.stages.3.label>Large</HiveQueenJellyGlands.stages.3.label>
+  <!--EN: Huge-->
+  <HiveQueenJellyGlands.stages.4.label>Huge</HiveQueenJellyGlands.stages.4.label>
+  <!--EN: Ginormous-->
+  <HiveQueenJellyGlands.stages.5.label>Ginormous</HiveQueenJellyGlands.stages.5.label>
+</LanguageData>

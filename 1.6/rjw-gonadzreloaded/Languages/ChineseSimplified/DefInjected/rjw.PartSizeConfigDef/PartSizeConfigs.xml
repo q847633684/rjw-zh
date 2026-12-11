@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!--EN: standard ovary size config-->
-  <DefaultOvarySizes.label>标准卵巢尺寸配置</DefaultOvarySizes.label>
-  <!--EN: standard testicle size config-->
-  <DefaultTesticleSizes.label>标准睾丸尺寸配置</DefaultTesticleSizes.label>
-  <!--EN: internal testicle size config-->
-  <InternalTesticleSizes.label>体内睾丸尺寸配置</InternalTesticleSizes.label>
-</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Castration leaves the neutered state-->
+  <gonadz_allow_neutering>阉割会留下绝育状态</gonadz_allow_neutering>
+  <!--EN: When a pawn loses its gonads (surgery, elastration, damage) it gets the neutered / castrated hediff, with its mood, fertility, sex drive and slave suppression effects. When off (the default), losing the gonads leaves no such hediff and the pawn carries on as before: RJW's own sterilization surgery and the organs themselves decide who is fertile. Hediffs that pawns already have are left as they are. Old: this is not being worked on and may stop working.-->
+  <gonadz_allow_neutering_desc>小人失去性腺（手术、去势带、伤害）时会获得绝育/阉割健康状态，含心情、生育力、性欲与奴隶压制等效果。关闭时（默认），失去性腺不会产生该状态，小人照旧：由 RJW 绝育手术与器官本身决定谁可生育。小人已有的健康状态不受影响。已弃用：不再维护，可能失效。</gonadz_allow_neutering_desc>
+  <!--EN: Old options-->
+  <gonadz_cat_old>旧选项</gonadz_cat_old>
+  <!--EN: Options for things that are mostly not supported any more (the neutered state). They are off unless you turn them on, and may stop working.-->
+  <gonadz_experimental_note>针对大多已不再支持的功能（绝育状态）的选项。默认关闭，开启后仍可能失效。</gonadz_experimental_note>
+  <!--EN: Pawns can spawn neutered-->
+  <gonadz_spawn_neutered>小人可生成时已绝育</gonadz_spawn_neutered>
+  <!--EN: Chance to spawn neutered-->
+  <gonadz_spawn_neutered_chance>生成时已绝育的几率</gonadz_spawn_neutered_chance>
+  <!--EN: Chance that a newly generated humanlike pawn is neutered. Only applies when pawns are allowed to spawn neutered.-->
+  <gonadz_spawn_neutered_chance_desc>新生成的人形小人已绝育的几率。仅在允许生成绝育小人时生效。</gonadz_spawn_neutered_chance_desc>
+  <!--EN: Newly generated humanlike pawns can arrive already neutered, at the chance set below. Needs "castration leaves the neutered state" to be on.-->
+  <gonadz_spawn_neutered_desc>新生成的人形小人可按下方几率以绝育状态出现。需要开启「阉割会留下绝育状态」。</gonadz_spawn_neutered_desc>
+</LanguageData>

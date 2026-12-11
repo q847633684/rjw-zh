@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!--EN: How fast the egg reserve of this pawn's ovaries goes down with age, compared with the usual rate of the species of each ovary. Below 100% the eggs last longer.-->
-  <Gonadz_EggLossRate.description>该角色卵巢中卵子储备随年龄流逝的速度（相对于各卵巢所属物种的常规速率）。低于 100% 时卵子储备能维持更久。</Gonadz_EggLossRate.description>
-  <!--EN: egg loss rate-->
-  <Gonadz_EggLossRate.label>卵子流失率</Gonadz_EggLossRate.label>
-</LanguageData>

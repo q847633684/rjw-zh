@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The womb is stretched by a litter that is more than it was made for. It hurts, and the womb is slowly stretching to take it.-->
+  <Gonadz_WombStrain.description>子宫正被超出其原本承受上限的一窝胎体撑大。这会带来疼痛，而子宫也在缓慢拉伸以勉强容纳。</Gonadz_WombStrain.description>
+  <!--EN: strained womb-->
+  <Gonadz_WombStrain.label>过载子宫</Gonadz_WombStrain.label>
+  <!--EN: a little strained-->
+  <Gonadz_WombStrain.stages.0.label>略有负荷</Gonadz_WombStrain.stages.0.label>
+  <!--EN: stretched-->
+  <Gonadz_WombStrain.stages.1.label>拉伸</Gonadz_WombStrain.stages.1.label>
+  <!--EN: badly stretched-->
+  <Gonadz_WombStrain.stages.2.label>严重拉伸</Gonadz_WombStrain.stages.2.label>
+  <!--EN: overstretched-->
+  <Gonadz_WombStrain.stages.3.label>过度拉伸</Gonadz_WombStrain.stages.3.label>
+  <!--EN: stretched to the limit-->
+  <Gonadz_WombStrain.stages.4.label>拉伸到极限</Gonadz_WombStrain.stages.4.label>
+</LanguageData>

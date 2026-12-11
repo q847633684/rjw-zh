@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <!--EN: A fertilized invader tentacle egg. If it is left alone it will hatch into an invader tentacle.-->
-  <TentacleEggFert.description>已受精的入侵触手卵。若置之不理将孵化成入侵触手。</TentacleEggFert.description>
-  <!--EN: invader tentacle egg (fert.)-->
-  <TentacleEggFert.label>入侵触手卵（可育）</TentacleEggFert.label>
-</LanguageData>

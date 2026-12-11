@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A drug-induced state in which the ovaries are sensitized to sexual stimulation. Each sex act during anestrus may trigger ovulation.-->
+  <MenstruationFluids_EstrusPrimerHigh.description>一种由药物诱导的状态，使卵巢对性刺激变得高度敏感。在非发情期进行每次性行为都有可能诱发排卵。</MenstruationFluids_EstrusPrimerHigh.description>
+  <!--EN: estrus brew-->
+  <MenstruationFluids_EstrusPrimerHigh.label>发情药剂</MenstruationFluids_EstrusPrimerHigh.label>
+  <!--EN: low concentration-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.0.label>低浓度</MenstruationFluids_EstrusPrimerHigh.stages.0.label>
+  <!--EN: The drug has mildly sensitized the ovaries to sexual stimulation. Sex during anestrus has a low chance to trigger ovulation.-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.0.overrideTooltip>药物轻微提高了卵巢对性刺激的敏感度。非发情期性行为有较低几率诱发排卵。</MenstruationFluids_EstrusPrimerHigh.stages.0.overrideTooltip>
+  <!--EN: moderate concentration-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.1.label>中等浓度</MenstruationFluids_EstrusPrimerHigh.stages.1.label>
+  <!--EN: The ovaries have become more responsive to sexual stimulation. Sex during anestrus has a moderate chance to trigger ovulation.-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.1.overrideTooltip>卵巢对性刺激的反应变得更加敏锐。非发情期性行为有中等几率诱发排卵。</MenstruationFluids_EstrusPrimerHigh.stages.1.overrideTooltip>
+  <!--EN: high concentration-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.2.label>高浓度</MenstruationFluids_EstrusPrimerHigh.stages.2.label>
+  <!--EN: The ovaries are highly responsive to sexual stimulation. Sex during anestrus has a high chance to trigger ovulation. A persistent, irritating heat and pressure deep in the lower abdomen makes concentration and normal duties difficult.-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.2.overrideTooltip>卵巢对性刺激的反应极为强烈。非发情期性行为有很高几率诱发排卵。下腹深处持续传来躁人的灼热与压迫感，令人难以集中精力完成日常工作。</MenstruationFluids_EstrusPrimerHigh.stages.2.overrideTooltip>
+  <!--EN: critical concentration-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.3.label>临界浓度</MenstruationFluids_EstrusPrimerHigh.stages.3.label>
+  <!--EN: The ovaries are fully sensitized, guaranteeing ovulation following sex during anestrus. An intense, unrelenting heat and pressure deep in the lower abdomen makes it nearly impossible to concentrate on the task at hand.-->
+  <MenstruationFluids_EstrusPrimerHigh.stages.3.overrideTooltip>卵巢已完全敏化，非发情期性行为后必定触发排卵。下腹深处持续涌动着强烈而难以平息的灼热与压迫感，令人几乎无法专注于手头事务。</MenstruationFluids_EstrusPrimerHigh.stages.3.overrideTooltip>
+  <!--EN: A drug-enhanced state in which the body's reproductive functions are stimulated. The chances of becoming pregnant or impregnating a partner are increased.-->
+  <MenstruationFluids_FertilityBrewHigh.description>一种由药物强化的状态，能够刺激身体的生殖机能，提高受孕或使伴侣受孕的几率。</MenstruationFluids_FertilityBrewHigh.description>
+  <!--EN: fertility brew-->
+  <MenstruationFluids_FertilityBrewHigh.label>生育药剂</MenstruationFluids_FertilityBrewHigh.label>
+  <!--EN: low concentration-->
+  <MenstruationFluids_FertilityBrewHigh.stages.0.label>低浓度</MenstruationFluids_FertilityBrewHigh.stages.0.label>
+  <!--EN: The drug mildly stimulates the reproductive system, increasing the chances of successful conception.-->
+  <MenstruationFluids_FertilityBrewHigh.stages.0.overrideTooltip>药物轻度刺激生殖系统，提高受孕成功率。</MenstruationFluids_FertilityBrewHigh.stages.0.overrideTooltip>
+  <!--EN: moderate concentration-->
+  <MenstruationFluids_FertilityBrewHigh.stages.1.label>中等浓度</MenstruationFluids_FertilityBrewHigh.stages.1.label>
+  <!--EN: The reproductive system is strongly stimulated, substantially increasing the chances of successful conception.-->
+  <MenstruationFluids_FertilityBrewHigh.stages.1.overrideTooltip>生殖系统强烈刺激，大幅提高受孕成功率。</MenstruationFluids_FertilityBrewHigh.stages.1.overrideTooltip>
+  <!--EN: high concentration-->
+  <MenstruationFluids_FertilityBrewHigh.stages.2.label>高浓度</MenstruationFluids_FertilityBrewHigh.stages.2.label>
+  <!--EN: The reproductive system is being overstimulated, greatly increasing the chances of successful conception. The reproductive organs have begun to swell and become tender, causing a persistent ache. The brew's extremely high seminal content leaves an overpowering taste that may provoke nausea and vomiting.-->
+  <MenstruationFluids_FertilityBrewHigh.stages.2.overrideTooltip>生殖系统正受到过度刺激，大幅提高了成功受孕的几率。生殖器官开始肿胀并变得触痛，伴随持续的酸痛感。药酿中极高的精液含量留下令人难以忍受的味道，可能引发恶心与呕吐。</MenstruationFluids_FertilityBrewHigh.stages.2.overrideTooltip>
+  <!--EN: critical concentration-->
+  <MenstruationFluids_FertilityBrewHigh.stages.3.label>临界浓度</MenstruationFluids_FertilityBrewHigh.stages.3.label>
+  <!--EN: The reproductive system has been dangerously overstimulated, further increasing the chances of successful conception. The reproductive organs are severely swollen and painfully tender, causing a constant deep ache, pressure, and frequent cramping. The overwhelming taste and quantity of seminal material are difficult to tolerate and frequently cause vomiting.-->
+  <MenstruationFluids_FertilityBrewHigh.stages.3.overrideTooltip>生殖系统已受到危险程度的过度刺激，进一步提高了成功受孕的几率。生殖器官严重肿胀且一触即痛，带来持续的深层酸痛、压迫感与频繁痉挛。浓烈到令人窒息的精液味道与摄入量极难耐受，经常导致呕吐。</MenstruationFluids_FertilityBrewHigh.stages.3.overrideTooltip>
+  <!--EN: A drug-enhanced state that accelerates the body's natural tissue repair, allowing injuries to heal significantly faster than normal.-->
+  <MenstruationFluids_HealingBrewHigh.description>一种由药物强化的状态，能加速身体的自然组织修复，使伤势愈合速度显著快于常人。</MenstruationFluids_HealingBrewHigh.description>
+  <!--EN: healing brew-->
+  <MenstruationFluids_HealingBrewHigh.label>治疗药剂</MenstruationFluids_HealingBrewHigh.label>
+  <!--EN: low concentration-->
+  <MenstruationFluids_HealingBrewHigh.stages.0.label>低浓度</MenstruationFluids_HealingBrewHigh.stages.0.label>
+  <!--EN: The drug mildly accelerates the body's natural tissue repair, allowing injuries to heal somewhat faster than normal.-->
+  <MenstruationFluids_HealingBrewHigh.stages.0.overrideTooltip>药物轻度加速自然组织修复，使伤口略快愈合。</MenstruationFluids_HealingBrewHigh.stages.0.overrideTooltip>
+  <!--EN: moderate concentration-->
+  <MenstruationFluids_HealingBrewHigh.stages.1.label>中等浓度</MenstruationFluids_HealingBrewHigh.stages.1.label>
+  <!--EN: The body's regenerative processes are strongly stimulated, allowing damaged tissue to heal considerably faster than normal.-->
+  <MenstruationFluids_HealingBrewHigh.stages.1.overrideTooltip>身体的再生机能受到强烈刺激，受损组织的愈合速度明显快于正常水平。</MenstruationFluids_HealingBrewHigh.stages.1.overrideTooltip>
+  <!--EN: high concentration-->
+  <MenstruationFluids_HealingBrewHigh.stages.2.label>高浓度</MenstruationFluids_HealingBrewHigh.stages.2.label>
+  <!--EN: The body is heavily prioritizing the rapid repair of damaged tissue. The increased metabolic demand causes persistent hunger and fatigue, while reproductive functions are significantly suppressed.-->
+  <MenstruationFluids_HealingBrewHigh.stages.2.overrideTooltip>身体正全力优先快速修复受损组织。更高的代谢消耗带来了持续的饥饿与疲劳，同时生殖机能受到显著抑制。</MenstruationFluids_HealingBrewHigh.stages.2.overrideTooltip>
+  <!--EN: critical concentration-->
+  <MenstruationFluids_HealingBrewHigh.stages.3.label>临界浓度</MenstruationFluids_HealingBrewHigh.stages.3.label>
+  <!--EN: The body's regenerative processes are operating at extreme intensity, rapidly rebuilding damaged tissue at the expense of nearly every available reserve. Hunger and exhaustion develop rapidly, and reproductive functions are completely suppressed.-->
+  <MenstruationFluids_HealingBrewHigh.stages.3.overrideTooltip>身体的再生机能正以极端强度运转，几乎透支所有体能储备来飞速重建受损组织。饥饿与极度疲惫迅速加剧，生殖机能被完全抑制。</MenstruationFluids_HealingBrewHigh.stages.3.overrideTooltip>
+  <!--EN: A drug-enhanced state that stimulates the body's immune system, helping it fight diseases and infections more effectively.-->
+  <MenstruationFluids_ImmunityBrewHigh.description>一种由药物强化的状态，能刺激身体免疫系统，帮助更有效地对抗疾病与感染。</MenstruationFluids_ImmunityBrewHigh.description>
+  <!--EN: immunity brew-->
+  <MenstruationFluids_ImmunityBrewHigh.label>免疫药剂</MenstruationFluids_ImmunityBrewHigh.label>
+  <!--EN: low concentration-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.0.label>低浓度</MenstruationFluids_ImmunityBrewHigh.stages.0.label>
+  <!--EN: The drug mildly stimulates the body's immune system, helping it fight diseases and infections more effectively.-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.0.overrideTooltip>药物轻度刺激免疫系统，更有效抵抗疾病与感染。</MenstruationFluids_ImmunityBrewHigh.stages.0.overrideTooltip>
+  <!--EN: moderate concentration-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.1.label>中等浓度</MenstruationFluids_ImmunityBrewHigh.stages.1.label>
+  <!--EN: The immune system is strongly stimulated, allowing the body to overcome diseases and infections considerably faster than normal.-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.1.overrideTooltip>免疫系统受到强烈刺激，使身体能比平时更快地战胜疾病与感染。</MenstruationFluids_ImmunityBrewHigh.stages.1.overrideTooltip>
+  <!--EN: high concentration-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.2.label>高浓度</MenstruationFluids_ImmunityBrewHigh.stages.2.label>
+  <!--EN: The immune system is being pushed into an intense state of activity. Diseases and infections are fought off more rapidly, but the increased metabolic demand causes persistent hunger and fatigue while reproductive functions are suppressed.-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.2.overrideTooltip>免疫系统正被推向高度活跃状态。疾病和感染能更快被清除，但升高的代谢需求会导致持续饥饿与疲劳，生殖机能也随之受抑。</MenstruationFluids_ImmunityBrewHigh.stages.2.overrideTooltip>
+  <!--EN: critical concentration-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.3.label>临界浓度</MenstruationFluids_ImmunityBrewHigh.stages.3.label>
+  <!--EN: The immune system is operating at extreme intensity, aggressively attacking any infection it encounters. The resulting fever and systemic inflammation rapidly drain the body's energy, causing severe hunger, exhaustion, and complete suppression of reproductive functions.-->
+  <MenstruationFluids_ImmunityBrewHigh.stages.3.overrideTooltip>免疫系统正以极端强度运转，猛烈攻击遇到的任何感染。由此引发的高烧与全身性炎症迅速榨干体能，导致严重饥饿、精疲力竭以及生殖机能的完全抑制。</MenstruationFluids_ImmunityBrewHigh.stages.3.overrideTooltip>
+</LanguageData>

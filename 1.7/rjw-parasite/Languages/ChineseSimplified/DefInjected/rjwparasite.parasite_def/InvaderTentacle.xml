@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: An invader tentacle lodged in the ass.-->
+  <InvaderTentacleParasiteAnus.description>一条入侵触手嵌在肛门里。</InvaderTentacleParasiteAnus.description>
+  <!--EN: invader tentacle parasite (ass)-->
+  <InvaderTentacleParasiteAnus.label>入侵触手寄生虫（肛门）</InvaderTentacleParasiteAnus.label>
+  <!--EN: An invader tentacle lodged in the jaw.-->
+  <InvaderTentacleParasiteJaw.description>一条入侵触手嵌在下颌里。</InvaderTentacleParasiteJaw.description>
+  <!--EN: invader tentacle parasite (jaw)-->
+  <InvaderTentacleParasiteJaw.label>入侵触手寄生虫（下颌）</InvaderTentacleParasiteJaw.label>
+  <!--EN: An invader tentacle lodged in the vagina.-->
+  <InvaderTentacleParasiteVagina.description>一条入侵触手嵌在阴道里。</InvaderTentacleParasiteVagina.description>
+  <!--EN: invader tentacle parasite (vagina)-->
+  <InvaderTentacleParasiteVagina.label>入侵触手寄生虫（阴道）</InvaderTentacleParasiteVagina.label>
+</LanguageData>

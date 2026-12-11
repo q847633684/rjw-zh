@@ -1,11 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
+  <!--EN: Add {0}-->
+  <AddQuirk>添加 {0}</AddQuirk>
+  <!--EN: Change-->
+  <ChangeQuirks>修改</ChangeQuirks>
+  <!--EN: (Debug) Add all-->
+  <DebugAddAllQuirks>（调试）全部添加</DebugAddAllQuirks>
+  <!--EN: No Quirks, vanilla.-->
+  <NoQuirks>无怪癖，很普通。</NoQuirks>
   <!--EN: RJW: Edit parts-->
   <PartsEditDevEntry>RJW：编辑部位</PartsEditDevEntry>
   <!--EN: Fluid Multiplier-->
   <PartsEditFluidMultiplierLabel>体液乘率</PartsEditFluidMultiplierLabel>
   <!--EN: Edit {0}-->
   <PartsEditLabel>编辑{0}</PartsEditLabel>
+  <!--EN: Quirks-->
+  <Quirks>怪癖</Quirks>
+  <!--EN: Remove all-->
+  <RemoveAllQuirks>全部移除</RemoveAllQuirks>
+  <!--EN: Remove {0}-->
+  <RemoveQuirk>移除 {0}</RemoveQuirk>
   <!--EN: Disable reproduction-->
   <SC_Fertility_Disable>禁用生育</SC_Fertility_Disable>
   <!--EN: Enable reproduction-->
@@ -72,18 +86,4 @@
   <SexcardEditDevEntry>RJW：性取向卡片 NG</SexcardEditDevEntry>
   <!--EN: Show sexuality-->
   <SexcardTooltip>显示性取向</SexcardTooltip>
-  <!--EN: Quirks-->
-  <Quirks>怪癖</Quirks>
-  <!--EN: No Quirks, vanilla.-->
-  <NoQuirks>无怪癖，很普通。</NoQuirks>
-  <!--EN: Change-->
-  <ChangeQuirks>修改</ChangeQuirks>
-  <!--EN: Remove all-->
-  <RemoveAllQuirks>全部移除</RemoveAllQuirks>
-  <!--EN: (Debug) Add all-->
-  <DebugAddAllQuirks>（调试）全部添加</DebugAddAllQuirks>
-  <!--EN: Add {0}-->
-  <AddQuirk>添加 {0}</AddQuirk>
-  <!--EN: Remove {0}-->
-  <RemoveQuirk>移除 {0}</RemoveQuirk>
 </LanguageData>

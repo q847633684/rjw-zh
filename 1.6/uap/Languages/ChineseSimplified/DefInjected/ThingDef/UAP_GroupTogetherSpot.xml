@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Marks a location where selected pawns can gather and start a UAP Group Together animation. It costs no materials and its ground marking can be hidden with a gizmo.-->
   <UAP_GroupTogetherSpot.description>标记一个位置，供选中的角色聚集并开始 UAP 多人同乐动画。无需任何材料，且地面标记可通过指令按钮隐藏。</UAP_GroupTogetherSpot.description>

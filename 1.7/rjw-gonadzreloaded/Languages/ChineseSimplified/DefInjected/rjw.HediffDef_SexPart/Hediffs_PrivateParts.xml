@@ -1,0 +1,401 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A pair of ovary.-->
+  <GenericOvaries.description>一对卵巢。</GenericOvaries.description>
+  <!--EN: ovary-->
+  <GenericOvaries.label>卵巢</GenericOvaries.label>
+  <!--EN: a pair of ovary-->
+  <GenericOvaries.labelNoun>一对卵巢</GenericOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <GenericOvaries.stages.0.label>极小</GenericOvaries.stages.0.label>
+  <!--EN: Small-->
+  <GenericOvaries.stages.1.label>偏小</GenericOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <GenericOvaries.stages.10.label>灾变</GenericOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <GenericOvaries.stages.11.label>末世</GenericOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <GenericOvaries.stages.12.label>利维坦</GenericOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <GenericOvaries.stages.13.label>怪兽</GenericOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <GenericOvaries.stages.14.label>神话</GenericOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <GenericOvaries.stages.15.label>天界</GenericOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <GenericOvaries.stages.16.label>宇宙</GenericOvaries.stages.16.label>
+  <!--EN: Average-->
+  <GenericOvaries.stages.2.label>中等</GenericOvaries.stages.2.label>
+  <!--EN: Large-->
+  <GenericOvaries.stages.3.label>偏大</GenericOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <GenericOvaries.stages.4.label>巨大</GenericOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <GenericOvaries.stages.5.label>巨大</GenericOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <GenericOvaries.stages.6.label>超巨大怪兽</GenericOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <GenericOvaries.stages.7.label>巨大建筑</GenericOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <GenericOvaries.stages.8.label>巨兽</GenericOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <GenericOvaries.stages.9.label>单体</GenericOvaries.stages.9.label>
+  <!--EN: A pair of testicle.-->
+  <GenericTesticles.description>一对睾丸。</GenericTesticles.description>
+  <!--EN: testicle-->
+  <GenericTesticles.label>睾丸</GenericTesticles.label>
+  <!--EN: a pair of testicle-->
+  <GenericTesticles.labelNoun>一对睾丸</GenericTesticles.labelNoun>
+  <!--EN: Micro-->
+  <GenericTesticles.stages.0.label>微型</GenericTesticles.stages.0.label>
+  <!--EN: Small-->
+  <GenericTesticles.stages.1.label>偏小</GenericTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <GenericTesticles.stages.10.label>灾变</GenericTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <GenericTesticles.stages.11.label>末世</GenericTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <GenericTesticles.stages.12.label>利维坦</GenericTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <GenericTesticles.stages.13.label>怪兽</GenericTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <GenericTesticles.stages.14.label>神话</GenericTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <GenericTesticles.stages.15.label>天界</GenericTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <GenericTesticles.stages.16.label>宇宙</GenericTesticles.stages.16.label>
+  <!--EN: Average-->
+  <GenericTesticles.stages.2.label>中等</GenericTesticles.stages.2.label>
+  <!--EN: Large-->
+  <GenericTesticles.stages.3.label>偏大</GenericTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <GenericTesticles.stages.4.label>巨大</GenericTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <GenericTesticles.stages.5.label>泰坦尼克</GenericTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <GenericTesticles.stages.6.label>超巨大怪兽</GenericTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <GenericTesticles.stages.7.label>巨大建筑</GenericTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <GenericTesticles.stages.8.label>巨兽</GenericTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <GenericTesticles.stages.9.label>单体</GenericTesticles.stages.9.label>
+  <!--EN: A pair of gooey ovary.-->
+  <GooeyOvaries.description>一对黏液 卵巢。</GooeyOvaries.description>
+  <!--EN: gooey ovary-->
+  <GooeyOvaries.label>黏液 卵巢</GooeyOvaries.label>
+  <!--EN: a pair of gooey ovary-->
+  <GooeyOvaries.labelNoun>一对黏液 卵巢</GooeyOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <GooeyOvaries.stages.0.label>极小</GooeyOvaries.stages.0.label>
+  <!--EN: Small-->
+  <GooeyOvaries.stages.1.label>偏小</GooeyOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <GooeyOvaries.stages.10.label>灾变</GooeyOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <GooeyOvaries.stages.11.label>末世</GooeyOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <GooeyOvaries.stages.12.label>利维坦</GooeyOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <GooeyOvaries.stages.13.label>怪兽</GooeyOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <GooeyOvaries.stages.14.label>神话</GooeyOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <GooeyOvaries.stages.15.label>天界</GooeyOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <GooeyOvaries.stages.16.label>宇宙</GooeyOvaries.stages.16.label>
+  <!--EN: Average-->
+  <GooeyOvaries.stages.2.label>中等</GooeyOvaries.stages.2.label>
+  <!--EN: Large-->
+  <GooeyOvaries.stages.3.label>偏大</GooeyOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <GooeyOvaries.stages.4.label>巨大</GooeyOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <GooeyOvaries.stages.5.label>巨大</GooeyOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <GooeyOvaries.stages.6.label>超巨大怪兽</GooeyOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <GooeyOvaries.stages.7.label>巨大建筑</GooeyOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <GooeyOvaries.stages.8.label>巨兽</GooeyOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <GooeyOvaries.stages.9.label>单体</GooeyOvaries.stages.9.label>
+  <!--EN: A pair of gooey testicle.-->
+  <GooeyTesticles.description>一对黏液 睾丸。</GooeyTesticles.description>
+  <!--EN: gooey testicle-->
+  <GooeyTesticles.label>黏液 睾丸</GooeyTesticles.label>
+  <!--EN: a pair of gooey testicle-->
+  <GooeyTesticles.labelNoun>一对黏液 睾丸</GooeyTesticles.labelNoun>
+  <!--EN: Micro-->
+  <GooeyTesticles.stages.0.label>微型</GooeyTesticles.stages.0.label>
+  <!--EN: Small-->
+  <GooeyTesticles.stages.1.label>偏小</GooeyTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <GooeyTesticles.stages.10.label>灾变</GooeyTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <GooeyTesticles.stages.11.label>末世</GooeyTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <GooeyTesticles.stages.12.label>利维坦</GooeyTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <GooeyTesticles.stages.13.label>怪兽</GooeyTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <GooeyTesticles.stages.14.label>神话</GooeyTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <GooeyTesticles.stages.15.label>天界</GooeyTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <GooeyTesticles.stages.16.label>宇宙</GooeyTesticles.stages.16.label>
+  <!--EN: Average-->
+  <GooeyTesticles.stages.2.label>中等</GooeyTesticles.stages.2.label>
+  <!--EN: Large-->
+  <GooeyTesticles.stages.3.label>偏大</GooeyTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <GooeyTesticles.stages.4.label>巨大</GooeyTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <GooeyTesticles.stages.5.label>泰坦尼克</GooeyTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <GooeyTesticles.stages.6.label>超巨大怪兽</GooeyTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <GooeyTesticles.stages.7.label>巨大建筑</GooeyTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <GooeyTesticles.stages.8.label>巨兽</GooeyTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <GooeyTesticles.stages.9.label>单体</GooeyTesticles.stages.9.label>
+  <!--EN: A pair of humanoid ovary.-->
+  <HumanoidOvaries.description>一对人形 卵巢。</HumanoidOvaries.description>
+  <!--EN: humanoid ovary-->
+  <HumanoidOvaries.label>人形 卵巢</HumanoidOvaries.label>
+  <!--EN: a pair of ovary-->
+  <HumanoidOvaries.labelNoun>一对卵巢</HumanoidOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <HumanoidOvaries.stages.0.label>极小</HumanoidOvaries.stages.0.label>
+  <!--EN: Small-->
+  <HumanoidOvaries.stages.1.label>偏小</HumanoidOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <HumanoidOvaries.stages.10.label>灾变</HumanoidOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <HumanoidOvaries.stages.11.label>末世</HumanoidOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <HumanoidOvaries.stages.12.label>利维坦</HumanoidOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <HumanoidOvaries.stages.13.label>怪兽</HumanoidOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <HumanoidOvaries.stages.14.label>神话</HumanoidOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <HumanoidOvaries.stages.15.label>天界</HumanoidOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <HumanoidOvaries.stages.16.label>宇宙</HumanoidOvaries.stages.16.label>
+  <!--EN: Average-->
+  <HumanoidOvaries.stages.2.label>中等</HumanoidOvaries.stages.2.label>
+  <!--EN: Large-->
+  <HumanoidOvaries.stages.3.label>偏大</HumanoidOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <HumanoidOvaries.stages.4.label>巨大</HumanoidOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <HumanoidOvaries.stages.5.label>巨大</HumanoidOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <HumanoidOvaries.stages.6.label>超巨大怪兽</HumanoidOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <HumanoidOvaries.stages.7.label>巨大建筑</HumanoidOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <HumanoidOvaries.stages.8.label>巨兽</HumanoidOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <HumanoidOvaries.stages.9.label>单体</HumanoidOvaries.stages.9.label>
+  <!--EN: A pair of humanoid testicle.-->
+  <HumanoidTesticles.description>一对人形 睾丸。</HumanoidTesticles.description>
+  <!--EN: humanoid testicle-->
+  <HumanoidTesticles.label>人形 睾丸</HumanoidTesticles.label>
+  <!--EN: a pair of testicle-->
+  <HumanoidTesticles.labelNoun>一对睾丸</HumanoidTesticles.labelNoun>
+  <!--EN: Micro-->
+  <HumanoidTesticles.stages.0.label>微型</HumanoidTesticles.stages.0.label>
+  <!--EN: Small-->
+  <HumanoidTesticles.stages.1.label>偏小</HumanoidTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <HumanoidTesticles.stages.10.label>灾变</HumanoidTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <HumanoidTesticles.stages.11.label>末世</HumanoidTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <HumanoidTesticles.stages.12.label>利维坦</HumanoidTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <HumanoidTesticles.stages.13.label>怪兽</HumanoidTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <HumanoidTesticles.stages.14.label>神话</HumanoidTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <HumanoidTesticles.stages.15.label>天界</HumanoidTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <HumanoidTesticles.stages.16.label>宇宙</HumanoidTesticles.stages.16.label>
+  <!--EN: Average-->
+  <HumanoidTesticles.stages.2.label>中等</HumanoidTesticles.stages.2.label>
+  <!--EN: Large-->
+  <HumanoidTesticles.stages.3.label>偏大</HumanoidTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <HumanoidTesticles.stages.4.label>巨大</HumanoidTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <HumanoidTesticles.stages.5.label>泰坦尼克</HumanoidTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <HumanoidTesticles.stages.6.label>超巨大怪兽</HumanoidTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <HumanoidTesticles.stages.7.label>巨大建筑</HumanoidTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <HumanoidTesticles.stages.8.label>巨兽</HumanoidTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <HumanoidTesticles.stages.9.label>单体</HumanoidTesticles.stages.9.label>
+  <!--EN: Ovaries located within the body cavity.-->
+  <InternalOvaries.description>卵巢位于体腔内。</InternalOvaries.description>
+  <!--EN: internal ovary-->
+  <InternalOvaries.label>体内卵巢</InternalOvaries.label>
+  <!--EN: internal ovary-->
+  <InternalOvaries.labelNoun>体内卵巢</InternalOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <InternalOvaries.stages.0.label>极小</InternalOvaries.stages.0.label>
+  <!--EN: Small-->
+  <InternalOvaries.stages.1.label>偏小</InternalOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <InternalOvaries.stages.10.label>灾变</InternalOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <InternalOvaries.stages.11.label>末世</InternalOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <InternalOvaries.stages.12.label>利维坦</InternalOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <InternalOvaries.stages.13.label>怪兽</InternalOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <InternalOvaries.stages.14.label>神话</InternalOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <InternalOvaries.stages.15.label>天界</InternalOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <InternalOvaries.stages.16.label>宇宙</InternalOvaries.stages.16.label>
+  <!--EN: Average-->
+  <InternalOvaries.stages.2.label>中等</InternalOvaries.stages.2.label>
+  <!--EN: Large-->
+  <InternalOvaries.stages.3.label>偏大</InternalOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <InternalOvaries.stages.4.label>巨大</InternalOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <InternalOvaries.stages.5.label>巨大</InternalOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <InternalOvaries.stages.6.label>超巨大怪兽</InternalOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <InternalOvaries.stages.7.label>巨大建筑</InternalOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <InternalOvaries.stages.8.label>巨兽</InternalOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <InternalOvaries.stages.9.label>单体</InternalOvaries.stages.9.label>
+  <!--EN: Testicles located within the body cavity. Protected from external damage. Cannot wear external testicular equipment.-->
+  <InternalTesticles.description>位于体腔内的睾丸。免外部损伤。无法佩戴外部睾丸装备。</InternalTesticles.description>
+  <!--EN: internal testicle-->
+  <InternalTesticles.label>体内睾丸</InternalTesticles.label>
+  <!--EN: internal testicle-->
+  <InternalTesticles.labelNoun>体内睾丸</InternalTesticles.labelNoun>
+  <!--EN: Tiny-->
+  <InternalTesticles.stages.0.label>极小</InternalTesticles.stages.0.label>
+  <!--EN: Small-->
+  <InternalTesticles.stages.1.label>偏小</InternalTesticles.stages.1.label>
+  <!--EN: Apocalyptic-->
+  <InternalTesticles.stages.10.label>末世</InternalTesticles.stages.10.label>
+  <!--EN: Leviathan-->
+  <InternalTesticles.stages.11.label>利维坦</InternalTesticles.stages.11.label>
+  <!--EN: Kaiju-->
+  <InternalTesticles.stages.12.label>怪兽</InternalTesticles.stages.12.label>
+  <!--EN: Mythic-->
+  <InternalTesticles.stages.13.label>神话</InternalTesticles.stages.13.label>
+  <!--EN: Celestial-->
+  <InternalTesticles.stages.14.label>天界</InternalTesticles.stages.14.label>
+  <!--EN: Cosmic-->
+  <InternalTesticles.stages.15.label>宇宙</InternalTesticles.stages.15.label>
+  <!--EN: Average-->
+  <InternalTesticles.stages.2.label>中等</InternalTesticles.stages.2.label>
+  <!--EN: Large-->
+  <InternalTesticles.stages.3.label>偏大</InternalTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <InternalTesticles.stages.4.label>巨大</InternalTesticles.stages.4.label>
+  <!--EN: Colossal-->
+  <InternalTesticles.stages.5.label>超巨大怪兽</InternalTesticles.stages.5.label>
+  <!--EN: Gargantuan-->
+  <InternalTesticles.stages.6.label>巨大建筑</InternalTesticles.stages.6.label>
+  <!--EN: Behemoth-->
+  <InternalTesticles.stages.7.label>巨兽</InternalTesticles.stages.7.label>
+  <!--EN: Monolithic-->
+  <InternalTesticles.stages.8.label>单体</InternalTesticles.stages.8.label>
+  <!--EN: Cataclysmic-->
+  <InternalTesticles.stages.9.label>灾变</InternalTesticles.stages.9.label>
+  <!--EN: A pair of plant ovary.-->
+  <PlantOvaries.description>一对植物 卵巢。</PlantOvaries.description>
+  <!--EN: plant ovary-->
+  <PlantOvaries.label>植物 卵巢</PlantOvaries.label>
+  <!--EN: a pair of plant ovary-->
+  <PlantOvaries.labelNoun>一对植物 卵巢</PlantOvaries.labelNoun>
+  <!--EN: Tiny-->
+  <PlantOvaries.stages.0.label>极小</PlantOvaries.stages.0.label>
+  <!--EN: Small-->
+  <PlantOvaries.stages.1.label>偏小</PlantOvaries.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <PlantOvaries.stages.10.label>灾变</PlantOvaries.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <PlantOvaries.stages.11.label>末世</PlantOvaries.stages.11.label>
+  <!--EN: Leviathan-->
+  <PlantOvaries.stages.12.label>利维坦</PlantOvaries.stages.12.label>
+  <!--EN: Kaiju-->
+  <PlantOvaries.stages.13.label>怪兽</PlantOvaries.stages.13.label>
+  <!--EN: Mythic-->
+  <PlantOvaries.stages.14.label>神话</PlantOvaries.stages.14.label>
+  <!--EN: Celestial-->
+  <PlantOvaries.stages.15.label>天界</PlantOvaries.stages.15.label>
+  <!--EN: Cosmic-->
+  <PlantOvaries.stages.16.label>宇宙</PlantOvaries.stages.16.label>
+  <!--EN: Average-->
+  <PlantOvaries.stages.2.label>中等</PlantOvaries.stages.2.label>
+  <!--EN: Large-->
+  <PlantOvaries.stages.3.label>偏大</PlantOvaries.stages.3.label>
+  <!--EN: Huge-->
+  <PlantOvaries.stages.4.label>巨大</PlantOvaries.stages.4.label>
+  <!--EN: Immense-->
+  <PlantOvaries.stages.5.label>巨大</PlantOvaries.stages.5.label>
+  <!--EN: Colossal-->
+  <PlantOvaries.stages.6.label>超巨大怪兽</PlantOvaries.stages.6.label>
+  <!--EN: Gargantuan-->
+  <PlantOvaries.stages.7.label>巨大建筑</PlantOvaries.stages.7.label>
+  <!--EN: Behemoth-->
+  <PlantOvaries.stages.8.label>巨兽</PlantOvaries.stages.8.label>
+  <!--EN: Monolithic-->
+  <PlantOvaries.stages.9.label>单体</PlantOvaries.stages.9.label>
+  <!--EN: A pair of plant testicle.-->
+  <PlantTesticles.description>一对植物 睾丸。</PlantTesticles.description>
+  <!--EN: plant testicle-->
+  <PlantTesticles.label>植物 睾丸</PlantTesticles.label>
+  <!--EN: a pair of plant testicle-->
+  <PlantTesticles.labelNoun>一对植物 睾丸</PlantTesticles.labelNoun>
+  <!--EN: Micro-->
+  <PlantTesticles.stages.0.label>微型</PlantTesticles.stages.0.label>
+  <!--EN: Small-->
+  <PlantTesticles.stages.1.label>偏小</PlantTesticles.stages.1.label>
+  <!--EN: Cataclysmic-->
+  <PlantTesticles.stages.10.label>灾变</PlantTesticles.stages.10.label>
+  <!--EN: Apocalyptic-->
+  <PlantTesticles.stages.11.label>末世</PlantTesticles.stages.11.label>
+  <!--EN: Leviathan-->
+  <PlantTesticles.stages.12.label>利维坦</PlantTesticles.stages.12.label>
+  <!--EN: Kaiju-->
+  <PlantTesticles.stages.13.label>怪兽</PlantTesticles.stages.13.label>
+  <!--EN: Mythic-->
+  <PlantTesticles.stages.14.label>神话</PlantTesticles.stages.14.label>
+  <!--EN: Celestial-->
+  <PlantTesticles.stages.15.label>天界</PlantTesticles.stages.15.label>
+  <!--EN: Cosmic-->
+  <PlantTesticles.stages.16.label>宇宙</PlantTesticles.stages.16.label>
+  <!--EN: Average-->
+  <PlantTesticles.stages.2.label>中等</PlantTesticles.stages.2.label>
+  <!--EN: Large-->
+  <PlantTesticles.stages.3.label>偏大</PlantTesticles.stages.3.label>
+  <!--EN: Huge-->
+  <PlantTesticles.stages.4.label>巨大</PlantTesticles.stages.4.label>
+  <!--EN: Titanic-->
+  <PlantTesticles.stages.5.label>泰坦尼克</PlantTesticles.stages.5.label>
+  <!--EN: Colossal-->
+  <PlantTesticles.stages.6.label>超巨大怪兽</PlantTesticles.stages.6.label>
+  <!--EN: Gargantuan-->
+  <PlantTesticles.stages.7.label>巨大建筑</PlantTesticles.stages.7.label>
+  <!--EN: Behemoth-->
+  <PlantTesticles.stages.8.label>巨兽</PlantTesticles.stages.8.label>
+  <!--EN: Monolithic-->
+  <PlantTesticles.stages.9.label>单体</PlantTesticles.stages.9.label>
+</LanguageData>

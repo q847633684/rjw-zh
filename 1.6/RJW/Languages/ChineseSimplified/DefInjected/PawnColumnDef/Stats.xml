@@ -1,13 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
-  <!--EN: &lt;color=yellow&gt;Fertility&lt;/color&gt; determines how likely a pawn is to produce offspring.-->
+  <!--EN: &amp;lt;color=yellow&amp;gt;Fertility&amp;lt;/color&amp;gt; determines how likely a pawn is to produce offspring.-->
   <RJW_Fertility.headerTip>&lt;color=yellow&gt;生育能力&lt;/color&gt;决定小人生育后代的可能性。</RJW_Fertility.headerTip>
-  <!--EN: &lt;color=yellow&gt;Libido&lt;/color&gt; measures how sexually active the pawn is.-->
+  <!--EN: &amp;lt;color=yellow&amp;gt;Libido&amp;lt;/color&amp;gt; measures how sexually active the pawn is.-->
   <RJW_SexDrive.headerTip>&lt;color=yellow&gt;性欲&lt;/color&gt;衡量小人的性活跃程度。</RJW_SexDrive.headerTip>
-  <!--EN: &lt;color=yellow&gt;Sex Satisfaction&lt;/color&gt; determines how much satisfaction a pawn receives from sex.-->
+  <!--EN: &amp;lt;color=yellow&amp;gt;Sex Satisfaction&amp;lt;/color&amp;gt; determines how much satisfaction a pawn receives from sex.-->
   <RJW_SexSatisfaction.headerTip>&lt;color=yellow&gt;性满足&lt;/color&gt;决定小人从性爱中获得多少满足。</RJW_SexSatisfaction.headerTip>
-  <!--EN: &lt;color=yellow&gt;Vulnerability&lt;/color&gt; measures how likely a pawn is to be taken advantage of sexually.-->
+  <!--EN: &amp;lt;color=yellow&amp;gt;Vulnerability&amp;lt;/color&amp;gt; measures how likely a pawn is to be taken advantage of sexually.-->
   <RJW_Vulnerability.headerTip>&lt;color=yellow&gt;脆弱度&lt;/color&gt;衡量小人遭受性剥削的可能性。</RJW_Vulnerability.headerTip>
-  <!--EN: &lt;color=yellow&gt;Wildness Aversion&lt;/color&gt; determines how much the pawn is put off by the wildness of animals and wildmen when assessing potential mates.-->
+  <!--EN: &amp;lt;color=yellow&amp;gt;Wildness Aversion&amp;lt;/color&amp;gt; determines how much the pawn is put off by the wildness of animals and wildmen when assessing potential mates.-->
   <RJW_WildnessAversion.headerTip>&lt;color=yellow&gt;野性排斥&lt;/color&gt;决定小人在选择性伴侣时对动物与野人野性的抵触程度。</RJW_WildnessAversion.headerTip>
 </LanguageData>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: I wasn't ready for anyone to see us together. What am I supposed to say the next time I see them?-->
+  <ELT_SexReaction_CaughtIncestMood.stages.0.description>没准备好被人看见我们在一起。下次见面该说什么？</ELT_SexReaction_CaughtIncestMood.stages.0.description>
+  <!--EN: caught having sex with a relative-->
+  <ELT_SexReaction_CaughtIncestMood.stages.0.label>撞见与亲属性交</ELT_SexReaction_CaughtIncestMood.stages.0.label>
+  <!--EN: They know we're related. I can't stop wondering what they think of me now.-->
+  <ELT_SexReaction_CaughtIncestMood.stages.1.description>他们知道我们有亲缘。我忍不住想他们现在怎么看我。</ELT_SexReaction_CaughtIncestMood.stages.1.description>
+  <!--EN: caught having sex with a relative-->
+  <ELT_SexReaction_CaughtIncestMood.stages.1.label>撞见与亲属性交</ELT_SexReaction_CaughtIncestMood.stages.1.label>
+  <!--EN: I knew how serious this was to people here. Now someone's seen us, and I feel sick at the thought of facing them.-->
+  <ELT_SexReaction_CaughtIncestMood.stages.2.description>知道这对这里人多严重。现在有人看见了，想到面对他们就恶心。</ELT_SexReaction_CaughtIncestMood.stages.2.description>
+  <!--EN: caught having sex with a relative-->
+  <ELT_SexReaction_CaughtIncestMood.stages.2.label>撞见与亲属性交</ELT_SexReaction_CaughtIncestMood.stages.2.label>
+  <!--EN: I knew they were related. I still felt sick when I realized what I was seeing.-->
+  <ELT_SexReaction_IncestMood.stages.0.description>我知道他们有亲缘。意识到看见什么时仍感到恶心。</ELT_SexReaction_IncestMood.stages.0.description>
+  <!--EN: witnessed incest-->
+  <ELT_SexReaction_IncestMood.stages.0.label>目睹乱伦</ELT_SexReaction_IncestMood.stages.0.label>
+  <!--EN: I wish they'd chosen someone outside the family. It bothers me that they didn't.-->
+  <ELT_SexReaction_IncestMood.stages.1.description>真希望选家族外的人。没选让我介意。</ELT_SexReaction_IncestMood.stages.1.description>
+  <!--EN: witnessed incest-->
+  <ELT_SexReaction_IncestMood.stages.1.label>目睹乱伦</ELT_SexReaction_IncestMood.stages.1.label>
+  <!--EN: I was glad to see them choose someone from their own family. Keeping the bloodline in the family matters to me.-->
+  <ELT_SexReaction_IncestMood.stages.2.description>高兴他们选家族里的人。血脉留在家族对我很重要。</ELT_SexReaction_IncestMood.stages.2.description>
+  <!--EN: witnessed incest-->
+  <ELT_SexReaction_IncestMood.stages.2.label>目睹乱伦</ELT_SexReaction_IncestMood.stages.2.label>
+  <!--EN: Well, I suppose they already know each other's families.-->
+  <ELT_SexReaction_IncestMood.stages.3.description>好吧，他们大概本来就知道彼此的家庭。</ELT_SexReaction_IncestMood.stages.3.description>
+  <!--EN: witnessed incest-->
+  <ELT_SexReaction_IncestMood.stages.3.label>目睹乱伦</ELT_SexReaction_IncestMood.stages.3.label>
+  <!--EN: seen having sex with a relative-->
+  <ELT_SexReaction_IncestOpinion.stages.0.label>目睹与亲属性交</ELT_SexReaction_IncestOpinion.stages.0.label>
+  <!--EN: seen having sex with a relative-->
+  <ELT_SexReaction_IncestOpinion.stages.1.label>目睹与亲属性交</ELT_SexReaction_IncestOpinion.stages.1.label>
+  <!--EN: seen having sex with a relative-->
+  <ELT_SexReaction_IncestOpinion.stages.2.label>目睹与亲属性交</ELT_SexReaction_IncestOpinion.stages.2.label>
+  <!--EN: It bothered me to see them with someone outside their family. I've always believed we owe it to our families to preserve the bloodline.-->
+  <ELT_SexReaction_NonIncestMood.stages.0.description>看到他们和家族以外的人在一起让我很介意。我一直认为我们有责任为家族延续纯正血脉。</ELT_SexReaction_NonIncestMood.stages.0.description>
+  <!--EN: witnessed sex outside the family-->
+  <ELT_SexReaction_NonIncestMood.stages.0.label>目睹家族外性交</ELT_SexReaction_NonIncestMood.stages.0.label>
+  <!--EN: seen having sex outside the family-->
+  <ELT_SexReaction_NonIncestOpinion.stages.0.label>目睹家族外性交</ELT_SexReaction_NonIncestOpinion.stages.0.label>
+  <!--EN: I'm relieved this is staying between us. I'd be mortified if the rest of the family found out.-->
+  <ELT_SexReaction_SecretIncestParticipantMood.stages.0.description>庆幸只在我们之间。若家族其余人知道我会难堪死。</ELT_SexReaction_SecretIncestParticipantMood.stages.0.description>
+  <!--EN: caught with a relative-->
+  <ELT_SexReaction_SecretIncestParticipantMood.stages.0.label>与亲属被撞见</ELT_SexReaction_SecretIncestParticipantMood.stages.0.label>
+  <!--EN: Seeing them together bothered me. I couldn't see what telling the family would fix.-->
+  <ELT_SexReaction_SecretIncestWitnessMood.stages.0.description>他们在一起让我烦。看不出告诉家人能解决什么。</ELT_SexReaction_SecretIncestWitnessMood.stages.0.description>
+  <!--EN: witnessed incest-->
+  <ELT_SexReaction_SecretIncestWitnessMood.stages.0.label>目睹乱伦</ELT_SexReaction_SecretIncestWitnessMood.stages.0.label>
+  <!--EN: I'm relieved they're keeping quiet. I'd hate to have to explain who I was with.-->
+  <ELT_SexReaction_SecretNonIncestParticipantMood.stages.0.description>庆幸他们保密。不想解释我和谁在一起。</ELT_SexReaction_SecretNonIncestParticipantMood.stages.0.description>
+  <!--EN: caught with someone outside the family-->
+  <ELT_SexReaction_SecretNonIncestParticipantMood.stages.0.label>与非家族成员被撞见</ELT_SexReaction_SecretNonIncestParticipantMood.stages.0.label>
+  <!--EN: I wish they'd chosen someone from their family. I decided to keep that opinion to myself.-->
+  <ELT_SexReaction_SecretNonIncestWitnessMood.stages.0.description>真希望他们选家族里的人。我决定把想法藏在心里。</ELT_SexReaction_SecretNonIncestWitnessMood.stages.0.description>
+  <!--EN: witnessed sex outside the family-->
+  <ELT_SexReaction_SecretNonIncestWitnessMood.stages.0.label>目睹家族外性交</ELT_SexReaction_SecretNonIncestWitnessMood.stages.0.label>
+</LanguageData>

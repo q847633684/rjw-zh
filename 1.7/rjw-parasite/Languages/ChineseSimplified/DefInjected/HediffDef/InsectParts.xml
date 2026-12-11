@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Refined chitinous mandibles of a broodmother queen in place of a jaw. They eat a little faster, and the queen speaks through them with a voice that carries.-->
+  <HiveQueen_BroodMandibles.description>Refined chitinous mandibles of a broodmother queen in place of a jaw. They eat a little faster, and the queen speaks through them with a voice that carries.</HiveQueen_BroodMandibles.description>
+  <!--EN: broodmother mandibles-->
+  <HiveQueen_BroodMandibles.label>broodmother mandibles</HiveQueen_BroodMandibles.label>
+  <!--EN: broodmother mandibles-->
+  <HiveQueen_BroodMandibles.labelNoun>broodmother mandibles</HiveQueen_BroodMandibles.labelNoun>
+  <!--EN: A jointed, chitin-covered arm that grew where a lost one was. It works as well as a natural arm.-->
+  <HiveQueen_InsectArm.description>A jointed, chitin-covered arm that grew where a lost one was. It works as well as a natural arm.</HiveQueen_InsectArm.description>
+  <!--EN: insectoid arm-->
+  <HiveQueen_InsectArm.label>insectoid arm</HiveQueen_InsectArm.label>
+  <!--EN: an insectoid arm-->
+  <HiveQueen_InsectArm.labelNoun>an insectoid arm</HiveQueen_InsectArm.labelNoun>
+  <!--EN: A small hearing organ that grew where a lost ear was. It hears as well as a natural ear.-->
+  <HiveQueen_InsectEar.description>A small hearing organ that grew where a lost ear was. It hears as well as a natural ear.</HiveQueen_InsectEar.description>
+  <!--EN: insectoid ear-->
+  <HiveQueen_InsectEar.label>insectoid ear</HiveQueen_InsectEar.label>
+  <!--EN: an insectoid ear-->
+  <HiveQueen_InsectEar.labelNoun>an insectoid ear</HiveQueen_InsectEar.labelNoun>
+  <!--EN: A faceted insect eye that grew where a lost one was. It sees as well as a natural eye.-->
+  <HiveQueen_InsectEye.description>A faceted insect eye that grew where a lost one was. It sees as well as a natural eye.</HiveQueen_InsectEye.description>
+  <!--EN: compound eye-->
+  <HiveQueen_InsectEye.label>compound eye</HiveQueen_InsectEye.label>
+  <!--EN: a compound eye-->
+  <HiveQueen_InsectEye.labelNoun>a compound eye</HiveQueen_InsectEye.labelNoun>
+  <!--EN: A small chitinous finger that grew where a lost one was. It works as well as a natural finger.-->
+  <HiveQueen_InsectFinger.description>A small chitinous finger that grew where a lost one was. It works as well as a natural finger.</HiveQueen_InsectFinger.description>
+  <!--EN: insectoid finger-->
+  <HiveQueen_InsectFinger.label>insectoid finger</HiveQueen_InsectFinger.label>
+  <!--EN: an insectoid finger-->
+  <HiveQueen_InsectFinger.labelNoun>an insectoid finger</HiveQueen_InsectFinger.labelNoun>
+  <!--EN: A chitinous foot that grew where a lost one was. It works as well as a natural foot.-->
+  <HiveQueen_InsectFoot.description>A chitinous foot that grew where a lost one was. It works as well as a natural foot.</HiveQueen_InsectFoot.description>
+  <!--EN: insectoid foot-->
+  <HiveQueen_InsectFoot.label>insectoid foot</HiveQueen_InsectFoot.label>
+  <!--EN: an insectoid foot-->
+  <HiveQueen_InsectFoot.labelNoun>an insectoid foot</HiveQueen_InsectFoot.labelNoun>
+  <!--EN: A chitinous hand that grew where a lost one was. It works as well as a natural hand.-->
+  <HiveQueen_InsectHand.description>A chitinous hand that grew where a lost one was. It works as well as a natural hand.</HiveQueen_InsectHand.description>
+  <!--EN: insectoid hand-->
+  <HiveQueen_InsectHand.label>insectoid hand</HiveQueen_InsectHand.label>
+  <!--EN: an insectoid hand-->
+  <HiveQueen_InsectHand.labelNoun>an insectoid hand</HiveQueen_InsectHand.labelNoun>
+  <!--EN: A simple insectoid heart that grew where a lost one was. It pumps as well as a natural heart.-->
+  <HiveQueen_InsectHeart.description>A simple insectoid heart that grew where a lost one was. It pumps as well as a natural heart.</HiveQueen_InsectHeart.description>
+  <!--EN: insectoid heart-->
+  <HiveQueen_InsectHeart.label>insectoid heart</HiveQueen_InsectHeart.label>
+  <!--EN: an insectoid heart-->
+  <HiveQueen_InsectHeart.labelNoun>an insectoid heart</HiveQueen_InsectHeart.labelNoun>
+  <!--EN: A simple insectoid kidney that grew where a lost one was. It works as well as a natural kidney.-->
+  <HiveQueen_InsectKidney.description>A simple insectoid kidney that grew where a lost one was. It works as well as a natural kidney.</HiveQueen_InsectKidney.description>
+  <!--EN: insectoid kidney-->
+  <HiveQueen_InsectKidney.label>insectoid kidney</HiveQueen_InsectKidney.label>
+  <!--EN: an insectoid kidney-->
+  <HiveQueen_InsectKidney.labelNoun>an insectoid kidney</HiveQueen_InsectKidney.labelNoun>
+  <!--EN: A jointed, chitin-covered leg that grew where a lost one was. It works as well as a natural leg.-->
+  <HiveQueen_InsectLeg.description>A jointed, chitin-covered leg that grew where a lost one was. It works as well as a natural leg.</HiveQueen_InsectLeg.description>
+  <!--EN: insectoid leg-->
+  <HiveQueen_InsectLeg.label>insectoid leg</HiveQueen_InsectLeg.label>
+  <!--EN: an insectoid leg-->
+  <HiveQueen_InsectLeg.labelNoun>an insectoid leg</HiveQueen_InsectLeg.labelNoun>
+  <!--EN: A simple insectoid liver that grew where a lost one was. It works as well as a natural liver.-->
+  <HiveQueen_InsectLiver.description>A simple insectoid liver that grew where a lost one was. It works as well as a natural liver.</HiveQueen_InsectLiver.description>
+  <!--EN: insectoid liver-->
+  <HiveQueen_InsectLiver.label>insectoid liver</HiveQueen_InsectLiver.label>
+  <!--EN: an insectoid liver-->
+  <HiveQueen_InsectLiver.labelNoun>an insectoid liver</HiveQueen_InsectLiver.labelNoun>
+  <!--EN: A simple insectoid lung that grew where a lost one was. It works as well as a natural lung.-->
+  <HiveQueen_InsectLung.description>A simple insectoid lung that grew where a lost one was. It works as well as a natural lung.</HiveQueen_InsectLung.description>
+  <!--EN: insectoid lung-->
+  <HiveQueen_InsectLung.label>insectoid lung</HiveQueen_InsectLung.label>
+  <!--EN: an insectoid lung-->
+  <HiveQueen_InsectLung.labelNoun>an insectoid lung</HiveQueen_InsectLung.labelNoun>
+  <!--EN: Chitinous mandibles in place of a jaw. They eat a little faster, but speech through them is hard to understand.-->
+  <HiveQueen_InsectMandibles.description>Chitinous mandibles in place of a jaw. They eat a little faster, but speech through them is hard to understand.</HiveQueen_InsectMandibles.description>
+  <!--EN: insectoid mandibles-->
+  <HiveQueen_InsectMandibles.label>insectoid mandibles</HiveQueen_InsectMandibles.label>
+  <!--EN: insectoid mandibles-->
+  <HiveQueen_InsectMandibles.labelNoun>insectoid mandibles</HiveQueen_InsectMandibles.labelNoun>
+  <!--EN: A small scent organ that grew where a lost nose was. It smells as well as a natural nose.-->
+  <HiveQueen_InsectNose.description>A small scent organ that grew where a lost nose was. It smells as well as a natural nose.</HiveQueen_InsectNose.description>
+  <!--EN: insectoid nose-->
+  <HiveQueen_InsectNose.label>insectoid nose</HiveQueen_InsectNose.label>
+  <!--EN: an insectoid nose-->
+  <HiveQueen_InsectNose.labelNoun>an insectoid nose</HiveQueen_InsectNose.labelNoun>
+  <!--EN: A simple insectoid stomach in place of a natural one. It digests as well as a natural stomach.-->
+  <HiveQueen_InsectStomach.description>A simple insectoid stomach in place of a natural one. It digests as well as a natural stomach.</HiveQueen_InsectStomach.description>
+  <!--EN: insectoid stomach-->
+  <HiveQueen_InsectStomach.label>insectoid stomach</HiveQueen_InsectStomach.label>
+  <!--EN: an insectoid stomach-->
+  <HiveQueen_InsectStomach.labelNoun>an insectoid stomach</HiveQueen_InsectStomach.labelNoun>
+  <!--EN: A small chitinous toe that grew where a lost one was. It works as well as a natural toe.-->
+  <HiveQueen_InsectToe.description>A small chitinous toe that grew where a lost one was. It works as well as a natural toe.</HiveQueen_InsectToe.description>
+  <!--EN: insectoid toe-->
+  <HiveQueen_InsectToe.label>insectoid toe</HiveQueen_InsectToe.label>
+  <!--EN: an insectoid toe-->
+  <HiveQueen_InsectToe.labelNoun>an insectoid toe</HiveQueen_InsectToe.labelNoun>
+  <!--EN: A thin, rough tongue that grew where a lost one was. It works as well as a natural tongue.-->
+  <HiveQueen_InsectTongue.description>A thin, rough tongue that grew where a lost one was. It works as well as a natural tongue.</HiveQueen_InsectTongue.description>
+  <!--EN: insectoid tongue-->
+  <HiveQueen_InsectTongue.label>insectoid tongue</HiveQueen_InsectTongue.label>
+  <!--EN: an insectoid tongue-->
+  <HiveQueen_InsectTongue.labelNoun>an insectoid tongue</HiveQueen_InsectTongue.labelNoun>
+</LanguageData>

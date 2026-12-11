@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: deflating {0}-->
+  <Fluids_DeflatePawn.reportString>deflating {0}</Fluids_DeflatePawn.reportString>
+  <!--EN: deflating into a bucket-->
+  <Fluids_DeflateToBucket.reportString>deflating into a bucket</Fluids_DeflateToBucket.reportString>
+</LanguageData>

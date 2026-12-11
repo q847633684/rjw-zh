@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Worm infestation (guts): {0}-->
+  <WormInfestationGuts.comps.0.discoverLetterLabel>蠕虫寄生（肠道）：{0}</WormInfestationGuts.comps.0.discoverLetterLabel>
+  <!--EN: Parasitic worms have been found nesting in {0}'s gut. They eat a share of {0}'s food, raising hunger, and bloat the belly more the longer they are left. Oddly, {0} no longer gets food poisoning from badly prepared or stored meals. The worms spread through tainted food and filth, and through sex with someone whose testicles are infested. They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
+  <WormInfestationGuts.comps.0.discoverLetterText>在{0}的肠道内发现了筑巢的寄生蠕虫。它们会分食{0}摄入的食物，使饥饿感上升，且拖延越久腹部膨胀越严重。奇特的是，{0}不再因烹饪不当或变质的食物而食物中毒。这些蠕虫通过受污染的食物、污秽环境以及与睾丸受感染者的性行为传播。
+
+它们不会自愈，也无法通过常规照料治疗。请安排医生使用草药（更高级药物亦可）为{0}进行驱虫手术。</WormInfestationGuts.comps.0.discoverLetterText>
+  <!--EN: Parasitic worms nesting in the gut. They eat a share of the host's food, which raises hunger, and bloat the belly as they multiply. Their presence keeps food poisoning from taking hold. They do not clear up by themselves.-->
+  <WormInfestationGuts.description>在肠道内筑巢的寄生蠕虫。它们会消耗宿主的食物从而增加饥饿感，并随着繁殖使腹部膨胀；它们的存在还能防止食物中毒。此症不会自行消退。</WormInfestationGuts.description>
+  <!--EN: worm infestation (guts)-->
+  <WormInfestationGuts.label>蠕虫寄生（肠道）</WormInfestationGuts.label>
+  <!--EN: light-->
+  <WormInfestationGuts.stages.0.label>轻</WormInfestationGuts.stages.0.label>
+  <!--EN: moderate-->
+  <WormInfestationGuts.stages.1.label>中等</WormInfestationGuts.stages.1.label>
+  <!--EN: heavy-->
+  <WormInfestationGuts.stages.2.label>重</WormInfestationGuts.stages.2.label>
+  <!--EN: Worm infestation (testicles): {0}-->
+  <WormInfestationTesticles.comps.0.discoverLetterLabel>蠕虫寄生（睾丸）：{0}</WormInfestationTesticles.comps.0.discoverLetterLabel>
+  <!--EN: Parasitic worms have been found nesting in {0}'s testicles. They feed on cum, which sharply raises {0}'s sex drive, and the more they multiply the more cum {0} produces and the more likely they are to be passed on in sex: a partner who is fucked in the ass or the mouth, or in the vagina, can catch them. They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
+  <WormInfestationTesticles.comps.0.discoverLetterText>在{0}的睾丸内发现了筑巢的寄生蠕虫。它们以精液为食，会急剧提升{0}的性欲；繁殖得越多，{0}产生的精液就越多，在性行为中传染给伴侣的几率也越高——无论是肛交、口交还是阴道交，伴侣都可能被传染。
+
+它们不会自愈，也无法通过常规照料治疗。请安排医生使用草药（更高级药物亦可）为{0}进行驱虫手术。</WormInfestationTesticles.comps.0.discoverLetterText>
+  <!--EN: Parasitic worms nesting in the testicles. They feed on cum, which sharply raises the host's sex drive, and the more they multiply the more cum is produced and the more likely they are to be passed on in sex. They do not clear up by themselves.-->
+  <WormInfestationTesticles.description>在睾丸内筑巢的寄生蠕虫。它们以精液为食，急剧提升宿主性欲；繁殖得越多，产精量越大，性交时传染给他人的几率也越高。此症不会自行消退。</WormInfestationTesticles.description>
+  <!--EN: worm infestation (testicles)-->
+  <WormInfestationTesticles.label>蠕虫寄生（睾丸）</WormInfestationTesticles.label>
+  <!--EN: infested-->
+  <WormInfestationTesticles.stages.0.label>寄生</WormInfestationTesticles.stages.0.label>
+  <!--EN: swarming-->
+  <WormInfestationTesticles.stages.1.label>涌动</WormInfestationTesticles.stages.1.label>
+  <!--EN: teeming-->
+  <WormInfestationTesticles.stages.2.label>挤满</WormInfestationTesticles.stages.2.label>
+  <!--EN: overrun-->
+  <WormInfestationTesticles.stages.3.label>过载</WormInfestationTesticles.stages.3.label>
+  <!--EN: Worm infestation (womb): {0}-->
+  <WormInfestationWomb.comps.0.discoverLetterLabel>蠕虫寄生（子宫）：{0}</WormInfestationWomb.comps.0.discoverLetterLabel>
+  <!--EN: Parasitic worms have been found nesting in {0}'s womb. They multiply and bloat the belly more the longer they are left. They spread through tainted food and filth, and through vaginal sex with someone whose testicles are infested. They do not clear up by themselves and cannot be tended. Have a doctor perform the deworming operation on {0}, which needs herbal medicine (better medicine also works).-->
+  <WormInfestationWomb.comps.0.discoverLetterText>在{0}的子宫内发现了筑巢的寄生蠕虫。它们不断繁殖，拖延越久腹部膨胀越明显。它们通过受污染的食物、污秽环境以及与睾丸受感染者的阴道性交传播。
+
+它们不会自愈，也无法通过常规照料治疗。请安排医生使用草药（更高级药物亦可）为{0}进行驱虫手术。</WormInfestationWomb.comps.0.discoverLetterText>
+  <!--EN: Parasitic worms nesting in the womb. For now they do nothing but bloat the belly as they multiply. They do not clear up by themselves.-->
+  <WormInfestationWomb.description>在子宫内筑巢的寄生蠕虫。目前除随着繁殖使腹部膨胀外暂无其他影响。此症不会自行消退。</WormInfestationWomb.description>
+  <!--EN: worm infestation (womb)-->
+  <WormInfestationWomb.label>蠕虫寄生（子宫）</WormInfestationWomb.label>
+  <!--EN: infested-->
+  <WormInfestationWomb.stages.0.label>寄生</WormInfestationWomb.stages.0.label>
+  <!--EN: swarming-->
+  <WormInfestationWomb.stages.1.label>涌动</WormInfestationWomb.stages.1.label>
+  <!--EN: bloated-->
+  <WormInfestationWomb.stages.2.label>臃肿的</WormInfestationWomb.stages.2.label>
+  <!--EN: grossly bloated-->
+  <WormInfestationWomb.stages.3.label>严重鼓胀</WormInfestationWomb.stages.3.label>
+  <!--EN: Worms have made a nest of this testicle and are taking it over. It swells, hurts, and when the worms have it all it is ruined: it keeps its size but never makes anything but worms again. A purge of the ballsack stops it before that, if the operation is done in time.-->
+  <WormTakeover.description>Worms have made a nest of this testicle and are taking it over. It swells, hurts, and when the worms have it all it is ruined: it keeps its size but never makes anything but worms again. A purge of the ballsack stops it before that, if the operation is done in time.</WormTakeover.description>
+  <!--EN: worm takeover-->
+  <WormTakeover.label>worm takeover</WormTakeover.label>
+  <!--EN: carrying worms-->
+  <WormTakeover.stages.0.label>carrying worms</WormTakeover.stages.0.label>
+  <!--EN: taken over-->
+  <WormTakeover.stages.1.label>taken over</WormTakeover.stages.1.label>
+  <!--EN: swollen-->
+  <WormTakeover.stages.2.label>swollen</WormTakeover.stages.2.label>
+  <!--EN: bulging-->
+  <WormTakeover.stages.3.label>bulging</WormTakeover.stages.3.label>
+  <!--EN: worm factory-->
+  <WormTakeover.stages.4.label>worm factory</WormTakeover.stages.4.label>
+</LanguageData>

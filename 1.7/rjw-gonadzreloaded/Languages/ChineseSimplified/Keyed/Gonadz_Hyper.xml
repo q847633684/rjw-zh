@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Diameter: {0}-->
+  <Gonadz_PartInfo_diameter>直径：{0}</Gonadz_PartInfo_diameter>
+  <!--EN: Volume: {0}-->
+  <Gonadz_PartInfo_volume>体积：{0}</Gonadz_PartInfo_volume>
+  <!--EN: DANGEROUS-->
+  <gonadz_cat_dangerous>危险</gonadz_cat_dangerous>
+  <!--EN: Hyper and ultra content-->
+  <gonadz_cat_hyper>超常与终极内容</gonadz_cat_hyper>
+  <!--EN: Who gets it-->
+  <gonadz_cat_hyper_who>适用对象</gonadz_cat_hyper_who>
+  <!--EN: Ballsack-->
+  <gonadz_cat_sack>阴囊</gonadz_cat_sack>
+  <!--EN: Testicle size changes the amount of cum-->
+  <gonadz_cum_amount>睾丸尺寸改变精液量</gonadz_cum_amount>
+  <!--EN: Larger testicles make a penis produce more cum (micro 0.5x, tiny 0.75x, average 1x, large 1.5x, huge 2x, titanic 3x for one set; the hyper and ultra sizes more, up to a cap of 10x), and every further set of testicles adds its share. Pawns without testicles are not affected (a testicle ruined by worms still counts). This is RJW's cum amount, so it also feeds Cumpilation (cum on others, cumflation).-->
+  <gonadz_cum_amount_desc>较大睾丸使阴茎产出更多精液（单套：微型 0.5x、极小 0.75x、平均 1x、大 1.5x、巨大 2x、泰坦 3x；超常与终极尺寸更高，上限 10x），每多一套睾丸再加一份。无睾丸者不受影响（被虫毁的睾丸仍计入）。此为 RJW 精液量，亦影响 Cumpilation（射在他人身上、精液膨胀）。</gonadz_cum_amount_desc>
+  <!--EN: Cum bonus from testicle size-->
+  <gonadz_cum_bonus>睾丸尺寸精液加成</gonadz_cum_bonus>
+  <!--EN: How strongly testicle size and extra sets change the amount of cum. 1 is the full effect, 0 means none, 3 triples the difference from normal. Needs the cum option above.-->
+  <gonadz_cum_bonus_desc>睾丸尺寸与额外套数对精液量的影响强度。1 为满效果，0 为无，3 为相对正常的差值三倍。需要上方精液选项。</gonadz_cum_bonus_desc>
+  <!--EN: The amounts of cum and of eggs are capped (ten times the cum of an average pair of testicles, twelve times the eggs of an average pair of ovaries), because past that they can freeze or crash the game. These switches remove the caps. With debug logging on, every time a cap would have held something back it is logged.-->
+  <gonadz_dangerous_note>精液与卵子数量设有上限（平均一对睾丸精液量的十倍、平均一对卵巢卵子量的十二倍），超过可能卡顿或崩溃。下列开关可移除上限。开启调试日志时，每次触及上限都会记录。</gonadz_dangerous_note>
+  <!--EN: Chance of hyper organs for a generated animal-->
+  <gonadz_hyper_animal_chance>生成动物拥有超常器官的几率</gonadz_hyper_animal_chance>
+  <!--EN: The chance that an animal that is generated has hyper (or ultra) sized testicles and ovaries. 1% by default.-->
+  <gonadz_hyper_animal_chance_desc>生成动物拥有超常（或终极）尺寸睾丸与卵巢的几率。默认 1%。</gonadz_hyper_animal_chance_desc>
+  <!--EN: Hyper content on animals-->
+  <gonadz_hyper_animals>动物的超常内容</gonadz_hyper_animals>
+  <!--EN: Off: animals never get organs past titanic, whatever the other options say.-->
+  <gonadz_hyper_animals_desc>关闭：动物器官永不超过泰坦尺寸，无视其他选项。</gonadz_hyper_animals_desc>
+  <!--EN: Chance of hyper organs for a generated humanoid-->
+  <gonadz_hyper_humanoid_chance>生成人形拥有超常器官的几率</gonadz_hyper_humanoid_chance>
+  <!--EN: The chance that a humanoid that is generated has hyper (or ultra) sized testicles and ovaries. 1% by default.-->
+  <gonadz_hyper_humanoid_chance_desc>生成人形拥有超常（或终极）尺寸睾丸与卵巢的几率。默认 1%。</gonadz_hyper_humanoid_chance_desc>
+  <!--EN: Hyper content on humanoid pawns-->
+  <gonadz_hyper_humanoids>人形小人的超常内容</gonadz_hyper_humanoids>
+  <!--EN: Off: humanoid pawns never get organs past titanic, whatever the other options say (the smallest-size sliders, a transplant, growth).-->
+  <gonadz_hyper_humanoids_desc>关闭：人形器官永不超过泰坦，无视最小尺寸滑块、移植或生长等选项。</gonadz_hyper_humanoids_desc>
+  <!--EN: Sizes far past what is realistic, for testicles, ovaries, internal testicles, the insect and ovipositor organs (those of a hive queen included) and the ballsack. The sizes are, after titanic: hyper content: colossal, gargantuan, behemoth, monolithic, cataclysmic (up to 1.1 metres across); ultra content: apocalyptic, leviathan, kaiju, mythic, celestial, cosmic (up to 5 metres, a ballsack as big as the inside of a 40-foot shipping container). The ballsack gets many more descriptors to go with them.-->
+  <gonadz_hyper_note>远超现实的尺寸，适用于睾丸、卵巢、体内睾丸、昆虫与产卵器器官（含虫后）及阴囊。泰坦之后：超常：巨大、庞然、巨兽、巨石、灾变（宽至 1.1 米）；终极：末世、利维坦、怪兽、神话、天界、宇宙（宽至 5 米，阴囊可大如 40 尺集装箱内部）。阴囊配有大量描述词。</gonadz_hyper_note>
+  <!--EN: These features are disabled while Hyper content is turned off.-->
+  <gonadz_hyper_off>超常内容关闭时下列功能不可用。</gonadz_hyper_off>
+  <!--EN: Enable Hyper content-->
+  <gonadz_hyper_sizes>启用超常内容</gonadz_hyper_sizes>
+  <!--EN: Makes the hyper sizes available: the "smallest size" sliders on the organs tab can pick them, new pawns can be generated with them (by the chances below), an organ taken from something huge (a thrumbo's) is as big on a human as it was on the animal instead of being cut down, and parasites and other things that make organs grow can take them that far. Cum and egg amounts grow with them, up to their caps. Off: nothing is generated or grown past titanic; organs that are bigger already stay as they are.-->
+  <gonadz_hyper_sizes_desc>开放超常尺寸：器官分页「最小尺寸」滑块可选，新小人可按下方几率生成，从巨型生物（如敲击兽）取下的器官移植到人形时保持原尺寸而不缩小，寄生虫等生长机制可达此尺寸。精液与卵子量随之增加，直至上限。关闭：不生成或生长超过泰坦；已更大者保持现状。</gonadz_hyper_sizes_desc>
+  <!--EN: Humanoids and animals each have a switch and a chance that a pawn that is generated (a new colonist, a raider, a wild animal) has hyper organs. The sizes are picked from the hyper ones (and the ultra ones, when those are on), each half as likely as the one before.-->
+  <gonadz_hyper_who_note>人形与动物各有开关与几率，使生成的小人（新殖民者、袭击者、野生动物）拥有超常器官。尺寸从超常（及开启时的终极）中抽取，每一档概率为前一档一半。</gonadz_hyper_who_note>
+  <!--EN: Litter cap (DANGEROUS)-->
+  <gonadz_litter_cap_danger>窝产上限（危险）</gonadz_litter_cap_danger>
+  <!--EN: The most babies the multipliers and modifiers can make while the cap is raised. 20 by default.-->
+  <gonadz_litter_cap_danger_desc>提高上限后倍率与修正可产生的最多婴儿数。默认 20。</gonadz_litter_cap_danger_desc>
+  <!--EN: Make them the average size of the testicles or ovaries-->
+  <gonadz_match_average>设为睾丸或卵巢的平均尺寸</gonadz_match_average>
+  <!--EN: Make them the size of the largest testicle or ovary-->
+  <gonadz_match_largest>设为最大睾丸或卵巢的尺寸</gonadz_match_largest>
+  <!--EN: Match organ sizes of pawns on the map-->
+  <gonadz_match_sizes>匹配地图上小人的器官尺寸</gonadz_match_sizes>
+  <!--EN: Changed the size of {0} organs of {1} pawns.-->
+  <gonadz_match_sizes_done>已更改 {1} 名小人的 {0} 个器官尺寸。</gonadz_match_sizes_done>
+  <!--EN: Match organ sizes of pawns on the map (available in a game)-->
+  <gonadz_match_sizes_ingame>匹配地图上小人的器官尺寸（游戏中可用）</gonadz_match_sizes_ingame>
+  <!--EN: Make them the size of the smallest testicle or ovary-->
+  <gonadz_match_smallest>设为最小睾丸或卵巢的尺寸</gonadz_match_smallest>
+  <!--EN: Ruined testicles still make cum-->
+  <gonadz_ruined_testicles_cum>损毁睾丸仍产精液</gonadz_ruined_testicles_cum>
+  <!--EN: A testicle that something has ruined (by worms, say) still counts for the amount of cum when testicle size changes it. Off: only the testicles that are not ruined count.-->
+  <gonadz_ruined_testicles_cum_desc>被毁（如蠕虫）的睾丸在按尺寸计算精液量时仍计入。关闭：仅未损毁者计入。</gonadz_ruined_testicles_cum_desc>
+  <!--EN: Huge ballsacks are comfortable seats-->
+  <gonadz_sack_comfort>巨大阴囊可作舒适座位</gonadz_sack_comfort>
+  <!--EN: A ballsack that is enormous or more for the body it is on counts as a seat: wherever a pawn would gain comfort (working at a bench, relaxing, meditating, reading, in a meeting) it gets at least the comfort of the sack, as good as a decent chair (0.5) up to a very good one (0.9) for the largest. When there is a chair as well the higher of the two counts.-->
+  <gonadz_sack_comfort_desc>相对体型达到巨大或以上的阴囊视为座位：凡可获得舒适之处（工作台、休闲、冥想、阅读、会议）至少获得阴囊舒适度，媲美普通椅（0.5）至极佳椅（0.9，最大时）。有椅子时取较高者。</gonadz_sack_comfort_desc>
+  <!--EN: Pawns count as eating at a table on their sack-->
+  <gonadz_sack_eat_on_sack>坐在阴囊上进食视同餐桌</gonadz_sack_eat_on_sack>
+  <!--EN: A pawn whose sack is a seat gets no "ate without a table" mood penalty when it eats away from a table, as if it had eaten at one.-->
+  <gonadz_sack_eat_on_sack_desc>阴囊可作座位的小人在非餐桌处进食不会受「未在餐桌进食」心情惩罚，视同餐桌进食。</gonadz_sack_eat_on_sack_desc>
+  <!--EN: Ballsack size has effects-->
+  <gonadz_sack_effects>阴囊尺寸有效果</gonadz_sack_effects>
+  <!--EN: A very large ballsack (compared with the body of the pawn) has effects. Off: the size is only shown on the card.-->
+  <gonadz_sack_effects_desc>相对体型极大的阴囊会产生效果。关闭：尺寸仅在卡片上显示。</gonadz_sack_effects_desc>
+  <!--EN: Elasticity variance of the ballsack-->
+  <gonadz_sack_slack_variance>阴囊弹性差异</gonadz_sack_slack_variance>
+  <!--EN: The ballsack of a pawn is the volume of its testicles times its slack: 1.3 on average, so 30% of room around them. This is how far a pawn's own slack can differ from that, up or down (each pawn always has the same one): a pawn with more slack has a larger sack for the same testicles, one with less a tighter one. 0 gives every pawn the average.-->
+  <gonadz_sack_slack_variance_desc>阴囊体积为睾丸体积乘以松弛度：平均 1.3，即四周余量 30%。此项为各小人相对平均松弛度的上下偏差（每人固定）：松弛大则同睾丸阴囊更大，松弛小则更紧。0 则全部为平均。</gonadz_sack_slack_variance_desc>
+  <!--EN: Large ballsacks slow the pawn down-->
+  <gonadz_sack_slowdown>大阴囊拖慢移动</gonadz_sack_slowdown>
+  <!--EN: Large ballsacks slow animals down-->
+  <gonadz_sack_slowdown_animals>大阴囊拖慢动物</gonadz_sack_slowdown_animals>
+  <!--EN: On (the default): animals with large ballsacks are slowed down as well. Off: only other pawns are.-->
+  <gonadz_sack_slowdown_animals_desc>开启（默认）：大阴囊动物也会减速。关闭：仅非动物小人。</gonadz_sack_slowdown_animals_desc>
+  <!--EN: The pawn moves slower with a large ballsack, by the size of the testicles a sack of that volume would hold: 2% for large, 4% for huge, 5% for titanic (the largest ordinary size), 10% for cataclysmic (the largest hyper size) and 20% for cosmic (the largest ultra size), in a straight line between them.-->
+  <gonadz_sack_slowdown_desc>大阴囊按该容积可容纳的睾丸尺寸减速：大 2%、巨大 4%、泰坦 5%（最大常规）、灾变 10%（最大超常）、宇宙 20%（最大终极），其间线性插值。</gonadz_sack_slowdown_desc>
+  <!--EN: Reverse the effect (joke)-->
+  <gonadz_sack_slowdown_reverse>反转效果（玩笑）</gonadz_sack_slowdown_reverse>
+  <!--EN: Large ballsacks make the pawn faster instead of slower, by the same amount.-->
+  <gonadz_sack_slowdown_reverse_desc>大阴囊按相同幅度加速而非减速。</gonadz_sack_slowdown_reverse_desc>
+  <!--EN: Slowdown strength-->
+  <gonadz_sack_slowdown_strength>减速强度</gonadz_sack_slowdown_strength>
+  <!--EN: How strong the slowdown is, 1 is as described above, 2 twice as strong (it never stops the pawn).-->
+  <gonadz_sack_slowdown_strength_desc>减速强度，1 为上述描述，2 为两倍（不会完全停下）。</gonadz_sack_slowdown_strength_desc>
+  <!--EN: Ultra content needs Hyper content to be turned on.-->
+  <gonadz_ultra_needs_hyper>终极内容需先启用超常内容。</gonadz_ultra_needs_hyper>
+  <!--EN: Enable Ultra content-->
+  <gonadz_ultra_sizes>启用终极内容</gonadz_ultra_sizes>
+  <!--EN: Makes the ultra sizes available as well, on top of the hyper ones (needs Hyper content): apocalyptic to cosmic, up to 5 metres across for one testicle. With only hyper content they stop at cataclysmic.-->
+  <gonadz_ultra_sizes_desc>在超常之上开放终极尺寸（需超常内容）：末世至宇宙，单睾宽至 5 米。仅超常时止步于灾变。</gonadz_ultra_sizes_desc>
+  <!--EN: Remove the cap on cum production-->
+  <gonadz_uncap_cum>移除精液产量上限</gonadz_uncap_cum>
+  <!--EN: The testicles' factor on the amount of cum (an average pair is 1) is not held to 10. Hundreds of times the cum of an average pair is possible with large organs. Cumpilation, the game and your computer may not cope.-->
+  <gonadz_uncap_cum_desc>睾丸对精液量的倍率（平均一对为 1）不再限制为 10。巨大器官可达数百倍。Cumpilation、游戏与电脑可能无法承受。</gonadz_uncap_cum_desc>
+  <!--EN: Remove the cap on egg production-->
+  <gonadz_uncap_eggs>移除卵子产量上限</gonadz_uncap_eggs>
+  <!--EN: The ovaries' factor on the number of eggs per ovulation (an average pair is 1; needs the Menstruation option) is not held to 12. Up to a hundred times as many with the largest ovaries. Pregnancies and the game may not cope.-->
+  <gonadz_uncap_eggs_desc>卵巢对每次排卵卵子数的倍率（平均一对为 1；需月经周期选项）不再限制为 12。最大卵巢可达百倍。妊娠与游戏可能无法承受。</gonadz_uncap_eggs_desc>
+  <!--EN: Raise the cap on litters past 10-->
+  <gonadz_uncap_litter>将窝产上限提高到 10 以上</gonadz_uncap_litter>
+  <!--EN: Lets the litter cap go past 10, to the number below. Every baby is a real pawn: a litter of many babies can freeze the game for a while, and a hundred of them could crash it. With debug logging on, every litter made bigger past 10 is logged.-->
+  <gonadz_uncap_litter_desc>窝产上限可超过 10，至下方数值。每名婴儿均为真实小人：大窝可能长时间卡顿，上百可能崩溃。开启调试日志时，每次超过 10 的窝产都会记录。</gonadz_uncap_litter_desc>
+  <!--EN: YOU HAVE BEEN WARNED-->
+  <gonadz_you_have_been_warned>后果自负</gonadz_you_have_been_warned>
+</LanguageData>

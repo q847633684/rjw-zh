@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The old genital worms. They turn into the new worm infestation (testicles and/or womb) as soon as the game runs and do nothing in the meantime.-->
+  <GenitalWorms.description>旧版生殖器寄生虫。游戏运行后会立即转换为新版寄生虫感染（睾丸和/或子宫），在此期间不产生任何效果。</GenitalWorms.description>
+  <!--EN: genital worms (old)-->
+  <GenitalWorms.label>生殖器蠕虫（旧）</GenitalWorms.label>
+  <!--EN: The old gut worm infestation. It turns into the new worm infestation (guts) as soon as the game runs and does nothing in the meantime.-->
+  <GutWormInfestation.description>旧版肠道寄生虫感染。游戏运行后会立即转换为新版寄生虫感染（肠道），在此期间不产生任何效果。</GutWormInfestation.description>
+  <!--EN: gut worm infestation (old)-->
+  <GutWormInfestation.label>肠道蠕虫寄生（旧）</GutWormInfestation.label>
+</LanguageData>

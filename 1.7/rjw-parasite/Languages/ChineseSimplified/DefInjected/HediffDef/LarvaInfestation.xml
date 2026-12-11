@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Larva infestation: {0}-->
+  <LarvaInfestation.comps.0.discoverLetterLabel>幼虫寄生：{0}</LarvaInfestation.comps.0.discoverLetterLabel>
+  <!--EN: A larva has forced its way into {0}'s womb and is growing there. {0} will eat more and move more slowly, and the womb will remain swollen until dealt with.-->
+  <LarvaInfestation.comps.0.discoverLetterText>一条幼虫强行钻入了{0}的子宫并在其中生长。{0}的食量会增加、行动会变慢，在妥善处理前子宫将一直保持肿胀。</LarvaInfestation.comps.0.discoverLetterText>
+  <!--EN: One or more larvae have forced their way into the womb and are growing there. They leech nutrition from the host's bloodstream requiring the host to eat more.-->
+  <LarvaInfestation.description>一条或多条幼虫强行钻入子宫并在其中生长。它们从宿主血液中汲取养分，迫使宿主摄入更多食物。</LarvaInfestation.description>
+  <!--EN: larva infestation-->
+  <LarvaInfestation.label>幼虫寄生</LarvaInfestation.label>
+  <!--EN: one larva-->
+  <LarvaInfestation.stages.0.label>一条幼虫</LarvaInfestation.stages.0.label>
+  <!--EN: two larvae-->
+  <LarvaInfestation.stages.1.label>两条幼虫</LarvaInfestation.stages.1.label>
+  <!--EN: three larvae-->
+  <LarvaInfestation.stages.2.label>三条幼虫</LarvaInfestation.stages.2.label>
+  <!--EN: four larvae-->
+  <LarvaInfestation.stages.3.label>四条幼虫</LarvaInfestation.stages.3.label>
+  <!--EN: five larvae-->
+  <LarvaInfestation.stages.4.label>五条幼虫</LarvaInfestation.stages.4.label>
+  <!--EN: six larvae-->
+  <LarvaInfestation.stages.5.label>六条幼虫</LarvaInfestation.stages.5.label>
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A large, slimy egg-sac-like structure with a hive queen sealed inside. It holds her still while it heals her on the jelly from her crop.-->
+  <HiveQueenChrysalis.description>A large, slimy egg-sac-like structure with a hive queen sealed inside. It holds her still while it heals her on the jelly from her crop.</HiveQueenChrysalis.description>
+  <!--EN: chrysalis-->
+  <HiveQueenChrysalis.label>chrysalis</HiveQueenChrysalis.label>
+  <!--EN: A slimy sac laid by a hive queen, with a developing larva inside. It will hatch after a while.-->
+  <HiveQueenEggSac.description>A slimy sac laid by a hive queen, with a developing larva inside. It will hatch after a while.</HiveQueenEggSac.description>
+  <!--EN: hive queen egg sac-->
+  <HiveQueenEggSac.label>hive queen egg sac</HiveQueenEggSac.label>
+  <!--EN: fissure-->
+  <HiveQueenFissure.label>fissure</HiveQueenFissure.label>
+  <!--EN: A pulsing organ cut from the body of a hive queen. Implanted in a womb it begins to remake its host into a queen of the hive. The change is painful, disfiguring and cannot be undone.-->
+  <HiveQueenOrgan.description>A pulsing organ cut from the body of a hive queen. Implanted in a womb it begins to remake its host into a queen of the hive. The change is painful, disfiguring and cannot be undone.</HiveQueenOrgan.description>
+  <!--EN: hive queen organ-->
+  <HiveQueenOrgan.label>hive queen organ</HiveQueenOrgan.label>
+  <!--EN: A pupa formed by a larva that is preparing to become a grown insect. It will open after a while.-->
+  <HiveQueenPupa.description>A pupa formed by a larva that is preparing to become a grown insect. It will open after a while.</HiveQueenPupa.description>
+  <!--EN: insect pupa-->
+  <HiveQueenPupa.label>insect pupa</HiveQueenPupa.label>
+  <!--EN: A swollen egg sac that bursts into a frenzied larva as soon as an enemy gets close.-->
+  <HiveQueenVolatileSac.description>A swollen egg sac that bursts into a frenzied larva as soon as an enemy gets close.</HiveQueenVolatileSac.description>
+  <!--EN: volatile egg sac-->
+  <HiveQueenVolatileSac.label>volatile egg sac</HiveQueenVolatileSac.label>
+  <!--EN: volatile egg sac-->
+  <HiveQueen_BombardSacProjectile.label>volatile egg sac</HiveQueen_BombardSacProjectile.label>
+  <!--EN: volatile egg sac-->
+  <HiveQueen_VolatileSacProjectile.label>volatile egg sac</HiveQueen_VolatileSacProjectile.label>
+</LanguageData>
