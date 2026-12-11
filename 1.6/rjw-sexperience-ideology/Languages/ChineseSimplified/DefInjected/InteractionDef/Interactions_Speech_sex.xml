@@ -4,7 +4,7 @@
   <Speech_Gangbang.label>轮奸演说</Speech_Gangbang.label>
   <Speech_Gangbang.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].-->
-    <li>r_logentry-&amp;gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
     <!--EN: r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].-->
     <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
     <!--EN: speechtopic-&gt;the meaning and true value of rape-->
@@ -50,7 +50,7 @@
   <Speech_Lewd.label>乱交演讲</Speech_Lewd.label>
   <Speech_Lewd.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].-->
-    <li>r_logentry-&amp;gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
     <!--EN: r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].-->
     <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
     <!--EN: speechtopic-&gt;the meaning and true value of sex-->
@@ -96,7 +96,7 @@
   <Speech_Zoophile.label>兽交演讲</Speech_Zoophile.label>
   <Speech_Zoophile.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].-->
-    <li>r_logentry-&amp;gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
     <!--EN: speechtopic-&gt;the meaning and true value of bestiality-->
     <li>speechtopic-&gt;兽交真正价值的意义</li>
     <!--EN: speechtopic-&gt;expressions of bestiality-->

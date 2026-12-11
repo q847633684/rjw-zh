@@ -2,11 +2,11 @@
 <LanguageData>
   <VSIE_Teaching_Sex.rulePack.rulesStrings>
     <!--EN: r_logentry-&gt;[INITIATOR_nameDef] and [RECIPIENT_nameDef] [talkedabout] [SexTopic].-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] and [RECIPIENT_nameDef] [talkedabout] [SexTopic].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]和[RECIPIENT_nameDef][talkedabout][SexTopic]。</li>
     <!--EN: r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [SexTopic] with [RECIPIENT_nameDef].-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [SexTopic] with [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]同[RECIPIENT_nameDef][talkedabout][SexTopic]。</li>
     <!--EN: r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] [commentedabout] [SexTopic] to [RECIPIENT_nameDef].-->
-    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] [commentedabout] [SexTopic] to [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef][commentedabout][SexTopic]，并对[RECIPIENT_nameDef]说。</li>
     <!--EN: talkedabout(p=4)-&gt;chatted about-->
     <li>talkedabout(p=4)->闲聊了</li>
     <!--EN: talkedabout-&gt;shared a word about-->
