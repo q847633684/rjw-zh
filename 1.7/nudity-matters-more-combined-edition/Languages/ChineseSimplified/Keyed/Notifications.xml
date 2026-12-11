@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: {0} just realized {1} does not want to be naked.-->
+  <NMM.NakedTime.Sober1>{0} just realized {1} does not want to be naked.</NMM.NakedTime.Sober1>
+  <!--EN: {0} is suddenly embarrassed to be naked.-->
+  <NMM.NakedTime.Sober2>{0} is suddenly embarrassed to be naked.</NMM.NakedTime.Sober2>
+  <!--EN: {0} just realized {1} is still naked.-->
+  <NMM.NakedTime.Sober3>{0} just realized {1} is still naked.</NMM.NakedTime.Sober3>
+  <!--EN: {0} stopped caring about being {1} naked.-->
+  <NMM.NakedTime.StoppedCaring>{0} stopped caring about being {1} naked.</NMM.NakedTime.StoppedCaring>
+  <!--EN: {0} felt the vibes and took off {1} top.-->
+  <NMM.NakedTime.Topless1>{0} felt the vibes and took off {1} top.</NMM.NakedTime.Topless1>
+  <!--EN: {0}, slurring {1} words, decided to go topless.-->
+  <NMM.NakedTime.Topless2>{0}, slurring {1} words, decided to go topless.</NMM.NakedTime.Topless2>
+  <!--EN: {0} suddenly took off all {1} shirt.-->
+  <NMM.NakedTime.Topless3>{0} suddenly took off all {1} shirt.</NMM.NakedTime.Topless3>
+  <!--EN: {0} got too messed up and took off all {1} clothes.-->
+  <NMM.NakedTime.Undress1>{0} got too messed up and took off all {1} clothes.</NMM.NakedTime.Undress1>
+  <!--EN: {0}, heavily intoxicated, decided to undress.-->
+  <NMM.NakedTime.Undress2>{0}, heavily intoxicated, decided to undress.</NMM.NakedTime.Undress2>
+  <!--EN: {0} suddenly took off all {1} clothes.-->
+  <NMM.NakedTime.Undress3>{0} suddenly took off all {1} clothes.</NMM.NakedTime.Undress3>
+  <!--EN: {0} caught {1} trying to watch them take a bath.-->
+  <NMM.Notification.CaughtPeepingBath>{0} caught {1} trying to watch them take a bath.</NMM.Notification.CaughtPeepingBath>
+  <!--EN: {0} caught {1} trying to watch them shower.-->
+  <NMM.Notification.CaughtPeepingShower>{0} caught {1} trying to watch them shower.</NMM.Notification.CaughtPeepingShower>
+  <!--EN: {0} saw another person's breasts for the first time.-->
+  <NMM.Notification.FirstSawAnotherBreasts>{0} saw another person's breasts for the first time.</NMM.Notification.FirstSawAnotherBreasts>
+  <!--EN: {0} saw another naked man for the first time.-->
+  <NMM.Notification.FirstSawAnotherNakedMan>{0} saw another naked man for the first time.</NMM.Notification.FirstSawAnotherNakedMan>
+  <!--EN: {0} saw another naked woman for the first time.-->
+  <NMM.Notification.FirstSawAnotherNakedWoman>{0} saw another naked woman for the first time.</NMM.Notification.FirstSawAnotherNakedWoman>
+  <!--EN: {0} saw another woman's genitals for the first time.-->
+  <NMM.Notification.FirstSawAnotherWomanGenitals>{0} saw another woman's genitals for the first time.</NMM.Notification.FirstSawAnotherWomanGenitals>
+  <!--EN: {0} saw {1}'s breasts for the first time.-->
+  <NMM.Notification.FirstSawBreasts>{0} saw {1}'s breasts for the first time.</NMM.Notification.FirstSawBreasts>
+  <!--EN: {0} saw breasts for the first time.-->
+  <NMM.Notification.FirstSawBreastsGeneric>{0} saw breasts for the first time.</NMM.Notification.FirstSawBreastsGeneric>
+  <!--EN: {0} saw {1} cover {2} nudity for the first time.-->
+  <NMM.Notification.FirstSawCovering>{0} saw {1} cover {2} nudity for the first time.</NMM.Notification.FirstSawCovering>
+  <!--EN: {0} saw {1}'s genitals for the first time.-->
+  <NMM.Notification.FirstSawGenitals>{0} saw {1}'s genitals for the first time.</NMM.Notification.FirstSawGenitals>
+  <!--EN: {0} saw {1} naked for the first time.-->
+  <NMM.Notification.FirstSawNaked>{0} saw {1} naked for the first time.</NMM.Notification.FirstSawNaked>
+  <!--EN: {0} saw a naked man for the first time.-->
+  <NMM.Notification.FirstSawNakedMan>{0} saw a naked man for the first time.</NMM.Notification.FirstSawNakedMan>
+  <!--EN: {0} saw a naked woman for the first time.-->
+  <NMM.Notification.FirstSawNakedWoman>{0} saw a naked woman for the first time.</NMM.Notification.FirstSawNakedWoman>
+  <!--EN: {0} saw someone cover {1} nudity for the first time.-->
+  <NMM.Notification.FirstSawSomeoneCovering>{0} saw someone cover {1} nudity for the first time.</NMM.Notification.FirstSawSomeoneCovering>
+  <!--EN: {0} saw a woman's genitals for the first time.-->
+  <NMM.Notification.FirstSawWomanGenitals>{0} saw a woman's genitals for the first time.</NMM.Notification.FirstSawWomanGenitals>
+  <!--EN: A wave of attention: {0} colonists made {1} observations of {2} exposed pawns.-->
+  <NMM.Notification.ObservationSummary>A wave of attention: {0} colonists made {1} observations of {2} exposed pawns.</NMM.Notification.ObservationSummary>
+  <!--EN: {0} saw {1}'s breasts for the first time in a while.-->
+  <NMM.Notification.RenewSawBreasts>{0} saw {1}'s breasts for the first time in a while.</NMM.Notification.RenewSawBreasts>
+  <!--EN: {0} saw {1}'s genitals for the first time in a while.-->
+  <NMM.Notification.RenewSawGenitals>{0} saw {1}'s genitals for the first time in a while.</NMM.Notification.RenewSawGenitals>
+  <!--EN: {0} saw {1} naked for the first time in a while.-->
+  <NMM.Notification.RenewSawNaked>{0} saw {1} naked for the first time in a while.</NMM.Notification.RenewSawNaked>
+  <!--EN: {0} saw {1} cover {2} nudity again.-->
+  <NMM.Notification.SawCoveringAgain>{0} saw {1} cover {2} nudity again.</NMM.Notification.SawCoveringAgain>
+  <!--EN: {0} was noticed covering {1} nudity for the first time.-->
+  <NMM.Notification.WasFirstNoticedCovering>{0} was noticed covering {1} nudity for the first time.</NMM.Notification.WasFirstNoticedCovering>
+  <!--EN: {0}'s breasts were seen for the first time.-->
+  <NMM.Notification.WasFirstSeenBreasts>{0}'s breasts were seen for the first time.</NMM.Notification.WasFirstSeenBreasts>
+  <!--EN: {0}'s genitals were seen for the first time.-->
+  <NMM.Notification.WasFirstSeenGenitals>{0}'s genitals were seen for the first time.</NMM.Notification.WasFirstSeenGenitals>
+  <!--EN: {0} was seen naked for the first time.-->
+  <NMM.Notification.WasFirstSeenNaked>{0} was seen naked for the first time.</NMM.Notification.WasFirstSeenNaked>
+</LanguageData>

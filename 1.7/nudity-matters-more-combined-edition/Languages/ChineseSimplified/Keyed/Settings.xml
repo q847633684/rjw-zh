@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: anus-->
+  <NMM.OpinionTab.Anus>anus</NMM.OpinionTab.Anus>
+  <!--EN: breasts-->
+  <NMM.OpinionTab.Breasts>breasts</NMM.OpinionTab.Breasts>
+  <!--EN: chest-->
+  <NMM.OpinionTab.Chest>chest</NMM.OpinionTab.Chest>
+  <!--EN: All colonists-->
+  <NMM.OpinionTab.FilterAllColonists>All colonists</NMM.OpinionTab.FilterAllColonists>
+  <!--EN: All known-->
+  <NMM.OpinionTab.FilterAllKnown>All known</NMM.OpinionTab.FilterAllKnown>
+  <!--EN: Current map-->
+  <NMM.OpinionTab.FilterCurrentMap>Current map</NMM.OpinionTab.FilterCurrentMap>
+  <!--EN: genitals-->
+  <NMM.OpinionTab.Genitals>genitals</NMM.OpinionTab.Genitals>
+  <!--EN: Interaction Log-->
+  <NMM.OpinionTab.InteractionLog>Interaction Log</NMM.OpinionTab.InteractionLog>
+  <!--EN: Error: Cannot display opinion. Either observer, observed pawn, or observer's memory is missing.-->
+  <NMM.OpinionTab.MissingData>Error: Cannot display opinion. Either observer, observed pawn, or observer's memory is missing.</NMM.OpinionTab.MissingData>
+  <!--EN: Anus opinion: N/A (No anus detected)-->
+  <NMM.OpinionTab.NoAnusDetected>Anus opinion: N/A (No anus detected)</NMM.OpinionTab.NoAnusDetected>
+  <!--EN: Chest opinion: N/A (No breasts detected)-->
+  <NMM.OpinionTab.NoChestDetected>Chest opinion: N/A (No breasts detected)</NMM.OpinionTab.NoChestDetected>
+  <!--EN: {0} doesn't have any specific opinion about {1}'s chest/nipples.-->
+  <NMM.OpinionTab.NoChestOpinion>{0} doesn't have any specific opinion about {1}'s chest/nipples.</NMM.OpinionTab.NoChestOpinion>
+  <!--EN: Genitals opinion: N/A (No genitals detected)-->
+  <NMM.OpinionTab.NoGenitalsDetected>Genitals opinion: N/A (No genitals detected)</NMM.OpinionTab.NoGenitalsDetected>
+  <!--EN: No pawn selected to view opinions.-->
+  <NMM.OpinionTab.NoPawnForOpinions>No pawn selected to view opinions.</NMM.OpinionTab.NoPawnForOpinions>
+  <!--EN: No pawn selected-->
+  <NMM.OpinionTab.NoPawnSelected>No pawn selected</NMM.OpinionTab.NoPawnSelected>
+  <!--EN: No pawns found-->
+  <NMM.OpinionTab.NoPawnsFound>No pawns found</NMM.OpinionTab.NoPawnsFound>
+  <!--EN: No situational opinions recorded yet.-->
+  <NMM.OpinionTab.NoSituationalOpinions>No situational opinions recorded yet.</NMM.OpinionTab.NoSituationalOpinions>
+  <!--EN: Observe Self ({0})-->
+  <NMM.OpinionTab.ObserveSelf>Observe Self ({0})</NMM.OpinionTab.ObserveSelf>
+  <!--EN: {0} observes {1}-->
+  <NMM.OpinionTab.Observes>{0} observes {1}</NMM.OpinionTab.Observes>
+  <!--EN: {0} observes self-->
+  <NMM.OpinionTab.ObservesSelf>{0} observes self</NMM.OpinionTab.ObservesSelf>
+  <!--EN: {0}'s opinion about {1}'s {2}:-->
+  <NMM.OpinionTab.OpinionAbout>{0}'s opinion about {1}'s {2}:</NMM.OpinionTab.OpinionAbout>
+  <!--EN: {0} ({1})-->
+  <NMM.OpinionTab.PartAndSize>{0} ({1})</NMM.OpinionTab.PartAndSize>
+  <!--EN: penis-->
+  <NMM.OpinionTab.Penis>penis</NMM.OpinionTab.Penis>
+  <!--EN: Select Pawn...-->
+  <NMM.OpinionTab.SelectPawn>Select Pawn...</NMM.OpinionTab.SelectPawn>
+  <!--EN: Thoughts-->
+  <NMM.OpinionTab.Thoughts>Thoughts</NMM.OpinionTab.Thoughts>
+  <!--EN: Opinion Inspector-->
+  <NMM.OpinionTab.Title>Opinion Inspector</NMM.OpinionTab.Title>
+  <!--EN: vagina-->
+  <NMM.OpinionTab.Vagina>vagina</NMM.OpinionTab.Vagina>
+  <!--EN: Allow comment on pawn in same state-->
+  <NMM.Opinions.Settings.AllowSameState>Allow comment on pawn in same state</NMM.Opinions.Settings.AllowSameState>
+  <!--EN: If enabled, a naked pawn can comment on another naked pawn, etc. Default: false.-->
+  <NMM.Opinions.Settings.AllowSameStateTip>If enabled, a naked pawn can comment on another naked pawn, etc. Default: false.</NMM.Opinions.Settings.AllowSameStateTip>
+  <!--EN: Commentary Cooldown: {0} sec-->
+  <NMM.Opinions.Settings.CommentaryCooldown>Commentary Cooldown: {0} sec</NMM.Opinions.Settings.CommentaryCooldown>
+  <!--EN: Social-log commentary-->
+  <NMM.Opinions.Settings.CommentaryTitle>Social-log commentary</NMM.Opinions.Settings.CommentaryTitle>
+  <!--EN: Enable pawn commentary on observed actions (SpeakUp mod not found; feature unavailable)-->
+  <NMM.Opinions.Settings.CommentaryUnavailable>Enable pawn commentary on observed actions (SpeakUp mod not found; feature unavailable)</NMM.Opinions.Settings.CommentaryUnavailable>
+  <!--EN: Debugging-->
+  <NMM.Opinions.Settings.Debugging>Debugging</NMM.Opinions.Settings.Debugging>
+  <!--EN: Enable pawn commentary on observed actions-->
+  <NMM.Opinions.Settings.EnableCommentary>Enable pawn commentary on observed actions</NMM.Opinions.Settings.EnableCommentary>
+  <!--EN: Adds optional SpeakUp social-log commentary. This does not change interactions, memories, or mood effects. Default: true.-->
+  <NMM.Opinions.Settings.EnableCommentaryTip>Adds optional SpeakUp social-log commentary. This does not change interactions, memories, or mood effects. Default: true.</NMM.Opinions.Settings.EnableCommentaryTip>
+  <!--EN: Enable debug logging-->
+  <NMM.Opinions.Settings.EnableDebugLogging>Enable debug logging</NMM.Opinions.Settings.EnableDebugLogging>
+  <!--EN: Shows detailed logs in the console for debugging purposes. Keep this disabled during normal play. Default: false.-->
+  <NMM.Opinions.Settings.EnableDebugLoggingTip>Shows detailed logs in the console for debugging purposes. Keep this disabled during normal play. Default: false.</NMM.Opinions.Settings.EnableDebugLoggingTip>
+  <!--EN: Enable envy-->
+  <NMM.Opinions.Settings.EnableEnvy>Enable envy</NMM.Opinions.Settings.EnableEnvy>
+  <!--EN: Comparable visible parts can cause envy when the difference is significant.-->
+  <NMM.Opinions.Settings.EnableEnvyTip>Comparable visible parts can cause envy when the difference is significant.</NMM.Opinions.Settings.EnableEnvyTip>
+  <!--EN: Enable partner jealousy-->
+  <NMM.Opinions.Settings.EnableJealousy>Enable partner jealousy</NMM.Opinions.Settings.EnableJealousy>
+  <!--EN: Several different witnesses escalate one partner's jealousy memory.-->
+  <NMM.Opinions.Settings.EnableJealousyTip>Several different witnesses escalate one partner's jealousy memory.</NMM.Opinions.Settings.EnableJealousyTip>
+  <!--EN: Enable social feelings-->
+  <NMM.Opinions.Settings.EnableSocialFeelings>Enable social feelings</NMM.Opinions.Settings.EnableSocialFeelings>
+  <!--EN: Adds short mood memories from actual nudity observations; it does not scan pawns.-->
+  <NMM.Opinions.Settings.EnableSocialFeelingsTip>Adds short mood memories from actual nudity observations; it does not scan pawns.</NMM.Opinions.Settings.EnableSocialFeelingsTip>
+  <!--EN: Chance of generated opinion: {0}%-->
+  <NMM.Opinions.Settings.GeneratedChance>Chance of generated opinion: {0}%</NMM.Opinions.Settings.GeneratedChance>
+  <!--EN: Enable or disable optional SpeakUp commentary for the '{0}' interaction. It does not affect gameplay or saved opinions.-->
+  <NMM.Opinions.Settings.InteractionToggleTip>Enable or disable optional SpeakUp commentary for the '{0}' interaction. It does not affect gameplay or saved opinions.</NMM.Opinions.Settings.InteractionToggleTip>
+  <!--EN: Max Simultaneous Opinions: {0}-->
+  <NMM.Opinions.Settings.MaxSimultaneousOpinions>Max Simultaneous Opinions: {0}</NMM.Opinions.Settings.MaxSimultaneousOpinions>
+  <!--EN: Other Commentaries-->
+  <NMM.Opinions.Settings.OtherCommentaries>Other Commentaries</NMM.Opinions.Settings.OtherCommentaries>
+  <!--EN: Sensitive-event commentary (experimental)-->
+  <NMM.Opinions.Settings.ProblematicInteractions>Sensitive-event commentary (experimental)</NMM.Opinions.Settings.ProblematicInteractions>
+  <!--EN: These switches add NMM's optional SpeakUp commentary only. They do not enable or disable the event, interaction log, opinion memories, or mood effects. Because roles can be ambiguous, the generated sentence may occasionally use an awkward perspective.-->
+  <NMM.Opinions.Settings.ProblematicInteractionsWarning>These switches add NMM's optional SpeakUp commentary only. They do not enable or disable the event, interaction log, opinion memories, or mood effects. Because roles can be ambiguous, the generated sentence may occasionally use an awkward perspective.</NMM.Opinions.Settings.ProblematicInteractionsWarning>
+  <!--EN: Reset opinion settings to default-->
+  <NMM.Opinions.Settings.Reset>Reset opinion settings to default</NMM.Opinions.Settings.Reset>
+  <!--EN: Social Feelings-->
+  <NMM.Opinions.Settings.SocialFeelings>Social Feelings</NMM.Opinions.Settings.SocialFeelings>
+  <!--EN: NMM Opinions Generator Settings-->
+  <NMM.Opinions.Settings.Title>NMM Opinions Generator Settings</NMM.Opinions.Settings.Title>
+  <!--EN: Use situational opinion generator-->
+  <NMM.Opinions.Settings.UseGenerator>Use situational opinion generator</NMM.Opinions.Settings.UseGenerator>
+  <!--EN: If disabled, only predefined opinions will be displayed. Default: true.-->
+  <NMM.Opinions.Settings.UseGeneratorTip>If disabled, only predefined opinions will be displayed. Default: true.</NMM.Opinions.Settings.UseGeneratorTip>
+  <!--EN: Armor doesn't strip-->
+  <NMM.Settings.ArmorDoesNotStrip>Armor doesn't strip</NMM.Settings.ArmorDoesNotStrip>
+  <!--EN: Biosculpter requires nudity-->
+  <NMM.Settings.BiosculpterNudity>Biosculpter requires nudity</NMM.Settings.BiosculpterNudity>
+  <!--EN: Bra thoughts-->
+  <NMM.Settings.BraThoughts>Bra thoughts</NMM.Settings.BraThoughts>
+  <!--EN: Nudity Matters More-->
+  <NMM.Settings.Category>Nudity Matters More</NMM.Settings.Category>
+  <!--EN: CoverBody Debug Messages-->
+  <NMM.Settings.CoverBodyDebug>CoverBody Debug Messages</NMM.Settings.CoverBodyDebug>
+  <!--EN: Observe Cumpilation coverage-->
+  <NMM.Settings.CumpilationIntegration>Observe Cumpilation coverage</NMM.Settings.CumpilationIntegration>
+  <!--EN: Lets NMM notice visible Cumpilation fluid coverage, add optional social reactions, and show it in the pawn status. Does not alter Cumpilation fluids or thoughts.-->
+  <NMM.Settings.CumpilationIntegrationTip>Lets NMM notice visible Cumpilation fluid coverage, add optional social reactions, and show it in the pawn status. Does not alter Cumpilation fluids or thoughts.</NMM.Settings.CumpilationIntegrationTip>
+  <!--EN: Developer options-->
+  <NMM.Settings.DeveloperOptions>Developer options</NMM.Settings.DeveloperOptions>
+  <!--EN: Disable futa/trap menus-->
+  <NMM.Settings.DisableFutaTrapMenus>Disable futa/trap menus</NMM.Settings.DisableFutaTrapMenus>
+  <!--EN: Disable Nudity Tab-->
+  <NMM.Settings.DisableNudityTab>Disable Nudity Tab</NMM.Settings.DisableNudityTab>
+  <!--EN: Drunk Stripping-->
+  <NMM.Settings.DrunkStripping>Drunk Stripping</NMM.Settings.DrunkStripping>
+  <!--EN: Extra Prude Behaviors (more covering)-->
+  <NMM.Settings.ExtraPrudeBehaviors>Extra Prude Behaviors (more covering)</NMM.Settings.ExtraPrudeBehaviors>
+  <!--EN: History Debug Messages-->
+  <NMM.Settings.HistoryDebug>History Debug Messages</NMM.Settings.HistoryDebug>
+  <!--EN: Ignore family-->
+  <NMM.Settings.IgnoreFamily>Ignore family</NMM.Settings.IgnoreFamily>
+  <!--EN: Interaction Debug Messages-->
+  <NMM.Settings.InteractionDebug>Interaction Debug Messages</NMM.Settings.InteractionDebug>
+  <!--EN: Melee attacks can strip-->
+  <NMM.Settings.MeleeStrip>Melee attacks can strip</NMM.Settings.MeleeStrip>
+  <!--EN: Melee strip chance: {0}-->
+  <NMM.Settings.MeleeStripChance>Melee strip chance: {0}</NMM.Settings.MeleeStripChance>
+  <!--EN: Melee Strip Debug Messages-->
+  <NMM.Settings.MeleeStripDebug>Melee Strip Debug Messages</NMM.Settings.MeleeStripDebug>
+  <!--EN: MessageDef test [DEBUG]-->
+  <NMM.Settings.MessageDefTest>MessageDef test [DEBUG]</NMM.Settings.MessageDefTest>
+  <!--EN: Nip Slip Debug Messages-->
+  <NMM.Settings.NipSlipDebug>Nip Slip Debug Messages</NMM.Settings.NipSlipDebug>
+  <!--EN: Slip Faster [NIP SLIP DEBUG]-->
+  <NMM.Settings.NipSlipFaster>Slip Faster [NIP SLIP DEBUG]</NMM.Settings.NipSlipFaster>
+  <!--EN: Never Check [NIP SLIP DEBUG]-->
+  <NMM.Settings.NipSlipNeverCheck>Never Check [NIP SLIP DEBUG]</NMM.Settings.NipSlipNeverCheck>
+  <!--EN: Nip Slips-->
+  <NMM.Settings.NipSlips>Nip Slips</NMM.Settings.NipSlips>
+  <!--EN: Nudity and clothing-->
+  <NMM.Settings.NudityAndClothing>Nudity and clothing</NMM.Settings.NudityAndClothing>
+  <!--EN: Observations and integrations-->
+  <NMM.Settings.ObservationsAndIntegrations>Observations and integrations</NMM.Settings.ObservationsAndIntegrations>
+  <!--EN: Outdoor observation range: {0} tiles-->
+  <NMM.Settings.OutdoorObservationRange>Outdoor observation range: {0} tiles</NMM.Settings.OutdoorObservationRange>
+  <!--EN: Pawn tab-->
+  <NMM.Settings.PawnTab>Pawn tab</NMM.Settings.PawnTab>
+  <!--EN: Reserved for the readable full redesign; it currently uses the vanilla layout.-->
+  <NMM.Settings.PawnTabEnhancedDescription>Reserved for the readable full redesign; it currently uses the vanilla layout.</NMM.Settings.PawnTabEnhancedDescription>
+  <!--EN: Style: Enhanced (in development)-->
+  <NMM.Settings.PawnTabStyleEnhanced>Style: Enhanced (in development)</NMM.Settings.PawnTabStyleEnhanced>
+  <!--EN: Style: Vanilla (NMM + Opinions)-->
+  <NMM.Settings.PawnTabStyleVanilla>Style: Vanilla (NMM + Opinions)</NMM.Settings.PawnTabStyleVanilla>
+  <!--EN: The established NMM tab with its full Opinions panel.-->
+  <NMM.Settings.PawnTabVanillaDescription>The established NMM tab with its full Opinions panel.</NMM.Settings.PawnTabVanillaDescription>
+  <!--EN: Flash effect for prudes-->
+  <NMM.Settings.PrudeFlash>Flash effect for prudes</NMM.Settings.PrudeFlash>
+  <!--EN: Flash effect more often-->
+  <NMM.Settings.PrudeFlashOften>Flash effect more often</NMM.Settings.PrudeFlashOften>
+  <!--EN: Prudes break faster [DEBUG]-->
+  <NMM.Settings.PrudesBreakFaster>Prudes break faster [DEBUG]</NMM.Settings.PrudesBreakFaster>
+  <!--EN: Observe non-colony pawns-->
+  <NMM.Settings.ScanAllMapPawns>Observe non-colony pawns</NMM.Settings.ScanAllMapPawns>
+  <!--EN: When enabled, observations include eligible visitors, caravan members, and other humanlike pawns on the map. Disable to scan only free colonists and prisoners.-->
+  <NMM.Settings.ScanAllMapPawnsTip>When enabled, observations include eligible visitors, caravan members, and other humanlike pawns on the map. Disable to scan only free colonists and prisoners.</NMM.Settings.ScanAllMapPawnsTip>
+  <!--EN: Show Hands-->
+  <NMM.Settings.ShowHands>Show Hands</NMM.Settings.ShowHands>
+  <!--EN: Show nudity observation messages-->
+  <NMM.Settings.ShowObservationMessages>Show nudity observation messages</NMM.Settings.ShowObservationMessages>
+  <!--EN: Off by default: individual observation messages are very noisy in larger colonies.-->
+  <NMM.Settings.ShowObservationMessagesTip>Off by default: individual observation messages are very noisy in larger colonies.</NMM.Settings.ShowObservationMessagesTip>
+  <!--EN: DBH sauna/swimming/hottub is naked-->
+  <NMM.Settings.SwimNaked>DBH sauna/swimming/hottub is naked</NMM.Settings.SwimNaked>
+  <!--EN: Use RJW Quirks for exhibitionism and voyeurism-->
+  <NMM.Settings.UseRjwQuirks>Use RJW Quirks for exhibitionism and voyeurism</NMM.Settings.UseRjwQuirks>
+  <!--EN: Recognizes RJW Quirks' Exhibitionist quirk and Privacy Please's Voyeur quirk as alternatives to NMM's matching traits. Existing NMM traits always remain valid.-->
+  <NMM.Settings.UseRjwQuirksTip>Recognizes RJW Quirks' Exhibitionist quirk and Privacy Please's Voyeur quirk as alternatives to NMM's matching traits. Existing NMM traits always remain valid.</NMM.Settings.UseRjwQuirksTip>
+  <!--EN: Wet Shirt Debug Messages-->
+  <NMM.Settings.WetShirtDebug>Wet Shirt Debug Messages</NMM.Settings.WetShirtDebug>
+  <!--EN: Wet Shirts-->
+  <NMM.Settings.WetShirts>Wet Shirts</NMM.Settings.WetShirts>
+</LanguageData>

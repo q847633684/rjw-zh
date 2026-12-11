@@ -1,0 +1,423 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: {NAME} saw me taking a bath.-->
+  <NMM.Log.Bath.A.Observed>{NAME} saw me taking a bath.</NMM.Log.Bath.A.Observed>
+  <!--EN: Saw {NAME} taking a bath.-->
+  <NMM.Log.Bath.A.Observer>Saw {NAME} taking a bath.</NMM.Log.Bath.A.Observer>
+  <!--EN: {NAME} saw {SELF_objective} taking a bath.-->
+  <NMM.Log.Bath.A.Unaware>{NAME} saw {SELF_objective} taking a bath.</NMM.Log.Bath.A.Unaware>
+  <!--EN: {NAME} saw me in the bath.-->
+  <NMM.Log.Bath.B.Observed>{NAME} saw me in the bath.</NMM.Log.Bath.B.Observed>
+  <!--EN: Saw {NAME} in the bath.-->
+  <NMM.Log.Bath.B.Observer>Saw {NAME} in the bath.</NMM.Log.Bath.B.Observer>
+  <!--EN: {NAME} saw {SELF_objective} in the bath.-->
+  <NMM.Log.Bath.B.Unaware>{NAME} saw {SELF_objective} in the bath.</NMM.Log.Bath.B.Unaware>
+  <!--EN: {NAME} saw me naked while I was in a biosculpter pod.-->
+  <NMM.Log.Biopod.Observed>{NAME} saw me naked while I was in a biosculpter pod.</NMM.Log.Biopod.Observed>
+  <!--EN: Saw {NAME} naked while {OTHER_pronoun} was in a biosculpter pod.-->
+  <NMM.Log.Biopod.Observer>Saw {NAME} naked while {OTHER_pronoun} was in a biosculpter pod.</NMM.Log.Biopod.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked while {SELF_pronoun} was in a biosculpter pod.-->
+  <NMM.Log.Biopod.Unaware>{NAME} saw {SELF_objective} naked while {SELF_pronoun} was in a biosculpter pod.</NMM.Log.Biopod.Unaware>
+  <!--EN: {NAME} saw my genitals while I was asleep.-->
+  <NMM.Log.Bottomless.Asleep.Observed>{NAME} saw my genitals while I was asleep.</NMM.Log.Bottomless.Asleep.Observed>
+  <!--EN: Saw {NAME}'s genitals while {OTHER_pronoun} was asleep.-->
+  <NMM.Log.Bottomless.Asleep.Observer>Saw {NAME}'s genitals while {OTHER_pronoun} was asleep.</NMM.Log.Bottomless.Asleep.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was asleep.-->
+  <NMM.Log.Bottomless.Asleep.Unaware>{NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was asleep.</NMM.Log.Bottomless.Asleep.Unaware>
+  <!--EN: {NAME} saw my genitals.-->
+  <NMM.Log.Bottomless.Default.Observed>{NAME} saw my genitals.</NMM.Log.Bottomless.Default.Observed>
+  <!--EN: Saw {NAME}'s genitals.-->
+  <NMM.Log.Bottomless.Default.Observer>Saw {NAME}'s genitals.</NMM.Log.Bottomless.Default.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} genitals.-->
+  <NMM.Log.Bottomless.Default.Unaware>{NAME} saw {SELF_possessive} genitals.</NMM.Log.Bottomless.Default.Unaware>
+  <!--EN: {NAME} saw my genitals, I was unable to cover myself.-->
+  <NMM.Log.Bottomless.Unable.Observed>{NAME} saw my genitals, I was unable to cover myself.</NMM.Log.Bottomless.Unable.Observed>
+  <!--EN: Saw {NAME}'s genitals, {OTHER_pronoun} was unable to cover {OTHER_objective}self.-->
+  <NMM.Log.Bottomless.Unable.Observer>Saw {NAME}'s genitals, {OTHER_pronoun} was unable to cover {OTHER_objective}self.</NMM.Log.Bottomless.Unable.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} genitals, {SELF_pronoun} was unable to cover {SELF_objective}self.-->
+  <NMM.Log.Bottomless.Unable.Unaware>{NAME} saw {SELF_possessive} genitals, {SELF_pronoun} was unable to cover {SELF_objective}self.</NMM.Log.Bottomless.Unable.Unaware>
+  <!--EN: {NAME} saw my genitals while I was not allowed to cover myself.-->
+  <NMM.Log.Bottomless.Unallowed.Observed>{NAME} saw my genitals while I was not allowed to cover myself.</NMM.Log.Bottomless.Unallowed.Observed>
+  <!--EN: Saw {NAME}'s genitals while {OTHER_pronoun} was not allowed to cover {OTHER_objective}self.-->
+  <NMM.Log.Bottomless.Unallowed.Observer>Saw {NAME}'s genitals while {OTHER_pronoun} was not allowed to cover {OTHER_objective}self.</NMM.Log.Bottomless.Unallowed.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was not allowed to cover {SELF_objective}self.-->
+  <NMM.Log.Bottomless.Unallowed.Unaware>{NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was not allowed to cover {SELF_objective}self.</NMM.Log.Bottomless.Unallowed.Unaware>
+  <!--EN: {NAME} saw my genitals while I was unconscious.-->
+  <NMM.Log.Bottomless.Unconscious.Observed>{NAME} saw my genitals while I was unconscious.</NMM.Log.Bottomless.Unconscious.Observed>
+  <!--EN: Saw {NAME}'s genitals while {OTHER_pronoun} was unconscious.-->
+  <NMM.Log.Bottomless.Unconscious.Observer>Saw {NAME}'s genitals while {OTHER_pronoun} was unconscious.</NMM.Log.Bottomless.Unconscious.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was unconscious.-->
+  <NMM.Log.Bottomless.Unconscious.Unaware>{NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was unconscious.</NMM.Log.Bottomless.Unconscious.Unaware>
+  <!--EN: {NAME} saw me breastfeeding.-->
+  <NMM.Log.Breastfeed.Observed>{NAME} saw me breastfeeding.</NMM.Log.Breastfeed.Observed>
+  <!--EN: Saw {NAME} breastfeeding.-->
+  <NMM.Log.Breastfeed.Observer>Saw {NAME} breastfeeding.</NMM.Log.Breastfeed.Observer>
+  <!--EN: {NAME} saw {SELF_objective} breastfeeding.-->
+  <NMM.Log.Breastfeed.Unaware>{NAME} saw {SELF_objective} breastfeeding.</NMM.Log.Breastfeed.Unaware>
+  <!--EN: arm-->
+  <NMM.Log.Clothing.Arm>arm</NMM.Log.Clothing.Arm>
+  <!--EN: clothes-->
+  <NMM.Log.Clothing.Clothes>clothes</NMM.Log.Clothing.Clothes>
+  <!--EN: {NAME} saw me covering myself while asleep.-->
+  <NMM.Log.Covering.Asleep.Observed>{NAME} saw me covering myself while asleep.</NMM.Log.Covering.Asleep.Observed>
+  <!--EN: Saw {NAME} covering {OTHER_objective}self while asleep.-->
+  <NMM.Log.Covering.Asleep.Observer>Saw {NAME} covering {OTHER_objective}self while asleep.</NMM.Log.Covering.Asleep.Observer>
+  <!--EN: {NAME} saw {SELF_objective} covering {SELF_objective}self while asleep.-->
+  <NMM.Log.Covering.Asleep.Unaware>{NAME} saw {SELF_objective} covering {SELF_objective}self while asleep.</NMM.Log.Covering.Asleep.Unaware>
+  <!--EN: {NAME} saw me covering myself.-->
+  <NMM.Log.Covering.Default.Observed>{NAME} saw me covering myself.</NMM.Log.Covering.Default.Observed>
+  <!--EN: Saw {NAME} covering {OTHER_objective}self.-->
+  <NMM.Log.Covering.Default.Observer>Saw {NAME} covering {OTHER_objective}self.</NMM.Log.Covering.Default.Observer>
+  <!--EN: {NAME} saw {SELF_objective} covering {SELF_objective}self.-->
+  <NMM.Log.Covering.Default.Unaware>{NAME} saw {SELF_objective} covering {SELF_objective}self.</NMM.Log.Covering.Default.Unaware>
+  <!--EN: {NAME} saw me trying to cover myself but unable to do so properly.-->
+  <NMM.Log.Covering.Unable.Observed>{NAME} saw me trying to cover myself but unable to do so properly.</NMM.Log.Covering.Unable.Observed>
+  <!--EN: Saw {NAME} trying to cover {OTHER_objective}self but unable to do so properly.-->
+  <NMM.Log.Covering.Unable.Observer>Saw {NAME} trying to cover {OTHER_objective}self but unable to do so properly.</NMM.Log.Covering.Unable.Observer>
+  <!--EN: {NAME} saw {SELF_objective} trying to cover {SELF_objective}self but unable to do so properly.-->
+  <NMM.Log.Covering.Unable.Unaware>{NAME} saw {SELF_objective} trying to cover {SELF_objective}self but unable to do so properly.</NMM.Log.Covering.Unable.Unaware>
+  <!--EN: {NAME} saw me covering myself while not allowed to do so.-->
+  <NMM.Log.Covering.Unallowed.Observed>{NAME} saw me covering myself while not allowed to do so.</NMM.Log.Covering.Unallowed.Observed>
+  <!--EN: Saw {NAME} covering {OTHER_objective}self while not allowed to do so.-->
+  <NMM.Log.Covering.Unallowed.Observer>Saw {NAME} covering {OTHER_objective}self while not allowed to do so.</NMM.Log.Covering.Unallowed.Observer>
+  <!--EN: {NAME} saw {SELF_objective} covering {SELF_objective}self while not allowed to do so.-->
+  <NMM.Log.Covering.Unallowed.Unaware>{NAME} saw {SELF_objective} covering {SELF_objective}self while not allowed to do so.</NMM.Log.Covering.Unallowed.Unaware>
+  <!--EN: {NAME} saw me covering myself casually.-->
+  <NMM.Log.Covering.Uncaring.Observed>{NAME} saw me covering myself casually.</NMM.Log.Covering.Uncaring.Observed>
+  <!--EN: Saw {NAME} covering {OTHER_objective}self casually.-->
+  <NMM.Log.Covering.Uncaring.Observer>Saw {NAME} covering {OTHER_objective}self casually.</NMM.Log.Covering.Uncaring.Observer>
+  <!--EN: {NAME} saw {SELF_objective} covering {SELF_objective}self casually.-->
+  <NMM.Log.Covering.Uncaring.Unaware>{NAME} saw {SELF_objective} covering {SELF_objective}self casually.</NMM.Log.Covering.Uncaring.Unaware>
+  <!--EN: {NAME} saw me covering myself while unconscious.-->
+  <NMM.Log.Covering.Unconscious.Observed>{NAME} saw me covering myself while unconscious.</NMM.Log.Covering.Unconscious.Observed>
+  <!--EN: Saw {NAME} covering {OTHER_objective}self while unconscious.-->
+  <NMM.Log.Covering.Unconscious.Observer>Saw {NAME} covering {OTHER_objective}self while unconscious.</NMM.Log.Covering.Unconscious.Observer>
+  <!--EN: {NAME} saw {SELF_objective} covering {SELF_objective}self while unconscious.-->
+  <NMM.Log.Covering.Unconscious.Unaware>{NAME} saw {SELF_objective} covering {SELF_objective}self while unconscious.</NMM.Log.Covering.Unconscious.Unaware>
+  <!--EN: {NAME} saw me covered in fluids.-->
+  <NMM.Log.CumpilationCovered.Observed>{NAME} saw me covered in fluids.</NMM.Log.CumpilationCovered.Observed>
+  <!--EN: Saw {NAME} covered in fluids.-->
+  <NMM.Log.CumpilationCovered.Observer>Saw {NAME} covered in fluids.</NMM.Log.CumpilationCovered.Observer>
+  <!--EN: {NAME} saw {SELF_objective} covered in fluids.-->
+  <NMM.Log.CumpilationCovered.Unaware>{NAME} saw {SELF_objective} covered in fluids.</NMM.Log.CumpilationCovered.Unaware>
+  <!--EN: {NAME} saw me naked in the hot tub.-->
+  <NMM.Log.HotTub.Observed>{NAME} saw me naked in the hot tub.</NMM.Log.HotTub.Observed>
+  <!--EN: Saw {NAME} naked in the hot tub.-->
+  <NMM.Log.HotTub.Observer>Saw {NAME} naked in the hot tub.</NMM.Log.HotTub.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked in the hot tub.-->
+  <NMM.Log.HotTub.Unaware>{NAME} saw {SELF_objective} naked in the hot tub.</NMM.Log.HotTub.Unaware>
+  <!--EN: {NAME} saw my genitals while I was serving as decoration.-->
+  <NMM.Log.HumanArtBottom.Observed>{NAME} saw my genitals while I was serving as decoration.</NMM.Log.HumanArtBottom.Observed>
+  <!--EN: Saw {NAME}'s genitals while {OTHER_pronoun} was serving as decoration.-->
+  <NMM.Log.HumanArtBottom.Observer>Saw {NAME}'s genitals while {OTHER_pronoun} was serving as decoration.</NMM.Log.HumanArtBottom.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was serving as decoration.-->
+  <NMM.Log.HumanArtBottom.Unaware>{NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was serving as decoration.</NMM.Log.HumanArtBottom.Unaware>
+  <!--EN: {NAME} saw me naked while I was serving as decoration.-->
+  <NMM.Log.HumanArtFull.Observed>{NAME} saw me naked while I was serving as decoration.</NMM.Log.HumanArtFull.Observed>
+  <!--EN: Saw {NAME} naked while {OTHER_pronoun} was serving as decoration.-->
+  <NMM.Log.HumanArtFull.Observer>Saw {NAME} naked while {OTHER_pronoun} was serving as decoration.</NMM.Log.HumanArtFull.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked while {SELF_pronoun} was serving as decoration.-->
+  <NMM.Log.HumanArtFull.Unaware>{NAME} saw {SELF_objective} naked while {SELF_pronoun} was serving as decoration.</NMM.Log.HumanArtFull.Unaware>
+  <!--EN: {NAME} saw my breasts while I was serving as decoration.-->
+  <NMM.Log.HumanArtTop.Observed>{NAME} saw my breasts while I was serving as decoration.</NMM.Log.HumanArtTop.Observed>
+  <!--EN: Saw {NAME}'s breasts while {OTHER_pronoun} was serving as decoration.-->
+  <NMM.Log.HumanArtTop.Observer>Saw {NAME}'s breasts while {OTHER_pronoun} was serving as decoration.</NMM.Log.HumanArtTop.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was serving as decoration.-->
+  <NMM.Log.HumanArtTop.Unaware>{NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was serving as decoration.</NMM.Log.HumanArtTop.Unaware>
+  <!--EN: {NAME} saw me masturbating.-->
+  <NMM.Log.Masturbation.Observed>{NAME} saw me masturbating.</NMM.Log.Masturbation.Observed>
+  <!--EN: Saw {NAME} masturbating.-->
+  <NMM.Log.Masturbation.Observer>Saw {NAME} masturbating.</NMM.Log.Masturbation.Observer>
+  <!--EN: {NAME} saw {SELF_objective} masturbating.-->
+  <NMM.Log.Masturbation.Unaware>{NAME} saw {SELF_objective} masturbating.</NMM.Log.Masturbation.Unaware>
+  <!--EN: {NAME} saw my genitals while giving me medical treatment.-->
+  <NMM.Log.MedicalBottom.Observed>{NAME} saw my genitals while giving me medical treatment.</NMM.Log.MedicalBottom.Observed>
+  <!--EN: Saw {NAME}'s genitals while giving {OTHER_objective} medical treatment.-->
+  <NMM.Log.MedicalBottom.Observer>Saw {NAME}'s genitals while giving {OTHER_objective} medical treatment.</NMM.Log.MedicalBottom.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} genitals while giving {SELF_objective} medical treatment.-->
+  <NMM.Log.MedicalBottom.Unaware>{NAME} saw {SELF_possessive} genitals while giving {SELF_objective} medical treatment.</NMM.Log.MedicalBottom.Unaware>
+  <!--EN: {NAME} saw my genitals while I was treating myself.-->
+  <NMM.Log.MedicalBottomSelf.Observed>{NAME} saw my genitals while I was treating myself.</NMM.Log.MedicalBottomSelf.Observed>
+  <!--EN: Saw {NAME}'s genitals while {OTHER_pronoun} was treating {OTHER_objective}self.-->
+  <NMM.Log.MedicalBottomSelf.Observer>Saw {NAME}'s genitals while {OTHER_pronoun} was treating {OTHER_objective}self.</NMM.Log.MedicalBottomSelf.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was treating {SELF_objective}self.-->
+  <NMM.Log.MedicalBottomSelf.Unaware>{NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was treating {SELF_objective}self.</NMM.Log.MedicalBottomSelf.Unaware>
+  <!--EN: {NAME} saw my genitals while I was getting medical treatment.-->
+  <NMM.Log.MedicalBottomViewer.Observed>{NAME} saw my genitals while I was getting medical treatment.</NMM.Log.MedicalBottomViewer.Observed>
+  <!--EN: Saw {NAME}'s genitals while {OTHER_pronoun} was getting medical treatment.-->
+  <NMM.Log.MedicalBottomViewer.Observer>Saw {NAME}'s genitals while {OTHER_pronoun} was getting medical treatment.</NMM.Log.MedicalBottomViewer.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was getting medical treatment.-->
+  <NMM.Log.MedicalBottomViewer.Unaware>{NAME} saw {SELF_possessive} genitals while {SELF_pronoun} was getting medical treatment.</NMM.Log.MedicalBottomViewer.Unaware>
+  <!--EN: {NAME} saw me naked while giving me medical treatment.-->
+  <NMM.Log.MedicalFull.Observed>{NAME} saw me naked while giving me medical treatment.</NMM.Log.MedicalFull.Observed>
+  <!--EN: Saw {NAME} naked while giving {OTHER_objective} medical treatment.-->
+  <NMM.Log.MedicalFull.Observer>Saw {NAME} naked while giving {OTHER_objective} medical treatment.</NMM.Log.MedicalFull.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked while giving {SELF_objective} medical treatment.-->
+  <NMM.Log.MedicalFull.Unaware>{NAME} saw {SELF_objective} naked while giving {SELF_objective} medical treatment.</NMM.Log.MedicalFull.Unaware>
+  <!--EN: {NAME} saw me naked while I was treating myself.-->
+  <NMM.Log.MedicalFullSelf.Observed>{NAME} saw me naked while I was treating myself.</NMM.Log.MedicalFullSelf.Observed>
+  <!--EN: Saw {NAME} naked while {OTHER_pronoun} was treating {OTHER_objective}self.-->
+  <NMM.Log.MedicalFullSelf.Observer>Saw {NAME} naked while {OTHER_pronoun} was treating {OTHER_objective}self.</NMM.Log.MedicalFullSelf.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked while {SELF_pronoun} was treating {SELF_objective}self.-->
+  <NMM.Log.MedicalFullSelf.Unaware>{NAME} saw {SELF_objective} naked while {SELF_pronoun} was treating {SELF_objective}self.</NMM.Log.MedicalFullSelf.Unaware>
+  <!--EN: {NAME} saw me naked while I was getting medical treatment.-->
+  <NMM.Log.MedicalFullViewer.Observed>{NAME} saw me naked while I was getting medical treatment.</NMM.Log.MedicalFullViewer.Observed>
+  <!--EN: Saw {NAME} naked while {OTHER_pronoun} was getting medical treatment.-->
+  <NMM.Log.MedicalFullViewer.Observer>Saw {NAME} naked while {OTHER_pronoun} was getting medical treatment.</NMM.Log.MedicalFullViewer.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked while {SELF_pronoun} was getting medical treatment.-->
+  <NMM.Log.MedicalFullViewer.Unaware>{NAME} saw {SELF_objective} naked while {SELF_pronoun} was getting medical treatment.</NMM.Log.MedicalFullViewer.Unaware>
+  <!--EN: {NAME} saw my breasts while giving me medical treatment.-->
+  <NMM.Log.MedicalTop.Observed>{NAME} saw my breasts while giving me medical treatment.</NMM.Log.MedicalTop.Observed>
+  <!--EN: Saw {NAME}'s breasts while giving {OTHER_objective} medical treatment.-->
+  <NMM.Log.MedicalTop.Observer>Saw {NAME}'s breasts while giving {OTHER_objective} medical treatment.</NMM.Log.MedicalTop.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts while giving {SELF_objective} medical treatment.-->
+  <NMM.Log.MedicalTop.Unaware>{NAME} saw {SELF_possessive} breasts while giving {SELF_objective} medical treatment.</NMM.Log.MedicalTop.Unaware>
+  <!--EN: {NAME} saw my breasts while I was treating myself.-->
+  <NMM.Log.MedicalTopSelf.Observed>{NAME} saw my breasts while I was treating myself.</NMM.Log.MedicalTopSelf.Observed>
+  <!--EN: Saw {NAME}'s breasts while {OTHER_pronoun} was treating {OTHER_objective}self.-->
+  <NMM.Log.MedicalTopSelf.Observer>Saw {NAME}'s breasts while {OTHER_pronoun} was treating {OTHER_objective}self.</NMM.Log.MedicalTopSelf.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was treating {SELF_objective}self.-->
+  <NMM.Log.MedicalTopSelf.Unaware>{NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was treating {SELF_objective}self.</NMM.Log.MedicalTopSelf.Unaware>
+  <!--EN: {NAME} saw my breasts while I was getting medical treatment.-->
+  <NMM.Log.MedicalTopViewer.Observed>{NAME} saw my breasts while I was getting medical treatment.</NMM.Log.MedicalTopViewer.Observed>
+  <!--EN: Saw {NAME}'s breasts while {OTHER_pronoun} was getting medical treatment.-->
+  <NMM.Log.MedicalTopViewer.Observer>Saw {NAME}'s breasts while {OTHER_pronoun} was getting medical treatment.</NMM.Log.MedicalTopViewer.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was getting medical treatment.-->
+  <NMM.Log.MedicalTopViewer.Unaware>{NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was getting medical treatment.</NMM.Log.MedicalTopViewer.Unaware>
+  <!--EN: {NAME} saw me getting milked.-->
+  <NMM.Log.Milk.Observed>{NAME} saw me getting milked.</NMM.Log.Milk.Observed>
+  <!--EN: Saw {NAME} getting milked.-->
+  <NMM.Log.Milk.Observer>Saw {NAME} getting milked.</NMM.Log.Milk.Observer>
+  <!--EN: {NAME} saw {SELF_objective} getting milked.-->
+  <NMM.Log.Milk.Unaware>{NAME} saw {SELF_objective} getting milked.</NMM.Log.Milk.Unaware>
+  <!--EN: {NAME} saw me naked while I was asleep.-->
+  <NMM.Log.Naked.Asleep.Observed>{NAME} saw me naked while I was asleep.</NMM.Log.Naked.Asleep.Observed>
+  <!--EN: Saw {NAME} naked while {OTHER_pronoun} was asleep.-->
+  <NMM.Log.Naked.Asleep.Observer>Saw {NAME} naked while {OTHER_pronoun} was asleep.</NMM.Log.Naked.Asleep.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked while {SELF_pronoun} was asleep.-->
+  <NMM.Log.Naked.Asleep.Unaware>{NAME} saw {SELF_objective} naked while {SELF_pronoun} was asleep.</NMM.Log.Naked.Asleep.Unaware>
+  <!--EN: {NAME} saw me naked.-->
+  <NMM.Log.Naked.Default.Observed>{NAME} saw me naked.</NMM.Log.Naked.Default.Observed>
+  <!--EN: Saw {NAME} naked.-->
+  <NMM.Log.Naked.Default.Observer>Saw {NAME} naked.</NMM.Log.Naked.Default.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked.-->
+  <NMM.Log.Naked.Default.Unaware>{NAME} saw {SELF_objective} naked.</NMM.Log.Naked.Default.Unaware>
+  <!--EN: {NAME} saw me naked, I was too weak to cover myself.-->
+  <NMM.Log.Naked.Unable.Observed>{NAME} saw me naked, I was too weak to cover myself.</NMM.Log.Naked.Unable.Observed>
+  <!--EN: Saw {NAME} naked, {OTHER_pronoun} was too weak to cover {OTHER_objective}self.-->
+  <NMM.Log.Naked.Unable.Observer>Saw {NAME} naked, {OTHER_pronoun} was too weak to cover {OTHER_objective}self.</NMM.Log.Naked.Unable.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked, {SELF_pronoun} was too weak to cover {SELF_objective}self.-->
+  <NMM.Log.Naked.Unable.Unaware>{NAME} saw {SELF_objective} naked, {SELF_pronoun} was too weak to cover {SELF_objective}self.</NMM.Log.Naked.Unable.Unaware>
+  <!--EN: {NAME} saw me naked while I was not allowed to cover myself.-->
+  <NMM.Log.Naked.Unallowed.Observed>{NAME} saw me naked while I was not allowed to cover myself.</NMM.Log.Naked.Unallowed.Observed>
+  <!--EN: Saw {NAME} naked while {OTHER_pronoun} was not allowed to cover {OTHER_objective}self.-->
+  <NMM.Log.Naked.Unallowed.Observer>Saw {NAME} naked while {OTHER_pronoun} was not allowed to cover {OTHER_objective}self.</NMM.Log.Naked.Unallowed.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked while {SELF_pronoun} was not allowed to cover {SELF_objective}self.-->
+  <NMM.Log.Naked.Unallowed.Unaware>{NAME} saw {SELF_objective} naked while {SELF_pronoun} was not allowed to cover {SELF_objective}self.</NMM.Log.Naked.Unallowed.Unaware>
+  <!--EN: {NAME} saw me naked, completely carefree.-->
+  <NMM.Log.Naked.Uncaring.Observed>{NAME} saw me naked, completely carefree.</NMM.Log.Naked.Uncaring.Observed>
+  <!--EN: Saw {NAME} naked, completely carefree.-->
+  <NMM.Log.Naked.Uncaring.Observer>Saw {NAME} naked, completely carefree.</NMM.Log.Naked.Uncaring.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked, completely carefree.-->
+  <NMM.Log.Naked.Uncaring.Unaware>{NAME} saw {SELF_objective} naked, completely carefree.</NMM.Log.Naked.Uncaring.Unaware>
+  <!--EN: {NAME} saw me naked while I was unconscious.-->
+  <NMM.Log.Naked.Unconscious.Observed>{NAME} saw me naked while I was unconscious.</NMM.Log.Naked.Unconscious.Observed>
+  <!--EN: Saw {NAME} naked while {OTHER_pronoun} was unconscious.-->
+  <NMM.Log.Naked.Unconscious.Observer>Saw {NAME} naked while {OTHER_pronoun} was unconscious.</NMM.Log.Naked.Unconscious.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked while {SELF_pronoun} was unconscious.-->
+  <NMM.Log.Naked.Unconscious.Unaware>{NAME} saw {SELF_objective} naked while {SELF_pronoun} was unconscious.</NMM.Log.Naked.Unconscious.Unaware>
+  <!--EN: my {0}-->
+  <NMM.Log.Name.Relation>my {0}</NMM.Log.Name.Relation>
+  <!--EN: my {0} {1}-->
+  <NMM.Log.Name.RelationNamed>my {0} {1}</NMM.Log.Name.RelationNamed>
+  <!--EN: someone-->
+  <NMM.Log.Name.Someone>someone</NMM.Log.Name.Someone>
+  <!--EN: a stranger-->
+  <NMM.Log.Name.Stranger>a stranger</NMM.Log.Name.Stranger>
+  <!--EN: My nipple was out while I was asleep.-->
+  <NMM.Log.NipSlip.Out.Asleep.Observed>My nipple was out while I was asleep.</NMM.Log.NipSlip.Out.Asleep.Observed>
+  <!--EN: {NAME}'s nipple was out while {OTHER_pronoun} was asleep.-->
+  <NMM.Log.NipSlip.Out.Asleep.Observer>{NAME}'s nipple was out while {OTHER_pronoun} was asleep.</NMM.Log.NipSlip.Out.Asleep.Observer>
+  <!--EN: {SELF_possessive} nipple was out while {SELF_pronoun} was asleep.-->
+  <NMM.Log.NipSlip.Out.Asleep.Unaware>{SELF_possessive} nipple was out while {SELF_pronoun} was asleep.</NMM.Log.NipSlip.Out.Asleep.Unaware>
+  <!--EN: My nipple was out.-->
+  <NMM.Log.NipSlip.Out.Default.Observed>My nipple was out.</NMM.Log.NipSlip.Out.Default.Observed>
+  <!--EN: {NAME}'s nipple was out.-->
+  <NMM.Log.NipSlip.Out.Default.Observer>{NAME}'s nipple was out.</NMM.Log.NipSlip.Out.Default.Observer>
+  <!--EN: {SELF_possessive} nipple was out.-->
+  <NMM.Log.NipSlip.Out.Default.Unaware>{SELF_possessive} nipple was out.</NMM.Log.NipSlip.Out.Default.Unaware>
+  <!--EN: My nipple was out while I was passed out.-->
+  <NMM.Log.NipSlip.Out.Unconscious.Observed>My nipple was out while I was passed out.</NMM.Log.NipSlip.Out.Unconscious.Observed>
+  <!--EN: {NAME}'s nipple was out while {OTHER_pronoun} was passed out.-->
+  <NMM.Log.NipSlip.Out.Unconscious.Observer>{NAME}'s nipple was out while {OTHER_pronoun} was passed out.</NMM.Log.NipSlip.Out.Unconscious.Observer>
+  <!--EN: {SELF_possessive} nipple was out while {SELF_pronoun} was passed out.-->
+  <NMM.Log.NipSlip.Out.Unconscious.Unaware>{SELF_possessive} nipple was out while {SELF_pronoun} was passed out.</NMM.Log.NipSlip.Out.Unconscious.Unaware>
+  <!--EN: My nipple popped out of my {CLOTHING} while I was asleep.-->
+  <NMM.Log.NipSlip.Popped.Asleep.Observed>My nipple popped out of my {CLOTHING} while I was asleep.</NMM.Log.NipSlip.Popped.Asleep.Observed>
+  <!--EN: {NAME}'s nipple popped out of {OTHER_possessive} {CLOTHING} while {OTHER_pronoun} was asleep.-->
+  <NMM.Log.NipSlip.Popped.Asleep.Observer>{NAME}'s nipple popped out of {OTHER_possessive} {CLOTHING} while {OTHER_pronoun} was asleep.</NMM.Log.NipSlip.Popped.Asleep.Observer>
+  <!--EN: {SELF_possessive} nipple popped out of {SELF_possessive} {CLOTHING} while {SELF_pronoun} was asleep.-->
+  <NMM.Log.NipSlip.Popped.Asleep.Unaware>{SELF_possessive} nipple popped out of {SELF_possessive} {CLOTHING} while {SELF_pronoun} was asleep.</NMM.Log.NipSlip.Popped.Asleep.Unaware>
+  <!--EN: My nipple popped out of my {CLOTHING}.-->
+  <NMM.Log.NipSlip.Popped.Default.Observed>My nipple popped out of my {CLOTHING}.</NMM.Log.NipSlip.Popped.Default.Observed>
+  <!--EN: {NAME}'s nipple popped out of {OTHER_possessive} {CLOTHING}.-->
+  <NMM.Log.NipSlip.Popped.Default.Observer>{NAME}'s nipple popped out of {OTHER_possessive} {CLOTHING}.</NMM.Log.NipSlip.Popped.Default.Observer>
+  <!--EN: {SELF_possessive} nipple popped out of {SELF_possessive} {CLOTHING}.-->
+  <NMM.Log.NipSlip.Popped.Default.Unaware>{SELF_possessive} nipple popped out of {SELF_possessive} {CLOTHING}.</NMM.Log.NipSlip.Popped.Default.Unaware>
+  <!--EN: My nipple popped out of my {CLOTHING} while I was passed out.-->
+  <NMM.Log.NipSlip.Popped.Unconscious.Observed>My nipple popped out of my {CLOTHING} while I was passed out.</NMM.Log.NipSlip.Popped.Unconscious.Observed>
+  <!--EN: {NAME}'s nipple popped out of {OTHER_possessive} {CLOTHING} while {OTHER_pronoun} was passed out.-->
+  <NMM.Log.NipSlip.Popped.Unconscious.Observer>{NAME}'s nipple popped out of {OTHER_possessive} {CLOTHING} while {OTHER_pronoun} was passed out.</NMM.Log.NipSlip.Popped.Unconscious.Observer>
+  <!--EN: {SELF_possessive} nipple popped out of {SELF_possessive} {CLOTHING} while {SELF_pronoun} was passed out.-->
+  <NMM.Log.NipSlip.Popped.Unconscious.Unaware>{SELF_possessive} nipple popped out of {SELF_possessive} {CLOTHING} while {SELF_pronoun} was passed out.</NMM.Log.NipSlip.Popped.Unconscious.Unaware>
+  <!--EN: {NAME} saw my nipple while I was asleep.-->
+  <NMM.Log.NipSlip.Seen.Asleep.Observed>{NAME} saw my nipple while I was asleep.</NMM.Log.NipSlip.Seen.Asleep.Observed>
+  <!--EN: Saw {NAME}'s nipple while {OTHER_pronoun} was asleep.-->
+  <NMM.Log.NipSlip.Seen.Asleep.Observer>Saw {NAME}'s nipple while {OTHER_pronoun} was asleep.</NMM.Log.NipSlip.Seen.Asleep.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} nipple while {SELF_pronoun} was asleep.-->
+  <NMM.Log.NipSlip.Seen.Asleep.Unaware>{NAME} saw {SELF_possessive} nipple while {SELF_pronoun} was asleep.</NMM.Log.NipSlip.Seen.Asleep.Unaware>
+  <!--EN: {NAME} saw my nipple.-->
+  <NMM.Log.NipSlip.Seen.Default.Observed>{NAME} saw my nipple.</NMM.Log.NipSlip.Seen.Default.Observed>
+  <!--EN: Saw {NAME}'s nipple.-->
+  <NMM.Log.NipSlip.Seen.Default.Observer>Saw {NAME}'s nipple.</NMM.Log.NipSlip.Seen.Default.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} nipple.-->
+  <NMM.Log.NipSlip.Seen.Default.Unaware>{NAME} saw {SELF_possessive} nipple.</NMM.Log.NipSlip.Seen.Default.Unaware>
+  <!--EN: {NAME} saw my nipple while I was passed out.-->
+  <NMM.Log.NipSlip.Seen.Unconscious.Observed>{NAME} saw my nipple while I was passed out.</NMM.Log.NipSlip.Seen.Unconscious.Observed>
+  <!--EN: Saw {NAME}'s nipple while {OTHER_pronoun} was passed out.-->
+  <NMM.Log.NipSlip.Seen.Unconscious.Observer>Saw {NAME}'s nipple while {OTHER_pronoun} was passed out.</NMM.Log.NipSlip.Seen.Unconscious.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} nipple while {SELF_pronoun} was passed out.-->
+  <NMM.Log.NipSlip.Seen.Unconscious.Unaware>{NAME} saw {SELF_possessive} nipple while {SELF_pronoun} was passed out.</NMM.Log.NipSlip.Seen.Unconscious.Unaware>
+  <!--EN: {NAME} saw my nipple popped out of my {CLOTHING} and let me know.-->
+  <NMM.Log.NipSlipHelp.Popped.Observed>{NAME} saw my nipple popped out of my {CLOTHING} and let me know.</NMM.Log.NipSlipHelp.Popped.Observed>
+  <!--EN: Saw {NAME}'s nipple popped out of {OTHER_possessive} {CLOTHING} and let {OTHER_objective} know.-->
+  <NMM.Log.NipSlipHelp.Popped.Observer>Saw {NAME}'s nipple popped out of {OTHER_possessive} {CLOTHING} and let {OTHER_objective} know.</NMM.Log.NipSlipHelp.Popped.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} nipple popped out of {SELF_possessive} {CLOTHING} and let {SELF_objective} know.-->
+  <NMM.Log.NipSlipHelp.Popped.Unaware>{NAME} saw {SELF_possessive} nipple popped out of {SELF_possessive} {CLOTHING} and let {SELF_objective} know.</NMM.Log.NipSlipHelp.Popped.Unaware>
+  <!--EN: {NAME} told me my nipple was out.-->
+  <NMM.Log.NipSlipHelp.Told.Observed>{NAME} told me my nipple was out.</NMM.Log.NipSlipHelp.Told.Observed>
+  <!--EN: I told {OTHER_objective} {OTHER_possessive} nipple was out.-->
+  <NMM.Log.NipSlipHelp.Told.Observer>I told {OTHER_objective} {OTHER_possessive} nipple was out.</NMM.Log.NipSlipHelp.Told.Observer>
+  <!--EN: {NAME} told {SELF_objective} {SELF_possessive} nipple was out.-->
+  <NMM.Log.NipSlipHelp.Told.Unaware>{NAME} told {SELF_objective} {SELF_possessive} nipple was out.</NMM.Log.NipSlipHelp.Told.Unaware>
+  <!--EN: {NAME} saw me raping someone.-->
+  <NMM.Log.Rape.Alone.Observed>{NAME} saw me raping someone.</NMM.Log.Rape.Alone.Observed>
+  <!--EN: Saw {NAME} raping someone.-->
+  <NMM.Log.Rape.Alone.Observer>Saw {NAME} raping someone.</NMM.Log.Rape.Alone.Observer>
+  <!--EN: Raped {NAME}.-->
+  <NMM.Log.Rape.WithMe.Observed>Raped {NAME}.</NMM.Log.Rape.WithMe.Observed>
+  <!--EN: {NAME} raped me.-->
+  <NMM.Log.Rape.WithMe.Observer>{NAME} raped me.</NMM.Log.Rape.WithMe.Observer>
+  <!--EN: {NAME} saw me raping {PARTNER}.-->
+  <NMM.Log.Rape.WithPartner.Observed>{NAME} saw me raping {PARTNER}.</NMM.Log.Rape.WithPartner.Observed>
+  <!--EN: Saw {NAME} raping {PARTNER}.-->
+  <NMM.Log.Rape.WithPartner.Observer>Saw {NAME} raping {PARTNER}.</NMM.Log.Rape.WithPartner.Observer>
+  <!--EN: {NAME} saw me getting raped.-->
+  <NMM.Log.Raped.Alone.Observed>{NAME} saw me getting raped.</NMM.Log.Raped.Alone.Observed>
+  <!--EN: Saw {NAME} getting raped.-->
+  <NMM.Log.Raped.Alone.Observer>Saw {NAME} getting raped.</NMM.Log.Raped.Alone.Observer>
+  <!--EN: {NAME} raped me.-->
+  <NMM.Log.Raped.WithMe.Observed>{NAME} raped me.</NMM.Log.Raped.WithMe.Observed>
+  <!--EN: Raped {NAME}.-->
+  <NMM.Log.Raped.WithMe.Observer>Raped {NAME}.</NMM.Log.Raped.WithMe.Observer>
+  <!--EN: {NAME} saw me getting raped by {PARTNER}.-->
+  <NMM.Log.Raped.WithPartner.Observed>{NAME} saw me getting raped by {PARTNER}.</NMM.Log.Raped.WithPartner.Observed>
+  <!--EN: Saw {NAME} getting raped by {PARTNER}.-->
+  <NMM.Log.Raped.WithPartner.Observer>Saw {NAME} getting raped by {PARTNER}.</NMM.Log.Raped.WithPartner.Observer>
+  <!--EN: {NAME} saw me naked in the sauna.-->
+  <NMM.Log.Sauna.Observed>{NAME} saw me naked in the sauna.</NMM.Log.Sauna.Observed>
+  <!--EN: Saw {NAME} naked in the sauna.-->
+  <NMM.Log.Sauna.Observer>Saw {NAME} naked in the sauna.</NMM.Log.Sauna.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked in the sauna.-->
+  <NMM.Log.Sauna.Unaware>{NAME} saw {SELF_objective} naked in the sauna.</NMM.Log.Sauna.Unaware>
+  <!--EN: {NAME} saw me having sex.-->
+  <NMM.Log.Sex.Alone.Observed>{NAME} saw me having sex.</NMM.Log.Sex.Alone.Observed>
+  <!--EN: Saw {NAME} having sex.-->
+  <NMM.Log.Sex.Alone.Observer>Saw {NAME} having sex.</NMM.Log.Sex.Alone.Observer>
+  <!--EN: {NAME} saw {SELF_objective} having sex.-->
+  <NMM.Log.Sex.Alone.Unaware>{NAME} saw {SELF_objective} having sex.</NMM.Log.Sex.Alone.Unaware>
+  <!--EN: Had sex with {NAME}.-->
+  <NMM.Log.Sex.WithMe.Observed>Had sex with {NAME}.</NMM.Log.Sex.WithMe.Observed>
+  <!--EN: Had sex with {NAME}.-->
+  <NMM.Log.Sex.WithMe.Observer>Had sex with {NAME}.</NMM.Log.Sex.WithMe.Observer>
+  <!--EN: Had sex with {NAME}.-->
+  <NMM.Log.Sex.WithMe.Unaware>Had sex with {NAME}.</NMM.Log.Sex.WithMe.Unaware>
+  <!--EN: {NAME} saw me having sex with {PARTNER}.-->
+  <NMM.Log.Sex.WithPartner.Observed>{NAME} saw me having sex with {PARTNER}.</NMM.Log.Sex.WithPartner.Observed>
+  <!--EN: Saw {NAME} having sex with {PARTNER}.-->
+  <NMM.Log.Sex.WithPartner.Observer>Saw {NAME} having sex with {PARTNER}.</NMM.Log.Sex.WithPartner.Observer>
+  <!--EN: {NAME} saw {SELF_objective} having sex with {PARTNER}.-->
+  <NMM.Log.Sex.WithPartner.Unaware>{NAME} saw {SELF_objective} having sex with {PARTNER}.</NMM.Log.Sex.WithPartner.Unaware>
+  <!--EN: {NAME} saw me taking a shower.-->
+  <NMM.Log.Shower.A.Observed>{NAME} saw me taking a shower.</NMM.Log.Shower.A.Observed>
+  <!--EN: Saw {NAME} taking a shower.-->
+  <NMM.Log.Shower.A.Observer>Saw {NAME} taking a shower.</NMM.Log.Shower.A.Observer>
+  <!--EN: {NAME} saw {SELF_objective} taking a shower.-->
+  <NMM.Log.Shower.A.Unaware>{NAME} saw {SELF_objective} taking a shower.</NMM.Log.Shower.A.Unaware>
+  <!--EN: {NAME} saw me in the shower.-->
+  <NMM.Log.Shower.B.Observed>{NAME} saw me in the shower.</NMM.Log.Shower.B.Observed>
+  <!--EN: Saw {NAME} in the shower.-->
+  <NMM.Log.Shower.B.Observer>Saw {NAME} in the shower.</NMM.Log.Shower.B.Observer>
+  <!--EN: {NAME} saw {SELF_objective} in the shower.-->
+  <NMM.Log.Shower.B.Unaware>{NAME} saw {SELF_objective} in the shower.</NMM.Log.Shower.B.Unaware>
+  <!--EN: {NAME} saw me naked while performing surgery on me.-->
+  <NMM.Log.Surgery.Observed>{NAME} saw me naked while performing surgery on me.</NMM.Log.Surgery.Observed>
+  <!--EN: Saw {NAME} naked while performing surgery on {OTHER_objective}.-->
+  <NMM.Log.Surgery.Observer>Saw {NAME} naked while performing surgery on {OTHER_objective}.</NMM.Log.Surgery.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked while performing surgery on {SELF_objective}.-->
+  <NMM.Log.Surgery.Unaware>{NAME} saw {SELF_objective} naked while performing surgery on {SELF_objective}.</NMM.Log.Surgery.Unaware>
+  <!--EN: {NAME} saw me naked while I was getting surgery.-->
+  <NMM.Log.SurgeryViewer.Observed>{NAME} saw me naked while I was getting surgery.</NMM.Log.SurgeryViewer.Observed>
+  <!--EN: Saw {NAME} naked while {OTHER_pronoun} was getting surgery.-->
+  <NMM.Log.SurgeryViewer.Observer>Saw {NAME} naked while {OTHER_pronoun} was getting surgery.</NMM.Log.SurgeryViewer.Observer>
+  <!--EN: {NAME} saw {SELF_objective} naked while {SELF_pronoun} was getting surgery.-->
+  <NMM.Log.SurgeryViewer.Unaware>{NAME} saw {SELF_objective} naked while {SELF_pronoun} was getting surgery.</NMM.Log.SurgeryViewer.Unaware>
+  <!--EN: {NAME} saw me swimming naked.-->
+  <NMM.Log.Swimming.Observed>{NAME} saw me swimming naked.</NMM.Log.Swimming.Observed>
+  <!--EN: Saw {NAME} swimming naked.-->
+  <NMM.Log.Swimming.Observer>Saw {NAME} swimming naked.</NMM.Log.Swimming.Observer>
+  <!--EN: {NAME} saw {SELF_objective} swimming naked.-->
+  <NMM.Log.Swimming.Unaware>{NAME} saw {SELF_objective} swimming naked.</NMM.Log.Swimming.Unaware>
+  <!--EN: {NAME} saw my breasts while I was asleep.-->
+  <NMM.Log.Topless.Asleep.Observed>{NAME} saw my breasts while I was asleep.</NMM.Log.Topless.Asleep.Observed>
+  <!--EN: Saw {NAME}'s breasts while {OTHER_pronoun} was asleep.-->
+  <NMM.Log.Topless.Asleep.Observer>Saw {NAME}'s breasts while {OTHER_pronoun} was asleep.</NMM.Log.Topless.Asleep.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was asleep.-->
+  <NMM.Log.Topless.Asleep.Unaware>{NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was asleep.</NMM.Log.Topless.Asleep.Unaware>
+  <!--EN: {NAME} saw my breasts.-->
+  <NMM.Log.Topless.Default.Observed>{NAME} saw my breasts.</NMM.Log.Topless.Default.Observed>
+  <!--EN: Saw {NAME}'s breasts.-->
+  <NMM.Log.Topless.Default.Observer>Saw {NAME}'s breasts.</NMM.Log.Topless.Default.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts.-->
+  <NMM.Log.Topless.Default.Unaware>{NAME} saw {SELF_possessive} breasts.</NMM.Log.Topless.Default.Unaware>
+  <!--EN: {NAME} saw my breasts, I was unable to cover myself.-->
+  <NMM.Log.Topless.Unable.Observed>{NAME} saw my breasts, I was unable to cover myself.</NMM.Log.Topless.Unable.Observed>
+  <!--EN: Saw {NAME}'s breasts, {OTHER_pronoun} was unable to cover {OTHER_objective}self.-->
+  <NMM.Log.Topless.Unable.Observer>Saw {NAME}'s breasts, {OTHER_pronoun} was unable to cover {OTHER_objective}self.</NMM.Log.Topless.Unable.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts, {SELF_pronoun} was unable to cover {SELF_objective}self.-->
+  <NMM.Log.Topless.Unable.Unaware>{NAME} saw {SELF_possessive} breasts, {SELF_pronoun} was unable to cover {SELF_objective}self.</NMM.Log.Topless.Unable.Unaware>
+  <!--EN: {NAME} saw my breasts while I was not allowed to cover myself.-->
+  <NMM.Log.Topless.Unallowed.Observed>{NAME} saw my breasts while I was not allowed to cover myself.</NMM.Log.Topless.Unallowed.Observed>
+  <!--EN: Saw {NAME}'s breasts while {OTHER_pronoun} was not allowed to cover {OTHER_objective}self.-->
+  <NMM.Log.Topless.Unallowed.Observer>Saw {NAME}'s breasts while {OTHER_pronoun} was not allowed to cover {OTHER_objective}self.</NMM.Log.Topless.Unallowed.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was not allowed to cover {SELF_objective}self.-->
+  <NMM.Log.Topless.Unallowed.Unaware>{NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was not allowed to cover {SELF_objective}self.</NMM.Log.Topless.Unallowed.Unaware>
+  <!--EN: {NAME} saw my breasts while I was unconscious.-->
+  <NMM.Log.Topless.Unconscious.Observed>{NAME} saw my breasts while I was unconscious.</NMM.Log.Topless.Unconscious.Observed>
+  <!--EN: Saw {NAME}'s breasts while {OTHER_pronoun} was unconscious.-->
+  <NMM.Log.Topless.Unconscious.Observer>Saw {NAME}'s breasts while {OTHER_pronoun} was unconscious.</NMM.Log.Topless.Unconscious.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was unconscious.-->
+  <NMM.Log.Topless.Unconscious.Unaware>{NAME} saw {SELF_possessive} breasts while {SELF_pronoun} was unconscious.</NMM.Log.Topless.Unconscious.Unaware>
+  <!--EN: {NAME} saw my breasts through my wet clothes and I didn't care.-->
+  <NMM.Log.WetShirt.Aware.Observed>{NAME} saw my breasts through my wet clothes and I didn't care.</NMM.Log.WetShirt.Aware.Observed>
+  <!--EN: Saw {NAME}'s breasts through {OTHER_possessive} wet clothes and {OTHER_pronoun} didn't care.-->
+  <NMM.Log.WetShirt.Aware.Observer>Saw {NAME}'s breasts through {OTHER_possessive} wet clothes and {OTHER_pronoun} didn't care.</NMM.Log.WetShirt.Aware.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts through {SELF_possessive} wet clothes and {SELF_pronoun} didn't care.-->
+  <NMM.Log.WetShirt.Aware.Unaware>{NAME} saw {SELF_possessive} breasts through {SELF_possessive} wet clothes and {SELF_pronoun} didn't care.</NMM.Log.WetShirt.Aware.Unaware>
+  <!--EN: {NAME} saw my breasts through my wet clothes before I noticed.-->
+  <NMM.Log.WetShirt.Unaware.Observed>{NAME} saw my breasts through my wet clothes before I noticed.</NMM.Log.WetShirt.Unaware.Observed>
+  <!--EN: Saw {NAME}'s breasts through {OTHER_possessive} wet clothes before {OTHER_pronoun} noticed.-->
+  <NMM.Log.WetShirt.Unaware.Observer>Saw {NAME}'s breasts through {OTHER_possessive} wet clothes before {OTHER_pronoun} noticed.</NMM.Log.WetShirt.Unaware.Observer>
+  <!--EN: {NAME} saw {SELF_possessive} breasts through {SELF_possessive} wet clothes before {SELF_pronoun} noticed.-->
+  <NMM.Log.WetShirt.Unaware.Unaware>{NAME} saw {SELF_possessive} breasts through {SELF_possessive} wet clothes before {SELF_pronoun} noticed.</NMM.Log.WetShirt.Unaware.Unaware>
+</LanguageData>

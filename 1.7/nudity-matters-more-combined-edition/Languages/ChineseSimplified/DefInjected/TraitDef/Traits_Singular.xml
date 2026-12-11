@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: {PAWN_nameDef} almost compulsively wants people to see {PAWN_objective} naked, often going to unusual lengths for a thrill.-->
+  <NMM_Exhibitionist.degreeDatas.0.description>{PAWN_nameDef} almost compulsively wants people to see {PAWN_objective} naked, often going to unusual lengths for a thrill.</NMM_Exhibitionist.degreeDatas.0.description>
+  <!--EN: exhibitionist-->
+  <NMM_Exhibitionist.degreeDatas.0.label>exhibitionist</NMM_Exhibitionist.degreeDatas.0.label>
+  <!--EN: {PAWN_nameDef}'s modesty is {PAWN_possessive} most guarded possession. {PAWN_pronoun} would sometimes rather die than lose it.-->
+  <NMM_Prude.degreeDatas.0.description>{PAWN_nameDef}'s modesty is {PAWN_possessive} most guarded possession. {PAWN_pronoun} would sometimes rather die than lose it.</NMM_Prude.degreeDatas.0.description>
+  <!--EN: prudish-->
+  <NMM_Prude.degreeDatas.0.label>prudish</NMM_Prude.degreeDatas.0.label>
+  <!--EN: {PAWN_nameDef} obsesses about seeing people naked. If {PAWN_pronoun}'s looking at you, {PAWN_pronoun}'s probably thinking about what's under your clothes.-->
+  <NMM_Voyeur.degreeDatas.0.description>{PAWN_nameDef} obsesses about seeing people naked. If {PAWN_pronoun}'s looking at you, {PAWN_pronoun}'s probably thinking about what's under your clothes.</NMM_Voyeur.degreeDatas.0.description>
+  <!--EN: voyeur-->
+  <NMM_Voyeur.degreeDatas.0.label>voyeur</NMM_Voyeur.degreeDatas.0.label>
+</LanguageData>

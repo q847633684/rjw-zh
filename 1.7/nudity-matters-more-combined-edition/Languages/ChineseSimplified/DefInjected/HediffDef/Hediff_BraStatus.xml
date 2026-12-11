@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: the boobs need the bra-->
+  <BraStatus.description>the boobs need the bra</BraStatus.description>
+  <!--EN: how the boobs doin-->
+  <BraStatus.label>how the boobs doin</BraStatus.label>
+  <!--EN: bra-->
+  <BraStatus.stages.0.label>bra</BraStatus.stages.0.label>
+</LanguageData>

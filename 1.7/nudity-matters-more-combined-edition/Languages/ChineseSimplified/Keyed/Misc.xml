@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Negative opinion.-->
+  <NMM.Opinion.Fallback.Negative>Negative opinion.</NMM.Opinion.Fallback.Negative>
+  <!--EN: Neutral opinion.-->
+  <NMM.Opinion.Fallback.Neutral>Neutral opinion.</NMM.Opinion.Fallback.Neutral>
+  <!--EN: Positive opinion.-->
+  <NMM.Opinion.Fallback.Positive>Positive opinion.</NMM.Opinion.Fallback.Positive>
+  <!--EN: No opinion def found for {0}.-->
+  <NMM.Opinion.MissingDef>No opinion def found for {0}.</NMM.Opinion.MissingDef>
+  <!--EN: Not observed yet.-->
+  <NMM.Opinion.NotObserved>Not observed yet.</NMM.Opinion.NotObserved>
+  <!--EN: Not observed yet.-->
+  <NMM.Opinion.NotObservedAnus>Not observed yet.</NMM.Opinion.NotObservedAnus>
+  <!--EN: prisoner-->
+  <NMM.PawnStatus.Prisoner>prisoner</NMM.PawnStatus.Prisoner>
+  <!--EN: slave-->
+  <NMM.PawnStatus.Slave>slave</NMM.PawnStatus.Slave>
+  <!--EN: {0} friend {1}-->
+  <NMM.Relation.Friend>{0} friend {1}</NMM.Relation.Friend>
+  <!--EN: {0} {1} {2}-->
+  <NMM.Relation.Named>{0} {1} {2}</NMM.Relation.Named>
+  <!--EN: {0} {1}-->
+  <NMM.Relation.Parent>{0} {1}</NMM.Relation.Parent>
+  <!--EN: {0} rival {1}-->
+  <NMM.Relation.Rival>{0} rival {1}</NMM.Relation.Rival>
+  <!--EN: Average-->
+  <NMM.Size.Average>Average</NMM.Size.Average>
+  <!--EN: average-->
+  <NMM.Size.AverageLower>average</NMM.Size.AverageLower>
+  <!--EN: Huge-->
+  <NMM.Size.Huge>Huge</NMM.Size.Huge>
+  <!--EN: huge-->
+  <NMM.Size.HugeLower>huge</NMM.Size.HugeLower>
+  <!--EN: Large-->
+  <NMM.Size.Large>Large</NMM.Size.Large>
+  <!--EN: large-->
+  <NMM.Size.LargeLower>large</NMM.Size.LargeLower>
+  <!--EN: Small-->
+  <NMM.Size.Small>Small</NMM.Size.Small>
+  <!--EN: small-->
+  <NMM.Size.SmallLower>small</NMM.Size.SmallLower>
+  <!--EN: Tiny-->
+  <NMM.Size.Tiny>Tiny</NMM.Size.Tiny>
+  <!--EN: tiny-->
+  <NMM.Size.TinyLower>tiny</NMM.Size.TinyLower>
+  <!--EN: Cannot enter biosculpter pod while wearing any apparel.-->
+  <NMM_BiopodWarning>Cannot enter biosculpter pod while wearing any apparel.</NMM_BiopodWarning>
+  <!--EN: {0_labelShort}'s arms stay firmly planted on {0_possessive} body.-->
+  <NMM_PrudeDraft>{0_labelShort}'s arms stay firmly planted on {0_possessive} body.</NMM_PrudeDraft>
+</LanguageData>
