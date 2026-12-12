@@ -5,9 +5,9 @@
   <!--EN: rut-->
   <rjw_genes_basic_rut.label>发情</rjw_genes_basic_rut.label>
   <!--EN: Carriers of this gene have a functional uterus if they do not possess one by means of their vagina. For males, it is connected to the anal cavity and leads to a normal pregnancy.-->
-  <rjw_genes_fertile_anus.description>该基因携带者如果本身没有阴道子宫，则会拥有一个功能性子宫。对于男性，该子宫连接至肛腔，并可导致正常妊娠。</rjw_genes_fertile_anus.description>
+  <rjw_genes_fertile_anus.description>该基因携带者若本身没有与阴道相连的子宫，则会拥有一个功能性子宫。对于男性，该子宫连接至肛腔，并可正常受孕妊娠。</rjw_genes_fertile_anus.description>
   <!--EN: fertile anus-->
-  <rjw_genes_fertile_anus.label>可育肛门</rjw_genes_fertile_anus.label>
+  <rjw_genes_fertile_anus.label>可孕肛门</rjw_genes_fertile_anus.label>
   <!--EN: Carriers of this gene that have a female (egg producing) ovipositor produce eggs at drastically increased speed.-->
   <rjw_genes_fervent_ovipositor.description>拥有雌性（产卵）产卵器的该基因携带者，其产卵速度急剧增加。</rjw_genes_fervent_ovipositor.description>
   <!--EN: fervent ovipositor-->

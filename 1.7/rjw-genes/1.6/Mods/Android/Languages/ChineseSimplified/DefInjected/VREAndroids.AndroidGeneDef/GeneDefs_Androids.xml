@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Androids do not feel satisfaction from sex, and have no need to feel it.-->
-  <rjw_genes_SexDisabled.description>安卓人无法从性爱中获得满足，也不需要这种感觉。</rjw_genes_SexDisabled.description>
+  <rjw_genes_SexDisabled.description>仿生人无法从性行为中获得满足，也无需感受它。</rjw_genes_SexDisabled.description>
   <!--EN: sex disabled-->
-  <rjw_genes_SexDisabled.label>无性欲</rjw_genes_SexDisabled.label>
+  <rjw_genes_SexDisabled.label>性功能禁用</rjw_genes_SexDisabled.label>
   <!--EN: This piece of hardware is a set of bionic genitals of high quality-->
   <rjw_genes_bionic_genitalia.description>这套硬件是高质量的仿生生殖器。</rjw_genes_bionic_genitalia.description>
   <!--EN: bionic genitalia-->

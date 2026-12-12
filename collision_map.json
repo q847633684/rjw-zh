@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "content_root": "1.6/privacy-please",
+      "language": "ChineseSimplified",
+      "original": "Keyed/SettingsKeys.xml",
+      "renamed": "Keyed/SettingsKeys__privacy-please.xml"
+    },
+    {
+      "content_root": "1.6/privacy-please",
+      "language": "ChineseSimplified",
+      "original": "Keyed/SexualityCardKeys.xml",
+      "renamed": "Keyed/SexualityCardKeys__privacy-please.xml"
+    },
+    {
+      "content_root": "1.6/privacy-please/1.6/ModCompatibility/Quirks",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RJWQuirks.QuirkDef/RJWQuirks.QuirkDef.xml",
+      "renamed": "DefInjected/RJWQuirks.QuirkDef/RJWQuirks.QuirkDef__privacy-please-ModCompatibility-Quirks.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/BodyPartDef/BodyParts_Flesh.xml",
+      "renamed": "DefInjected/BodyPartDef/BodyParts_Flesh__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/BodyPartGroupDef/BodyPartGroups.xml",
+      "renamed": "DefInjected/BodyPartGroupDef/BodyPartGroups__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Necro_Vaginal.xml",
+      "renamed": "DefInjected/InteractionDef/Necro_Vaginal__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Rape_Fingering.xml",
+      "renamed": "DefInjected/InteractionDef/Rape_Fingering__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Rape_Reverse_Fingering.xml",
+      "renamed": "DefInjected/InteractionDef/Rape_Reverse_Fingering__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Fingering.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Fingering__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Handjob.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Handjob__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Reverse_Fingering.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Reverse_Fingering__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Reverse_Handjob.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Reverse_Handjob__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Scissoring.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Scissoring__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Sixtynine.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Sixtynine__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RecipeDef/Recipes_Surgery_Misc.xml",
+      "renamed": "DefInjected/RecipeDef/Recipes_Surgery_Misc__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/rjw.HediffDef_InsectEgg/Hediffs_EnemyImplants.xml",
+      "renamed": "DefInjected/rjw.HediffDef_InsectEgg/Hediffs_EnemyImplants__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/rjw.HediffDef_SexPart/Hediffs_PrivateParts.xml",
+      "renamed": "DefInjected/rjw.HediffDef_SexPart/Hediffs_PrivateParts__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/rjw.PartSizeConfigDef/PartSizeConfigs.xml",
+      "renamed": "DefInjected/rjw.PartSizeConfigDef/PartSizeConfigs__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RulePackDef/RulePacks_Oral.xml",
+      "renamed": "DefInjected/RulePackDef/RulePacks_Oral__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RulePackDef/RulePacks_Reverse_Oral.xml",
+      "renamed": "DefInjected/RulePackDef/RulePacks_Reverse_Oral__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/StatCategoryDef/StatCategoryDefs.xml",
+      "renamed": "DefInjected/StatCategoryDef/StatCategoryDefs__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/Items_BodyParts_Human.xml",
+      "renamed": "DefInjected/ThingDef/Items_BodyParts_Human__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThoughtDef/Thoughts_Bestiality.xml",
+      "renamed": "DefInjected/ThoughtDef/Thoughts_Bestiality__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThoughtDef/Thoughts_Quirk.xml",
+      "renamed": "DefInjected/ThoughtDef/Thoughts_Quirk__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThoughtDef/Thoughts_Rape.xml",
+      "renamed": "DefInjected/ThoughtDef/Thoughts_Rape__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThoughtDef/Thoughts_Sex.xml",
+      "renamed": "DefInjected/ThoughtDef/Thoughts_Sex__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/TipSetDef/Tips.xml",
+      "renamed": "DefInjected/TipSetDef/Tips__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "Keyed/SettingsKeys.xml",
+      "renamed": "Keyed/SettingsKeys__RJW.xml"
+    },
+    {
+      "content_root": "1.6/RJW",
+      "language": "ChineseSimplified",
+      "original": "Keyed/SexualityCardKeys.xml",
+      "renamed": "Keyed/SexualityCardKeys__RJW.xml"
+    },
+    {
+      "content_root": "1.6/rjw-elt-maddon",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Labels.xml",
+      "renamed": "Keyed/Labels__rjw-elt-maddon.xml"
+    },
+    {
+      "content_root": "1.6/rjw-events",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThoughtDef/Thoughts_Sex.xml",
+      "renamed": "DefInjected/ThoughtDef/Thoughts_Sex__rjw-events.xml"
+    },
+    {
+      "content_root": "1.6/rjw-flavor-text",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RulePackDef/RulePacks_Oral.xml",
+      "renamed": "DefInjected/RulePackDef/RulePacks_Oral__rjw-flavor-text.xml"
+    },
+    {
+      "content_root": "1.6/rjw-flavor-text",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RulePackDef/RulePacks_Reverse_Oral.xml",
+      "renamed": "DefInjected/RulePackDef/RulePacks_Reverse_Oral__rjw-flavor-text.xml"
+    },
+    {
+      "content_root": "1.6/rjw-insects",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/rjw.HediffDef_InsectEgg/Hediffs_EnemyImplants.xml",
+      "renamed": "DefInjected/rjw.HediffDef_InsectEgg/Hediffs_EnemyImplants__rjw-insects.xml"
+    },
+    {
+      "content_root": "1.6/rjw-menstruation",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThoughtDef/Thoughts_sex.xml",
+      "renamed": "DefInjected/ThoughtDef/Thoughts_sex__rjw-menstruation.xml"
+    },
+    {
+      "content_root": "1.6/rjw-menstruation/1.6/Quirks",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RJWQuirks.QuirkDef/RJWQuirks.QuirkDef.xml",
+      "renamed": "DefInjected/RJWQuirks.QuirkDef/RJWQuirks.QuirkDef__rjw-menstruation-Quirks.xml"
+    },
+    {
+      "content_root": "1.6/rjw-quirks",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThoughtDef/Thoughts_Quirk.xml",
+      "renamed": "DefInjected/ThoughtDef/Thoughts_Quirk__rjw-quirks.xml"
+    },
+    {
+      "content_root": "1.6/rjw-quirks",
+      "language": "ChineseSimplified",
+      "original": "Keyed/SettingsKeys.xml",
+      "renamed": "Keyed/SettingsKeys__rjw-quirks.xml"
+    },
+    {
+      "content_root": "1.6/rjw-quirks",
+      "language": "ChineseSimplified",
+      "original": "Keyed/SexualityCardKeys.xml",
+      "renamed": "Keyed/SexualityCardKeys__rjw-quirks.xml"
+    },
+    {
+      "content_root": "1.6/rjw-sexperience",
+      "language": "ChineseSimplified",
+      "original": "Keyed/RJW_Sexperience.xml",
+      "renamed": "Keyed/RJW_Sexperience__rjw-sexperience.xml"
+    },
+    {
+      "content_root": "1.6/rjw-sexperience-ideology",
+      "language": "ChineseSimplified",
+      "original": "Keyed/RJW_Sexperience.xml",
+      "renamed": "Keyed/RJW_Sexperience__rjw-sexperience-ideology.xml"
+    },
+    {
+      "content_root": "1.6/rjw-std",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/HediffDef/Boobitis.xml",
+      "renamed": "DefInjected/HediffDef/Boobitis__rjw-std.xml"
+    },
+    {
+      "content_root": "1.6/rjw-std",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/IncidentDef/Boobitis.xml",
+      "renamed": "DefInjected/IncidentDef/Boobitis__rjw-std.xml"
+    },
+    {
+      "content_root": "1.6/rjw-std",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RecipeDef/Recipes_Surgery_Misc.xml",
+      "renamed": "DefInjected/RecipeDef/Recipes_Surgery_Misc__rjw-std.xml"
+    },
+    {
+      "content_root": "1.6/sized-apparel-extended",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/StyleItemCategoryDef/StyleItemCategoryDefs.xml",
+      "renamed": "DefInjected/StyleItemCategoryDef/StyleItemCategoryDefs__sized-apparel-extended.xml"
+    },
+    {
+      "content_root": "1.6/sized-apparel-extended",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/TattooDef/TattooDefs.xml",
+      "renamed": "DefInjected/TattooDef/TattooDefs__sized-apparel-extended.xml"
+    },
+    {
+      "content_root": "1.6/uap",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Necro_Vaginal.xml",
+      "renamed": "DefInjected/InteractionDef/Necro_Vaginal__uap.xml"
+    },
+    {
+      "content_root": "1.6/uap",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Rape_Fingering.xml",
+      "renamed": "DefInjected/InteractionDef/Rape_Fingering__uap.xml"
+    },
+    {
+      "content_root": "1.6/uap",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Rape_Reverse_Fingering.xml",
+      "renamed": "DefInjected/InteractionDef/Rape_Reverse_Fingering__uap.xml"
+    },
+    {
+      "content_root": "1.6/uap",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Fingering.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Fingering__uap.xml"
+    },
+    {
+      "content_root": "1.6/uap",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Handjob.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Handjob__uap.xml"
+    },
+    {
+      "content_root": "1.6/uap",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Reverse_Fingering.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Reverse_Fingering__uap.xml"
+    },
+    {
+      "content_root": "1.6/uap",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Reverse_Handjob.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Reverse_Handjob__uap.xml"
+    },
+    {
+      "content_root": "1.6/uap",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Scissoring.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Scissoring__uap.xml"
+    },
+    {
+      "content_root": "1.6/uap",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/InteractionDef/Sex_Sixtynine.xml",
+      "renamed": "DefInjected/InteractionDef/Sex_Sixtynine__uap.xml"
+    },
+    {
+      "content_root": "1.7/nudity-matters-more-combined-edition",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/TraitDef/Traits_Singular.xml",
+      "renamed": "DefInjected/TraitDef/Traits_Singular__nudity-matters-more-combined-edition.xml"
+    },
+    {
+      "content_root": "1.7/nudity-matters-more-combined-edition",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Settings.xml",
+      "renamed": "Keyed/Settings__nudity-matters-more-combined-edition.xml"
+    },
+    {
+      "content_root": "1.7/rjw-elt-stretching",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/StatCategoryDef/StatCategoryDefs.xml",
+      "renamed": "DefInjected/StatCategoryDef/StatCategoryDefs__rjw-elt-stretching.xml"
+    },
+    {
+      "content_root": "1.7/rjw-elt-stretching",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Message.xml",
+      "renamed": "Keyed/Message__rjw-elt-stretching.xml"
+    },
+    {
+      "content_root": "1.7/rjw-elt-stretching",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Settings.xml",
+      "renamed": "Keyed/Settings__rjw-elt-stretching.xml"
+    },
+    {
+      "content_root": "1.7/rjw-genes",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/GeneCategoryDef/GeneCategories.xml",
+      "renamed": "DefInjected/GeneCategoryDef/GeneCategories__rjw-genes.xml"
+    },
+    {
+      "content_root": "1.7/rjw-genes",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/TipSetDef/Tips.xml",
+      "renamed": "DefInjected/TipSetDef/Tips__rjw-genes.xml"
+    },
+    {
+      "content_root": "1.7/rjw-genes/1.6/Mods/Genie",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/GeneDef/GeneDef.xml",
+      "renamed": "DefInjected/GeneDef/GeneDef__rjw-genes-Mods-Genie.xml"
+    },
+    {
+      "content_root": "1.7/rjw-genes/1.6/Mods/RaceSupport",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/GeneDef/GeneDef.xml",
+      "renamed": "DefInjected/GeneDef/GeneDef__rjw-genes-Mods-RaceSupport.xml"
+    },
+    {
+      "content_root": "1.7/rjw-gonadzreloaded",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/BodyPartDef/BodyParts_Flesh.xml",
+      "renamed": "DefInjected/BodyPartDef/BodyParts_Flesh__rjw-gonadzreloaded.xml"
+    },
+    {
+      "content_root": "1.7/rjw-gonadzreloaded",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/BodyPartGroupDef/BodyPartGroups.xml",
+      "renamed": "DefInjected/BodyPartGroupDef/BodyPartGroups__rjw-gonadzreloaded.xml"
+    },
+    {
+      "content_root": "1.7/rjw-gonadzreloaded",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/rjw.HediffDef_SexPart/Hediffs_PrivateParts.xml",
+      "renamed": "DefInjected/rjw.HediffDef_SexPart/Hediffs_PrivateParts__rjw-gonadzreloaded.xml"
+    },
+    {
+      "content_root": "1.7/rjw-gonadzreloaded",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/rjw.PartSizeConfigDef/PartSizeConfigs.xml",
+      "renamed": "DefInjected/rjw.PartSizeConfigDef/PartSizeConfigs__rjw-gonadzreloaded.xml"
+    },
+    {
+      "content_root": "1.7/rjw-gonadzreloaded",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/Items_BodyParts_Human.xml",
+      "renamed": "DefInjected/ThingDef/Items_BodyParts_Human__rjw-gonadzreloaded.xml"
+    },
+    {
+      "content_root": "1.7/rjw-menstruation-fluids",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Message.xml",
+      "renamed": "Keyed/Message__rjw-menstruation-fluids.xml"
+    },
+    {
+      "content_root": "1.7/rjw-menstruation-fluids",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Settings.xml",
+      "renamed": "Keyed/Settings__rjw-menstruation-fluids.xml"
+    },
+    {
+      "content_root": "1.7/rjw-menstruation-fluids/Mod Support/Cumpilation_Integration",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JobDef/Jobs_Deflate.xml",
+      "renamed": "DefInjected/JobDef/Jobs_Deflate__rjw-menstruation-fluids-Mod_Support-Cumpilation_Integration.xml"
+    },
+    {
+      "content_root": "1.7/rjw-menstruation-fluids/Mod Support/Cumpilation_Integration",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/WorkGiverDef/WorkGivers_Deflate.xml",
+      "renamed": "DefInjected/WorkGiverDef/WorkGivers_Deflate__rjw-menstruation-fluids-Mod_Support-Cumpilation_Integration.xml"
+    },
+    {
+      "content_root": "1.7/rjw-menstruation-fluids/Mod Support/Cumpilation_Lite_Integration",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JobDef/Jobs_Deflate.xml",
+      "renamed": "DefInjected/JobDef/Jobs_Deflate__rjw-menstruation-fluids-Mod_Support-Cumpilation_Lite_Integration.xml"
+    },
+    {
+      "content_root": "1.7/rjw-menstruation-fluids/Mod Support/Cumpilation_Lite_Integration",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/WorkGiverDef/WorkGivers_Deflate.xml",
+      "renamed": "DefInjected/WorkGiverDef/WorkGivers_Deflate__rjw-menstruation-fluids-Mod_Support-Cumpilation_Lite_Integration.xml"
+    },
+    {
+      "content_root": "1.7/rjw-menstruation-resources",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Labels.xml",
+      "renamed": "Keyed/Labels__rjw-menstruation-resources.xml"
+    },
+    {
+      "content_root": "1.7/rjw-parasite",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/HediffDef/Boobitis.xml",
+      "renamed": "DefInjected/HediffDef/Boobitis__rjw-parasite.xml"
+    },
+    {
+      "content_root": "1.7/rjw-parasite",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/IncidentDef/Boobitis.xml",
+      "renamed": "DefInjected/IncidentDef/Boobitis__rjw-parasite.xml"
+    },
+    {
+      "content_root": "1.7/rjw-sexreaction",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Settings.xml",
+      "renamed": "Keyed/Settings__rjw-sexreaction.xml"
+    },
+    {
+      "content_root": "1.7/rjw-sexreaction-si",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThoughtDef/Thoughts_Bestiality.xml",
+      "renamed": "DefInjected/ThoughtDef/Thoughts_Bestiality__rjw-sexreaction-si.xml"
+    },
+    {
+      "content_root": "1.7/rjw-sexreaction-si",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThoughtDef/Thoughts_Rape.xml",
+      "renamed": "DefInjected/ThoughtDef/Thoughts_Rape__rjw-sexreaction-si.xml"
+    },
+    {
+      "content_root": "1.7/rjw-sexreaction-si",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Settings.xml",
+      "renamed": "Keyed/Settings__rjw-sexreaction-si.xml"
+    },
+    {
+      "content_root": "1.7/rjw-traits",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/GeneCategoryDef/GeneCategories.xml",
+      "renamed": "DefInjected/GeneCategoryDef/GeneCategories__rjw-traits.xml"
+    },
+    {
+      "content_root": "1.7/rjw-traits",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/TraitDef/Traits_Singular.xml",
+      "renamed": "DefInjected/TraitDef/Traits_Singular__rjw-traits.xml"
+    },
+    {
+      "content_root": "1.7/sized-apparel-zero",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/StyleItemCategoryDef/StyleItemCategoryDefs.xml",
+      "renamed": "DefInjected/StyleItemCategoryDef/StyleItemCategoryDefs__sized-apparel-zero.xml"
+    },
+    {
+      "content_root": "1.7/sized-apparel-zero",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/TattooDef/TattooDefs.xml",
+      "renamed": "DefInjected/TattooDef/TattooDefs__sized-apparel-zero.xml"
+    }
+  ],
+  "language": "ChineseSimplified"
+}

@@ -37,9 +37,9 @@
   <!--EN: years-->
   <rjw_genes_settings_genitalia_resizing_postfix>岁</rjw_genes_settings_genitalia_resizing_postfix>
   <!--EN: If off, pawns will not get bad thoughts for seduction.-->
-  <rjw_genes_settings_regret_stealing_love_explanation>如果关闭，角色不会因魅惑而产生负面想法。</rjw_genes_settings_regret_stealing_love_explanation>
+  <rjw_genes_settings_regret_stealing_love_explanation>如果关闭，角色不会因被诱惑而产生负面想法。</rjw_genes_settings_regret_stealing_love_explanation>
   <!--EN: Regret Stealing Love-->
-  <rjw_genes_settings_regret_stealing_love_key>魅惑后悔</rjw_genes_settings_regret_stealing_love_key>
+  <rjw_genes_settings_regret_stealing_love_key>后悔强行索爱</rjw_genes_settings_regret_stealing_love_key>
   <!--EN: Multiple sexdemons can spawn during a event-->
   <rjw_genes_settings_sexdemon_group_spawn_explanation>一个事件中可以生成多个性魔</rjw_genes_settings_sexdemon_group_spawn_explanation>
   <!--EN: Sexdemon groups-->

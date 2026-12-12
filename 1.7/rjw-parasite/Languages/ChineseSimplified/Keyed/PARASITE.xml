@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: {0} has {1} {2} grown to {3} cup from {4}.-->
-  <RJW_BreastsHaveGrownFromBoobitis>{0} 因 {4}，{1} {2} 增大至 {3} 罩杯。</RJW_BreastsHaveGrownFromBoobitis>
+  <RJW_BreastsHaveGrownFromBoobitis>{0}的{1}{2}从{4}罩杯增大到了{3}罩杯。</RJW_BreastsHaveGrownFromBoobitis>
   <!--EN: {0}'s womb has been hijacked by a brood bug, which has produced a new egg.-->
   <RJW_BroodBugEgg>{0} 的子宫被育雏虫劫持，并产下一枚新卵。</RJW_BroodBugEgg>
   <!--EN: {0}'s brood bug egg has hatched into a {1}!-->

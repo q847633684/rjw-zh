@@ -45,7 +45,7 @@
   <!--EN: no vagina-->
   <rjw_genes_no_vagina.label>无阴道</rjw_genes_no_vagina.label>
   <!--EN: Carriers of this gene have udders and breasts.-->
-  <rjw_genes_udder.description>该基因携带者既有乳房又有牛乳状乳房。</rjw_genes_udder.description>
+  <rjw_genes_udder.description>该基因携带者同时拥有人类乳房与兽类乳房。</rjw_genes_udder.description>
   <!--EN: udder-->
   <rjw_genes_udder.label>奶乳</rjw_genes_udder.label>
 </LanguageData>

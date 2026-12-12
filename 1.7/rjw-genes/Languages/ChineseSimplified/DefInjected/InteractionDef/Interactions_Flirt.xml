@@ -24,14 +24,14 @@
     <!--EN: talkedabout->quipped about-->
     <li>talkedabout-&gt;俏皮地说</li>
     <!--EN: commentedabout->said something about-->
-    <li>commentedabout-&gt;说了些关于</li>
+    <li>commentedabout-&gt;聊起了</li>
     <!--EN: commentedabout->said a word about-->
-    <li>commentedabout-&gt;提了一句关于</li>
+    <li>commentedabout-&gt;提起了</li>
     <!--EN: commentedabout->made a comment about-->
     <li>commentedabout-&gt;评论了</li>
     <!--EN: commentedabout->commented about-->
     <li>commentedabout-&gt;评论了</li>
     <!--EN: commentedabout->told a joke about-->
-    <li>commentedabout-&gt;讲了个关于...的笑话</li>
+    <li>commentedabout-&gt;调侃起了</li>
   </rjw_genes_flirt.logRulesInitiator.rulesStrings>
 </LanguageData>

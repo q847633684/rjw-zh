@@ -3,15 +3,15 @@
   <!--EN: Add {0}-->
   <AddQuirk>添加 {0}</AddQuirk>
   <!--EN: Change-->
-  <ChangeQuirks>更改</ChangeQuirks>
+  <ChangeQuirks>修改</ChangeQuirks>
   <!--EN: (Debug) Add all-->
-  <DebugAddAllQuirks>(调试) 添加全部</DebugAddAllQuirks>
+  <DebugAddAllQuirks>（调试）全部添加</DebugAddAllQuirks>
   <!--EN: No Quirks, vanilla.-->
-  <NoQuirks>无特质，原版。</NoQuirks>
+  <NoQuirks>无怪癖，很普通。</NoQuirks>
   <!--EN: Quirks-->
-  <Quirks>特质：</Quirks>
+  <Quirks>怪癖</Quirks>
   <!--EN: Remove all-->
-  <RemoveAllQuirks>移除全部</RemoveAllQuirks>
+  <RemoveAllQuirks>全部移除</RemoveAllQuirks>
   <!--EN: Remove {0}-->
   <RemoveQuirk>移除 {0}</RemoveQuirk>
 </LanguageData>
