@@ -72,4 +72,184 @@
   <NecroVagina.label>死灵阴道</NecroVagina.label>
   <!--EN: a necro vagina-->
   <NecroVagina.labelNoun>一名死灵阴道</NecroVagina.labelNoun>
+  <!--EN: Nipples-->
+  <GhostBreasts.stages.0.label>飞机场</GhostBreasts.stages.0.label>
+  <!--EN: Tiny-->
+  <GhostBreasts.stages.1.label>很小</GhostBreasts.stages.1.label>
+  <!--EN: Small-->
+  <GhostBreasts.stages.2.label>小</GhostBreasts.stages.2.label>
+  <!--EN: Average-->
+  <GhostBreasts.stages.3.label>平均</GhostBreasts.stages.3.label>
+  <!--EN: Large-->
+  <GhostBreasts.stages.4.label>大</GhostBreasts.stages.4.label>
+  <!--EN: Huge-->
+  <GhostBreasts.stages.5.label>巨大</GhostBreasts.stages.5.label>
+  <!--EN: Enormous-->
+  <GhostBreasts.stages.6.label>超大</GhostBreasts.stages.6.label>
+  <!--EN: Massive-->
+  <GhostBreasts.stages.7.label>超巨大</GhostBreasts.stages.7.label>
+  <!--EN: Gargantuan-->
+  <GhostBreasts.stages.8.label>巨大建筑</GhostBreasts.stages.8.label>
+  <!--EN: Colossal-->
+  <GhostBreasts.stages.9.label>超巨大怪兽</GhostBreasts.stages.9.label>
+  <!--EN: Titanic-->
+  <GhostBreasts.stages.10.label>泰坦尼克</GhostBreasts.stages.10.label>
+  <!--EN: Astronomical-->
+  <GhostBreasts.stages.11.label>天文级别</GhostBreasts.stages.11.label>
+  <!--EN: Micro-->
+  <GhostPenis.stages.0.label>微型</GhostPenis.stages.0.label>
+  <!--EN: Small-->
+  <GhostPenis.stages.1.label>小</GhostPenis.stages.1.label>
+  <!--EN: Average-->
+  <GhostPenis.stages.2.label>平均</GhostPenis.stages.2.label>
+  <!--EN: Large-->
+  <GhostPenis.stages.3.label>大</GhostPenis.stages.3.label>
+  <!--EN: Huge-->
+  <GhostPenis.stages.4.label>巨大</GhostPenis.stages.4.label>
+  <!--EN: Towering-->
+  <GhostPenis.stages.5.label>超大</GhostPenis.stages.5.label>
+  <!--EN: Micro-->
+  <GhostVagina.stages.0.label>微型</GhostVagina.stages.0.label>
+  <!--EN: Tight-->
+  <GhostVagina.stages.1.label>紧致</GhostVagina.stages.1.label>
+  <!--EN: Average-->
+  <GhostVagina.stages.2.label>平均</GhostVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <GhostVagina.stages.3.label>松弛</GhostVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <GhostVagina.stages.4.label>敞口</GhostVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <GhostVagina.stages.5.label>深渊</GhostVagina.stages.5.label>
+  <!--EN: Micro-->
+  <GhostAnus.stages.0.label>微型</GhostAnus.stages.0.label>
+  <!--EN: Tight-->
+  <GhostAnus.stages.1.label>紧致</GhostAnus.stages.1.label>
+  <!--EN: Average-->
+  <GhostAnus.stages.2.label>平均</GhostAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <GhostAnus.stages.3.label>松弛</GhostAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <GhostAnus.stages.4.label>敞口</GhostAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <GhostAnus.stages.5.label>深渊</GhostAnus.stages.5.label>
+  <!--EN: Nipples-->
+  <NecroBreasts.stages.0.label>飞机场</NecroBreasts.stages.0.label>
+  <!--EN: Tiny-->
+  <NecroBreasts.stages.1.label>很小</NecroBreasts.stages.1.label>
+  <!--EN: Small-->
+  <NecroBreasts.stages.2.label>小</NecroBreasts.stages.2.label>
+  <!--EN: Average-->
+  <NecroBreasts.stages.3.label>平均</NecroBreasts.stages.3.label>
+  <!--EN: Large-->
+  <NecroBreasts.stages.4.label>大</NecroBreasts.stages.4.label>
+  <!--EN: Huge-->
+  <NecroBreasts.stages.5.label>巨大</NecroBreasts.stages.5.label>
+  <!--EN: Enormous-->
+  <NecroBreasts.stages.6.label>超大</NecroBreasts.stages.6.label>
+  <!--EN: Massive-->
+  <NecroBreasts.stages.7.label>超巨大</NecroBreasts.stages.7.label>
+  <!--EN: Gargantuan-->
+  <NecroBreasts.stages.8.label>巨大建筑</NecroBreasts.stages.8.label>
+  <!--EN: Colossal-->
+  <NecroBreasts.stages.9.label>超巨大怪兽</NecroBreasts.stages.9.label>
+  <!--EN: Titanic-->
+  <NecroBreasts.stages.10.label>泰坦尼克</NecroBreasts.stages.10.label>
+  <!--EN: Astronomical-->
+  <NecroBreasts.stages.11.label>天文级别</NecroBreasts.stages.11.label>
+  <!--EN: Micro-->
+  <NecroPenis.stages.0.label>微型</NecroPenis.stages.0.label>
+  <!--EN: Small-->
+  <NecroPenis.stages.1.label>小</NecroPenis.stages.1.label>
+  <!--EN: Average-->
+  <NecroPenis.stages.2.label>平均</NecroPenis.stages.2.label>
+  <!--EN: Large-->
+  <NecroPenis.stages.3.label>大</NecroPenis.stages.3.label>
+  <!--EN: Huge-->
+  <NecroPenis.stages.4.label>巨大</NecroPenis.stages.4.label>
+  <!--EN: Towering-->
+  <NecroPenis.stages.5.label>超大</NecroPenis.stages.5.label>
+  <!--EN: Micro-->
+  <NecroVagina.stages.0.label>微型</NecroVagina.stages.0.label>
+  <!--EN: Tight-->
+  <NecroVagina.stages.1.label>紧致</NecroVagina.stages.1.label>
+  <!--EN: Average-->
+  <NecroVagina.stages.2.label>平均</NecroVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <NecroVagina.stages.3.label>松弛</NecroVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <NecroVagina.stages.4.label>敞口</NecroVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <NecroVagina.stages.5.label>深渊</NecroVagina.stages.5.label>
+  <!--EN: Micro-->
+  <NecroAnus.stages.0.label>微型</NecroAnus.stages.0.label>
+  <!--EN: Tight-->
+  <NecroAnus.stages.1.label>紧致</NecroAnus.stages.1.label>
+  <!--EN: Average-->
+  <NecroAnus.stages.2.label>平均</NecroAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <NecroAnus.stages.3.label>松弛</NecroAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <NecroAnus.stages.4.label>敞口</NecroAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <NecroAnus.stages.5.label>深渊</NecroAnus.stages.5.label>
+  <!--EN: Nipples-->
+  <GhoulBreasts.stages.0.label>飞机场</GhoulBreasts.stages.0.label>
+  <!--EN: Tiny-->
+  <GhoulBreasts.stages.1.label>很小</GhoulBreasts.stages.1.label>
+  <!--EN: Small-->
+  <GhoulBreasts.stages.2.label>小</GhoulBreasts.stages.2.label>
+  <!--EN: Average-->
+  <GhoulBreasts.stages.3.label>平均</GhoulBreasts.stages.3.label>
+  <!--EN: Large-->
+  <GhoulBreasts.stages.4.label>大</GhoulBreasts.stages.4.label>
+  <!--EN: Huge-->
+  <GhoulBreasts.stages.5.label>巨大</GhoulBreasts.stages.5.label>
+  <!--EN: Enormous-->
+  <GhoulBreasts.stages.6.label>超大</GhoulBreasts.stages.6.label>
+  <!--EN: Massive-->
+  <GhoulBreasts.stages.7.label>超巨大</GhoulBreasts.stages.7.label>
+  <!--EN: Gargantuan-->
+  <GhoulBreasts.stages.8.label>巨大建筑</GhoulBreasts.stages.8.label>
+  <!--EN: Colossal-->
+  <GhoulBreasts.stages.9.label>超巨大怪兽</GhoulBreasts.stages.9.label>
+  <!--EN: Titanic-->
+  <GhoulBreasts.stages.10.label>泰坦尼克</GhoulBreasts.stages.10.label>
+  <!--EN: Astronomical-->
+  <GhoulBreasts.stages.11.label>天文级别</GhoulBreasts.stages.11.label>
+  <!--EN: Micro-->
+  <GhoulPenis.stages.0.label>微型</GhoulPenis.stages.0.label>
+  <!--EN: Small-->
+  <GhoulPenis.stages.1.label>小</GhoulPenis.stages.1.label>
+  <!--EN: Average-->
+  <GhoulPenis.stages.2.label>平均</GhoulPenis.stages.2.label>
+  <!--EN: Large-->
+  <GhoulPenis.stages.3.label>大</GhoulPenis.stages.3.label>
+  <!--EN: Huge-->
+  <GhoulPenis.stages.4.label>巨大</GhoulPenis.stages.4.label>
+  <!--EN: Towering-->
+  <GhoulPenis.stages.5.label>超大</GhoulPenis.stages.5.label>
+  <!--EN: Micro-->
+  <GhoulVagina.stages.0.label>微型</GhoulVagina.stages.0.label>
+  <!--EN: Tight-->
+  <GhoulVagina.stages.1.label>紧致</GhoulVagina.stages.1.label>
+  <!--EN: Average-->
+  <GhoulVagina.stages.2.label>平均</GhoulVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <GhoulVagina.stages.3.label>松弛</GhoulVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <GhoulVagina.stages.4.label>敞口</GhoulVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <GhoulVagina.stages.5.label>深渊</GhoulVagina.stages.5.label>
+  <!--EN: Micro-->
+  <GhoulAnus.stages.0.label>微型</GhoulAnus.stages.0.label>
+  <!--EN: Tight-->
+  <GhoulAnus.stages.1.label>紧致</GhoulAnus.stages.1.label>
+  <!--EN: Average-->
+  <GhoulAnus.stages.2.label>平均</GhoulAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <GhoulAnus.stages.3.label>松弛</GhoulAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <GhoulAnus.stages.4.label>敞口</GhoulAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <GhoulAnus.stages.5.label>深渊</GhoulAnus.stages.5.label>
 </LanguageData>

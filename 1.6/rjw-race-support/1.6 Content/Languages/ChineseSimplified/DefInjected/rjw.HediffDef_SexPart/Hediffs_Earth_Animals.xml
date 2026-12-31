@@ -96,4 +96,196 @@
   <TurtlePenis.label>龟阳具/屌</TurtlePenis.label>
   <!--EN: a turtle penis-->
   <TurtlePenis.labelNoun>一只龟阳具/屌</TurtlePenis.labelNoun>
+  <!--EN: Micro-->
+  <BearPenis.stages.0.label>微型</BearPenis.stages.0.label>
+  <!--EN: Small-->
+  <BearPenis.stages.1.label>小</BearPenis.stages.1.label>
+  <!--EN: Average-->
+  <BearPenis.stages.2.label>平均</BearPenis.stages.2.label>
+  <!--EN: Large-->
+  <BearPenis.stages.3.label>大</BearPenis.stages.3.label>
+  <!--EN: Huge-->
+  <BearPenis.stages.4.label>巨大</BearPenis.stages.4.label>
+  <!--EN: Towering-->
+  <BearPenis.stages.5.label>超大</BearPenis.stages.5.label>
+  <!--EN: Micro-->
+  <BovinePenis.stages.0.label>微型</BovinePenis.stages.0.label>
+  <!--EN: Small-->
+  <BovinePenis.stages.1.label>小</BovinePenis.stages.1.label>
+  <!--EN: Average-->
+  <BovinePenis.stages.2.label>平均</BovinePenis.stages.2.label>
+  <!--EN: Large-->
+  <BovinePenis.stages.3.label>大</BovinePenis.stages.3.label>
+  <!--EN: Huge-->
+  <BovinePenis.stages.4.label>巨大</BovinePenis.stages.4.label>
+  <!--EN: Towering-->
+  <BovinePenis.stages.5.label>超大</BovinePenis.stages.5.label>
+  <!--EN: Micro-->
+  <BovineVagina.stages.0.label>微型</BovineVagina.stages.0.label>
+  <!--EN: Tight-->
+  <BovineVagina.stages.1.label>紧致</BovineVagina.stages.1.label>
+  <!--EN: Average-->
+  <BovineVagina.stages.2.label>平均</BovineVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <BovineVagina.stages.3.label>松弛</BovineVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <BovineVagina.stages.4.label>敞口</BovineVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <BovineVagina.stages.5.label>深渊</BovineVagina.stages.5.label>
+  <!--EN: Micro-->
+  <DogAnus.stages.0.label>微型</DogAnus.stages.0.label>
+  <!--EN: Tight-->
+  <DogAnus.stages.1.label>紧致</DogAnus.stages.1.label>
+  <!--EN: Average-->
+  <DogAnus.stages.2.label>平均</DogAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <DogAnus.stages.3.label>松弛</DogAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <DogAnus.stages.4.label>敞口</DogAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <DogAnus.stages.5.label>深渊</DogAnus.stages.5.label>
+  <!--EN: Micro-->
+  <ElephantPenis.stages.0.label>微型</ElephantPenis.stages.0.label>
+  <!--EN: Small-->
+  <ElephantPenis.stages.1.label>小</ElephantPenis.stages.1.label>
+  <!--EN: Average-->
+  <ElephantPenis.stages.2.label>平均</ElephantPenis.stages.2.label>
+  <!--EN: Large-->
+  <ElephantPenis.stages.3.label>大</ElephantPenis.stages.3.label>
+  <!--EN: Huge-->
+  <ElephantPenis.stages.4.label>巨大</ElephantPenis.stages.4.label>
+  <!--EN: Towering-->
+  <ElephantPenis.stages.5.label>超大</ElephantPenis.stages.5.label>
+  <!--EN: Micro-->
+  <ElephantVagina.stages.0.label>微型</ElephantVagina.stages.0.label>
+  <!--EN: Tight-->
+  <ElephantVagina.stages.1.label>紧致</ElephantVagina.stages.1.label>
+  <!--EN: Average-->
+  <ElephantVagina.stages.2.label>平均</ElephantVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <ElephantVagina.stages.3.label>松弛</ElephantVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <ElephantVagina.stages.4.label>敞口</ElephantVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <ElephantVagina.stages.5.label>深渊</ElephantVagina.stages.5.label>
+  <!--EN: Micro-->
+  <FelineAnus.stages.0.label>微型</FelineAnus.stages.0.label>
+  <!--EN: Tight-->
+  <FelineAnus.stages.1.label>紧致</FelineAnus.stages.1.label>
+  <!--EN: Average-->
+  <FelineAnus.stages.2.label>平均</FelineAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <FelineAnus.stages.3.label>松弛</FelineAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <FelineAnus.stages.4.label>敞口</FelineAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <FelineAnus.stages.5.label>深渊</FelineAnus.stages.5.label>
+  <!--EN: Micro-->
+  <MonkeyPenis.stages.0.label>微型</MonkeyPenis.stages.0.label>
+  <!--EN: Small-->
+  <MonkeyPenis.stages.1.label>小</MonkeyPenis.stages.1.label>
+  <!--EN: Average-->
+  <MonkeyPenis.stages.2.label>平均</MonkeyPenis.stages.2.label>
+  <!--EN: Large-->
+  <MonkeyPenis.stages.3.label>大</MonkeyPenis.stages.3.label>
+  <!--EN: Huge-->
+  <MonkeyPenis.stages.4.label>巨大</MonkeyPenis.stages.4.label>
+  <!--EN: Towering-->
+  <MonkeyPenis.stages.5.label>超大</MonkeyPenis.stages.5.label>
+  <!--EN: Micro-->
+  <PigPenis.stages.0.label>微型</PigPenis.stages.0.label>
+  <!--EN: Small-->
+  <PigPenis.stages.1.label>小</PigPenis.stages.1.label>
+  <!--EN: Average-->
+  <PigPenis.stages.2.label>平均</PigPenis.stages.2.label>
+  <!--EN: Large-->
+  <PigPenis.stages.3.label>大</PigPenis.stages.3.label>
+  <!--EN: Huge-->
+  <PigPenis.stages.4.label>巨大</PigPenis.stages.4.label>
+  <!--EN: Towering-->
+  <PigPenis.stages.5.label>超大</PigPenis.stages.5.label>
+  <!--EN: Micro-->
+  <PigVagina.stages.0.label>微型</PigVagina.stages.0.label>
+  <!--EN: Tight-->
+  <PigVagina.stages.1.label>紧致</PigVagina.stages.1.label>
+  <!--EN: Average-->
+  <PigVagina.stages.2.label>平均</PigVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <PigVagina.stages.3.label>松弛</PigVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <PigVagina.stages.4.label>敞口</PigVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <PigVagina.stages.5.label>深渊</PigVagina.stages.5.label>
+  <!--EN: Micro-->
+  <CervineAnus.stages.0.label>微型</CervineAnus.stages.0.label>
+  <!--EN: Tight-->
+  <CervineAnus.stages.1.label>紧致</CervineAnus.stages.1.label>
+  <!--EN: Average-->
+  <CervineAnus.stages.2.label>平均</CervineAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <CervineAnus.stages.3.label>松弛</CervineAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <CervineAnus.stages.4.label>敞口</CervineAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <CervineAnus.stages.5.label>深渊</CervineAnus.stages.5.label>
+  <!--EN: Micro-->
+  <HorseAnus.stages.0.label>微型</HorseAnus.stages.0.label>
+  <!--EN: Tight-->
+  <HorseAnus.stages.1.label>紧致</HorseAnus.stages.1.label>
+  <!--EN: Average-->
+  <HorseAnus.stages.2.label>平均</HorseAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <HorseAnus.stages.3.label>松弛</HorseAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <HorseAnus.stages.4.label>敞口</HorseAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <HorseAnus.stages.5.label>深渊</HorseAnus.stages.5.label>
+  <!--EN: Micro-->
+  <HyenaVagina.stages.0.label>微型</HyenaVagina.stages.0.label>
+  <!--EN: Tight-->
+  <HyenaVagina.stages.1.label>紧致</HyenaVagina.stages.1.label>
+  <!--EN: Average-->
+  <HyenaVagina.stages.2.label>平均</HyenaVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <HyenaVagina.stages.3.label>松弛</HyenaVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <HyenaVagina.stages.4.label>敞口</HyenaVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <HyenaVagina.stages.5.label>深渊</HyenaVagina.stages.5.label>
+  <!--EN: Micro-->
+  <MarinePenis.stages.0.label>微型</MarinePenis.stages.0.label>
+  <!--EN: Small-->
+  <MarinePenis.stages.1.label>小</MarinePenis.stages.1.label>
+  <!--EN: Average-->
+  <MarinePenis.stages.2.label>平均</MarinePenis.stages.2.label>
+  <!--EN: Large-->
+  <MarinePenis.stages.3.label>大</MarinePenis.stages.3.label>
+  <!--EN: Huge-->
+  <MarinePenis.stages.4.label>巨大</MarinePenis.stages.4.label>
+  <!--EN: Towering-->
+  <MarinePenis.stages.5.label>超大</MarinePenis.stages.5.label>
+  <!--EN: Micro-->
+  <MarineVagina.stages.0.label>微型</MarineVagina.stages.0.label>
+  <!--EN: Tight-->
+  <MarineVagina.stages.1.label>紧致</MarineVagina.stages.1.label>
+  <!--EN: Average-->
+  <MarineVagina.stages.2.label>平均</MarineVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <MarineVagina.stages.3.label>松弛</MarineVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <MarineVagina.stages.4.label>敞口</MarineVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <MarineVagina.stages.5.label>深渊</MarineVagina.stages.5.label>
+  <!--EN: Micro-->
+  <TurtlePenis.stages.0.label>微型</TurtlePenis.stages.0.label>
+  <!--EN: Small-->
+  <TurtlePenis.stages.1.label>小</TurtlePenis.stages.1.label>
+  <!--EN: Average-->
+  <TurtlePenis.stages.2.label>平均</TurtlePenis.stages.2.label>
+  <!--EN: Large-->
+  <TurtlePenis.stages.3.label>大</TurtlePenis.stages.3.label>
+  <!--EN: Huge-->
+  <TurtlePenis.stages.4.label>巨大</TurtlePenis.stages.4.label>
+  <!--EN: Towering-->
+  <TurtlePenis.stages.5.label>超大</TurtlePenis.stages.5.label>
 </LanguageData>

@@ -66,4 +66,160 @@
   <VinePenis.label>藤蔓植物</VinePenis.label>
   <!--EN: a mass of vines-->
   <VinePenis.labelNoun>一团藤蔓植物</VinePenis.labelNoun>
+  <!--EN: Nipples-->
+  <CactoidBreasts.stages.0.label>飞机场</CactoidBreasts.stages.0.label>
+  <!--EN: Tiny-->
+  <CactoidBreasts.stages.1.label>很小</CactoidBreasts.stages.1.label>
+  <!--EN: Small-->
+  <CactoidBreasts.stages.2.label>小</CactoidBreasts.stages.2.label>
+  <!--EN: Average-->
+  <CactoidBreasts.stages.3.label>平均</CactoidBreasts.stages.3.label>
+  <!--EN: Large-->
+  <CactoidBreasts.stages.4.label>大</CactoidBreasts.stages.4.label>
+  <!--EN: Huge-->
+  <CactoidBreasts.stages.5.label>巨大</CactoidBreasts.stages.5.label>
+  <!--EN: Enormous-->
+  <CactoidBreasts.stages.6.label>超大</CactoidBreasts.stages.6.label>
+  <!--EN: Massive-->
+  <CactoidBreasts.stages.7.label>超巨大</CactoidBreasts.stages.7.label>
+  <!--EN: Gargantuan-->
+  <CactoidBreasts.stages.8.label>巨大建筑</CactoidBreasts.stages.8.label>
+  <!--EN: Colossal-->
+  <CactoidBreasts.stages.9.label>超巨大怪兽</CactoidBreasts.stages.9.label>
+  <!--EN: Titanic-->
+  <CactoidBreasts.stages.10.label>泰坦尼克</CactoidBreasts.stages.10.label>
+  <!--EN: Astronomical-->
+  <CactoidBreasts.stages.11.label>天文级别</CactoidBreasts.stages.11.label>
+  <!--EN: Micro-->
+  <CactoidPenis.stages.0.label>微型</CactoidPenis.stages.0.label>
+  <!--EN: Small-->
+  <CactoidPenis.stages.1.label>小</CactoidPenis.stages.1.label>
+  <!--EN: Average-->
+  <CactoidPenis.stages.2.label>平均</CactoidPenis.stages.2.label>
+  <!--EN: Large-->
+  <CactoidPenis.stages.3.label>大</CactoidPenis.stages.3.label>
+  <!--EN: Huge-->
+  <CactoidPenis.stages.4.label>巨大</CactoidPenis.stages.4.label>
+  <!--EN: Towering-->
+  <CactoidPenis.stages.5.label>超大</CactoidPenis.stages.5.label>
+  <!--EN: Micro-->
+  <CactoidVagina.stages.0.label>微型</CactoidVagina.stages.0.label>
+  <!--EN: Tight-->
+  <CactoidVagina.stages.1.label>紧致</CactoidVagina.stages.1.label>
+  <!--EN: Average-->
+  <CactoidVagina.stages.2.label>平均</CactoidVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <CactoidVagina.stages.3.label>松弛</CactoidVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <CactoidVagina.stages.4.label>敞口</CactoidVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <CactoidVagina.stages.5.label>深渊</CactoidVagina.stages.5.label>
+  <!--EN: Micro-->
+  <CactoidAnus.stages.0.label>微型</CactoidAnus.stages.0.label>
+  <!--EN: Tight-->
+  <CactoidAnus.stages.1.label>紧致</CactoidAnus.stages.1.label>
+  <!--EN: Average-->
+  <CactoidAnus.stages.2.label>平均</CactoidAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <CactoidAnus.stages.3.label>松弛</CactoidAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <CactoidAnus.stages.4.label>敞口</CactoidAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <CactoidAnus.stages.5.label>深渊</CactoidAnus.stages.5.label>
+  <!--EN: Micro-->
+  <AntherPenis.stages.0.label>微型</AntherPenis.stages.0.label>
+  <!--EN: Small-->
+  <AntherPenis.stages.1.label>小</AntherPenis.stages.1.label>
+  <!--EN: Average-->
+  <AntherPenis.stages.2.label>平均</AntherPenis.stages.2.label>
+  <!--EN: Large-->
+  <AntherPenis.stages.3.label>大</AntherPenis.stages.3.label>
+  <!--EN: Huge-->
+  <AntherPenis.stages.4.label>巨大</AntherPenis.stages.4.label>
+  <!--EN: Towering-->
+  <AntherPenis.stages.5.label>超大</AntherPenis.stages.5.label>
+  <!--EN: Micro-->
+  <PistilVagina.stages.0.label>微型</PistilVagina.stages.0.label>
+  <!--EN: Tight-->
+  <PistilVagina.stages.1.label>紧致</PistilVagina.stages.1.label>
+  <!--EN: Average-->
+  <PistilVagina.stages.2.label>平均</PistilVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <PistilVagina.stages.3.label>松弛</PistilVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <PistilVagina.stages.4.label>敞口</PistilVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <PistilVagina.stages.5.label>深渊</PistilVagina.stages.5.label>
+  <!--EN: Micro-->
+  <VinePenis.stages.0.label>微型</VinePenis.stages.0.label>
+  <!--EN: Small-->
+  <VinePenis.stages.1.label>小</VinePenis.stages.1.label>
+  <!--EN: Average-->
+  <VinePenis.stages.2.label>平均</VinePenis.stages.2.label>
+  <!--EN: Large-->
+  <VinePenis.stages.3.label>大</VinePenis.stages.3.label>
+  <!--EN: Huge-->
+  <VinePenis.stages.4.label>巨大</VinePenis.stages.4.label>
+  <!--EN: Towering-->
+  <VinePenis.stages.5.label>超大</VinePenis.stages.5.label>
+  <!--EN: Nipples-->
+  <TreeBreasts.stages.0.label>飞机场</TreeBreasts.stages.0.label>
+  <!--EN: Tiny-->
+  <TreeBreasts.stages.1.label>很小</TreeBreasts.stages.1.label>
+  <!--EN: Small-->
+  <TreeBreasts.stages.2.label>小</TreeBreasts.stages.2.label>
+  <!--EN: Average-->
+  <TreeBreasts.stages.3.label>平均</TreeBreasts.stages.3.label>
+  <!--EN: Large-->
+  <TreeBreasts.stages.4.label>大</TreeBreasts.stages.4.label>
+  <!--EN: Huge-->
+  <TreeBreasts.stages.5.label>巨大</TreeBreasts.stages.5.label>
+  <!--EN: Enormous-->
+  <TreeBreasts.stages.6.label>超大</TreeBreasts.stages.6.label>
+  <!--EN: Massive-->
+  <TreeBreasts.stages.7.label>超巨大</TreeBreasts.stages.7.label>
+  <!--EN: Gargantuan-->
+  <TreeBreasts.stages.8.label>巨大建筑</TreeBreasts.stages.8.label>
+  <!--EN: Colossal-->
+  <TreeBreasts.stages.9.label>超巨大怪兽</TreeBreasts.stages.9.label>
+  <!--EN: Titanic-->
+  <TreeBreasts.stages.10.label>泰坦尼克</TreeBreasts.stages.10.label>
+  <!--EN: Astronomical-->
+  <TreeBreasts.stages.11.label>天文级别</TreeBreasts.stages.11.label>
+  <!--EN: Micro-->
+  <TreePenis.stages.0.label>微型</TreePenis.stages.0.label>
+  <!--EN: Small-->
+  <TreePenis.stages.1.label>小</TreePenis.stages.1.label>
+  <!--EN: Average-->
+  <TreePenis.stages.2.label>平均</TreePenis.stages.2.label>
+  <!--EN: Large-->
+  <TreePenis.stages.3.label>大</TreePenis.stages.3.label>
+  <!--EN: Huge-->
+  <TreePenis.stages.4.label>巨大</TreePenis.stages.4.label>
+  <!--EN: Towering-->
+  <TreePenis.stages.5.label>超大</TreePenis.stages.5.label>
+  <!--EN: Micro-->
+  <TreeVagina.stages.0.label>微型</TreeVagina.stages.0.label>
+  <!--EN: Tight-->
+  <TreeVagina.stages.1.label>紧致</TreeVagina.stages.1.label>
+  <!--EN: Average-->
+  <TreeVagina.stages.2.label>平均</TreeVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <TreeVagina.stages.3.label>松弛</TreeVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <TreeVagina.stages.4.label>敞口</TreeVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <TreeVagina.stages.5.label>深渊</TreeVagina.stages.5.label>
+  <!--EN: Micro-->
+  <TreeAnus.stages.0.label>微型</TreeAnus.stages.0.label>
+  <!--EN: Tight-->
+  <TreeAnus.stages.1.label>紧致</TreeAnus.stages.1.label>
+  <!--EN: Average-->
+  <TreeAnus.stages.2.label>平均</TreeAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <TreeAnus.stages.3.label>松弛</TreeAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <TreeAnus.stages.4.label>敞口</TreeAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <TreeAnus.stages.5.label>深渊</TreeAnus.stages.5.label>
 </LanguageData>

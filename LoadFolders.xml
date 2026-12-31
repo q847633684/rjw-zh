@@ -100,5 +100,6 @@
 		<li IfModActive="rjw.gonadzreloaded">1.7/rjw-gonadzreloaded</li>
 		<li IfModActive="rjw.parasite">1.7/rjw-parasite</li>
 		<li IfModActive="rjw.lifeanddeath.animations">1.7/rjw-lifeanddeath-animations</li>
+		<li IfModActive="MemeGoddess.GiddyUp">1.7/giddy-up-2</li>
 	</v1.7>
 </loadFolders>

@@ -18,4 +18,40 @@
   <TentaclePenis.label>触手</TentaclePenis.label>
   <!--EN: reproductive tentacles-->
   <TentaclePenis.labelNoun>生殖触手</TentaclePenis.labelNoun>
+  <!--EN: Micro-->
+  <TentaclePenis.stages.0.label>微型</TentaclePenis.stages.0.label>
+  <!--EN: Small-->
+  <TentaclePenis.stages.1.label>小</TentaclePenis.stages.1.label>
+  <!--EN: Average-->
+  <TentaclePenis.stages.2.label>平均</TentaclePenis.stages.2.label>
+  <!--EN: Large-->
+  <TentaclePenis.stages.3.label>大</TentaclePenis.stages.3.label>
+  <!--EN: Huge-->
+  <TentaclePenis.stages.4.label>巨大</TentaclePenis.stages.4.label>
+  <!--EN: Towering-->
+  <TentaclePenis.stages.5.label>超大</TentaclePenis.stages.5.label>
+  <!--EN: Micro-->
+  <DemonTentaclesF.stages.0.label>微型</DemonTentaclesF.stages.0.label>
+  <!--EN: Tight-->
+  <DemonTentaclesF.stages.1.label>紧致</DemonTentaclesF.stages.1.label>
+  <!--EN: Average-->
+  <DemonTentaclesF.stages.2.label>平均</DemonTentaclesF.stages.2.label>
+  <!--EN: Accommodating-->
+  <DemonTentaclesF.stages.3.label>松弛</DemonTentaclesF.stages.3.label>
+  <!--EN: Cavernous-->
+  <DemonTentaclesF.stages.4.label>敞口</DemonTentaclesF.stages.4.label>
+  <!--EN: Abyssal-->
+  <DemonTentaclesF.stages.5.label>深渊</DemonTentaclesF.stages.5.label>
+  <!--EN: Micro-->
+  <GolemPenis.stages.0.label>微型</GolemPenis.stages.0.label>
+  <!--EN: Small-->
+  <GolemPenis.stages.1.label>小</GolemPenis.stages.1.label>
+  <!--EN: Average-->
+  <GolemPenis.stages.2.label>平均</GolemPenis.stages.2.label>
+  <!--EN: Large-->
+  <GolemPenis.stages.3.label>大</GolemPenis.stages.3.label>
+  <!--EN: Huge-->
+  <GolemPenis.stages.4.label>巨大</GolemPenis.stages.4.label>
+  <!--EN: Towering-->
+  <GolemPenis.stages.5.label>超大</GolemPenis.stages.5.label>
 </LanguageData>

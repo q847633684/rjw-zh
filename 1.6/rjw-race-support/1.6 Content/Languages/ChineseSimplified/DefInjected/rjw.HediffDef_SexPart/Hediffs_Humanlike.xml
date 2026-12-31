@@ -42,4 +42,100 @@
   <OrcVagina.label>兽人阴道</OrcVagina.label>
   <!--EN: an orc vagina-->
   <OrcVagina.labelNoun>一个兽人阴道</OrcVagina.labelNoun>
+  <!--EN: Micro-->
+  <ElfPenis.stages.0.label>微型</ElfPenis.stages.0.label>
+  <!--EN: Small-->
+  <ElfPenis.stages.1.label>小</ElfPenis.stages.1.label>
+  <!--EN: Average-->
+  <ElfPenis.stages.2.label>平均</ElfPenis.stages.2.label>
+  <!--EN: Large-->
+  <ElfPenis.stages.3.label>大</ElfPenis.stages.3.label>
+  <!--EN: Huge-->
+  <ElfPenis.stages.4.label>巨大</ElfPenis.stages.4.label>
+  <!--EN: Towering-->
+  <ElfPenis.stages.5.label>超大</ElfPenis.stages.5.label>
+  <!--EN: Micro-->
+  <ElfVagina.stages.0.label>微型</ElfVagina.stages.0.label>
+  <!--EN: Tight-->
+  <ElfVagina.stages.1.label>紧致</ElfVagina.stages.1.label>
+  <!--EN: Average-->
+  <ElfVagina.stages.2.label>平均</ElfVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <ElfVagina.stages.3.label>松弛</ElfVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <ElfVagina.stages.4.label>敞口</ElfVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <ElfVagina.stages.5.label>深渊</ElfVagina.stages.5.label>
+  <!--EN: Micro-->
+  <ElfAnus.stages.0.label>微型</ElfAnus.stages.0.label>
+  <!--EN: Tight-->
+  <ElfAnus.stages.1.label>紧致</ElfAnus.stages.1.label>
+  <!--EN: Average-->
+  <ElfAnus.stages.2.label>平均</ElfAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <ElfAnus.stages.3.label>松弛</ElfAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <ElfAnus.stages.4.label>敞口</ElfAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <ElfAnus.stages.5.label>深渊</ElfAnus.stages.5.label>
+  <!--EN: Nipples-->
+  <OrcBreasts.stages.0.label>飞机场</OrcBreasts.stages.0.label>
+  <!--EN: Tiny-->
+  <OrcBreasts.stages.1.label>很小</OrcBreasts.stages.1.label>
+  <!--EN: Small-->
+  <OrcBreasts.stages.2.label>小</OrcBreasts.stages.2.label>
+  <!--EN: Average-->
+  <OrcBreasts.stages.3.label>平均</OrcBreasts.stages.3.label>
+  <!--EN: Large-->
+  <OrcBreasts.stages.4.label>大</OrcBreasts.stages.4.label>
+  <!--EN: Huge-->
+  <OrcBreasts.stages.5.label>巨大</OrcBreasts.stages.5.label>
+  <!--EN: Enormous-->
+  <OrcBreasts.stages.6.label>超大</OrcBreasts.stages.6.label>
+  <!--EN: Massive-->
+  <OrcBreasts.stages.7.label>超巨大</OrcBreasts.stages.7.label>
+  <!--EN: Gargantuan-->
+  <OrcBreasts.stages.8.label>巨大建筑</OrcBreasts.stages.8.label>
+  <!--EN: Colossal-->
+  <OrcBreasts.stages.9.label>超巨大怪兽</OrcBreasts.stages.9.label>
+  <!--EN: Titanic-->
+  <OrcBreasts.stages.10.label>泰坦尼克</OrcBreasts.stages.10.label>
+  <!--EN: Astronomical-->
+  <OrcBreasts.stages.11.label>天文级别</OrcBreasts.stages.11.label>
+  <!--EN: Micro-->
+  <OrcPenis.stages.0.label>微型</OrcPenis.stages.0.label>
+  <!--EN: Small-->
+  <OrcPenis.stages.1.label>小</OrcPenis.stages.1.label>
+  <!--EN: Average-->
+  <OrcPenis.stages.2.label>平均</OrcPenis.stages.2.label>
+  <!--EN: Large-->
+  <OrcPenis.stages.3.label>大</OrcPenis.stages.3.label>
+  <!--EN: Huge-->
+  <OrcPenis.stages.4.label>巨大</OrcPenis.stages.4.label>
+  <!--EN: Towering-->
+  <OrcPenis.stages.5.label>超大</OrcPenis.stages.5.label>
+  <!--EN: Micro-->
+  <OrcVagina.stages.0.label>微型</OrcVagina.stages.0.label>
+  <!--EN: Tight-->
+  <OrcVagina.stages.1.label>紧致</OrcVagina.stages.1.label>
+  <!--EN: Average-->
+  <OrcVagina.stages.2.label>平均</OrcVagina.stages.2.label>
+  <!--EN: Accommodating-->
+  <OrcVagina.stages.3.label>松弛</OrcVagina.stages.3.label>
+  <!--EN: Cavernous-->
+  <OrcVagina.stages.4.label>敞口</OrcVagina.stages.4.label>
+  <!--EN: Abyssal-->
+  <OrcVagina.stages.5.label>深渊</OrcVagina.stages.5.label>
+  <!--EN: Micro-->
+  <OrcAnus.stages.0.label>微型</OrcAnus.stages.0.label>
+  <!--EN: Tight-->
+  <OrcAnus.stages.1.label>紧致</OrcAnus.stages.1.label>
+  <!--EN: Average-->
+  <OrcAnus.stages.2.label>平均</OrcAnus.stages.2.label>
+  <!--EN: Accommodating-->
+  <OrcAnus.stages.3.label>松弛</OrcAnus.stages.3.label>
+  <!--EN: Cavernous-->
+  <OrcAnus.stages.4.label>敞口</OrcAnus.stages.4.label>
+  <!--EN: Abyssal-->
+  <OrcAnus.stages.5.label>深渊</OrcAnus.stages.5.label>
 </LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/InteractionDef[defName="Chitchat"]/logRulesInitiator/rulesStrings/li[text()="sexlife_generic_good-&gt;So, [counterpart], how's the sex life going?"]</xpath>
+		<value>
+			<li>sexlife_generic_good-&gt;那么，[counterpart]，性生活怎么样？</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/InteractionDef[defName="Chitchat"]/logRulesInitiator/rulesStrings/li[text()="sexlife_generic_good-&gt;Hey, [counterpart], how's the sex life going?"]</xpath>
+		<value>
+			<li>sexlife_generic_good-&gt;嘿，[counterpart]，性生活怎么样？</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/InteractionDef[defName="Chitchat"]/logRulesInitiator/rulesStrings/li[text()="sexlife_generic_good-&gt;How's the sex life going, [counterpart]?"]</xpath>
+		<value>
+			<li>sexlife_generic_good-&gt;性生活怎么样，[counterpart]？</li>
+		</value>
+	</Operation>
+</Patch>
